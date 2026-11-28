@@ -10,7 +10,8 @@ function R=g2_lp2b1s11_verify(C,varargin)
 % identifiers, parent = the accepted S10 STATE of G2-LP2B1-S10-001 (pinned); canonical MESH digest == pin == ATTEMPT digest; ATTEMPT arrays SHA;
 % polyline/tangent/arc/heading == recomputed signed-MTS forecast of the parent (bitwise); K.pass and all 16 gates;
 % STATE K/J/compliance/area == SOLUTION K bitwise; G, mixity, MTS root, COD/EDI/spread/quadrature recomputed; guide gaps
-% and ring distances recomputed; TERMINAL binds the STATE and its S12 candidate == g2_lp2_forecast(STATE) bitwise.
+% and ring distances recomputed; TERMINAL CAMPAIGN_LIMIT_REACHED binds the STATE; its S12 candidate == g2_lp2_forecast(STATE, LP2-A3 caps + 1 state)
+% bitwise (information only), or, if that forecast fails, the note names exactly the same identifier.
 % SHA-256, size and modification time of every file before and after are identical.
 % Outcomes: NO_RECORDS | VERIFIED_ACCEPTED | VERIFIED_PARTIAL_HOLD | VERIFY_HOLD (any problem; R.problems).
 ip=inputParser;addParameter(ip,'Target',[]);parse(ip,varargin{:});tf=ip.Results.Target;if isempty(tf),tf=@g2_lp2b1s11_target;end
@@ -68,12 +69,13 @@ try
  cen=pol.geometry.centres_mm;tip=St.tip_mm;gR=pol.ringProximityGuard;
  chk('DISTANCES',isequal(St.tipToRingCircle_mm,vecnorm(cen-tip,2,2).'-pol.geometry.ringR_mm)&&isequal(St.guideRingGap_mm,vecnorm(cen-tip,2,2).'-gR.ringR_mm-gR.guideRadius_mm)&& ...
   min(St.guideRingGap_mm)>=gR.minGap_mm&&strcmp(St.classification,'MATRIX_ADVANCE'));
- chk('TERMINAL',strcmp(Tm.classification,'SINGLE_STATE_LIMIT_REACHED')&&Tm.lastAcceptedState==11&&strcmpi(Tm.stateSHA256,sth)&&strcmpi(Tm.parentSHA256,sth)&& ...
+ chk('TERMINAL',strcmp(Tm.classification,'CAMPAIGN_LIMIT_REACHED')&&Tm.lastAcceptedState==11&&strcmpi(Tm.stateSHA256,sth)&&strcmpi(Tm.parentSHA256,sth)&& ...
   strcmpi(Tm.originalParentSHA256,pol.parent.STATE.record.sha256)&&isequal(Tm.candidateIsInformationOnly,true)&&~Tm.physicalArrest&&~Tm.interfaceEncounter);
  try
-  F12=g2_lp2_forecast(St,C.a3.policy);chk('S12_INFORMATION',isequal(Tm.candidate.polyline_mm,F12.polyline_mm));
- catch
-  chk('S12_INFORMATION',isempty(Tm.candidate.polyline_mm)&&startsWith(Tm.candidate.note,'S12 information unavailable'));
+  p12=C.a3.policy;p12.caps.maxStateIndex=p12.caps.maxStateIndex+1;p12.caps.maxArcLength_mm=p12.caps.maxArcLength_mm+p12.caps.increment_mm;
+  F12=g2_lp2_forecast(St,p12);chk('S12_INFORMATION',isequal(Tm.candidate.polyline_mm,F12.polyline_mm)&&startsWith(Tm.candidate.note,'S11 accepted; S12 candidate forecast for information only'));
+ catch ME12
+  chk('S12_INFORMATION',isempty(Tm.candidate.polyline_mm)&&strcmp(Tm.candidate.note,sprintf('S12 information unavailable (%s)',ME12.identifier)));
  end
  R.state=struct('KI',St.KI,'KII',St.KII,'G',St.G,'J',St.J,'MTS_deg',St.MTS_deg,'heading_deg',St.heading_deg,'tip_mm',St.tip_mm,'guideRingGap_mm',St.guideRingGap_mm, ...
   'tipToRingCircle_mm',St.tipToRingCircle_mm,'activeArea_mm2',St.activeArea_mm2,'compliance_mm_per_N',St.compliance_mm_per_N,'stateSHA256',sth,'S12',Tm.candidate.classification);

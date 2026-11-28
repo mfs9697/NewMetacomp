@@ -16,7 +16,8 @@ function O=g2_lp2b1s11_run(varargin)
 % clearance and 1 mm guard (HOLD_INTERFACE_APPROACH); MESH, PHASE; 7 GiB and 5 GiB gates; the UNCHANGED
 % g2_m4b_sif_partial with the original BVP; SOLUTION; 16 gates (HOLD_K_EXTRACTION); KI > 0 and admissible MTS root;
 % kink admissibility recorded; STATE (all LP2-A3 fields, parent = the accepted S10 STATE of G2-LP2B1-S10-001);
-% TERMINAL with the S12 forecast for information only (no S12 mesh, admission or solve). Any error after soft1/S11
+% TERMINAL CAMPAIGN_LIMIT_REACHED (S11 is the last LP2-A3 state) with the S12 candidate forecast for information only
+% (caps raised by one state, as g2_lp2a3_chain; no S12 mesh, admission or solve). Any error after soft1/S11
 % exists writes HOLD.json there and re-throws; partial records are preserved; nothing is retried.
 % 'Test',T (zero-FEM tests only): T.root must be an existing folder under tempdir containing every root of T.context;
 % T.ops may replace gate, head, target, geometry, memgate, freeRAM, solve, forecast. Otherwise refused.
@@ -101,16 +102,20 @@ try
   'campaignId',pol.campaignId,'numericalStatus','ACCEPTED','physicalFractureGrowthProven',false);
  sth=lower(g2_trajectory_record('write',fullfile(sd,'STATE.mat'),St));
  stage='TERMINAL';
+ % S11 is the last state of the LP2-A3 caps (maxStateIndex 11, 69.4 mm): as the accepted g2_lp2a3_chain after an accepted
+ % S11, the terminal is CAMPAIGN_LIMIT_REACHED and the S12 candidate is forecast with the caps raised by exactly one state,
+ % for information only (outside the campaign; no admission, mesh or FEM)
  cand=struct('polyline_mm',[],'classification','','guideRingGap_mm',[],'clearancePass',[],'clearance',struct(),'tipToRingCircle_mm',[],'note','');
  try
-  F12=ops.forecast(St,C.a3.policy);R12=g2_lp0_clearance(F12.polyline_mm(1:end-1,:),F12.polyline_mm(end,:),geomNew,C.a3.policy);
+  F12=ops.forecast(St,s12Caps(C.a3.policy));R12=g2_lp0_clearance(F12.polyline_mm(1:end-1,:),F12.polyline_mm(end,:),geomNew,C.a3.policy);
   T12=g2_lp2a3_classify(R12,[1 0 0],C.a3.policy,F12.polyline_mm(end,:));tip12=F12.polyline_mm(end,:);
   cand=struct('polyline_mm',F12.polyline_mm,'classification',T12.classification,'guideRingGap_mm',T12.ringProximity.gap_mm,'clearancePass',R12.pass, ...
-   'clearance',R12.metrics,'tipToRingCircle_mm',vecnorm(cen-tip12,2,2).'-pol.geometry.ringR_mm,'note','S12 forecast for information only: no mesh, admission or solve');
+   'clearance',R12.metrics,'tipToRingCircle_mm',vecnorm(cen-tip12,2,2).'-pol.geometry.ringR_mm, ...
+   'note','S11 accepted; S12 candidate forecast for information only (outside the campaign; no admission, mesh or FEM)');
  catch ME
   cand.note=sprintf('S12 information unavailable (%s)',ME.identifier);
  end
- Tr=struct('schema','NewMetacomp.G2.LP2B1S11.Terminal.v1','caseId','soft1','mask',[1 0 0],'classification','SINGLE_STATE_LIMIT_REACHED','lastAcceptedState',k, ...
+ Tr=struct('schema','NewMetacomp.G2.LP2B1S11.Terminal.v1','caseId','soft1','mask',[1 0 0],'classification','CAMPAIGN_LIMIT_REACHED','lastAcceptedState',k, ...
   'parentSHA256',sth,'stateSHA256',sth,'originalParentSHA256',Tq.parentSHA256,'lastTip_mm',tip,'lastArc_mm',F.arc_mm,'lastTipToRingCircle_mm',St.tipToRingCircle_mm, ...
   'candidate',cand,'candidateIsInformationOnly',true,'token',C.token,'campaignId',pol.campaignId,'interfaceEncounter',false,'physicalArrest',false);
  g2_trajectory_record('write',fullfile(cd0,'TERMINAL.mat'),Tr);
@@ -186,6 +191,10 @@ f=fullfile(sd,'HOLD.json');if isfolder(sd)&&~isfile(f)
   'utc',char(datetime('now','TimeZone','UTC','Format','yyyy-MM-dd''T''HH:mm:ss.SSS''Z'''))));end
 end
 function n=failedNames(c),f=fieldnames(c);v=cellfun(@(x)isequal(x,true),struct2cell(c));n=f(~v).';end
+function p=s12Caps(p)
+% LP2-A3 caps raised by exactly one state (as g2_lp2a3_chain for the information-only candidate after an accepted S11)
+p.caps.maxStateIndex=p.caps.maxStateIndex+1;p.caps.maxArcLength_mm=p.caps.maxArcLength_mm+p.caps.increment_mm;
+end
 function s=summTarget(T)
 s=struct('pass',T.pass,'checks',T.checks,'parentSHA256',T.parentSHA256,'info',T.info);
 end

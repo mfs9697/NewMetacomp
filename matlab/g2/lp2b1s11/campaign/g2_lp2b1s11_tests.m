@@ -142,7 +142,7 @@ if o.RealGeometry
  try,Os=g2_lp2b1s11_run('Run',true,'Token',C.token,'Test',tt(Cs,struct('gate',okGate,'memgate',memOK,'target',tgtC,'solve',fk,'geometry',geoC)));catch ME,Os=struct('stage',['EXCEPTION ' ME.identifier ': ' ME.message]);end
  nf=nFiles(Cs.runRoot);nl=nFiles(Cs.receiptRoot);
  R{end+1}=t('G14_real_geometry_fabricated_K_synthetic_STATE_TERMINAL',strcmp(Os.stage,'STATE_ACCEPTED')&&nf==11&&nl==4&&cnt('mem')-m0==2&&cnt('solve')==1&&cnt('sentinel')==0&& ...
-  Os.geometry.pass&&Os.admissions==1&&Os.solveCalls==1&&strcmp(Os.terminal,'SINGLE_STATE_LIMIT_REACHED')&&strcmp(Os.geometry.actualClassification,'MATRIX_ADVANCE'));
+  Os.geometry.pass&&Os.admissions==1&&Os.solveCalls==1&&strcmp(Os.terminal,'CAMPAIGN_LIMIT_REACHED')&&strcmp(Os.geometry.actualClassification,'MATRIX_ADVANCE'));
  if strcmp(Os.stage,'STATE_ACCEPTED'),G=struct('stage',Os.stage,'geometry',Os.geometry,'S12',Os.S12,'files',nf,'ledgerFiles',nl);else,G=struct('stage',Os.stage);end
  Vs=g2_lp2b1s11_verify(Cs);R{end+1}=t('G14b_verifier_accepts_synthetic_closure',strcmp(Vs.outcome,'VERIFIED_ACCEPTED')&&Vs.unchanged&&isempty(Vs.problems));
  if isfile(fullfile(Cs.runRoot,'soft1','S11','STATE.mat'))
@@ -152,6 +152,15 @@ if o.RealGeometry
    Sx.T3==30561&&Sx.stateIndex==11&&isequal(Sx.guideRingGap_mm(:).',[2.3160371043270764 30.92049341118289 76.77022095949738]));
  else
   R{end+1}=t('G14c_STATE_links_accepted_S10_and_qualification',false);
+ end
+ if isfile(fullfile(Cs.runRoot,'soft1','TERMINAL.mat'))
+  [Tx,~,okx]=g2_trajectory_record('read',fullfile(Cs.runRoot,'soft1','TERMINAL.mat'));p12=C.a3.policy;p12.caps.maxStateIndex=12;p12.caps.maxArcLength_mm=73.4;
+  F12=g2_lp2_forecast(Sx,p12);
+  R{end+1}=t('G14d_TERMINAL_campaign_limit_S12_information_only',okx&&strcmp(Tx.classification,'CAMPAIGN_LIMIT_REACHED')&&Tx.lastAcceptedState==11&& ...
+   isequal(size(Tx.candidate.polyline_mm),[14 2])&&isequal(Tx.candidate.polyline_mm,F12.polyline_mm)&&isequal(Tx.candidate.polyline_mm(1:13,:),Sx.polyline_mm)&& ...
+   startsWith(Tx.candidate.note,'S11 accepted; S12 candidate forecast for information only')&&isequal(Tx.candidateIsInformationOnly,true)&&~isfolder(fullfile(Cs.runRoot,'soft1','S12')));
+ else
+  R{end+1}=t('G14d_TERMINAL_campaign_limit_S12_information_only',false);
  end
  h0=treeHash(Cs.runRoot);
  R{end+1}=t('G15_one_attempt_no_retry_after_success',refuses(@()g2_lp2b1s11_run('Run',true,'Token',C.token,'Test',tt(Cs,struct('gate',okGate,'memgate',memOK,'target',tgtC))),'G2LP2B1S11:HOLD_ONE_ATTEMPT')&&isequal(h0,treeHash(Cs.runRoot)));
