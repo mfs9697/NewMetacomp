@@ -1,0 +1,34 @@
+﻿[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+TOKEN_EQUAL=1
+TARGET pass=1 failed=
+       parentRecords: 1
+      parentIdentity: 1
+         parentLinks: 1
+      mtsIndependent: 1
+            forecast: 1
+            terminal: 1
+    nominalClearance: 1
+
+                   tip_mm: [116.1689 66.7197]
+                  tangent: [0.4684 0.8835]
+              heading_deg: 62.0713
+                   arc_mm: 69.4000
+            parentMTS_deg: -1.8167
+    independentTipDiff_mm: 0
+            stepLength_mm: 4
+
+             classification: 'MATRIX_ADVANCE'
+            guideRingGap_mm: [2.3160 30.9205 76.7702]
+    nominalRing1Distance_mm: 17.3160
+                  clearance: [1x1 struct]
+         tipToRingCircle_mm: [17.3160 45.9205 91.7702]
+
+               theta_deg: -1.8167
+    thetaIndependent_deg: -1.8167
+                diff_rad: 0
+            stationarity: 0
+            stateMTS_deg: -1.8167
+
+S10_CHECKS 40/40 names=1 failed=
+OWNER_EQUAL=1

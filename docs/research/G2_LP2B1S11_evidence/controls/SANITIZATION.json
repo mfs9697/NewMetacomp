@@ -1,0 +1,116 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries only in the archive",
+ "files": [
+  {
+   "file": "block_control.m",
+   "sourceSHA256": "f63523807c15e66ad3d818286f33b024af06f62c0511495a7bb475cc71d43bc4",
+   "publishedSHA256": "f63e7c629267f27eb3c30f29671fac18ccb61e2f9e0ac253ebeb089687756ab0",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1,
+    "<worktree>": 1
+   }
+  },
+  {
+   "file": "s11_block_control.log",
+   "sourceSHA256": "238919f4bc9dc07deb15db9850372025c6e62a5650eaf2495991353181e109df",
+   "publishedSHA256": "e9efd92c5f88cb3ae7742c944a4e8d8f0609572e6dcf36efceb7dd28f2cc99f9",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "BLOCK_CONTROL.json",
+   "sourceSHA256": "b79435fa81bce4404387e18b7ba77a94c69c3b6a3f0f3d1c7d4c6ac58b422d7b",
+   "publishedSHA256": "b79435fa81bce4404387e18b7ba77a94c69c3b6a3f0f3d1c7d4c6ac58b422d7b",
+   "replacements": {}
+  },
+  {
+   "file": "phase_control.m",
+   "sourceSHA256": "e98c9fbed0ffe2c3378bbc092ea8a9e555afb8fabbab030404cf79752477e789",
+   "publishedSHA256": "178ef8da5b4de3bdf854147a79dce76f3f4a5b44b289389b0f024eab4448b798",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1,
+    "<worktree>": 1
+   }
+  },
+  {
+   "file": "s11_phase_control.log",
+   "sourceSHA256": "bffda6f59c76b1f8aa50b93dd1d06a0c5de5237545811b23441ae0fa1a167a52",
+   "publishedSHA256": "8d0736602aec9a1cbdb9dc729cc16f9fd56e81dec2c3e760b6477b3c3dd57791",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "PHASE_CONTROL.json",
+   "sourceSHA256": "d41122d6bb2c1680c8a22802fefb92003c227237443e806ac87b930fad938aec",
+   "publishedSHA256": "d41122d6bb2c1680c8a22802fefb92003c227237443e806ac87b930fad938aec",
+   "replacements": {}
+  },
+  {
+   "file": "prereg_control.m",
+   "sourceSHA256": "49fb67a78b3c0cafbef72660fb91d46bd3731a8874cbd2977035dc91d54c6286",
+   "publishedSHA256": "373208dc80b1c3ebcf3b11f4231db1e1929345e760c0a3ac0f5d0b6631a2f208",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1,
+    "<worktree>": 1
+   }
+  },
+  {
+   "file": "s11_prereg_control.log",
+   "sourceSHA256": "2086fec10a2e003eb889469da7c8151489a592b5ec320c2e5cea7f261113ab1c",
+   "publishedSHA256": "f20a8be2c0ac6d115fa610007521427f44a353e097317eb5f87ae32537e92d64",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "PREREG_CONTROL_attempt1_fieldname_truncated.json",
+   "sourceSHA256": "7b3c4061668953a8e896369ee6c52c16dbdd8f0f41358892abc75cae3eeafa4a",
+   "publishedSHA256": "7b3c4061668953a8e896369ee6c52c16dbdd8f0f41358892abc75cae3eeafa4a",
+   "replacements": {}
+  },
+  {
+   "file": "s11_prereg_control2.log",
+   "sourceSHA256": "767dabb271dbcdf18cd771de65ae6e3fc5a21b6034b1c8165723a1445ee09a73",
+   "publishedSHA256": "bfb68ebfaae597b1b508156e4d6bf11d335aed354060a401907c31a38a791364",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "PREREG_CONTROL.json",
+   "sourceSHA256": "f4953314f31efdc92bbb019dfb68757a92ac193320dcf59169afa319ab312288",
+   "publishedSHA256": "f4953314f31efdc92bbb019dfb68757a92ac193320dcf59169afa319ab312288",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_01_block_control.json",
+   "sourceSHA256": "be1e540794de4a71a7a5d59ac438cf3b159f91bc6d7506a113fd7823b695feb3",
+   "publishedSHA256": "78705d72d9c83117300a279eb77ea0a66361492b5ddee5496725ef90bbcea963",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_02_phase_control.json",
+   "sourceSHA256": "e7ae165917a52b0a12ee9f7618d75d199e9e025351fe102f983a7af52722c5cb",
+   "publishedSHA256": "d00d2fc1ab2a296a8b594dc4f6bebdcfcd66eadf5c8be59451ccb13454e3e654",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_03_prereg_control.json",
+   "sourceSHA256": "76bea5bc69b56a7942c1dd6eb52f2c41684d6669d52f443c2a814b2f005b21a3",
+   "publishedSHA256": "7c69d8b90a9862660eb810b2d1e226e178a2b853daab0aa67fa7ae1b8e9a7c85",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_04_prereg_control2.json",
+   "sourceSHA256": "bb738e9ce60e99641d64eb822f490a9a0a58b771c2dc17afe07807db3bf24561",
+   "publishedSHA256": "31ced92777ec50ba937e6a6ca6c155ec9339015dd1a3265a5276ec4b6c23eb38",
+   "replacements": {}
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+  "S10": {
+    "pass": true,
+    "checks": {
+      "positiveAreas": true,
+      "ringAnnuliTiled": true,
+      "totalArea": true,
+      "activeAreaEqualsActiveAnnuli": true,
+      "counts": true
+    },
+    "failed": [],
+    "info": {
+      "ringArea_mm2": [
+        1012.1525285981612,
+        1012.1525285981618,
+        1012.1525285981616
+      ],
+      "ringPolygonArea_mm2": [
+        1138.7931012206536,
+        1138.7931012206532,
+        1138.7931012206529
+      ],
+      "holePolygonArea_mm2": [
+        126.6405726224918,
+        126.64057262249169,
+        126.64057262249176
+      ],
+      "ringVertices": [
+        76,
+        76,
+        76
+      ],
+      "holeVertices": [
+        152,
+        152,
+        152
+      ],
+      "totalArea_mm2": 102845.6782821324,
+      "expectedTotalArea_mm2": 102845.67828213252,
+      "activeArea_mm2": 1012.1525285981612,
+      "counts": {
+        "matrix": 18109,
+        "ring": [
+          4076,
+          4084,
+          4088
+        ],
+        "active": 4076,
+        "elements": 30357
+      }
+    }
+  },
+  "S9": {
+    "pass": true,
+    "checks": {
+      "positiveAreas": true,
+      "ringAnnuliTiled": true,
+      "totalArea": true,
+      "activeAreaEqualsActiveAnnuli": true,
+      "counts": true
+    },
+    "failed": [],
+    "info": {
+      "ringArea_mm2": [
+        1012.152528598162,
+        1012.1525285981618,
+        1012.1525285981609
+      ],
+      "ringPolygonArea_mm2": [
+        1138.7931012206536,
+        1138.7931012206532,
+        1138.7931012206529
+      ],
+      "holePolygonArea_mm2": [
+        126.6405726224918,
+        126.64057262249169,
+        126.64057262249176
+      ],
+      "ringVertices": [
+        76,
+        76,
+        76
+      ],
+      "holeVertices": [
+        152,
+        152,
+        152
+      ],
+      "totalArea_mm2": 102845.67828213252,
+      "expectedTotalArea_mm2": 102845.67828213252,
+      "activeArea_mm2": 1012.152528598162,
+      "counts": {
+        "matrix": 17927,
+        "ring": [
+          4076,
+          4084,
+          4100
+        ],
+        "active": 4076,
+        "elements": 30187
+      }
+    }
+  },
+  "neg_ownerFlip": {
+    "pass": false,
+    "checks": {
+      "positiveAreas": true,
+      "ringAnnuliTiled": false,
+      "totalArea": true,
+      "activeAreaEqualsActiveAnnuli": true,
+      "counts": true
+    },
+    "failed": [
+      "ringAnnuliTiled"
+    ],
+    "info": {
+      "ringArea_mm2": [
+        1011.9837473780908,
+        1012.1525285981618,
+        1012.1525285981616
+      ],
+      "ringPolygonArea_mm2": [
+        1138.7931012206536,
+        1138.7931012206532,
+        1138.7931012206529
+      ],
+      "holePolygonArea_mm2": [
+        126.6405726224918,
+        126.64057262249169,
+        126.64057262249176
+      ],
+      "ringVertices": [
+        76,
+        76,
+        76
+      ],
+      "holeVertices": [
+        152,
+        152,
+        152
+      ],
+      "totalArea_mm2": 102845.6782821324,
+      "expectedTotalArea_mm2": 102845.67828213252,
+      "activeArea_mm2": 1011.9837473780908,
+      "counts": {
+        "matrix": 18110,
+        "ring": [
+          4075,
+          4084,
+          4088
+        ],
+        "active": 4075,
+        "elements": 30357
+      }
+    }
+  }
+}
