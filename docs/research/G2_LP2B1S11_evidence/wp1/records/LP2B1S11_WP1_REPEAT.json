@@ -1,0 +1,109 @@
+{
+  "schema": "NewMetacomp.G2.LP2B1S11.WP1.v1",
+  "stage": "repeat",
+  "physicalSolves": 0,
+  "preregSHA256": "166c58e6b02f943b6916ba2ebc6e5c4db0356e53129b8b5beadd12935ef158e2",
+  "lp2b1s11SourceSHA256": "f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b",
+  "s10TokenVerified": true,
+  "preflight": {
+    "pass": true,
+    "status": "PREFLIGHT_READY_NOT_LP0_QUALIFIED",
+    "cause": "",
+    "physicalSolves": 0,
+    "meshBuilds": 0,
+    "policySHA256": "1cf5a76ded840b0758343a1b935b299041e779ec6332c3b7cb0b6dfba1e2af43",
+    "release": "R2023a",
+    "pdeAvailable": true,
+    "freePhysicalRAM_GiB": 8.3081550598144531,
+    "matlabProcessInfo": [
+      {
+        "pid": 3752,
+        "executable": "<matlabroot>\\bin\\win64\\MATLAB.exe",
+        "launcher": false
+      },
+      {
+        "pid": 464,
+        "executable": "<matlabroot>\\bin\\matlab.exe",
+        "launcher": true
+      }
+    ],
+    "matlabProcesses": 1,
+    "currentPID": 3752,
+    "sourceCommit": "55829d56915fdd5a260a62bc4b6b6543f9868935",
+    "dirtySource": "",
+    "token": "G2LP0|policy=1cf5a76ded840b0758343a1b935b299041e779ec6332c3b7cb0b6dfba1e2af43|source=55829d56915fdd5a260a62bc4b6b6543f9868935|geometry=179b777f4a26caf1482ad470d78f5f802bc24456b9a1b6fc6b641eccf2b66008|cases=H,stiff13,soft2,soft1|maxState=4"
+  },
+  "target": {
+    "pass": true,
+    "checks": {
+      "parentRecords": true,
+      "parentIdentity": true,
+      "parentLinks": true,
+      "mtsIndependent": true,
+      "forecast": true,
+      "terminal": true,
+      "nominalClearance": true
+    },
+    "failed": []
+  },
+  "attempts": [
+    {
+      "name": "T_soft1_S11_h040_REPEAT",
+      "seedSpacing_mm": 0.4,
+      "stage": "KINKED_PROTECTED_MESH_JOIN_PASS",
+      "failedGates": [],
+      "joinGates": "13/13",
+      "pass": true,
+      "failedChecks": [],
+      "T3": 30561,
+      "checksPassed": 40,
+      "checksTotal": 40,
+      "canonicalSHA256": "74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f",
+      "metadataSHA256": "54b202dd67dd76ee4b700d6b544af62572ad7153a6c2f941820a2f2fc74b9562",
+      "arraysFileSHA256": "fe71fe84f5268a194abd59db7d454de5622d009c648489dfed2586c98696284e",
+      "maxNeighborRatio": 1.7641171511502325,
+      "minAngle_deg": 23.247398698222614,
+      "violations": 0
+    }
+  ],
+  "outcome": "DETERMINISTIC",
+  "determinism": {
+    "arraysEqual": {
+      "X3": true,
+      "T3": true,
+      "X6": true,
+      "T6": true,
+      "upperBankT6": true,
+      "lowerBankT6": true,
+      "nodalQ": true,
+      "qActiveT6Rows": true,
+      "elementRows": true,
+      "crackPolyline": true,
+      "gates": true,
+      "extraVertexXY": true,
+      "physicalTipNode": true,
+      "summaryExceptTiming": true
+    },
+    "canonicalSHA256": [
+      "74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f",
+      "74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f"
+    ],
+    "canonicalEqual": true,
+    "metadataSHA256": [
+      "54b202dd67dd76ee4b700d6b544af62572ad7153a6c2f941820a2f2fc74b9562",
+      "54b202dd67dd76ee4b700d6b544af62572ad7153a6c2f941820a2f2fc74b9562"
+    ],
+    "metadataEqual": true,
+    "checksEqual": true,
+    "attemptRecordEqualExceptTiming": true,
+    "repeatPass": true,
+    "excludedFields": [
+      "name",
+      "startedUTC",
+      "endedUTC",
+      "joinSeconds",
+      "exterior.nativeMeshingSeconds",
+      "arraysFileSHA256"
+    ]
+  }
+}

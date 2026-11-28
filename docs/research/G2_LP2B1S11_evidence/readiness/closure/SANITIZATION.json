@@ -1,0 +1,30 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries only in the archive",
+ "files": [
+  {
+   "file": "LP2B1S11_HASHCHECK_v1.json",
+   "sourceSHA256": "45306351304d7f28a8b6f690d356b9c78d9aa42d54b084fcf235fbafe1a48e78",
+   "publishedSHA256": "45306351304d7f28a8b6f690d356b9c78d9aa42d54b084fcf235fbafe1a48e78",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_BEFORE.json",
+   "sourceSHA256": "8e414b9525316f476e2adbb03afc0fe7b3937a7b65615185e9b348cc5c557e7e",
+   "publishedSHA256": "8e414b9525316f476e2adbb03afc0fe7b3937a7b65615185e9b348cc5c557e7e",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_ARCHIVE_RECORD.json",
+   "sourceSHA256": "04cadcd8806a06faae2fad2907ca27e68e4d4135e60a904f85e4843afcd4dfef",
+   "publishedSHA256": "04cadcd8806a06faae2fad2907ca27e68e4d4135e60a904f85e4843afcd4dfef",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_AFTER.json",
+   "sourceSHA256": "f2440ff00d5a1b8e950149659d901d9d1d441394c618afe167338bad5fc8bb40",
+   "publishedSHA256": "f2440ff00d5a1b8e950149659d901d9d1d441394c618afe167338bad5fc8bb40",
+   "replacements": {}
+  }
+ ]
+}

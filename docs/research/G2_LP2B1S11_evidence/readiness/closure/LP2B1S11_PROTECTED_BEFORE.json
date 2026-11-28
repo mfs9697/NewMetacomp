@@ -1,0 +1,92 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.ProtectedCheck.v1",
+ "lp2b1s10CheckerExit": 0,
+ "lp2b1s10CheckerStdout": "891 True | eq subchecks True | 23 True {'local': True, 'offDevice': True} | disjoint True | s10 pins 60 True | union 918 e1ed9be06011 | absent False | removable True FAIL",
+ "lp2b1s10Subchecks": {
+  "lp2b1eqSubchecks": true,
+  "union891": true,
+  "eqCampaignOutputs23": true,
+  "eqArchives": true,
+  "s10Pins": true,
+  "union918Unchanged": true,
+  "noOverlap": true,
+  "removable": true,
+  "absencePatternPostCampaign": true
+ },
+ "lp2b1s10OverallFlagReadinessOnly": false,
+ "lp2b1s10Absence": {
+  "outputs/g2_lp2b1_s10_v1/run_lp2b1_s10_v1": false,
+  "outputs/g2_lp2b1_s10_receipts/G2-LP2B1-S10-001": false,
+  "matlab/g2/lp2b1s10/G2_LP2B1S10_GO.json": true,
+  "outputs/LP2B1S10_CAMPAIGN.json": false,
+  "outputs/g2_lp2b1_s10_v1": false,
+  "outputs/g2_lp2b1_s10_receipts": false
+ },
+ "union918Files": 918,
+ "union918ManifestSHA256": "e1ed9be06011cb3e430386ce193b36ea2e779afb8d89e8eee610c60ad94b2d39",
+ "union918RebuiltEqualsChecker": true,
+ "s10CampaignOutputs": 16,
+ "s10CampaignOutputsEqualRecord": true,
+ "s10CampaignOutputsChanged": [],
+ "s10CampaignOutputsDisjointFrom918": true,
+ "s10CampaignArchiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "78a17e5bce134ac14ea5babb1facb3c08ee424da3221bb78c1b081472ceae966",
+   "shaOK": true,
+   "members": 188,
+   "memberBytesEqualRecord": true,
+   "outputsEqualMemberBytes": true,
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "78a17e5bce134ac14ea5babb1facb3c08ee424da3221bb78c1b081472ceae966",
+   "shaOK": true,
+   "members": 188,
+   "memberBytesEqualRecord": true,
+   "outputsEqualMemberBytes": true,
+   "pass": true
+  }
+ },
+ "wp1Outputs": 7,
+ "wp1OutputsEqualPolicyPins": true,
+ "wp1OutputsChanged": [],
+ "s11PolicyPinnedFiles": 36,
+ "s11PolicyPinnedUnchanged": true,
+ "s11PolicyPinnedChanged": [],
+ "s11PinsNewToUnion": 11,
+ "s11PinsNew": [
+  "docs/research/G2_LP2B1S10_evidence/campaign/post/LP2B1S10_CAMPAIGN_ARCHIVE_RECORD.json",
+  "docs/research/G2_LP2B1S10_evidence/campaign/verify/LP2B1S10_AUDIT_v2.json",
+  "matlab/g2/lp2b1s10/G2_LP2B1S10_POLICY_v1.json",
+  "matlab/g2/lp2b1s11/G2_LP2B1S11_PREREG_v1.json",
+  "outputs/g2_lp2b1s11_geometry_v1/LP2B1S11_WP0_TARGET.json",
+  "outputs/g2_lp2b1s11_geometry_v1/LP2B1S11_WP1_REPEAT.json",
+  "outputs/g2_lp2b1s11_geometry_v1/LP2B1S11_WP1_TARGET.json",
+  "outputs/g2_lp2b1s11_geometry_v1/T_soft1_S11_h040/ATTEMPT.json",
+  "outputs/g2_lp2b1s11_geometry_v1/T_soft1_S11_h040/ATTEMPT_ARRAYS.mat",
+  "outputs/g2_lp2b1s11_geometry_v1/T_soft1_S11_h040_REPEAT/ATTEMPT.json",
+  "outputs/g2_lp2b1s11_geometry_v1/T_soft1_S11_h040_REPEAT/ATTEMPT_ARRAYS.mat"
+ ],
+ "unionFiles": 945,
+ "unionManifestSHA256": "fdeb3831d07191f9dff837bad932ec85633e10951b38269070c6d601a63e0541",
+ "unionFormula": "set union of the accepted 918, the 16 LP2-B1-S10 campaign outputs and the LP2-B1-S11 policy pins",
+ "s11RootsAndGoAbsent": {
+  "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1": true,
+  "outputs/g2_lp2b1_s11_receipts/G2-LP2B1-S11-001": true,
+  "matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json": true,
+  "outputs/LP2B1S11_CAMPAIGN.json": true,
+  "outputs/g2_lp2b1_s11_v1": true,
+  "outputs/g2_lp2b1_s11_receipts": true
+ },
+ "readinessRoots": [
+  "g2_lp2b1s11_readiness_v1"
+ ],
+ "overlapWithProtected": [],
+ "readinessArchiveCopies": null,
+ "backupLocal": true,
+ "offDeviceDriveType": 2,
+ "offDeviceRemovable": true,
+ "pass": true
+}

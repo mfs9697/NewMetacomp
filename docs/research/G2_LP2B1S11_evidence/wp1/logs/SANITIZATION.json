@@ -1,0 +1,50 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries only in the archive",
+ "files": [
+  {
+   "file": "wp1_target.m",
+   "sourceSHA256": "40ffa560fb622efac13280bb85bcded992080b1d8c5285c22d382476f5798f2a",
+   "publishedSHA256": "b5d6babc495af2d85c0f01d7c8960abfa82b0442e87dce9e975aa89eab221a54",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s11_wp1_target.log",
+   "sourceSHA256": "ca870c22f0df530a892f3d28f5076b0fb01c65b3cc04a4fc0cfc21a9b44fd4be",
+   "publishedSHA256": "a7c5c78f6909260ce36c4bedc2c89a34c2994bd50f40b798fddccd36fa74abde",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "wp1_repeat.m",
+   "sourceSHA256": "ce8552affdc25a895180ec484dc9655a9c6f20b2027fe2d0d5525992cc7b525d",
+   "publishedSHA256": "041f4cb4cdeb8297fdbfc16cb76a19eefdcec3321184fb9d554a4236b44a7dca",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s11_wp1_repeat.log",
+   "sourceSHA256": "b8e2119ab644e67deada242a6b4e4a9d53886700d0be1cd0297aa65537888012",
+   "publishedSHA256": "17d1ffe2395b179cbf2063b1d57b433ff2b3759a89a45def3f8968db273f573e",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "PRESTART_05_wp1_target.json",
+   "sourceSHA256": "0b8330d2df206079b4f3e49fda87cd0e8b4e49e7de3eaa81ce33c2acdd7b437c",
+   "publishedSHA256": "922e428accf82366311ca83d733656d45ac924bb0444daba9d9b18bc9510cdb8",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_06_wp1_repeat.json",
+   "sourceSHA256": "1e446563eef9549e5f1d93f66316b9f1eded4451dcf91c10c9143aa743174b07",
+   "publishedSHA256": "15a0a7ae4df75c8021849cc358c13e818b711606f29a6d410a77394408194c2c",
+   "replacements": {}
+  }
+ ]
+}

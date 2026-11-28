@@ -1,0 +1,33 @@
+﻿[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=2929f4bd1499dec017f31a5a43104cc2055b3eb2
+SOURCE_STATUS=[]
+WP0 target=1 failed=[] roots=1
+G2_LP2B1S11_GEOMETRY GEOMETRY_h040 hs=0.40 stage=KINKED_PROTECTED_MESH_JOIN_PASS join=13/13 T3=30561 minAng=23.247399 ratio=1.764117 checks=40/40 pass=1
+GEOM attempt40                    1
+GEOM attemptCanonicalEqualsPin    1
+GEOM attemptMetadataEqualsPin     1
+GEOM joinPass                     1
+GEOM pairing                      1
+GEOM kinkedAudit34                1
+GEOM phaseAudit                   1
+GEOM chords76                     1
+GEOM canonicalEqualsPin           1
+GEOM canonicalEqualsAttempt       1
+GEOM metadataEqualsPin            1
+GEOM qualificationFilePin         1
+GEOM qualificationArraysEqual     1
+GEOM attemptArraysEqual           1
+GEOM protectedBlock16             1
+GEOM phaseAreas                   1
+GEOM nearTipStations              1
+EXPECT expectedT3                 1
+EXPECT expectedMinAngle           1
+EXPECT expectedMaxRatio           1
+EXPECT expectedChords             1
+EXPECT qParents2443               1
+EXPECT T3Limit                    1
+EXPECT attemptGuide1mm            1
+REPLAY pass=1 canonical=74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f metadata=54b202dd67dd76ee4b700d6b544af62572ad7153a6c2f941820a2f2fc74b9562 T3=30561 minAng=23.247398698222614 ratio=1.7641171511502325 chords=[76 76 76] class=MATRIX_ADVANCE gap=[2.3160371043270764 30.920493411182889 76.770220959497379] nearTip=57 (19.7 s)
+EXPORT done
+S4_RESULT wp0=1 replay=1 roots=1

@@ -1,0 +1,183 @@
+{
+  "schema": "NewMetacomp.G2.LP2B1EQ.Export.v1",
+  "sets": [
+    {
+      "name": "Q_soft1_S11",
+      "source": "outputs/g2_lp2b1s11_geometry_v1/T_soft1_S11_h040/ATTEMPT_ARRAYS.mat",
+      "sourceFileSHA256": "3b444ba318aa390c8225f3f2fb13b211ddd5ea1a1699355755e94609fb87c33f",
+      "expectedCanonicalSHA256": "74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f",
+      "arrays": [
+        {
+          "name": "X3",
+          "file": "Q_soft1_S11_X3.f64",
+          "size": [
+            15837,
+            2
+          ],
+          "numel": 31674
+        },
+        {
+          "name": "T3",
+          "file": "Q_soft1_S11_T3.f64",
+          "size": [
+            30561,
+            3
+          ],
+          "numel": 91683
+        },
+        {
+          "name": "X6",
+          "file": "Q_soft1_S11_X6.f64",
+          "size": [
+            62237,
+            2
+          ],
+          "numel": 124474
+        },
+        {
+          "name": "T6",
+          "file": "Q_soft1_S11_T6.f64",
+          "size": [
+            30561,
+            6
+          ],
+          "numel": 183366
+        },
+        {
+          "name": "upperBankT6",
+          "file": "Q_soft1_S11_upperBankT6.f64",
+          "size": [
+            389,
+            1
+          ],
+          "numel": 389
+        },
+        {
+          "name": "lowerBankT6",
+          "file": "Q_soft1_S11_lowerBankT6.f64",
+          "size": [
+            389,
+            1
+          ],
+          "numel": 389
+        },
+        {
+          "name": "nodalQ",
+          "file": "Q_soft1_S11_nodalQ.f64",
+          "size": [
+            62237,
+            1
+          ],
+          "numel": 62237
+        },
+        {
+          "name": "qActiveT6Rows",
+          "file": "Q_soft1_S11_qActiveT6Rows.f64",
+          "size": [
+            2443,
+            1
+          ],
+          "numel": 2443
+        },
+        {
+          "name": "crackPolyline",
+          "file": "Q_soft1_S11_crackPolyline.f64",
+          "size": [
+            13,
+            2
+          ],
+          "numel": 26
+        }
+      ]
+    },
+    {
+      "name": "R_soft1_S11",
+      "source": "outputs/g2_lp2b1s11_readiness_v1/replay_v1/soft1_S11/GEOMETRY_h040/ATTEMPT_ARRAYS.mat",
+      "sourceFileSHA256": "100b65154f40c1f0624f5a39d388170521854c2cdaddece33c4a9e07a586938f",
+      "expectedCanonicalSHA256": "74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f",
+      "arrays": [
+        {
+          "name": "X3",
+          "file": "R_soft1_S11_X3.f64",
+          "size": [
+            15837,
+            2
+          ],
+          "numel": 31674
+        },
+        {
+          "name": "T3",
+          "file": "R_soft1_S11_T3.f64",
+          "size": [
+            30561,
+            3
+          ],
+          "numel": 91683
+        },
+        {
+          "name": "X6",
+          "file": "R_soft1_S11_X6.f64",
+          "size": [
+            62237,
+            2
+          ],
+          "numel": 124474
+        },
+        {
+          "name": "T6",
+          "file": "R_soft1_S11_T6.f64",
+          "size": [
+            30561,
+            6
+          ],
+          "numel": 183366
+        },
+        {
+          "name": "upperBankT6",
+          "file": "R_soft1_S11_upperBankT6.f64",
+          "size": [
+            389,
+            1
+          ],
+          "numel": 389
+        },
+        {
+          "name": "lowerBankT6",
+          "file": "R_soft1_S11_lowerBankT6.f64",
+          "size": [
+            389,
+            1
+          ],
+          "numel": 389
+        },
+        {
+          "name": "nodalQ",
+          "file": "R_soft1_S11_nodalQ.f64",
+          "size": [
+            62237,
+            1
+          ],
+          "numel": 62237
+        },
+        {
+          "name": "qActiveT6Rows",
+          "file": "R_soft1_S11_qActiveT6Rows.f64",
+          "size": [
+            2443,
+            1
+          ],
+          "numel": 2443
+        },
+        {
+          "name": "crackPolyline",
+          "file": "R_soft1_S11_crackPolyline.f64",
+          "size": [
+            13,
+            2
+          ],
+          "numel": 26
+        }
+      ]
+    }
+  ]
+}

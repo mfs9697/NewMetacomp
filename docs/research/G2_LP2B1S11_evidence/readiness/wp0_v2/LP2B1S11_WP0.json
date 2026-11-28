@@ -1,0 +1,435 @@
+{
+  "schema": "NewMetacomp.G2.LP2B1S11.WP0.v1",
+  "physicalSolves": 0,
+  "sourceCommit": "79b998f60faaa4ca0591a0d208168e0d05254696",
+  "preflight": {
+    "pass": true,
+    "status": "PREFLIGHT_READY_NOT_LP0_QUALIFIED",
+    "cause": "",
+    "physicalSolves": 0,
+    "meshBuilds": 0,
+    "policySHA256": "1cf5a76ded840b0758343a1b935b299041e779ec6332c3b7cb0b6dfba1e2af43",
+    "release": "R2023a",
+    "pdeAvailable": true,
+    "freePhysicalRAM_GiB": 8.1627960205078125,
+    "matlabProcesses": 1,
+    "currentPID": 1004,
+    "sourceCommit": "79b998f60faaa4ca0591a0d208168e0d05254696",
+    "dirtySource": "",
+    "token": "G2LP0|policy=1cf5a76ded840b0758343a1b935b299041e779ec6332c3b7cb0b6dfba1e2af43|source=79b998f60faaa4ca0591a0d208168e0d05254696|geometry=179b777f4a26caf1482ad470d78f5f802bc24456b9a1b6fc6b641eccf2b66008|cases=H,stiff13,soft2,soft1|maxState=4"
+  },
+  "token": "G2LP2B1S11|policy=2eb9668ca0d8ff6c2fa667173d3110a15e161405868b72645687d2e6a7387139|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|lp2b1source=9c7a1260e3bde5b59e1d93c47bc99cc4d7b89f9b0cc6e874572fb378f1717bee|lp2b1eqsource=74a0edd827daca5714a1347705abc1429a7a573116ad3c438f9e5a1c12dfbf1f|closure=76614f269810c6970544bca0c1c0f84ebf9131935554ebd75e57e24f819f65f7|lp2b1s10source=d544fcfde1cfaa1e7118e0c5959551bdddb1cd477739bcf55376c45fe8388ab9|lp2b1s11source=f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b|campaignsource=d5a7bcac22c16e2bf3beda9d0b0cd29d650eaf510864cb6f7dfaf277c2785eb1|parent=1d0a8e23de1932e246bd02824a9bdd0a210f54ef384f8d77acfaf12d7086ed22|qualification=c5e484c07ab8c9bfdf2cdf70737ecf3f9bb3ea038f27a619f3dea5af96c2464f|s10campaign=76a082d123e9a058d5f6c20c20415400bbeae2c1e569bb93b88373bbe5ac75c9|case=soft1|state=S11|admissions=1|seed=0.40|campaign=G2-LP2B1-S11-001|run=run_lp2b1_s11_v1",
+  "policySHA256": "2eb9668ca0d8ff6c2fa667173d3110a15e161405868b72645687d2e6a7387139",
+  "lp2b1s11SourceSHA256": "f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b",
+  "campaignSourceSHA256": "d5a7bcac22c16e2bf3beda9d0b0cd29d650eaf510864cb6f7dfaf277c2785eb1",
+  "s10Token": "G2LP2B1S10|policy=f57433eccc5641ba253da52b723a0de6b1ad299793aa227235d309e57f120171|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|lp2b1source=9c7a1260e3bde5b59e1d93c47bc99cc4d7b89f9b0cc6e874572fb378f1717bee|lp2b1eqsource=74a0edd827daca5714a1347705abc1429a7a573116ad3c438f9e5a1c12dfbf1f|closure=76614f269810c6970544bca0c1c0f84ebf9131935554ebd75e57e24f819f65f7|lp2b1s10source=d544fcfde1cfaa1e7118e0c5959551bdddb1cd477739bcf55376c45fe8388ab9|parent=9f3c173fadd370ae3e455b3aef3d5aa4d1f3035faf6100d717d4175ae33f194b|qualification=773f42aef75b13542efc6a169c9f526f6e64597a8d359df0ab067abf6cf161df|eqcampaign=91ff13fa86617f8236b09c439f7048f4542520e79c31003c01f07957e5cf17b9|case=soft1|state=S10|admissions=1|seed=0.40|campaign=G2-LP2B1-S10-001|run=run_lp2b1_s10_v1",
+  "parentManifestSHA256": "1d0a8e23de1932e246bd02824a9bdd0a210f54ef384f8d77acfaf12d7086ed22",
+  "qualificationManifestSHA256": "c5e484c07ab8c9bfdf2cdf70737ecf3f9bb3ea038f27a619f3dea5af96c2464f",
+  "s10EvidenceManifestSHA256": "76a082d123e9a058d5f6c20c20415400bbeae2c1e569bb93b88373bbe5ac75c9",
+  "target": {
+    "pass": true,
+    "checks": {
+      "parentRecords": true,
+      "parentIdentity": true,
+      "parentLinks": true,
+      "mtsIndependent": true,
+      "forecast": true,
+      "terminal": true,
+      "nominalClearance": true
+    },
+    "failed": [],
+    "info": {
+      "mts": {
+        "theta_deg": -1.8166691157234713,
+        "thetaIndependent_deg": -1.8166691157234713,
+        "diff_rad": 0,
+        "stationarity": 0,
+        "stateMTS_deg": -1.8166691157234713
+      },
+      "forecast": {
+        "tip_mm": [
+          116.16893588019792,
+          66.719720871857632
+        ],
+        "tangent": [
+          0.46837176049321605,
+          0.88353149008537624
+        ],
+        "heading_deg": 62.071344203433306,
+        "arc_mm": 69.399999999999991,
+        "parentMTS_deg": -1.8166691157234713,
+        "independentTipDiff_mm": 0,
+        "stepLength_mm": 4
+      },
+      "nominal": {
+        "classification": "MATRIX_ADVANCE",
+        "guideRingGap_mm": [
+          2.3160371043270764,
+          30.920493411182889,
+          76.770220959497379
+        ],
+        "nominalRing1Distance_mm": 17.316037104327076,
+        "clearance": {
+          "segmentToRingPolygon_mm": [
+            17.316493911489047,
+            45.923033984204636,
+            91.770250852841386
+          ],
+          "segmentToHolePolygon_mm": [
+            30.016124610395089,
+            58.6213593601785,
+            104.4702263444012
+          ],
+          "tipToRingPolygon_mm": [
+            17.316493911489047,
+            45.923033984204636,
+            91.770250852841386
+          ],
+          "tipToHolePolygon_mm": [
+            30.016124610395089,
+            58.6213593601785,
+            104.4702263444012
+          ],
+          "segmentToNominalRing_mm": [
+            17.316037104327076,
+            45.920493411182889,
+            91.770220959497379
+          ],
+          "tipToNominalRing_mm": [
+            17.316037104327076,
+            45.920493411182889,
+            91.770220959497379
+          ],
+          "guideRingMargin_mm": [
+            2.3160371043270764,
+            30.920493411182889,
+            76.770220959497379
+          ],
+          "qRingMargin_mm": [
+            13.716037104327077,
+            42.320493411182888,
+            88.170220959497385
+          ],
+          "segmentPlate_mm": [
+            114.29544883822506,
+            391.83106411980208,
+            63.185594911516127,
+            136.48027912814234
+          ],
+          "tipPlate_mm": [
+            116.16893588019792,
+            391.83106411980208,
+            66.719720871857632,
+            136.48027912814234
+          ],
+          "guidePlateMargin_mm": [
+            101.16893588019792,
+            376.83106411980208,
+            51.719720871857632,
+            121.48027912814234
+          ],
+          "qPlateMargin_mm": [
+            112.56893588019793,
+            388.23106411980206,
+            63.119720871857638,
+            132.88027912814235
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999964,
+          "tipEarlierSegment_mm": 7.9989946962438045,
+          "rimEarlierMargin_mm": 4.3551480456828466,
+          "miterDenominator": 1.9994973797042679
+        },
+        "tipToRingCircle_mm": [
+          17.316037104327076,
+          45.920493411182889,
+          91.770220959497379
+        ]
+      }
+    },
+    "parentSHA256": "58705b2db430caf5eb98224153445da131a9a2af8a3622373a72b5a9f5cb50f3",
+    "forecastPolyline_mm": [
+      [
+        101.6,
+        0
+      ],
+      [
+        101.6,
+        25.4
+      ],
+      [
+        102.39826203613242,
+        29.319537947471577
+      ],
+      [
+        103.25866686020588,
+        33.225904998672874
+      ],
+      [
+        104.24504715803435,
+        37.102379415982476
+      ],
+      [
+        105.35058232560786,
+        40.946568796496685
+      ],
+      [
+        106.57091154428718,
+        44.75587274840673
+      ],
+      [
+        107.90161973099126,
+        48.528036016591017
+      ],
+      [
+        109.33966475408087,
+        52.260599011580808
+      ],
+      [
+        110.883847446255,
+        55.950517684558555
+      ],
+      [
+        112.53494070252768,
+        59.5938528405785
+      ],
+      [
+        114.29544883822506,
+        63.185594911516127
+      ],
+      [
+        116.16893588019792,
+        66.719720871857632
+      ]
+    ]
+  },
+  "driverDry": {
+    "caseId": "soft1",
+    "stateIndex": 11,
+    "token": "G2LP2B1S11|policy=2eb9668ca0d8ff6c2fa667173d3110a15e161405868b72645687d2e6a7387139|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|lp2b1source=9c7a1260e3bde5b59e1d93c47bc99cc4d7b89f9b0cc6e874572fb378f1717bee|lp2b1eqsource=74a0edd827daca5714a1347705abc1429a7a573116ad3c438f9e5a1c12dfbf1f|closure=76614f269810c6970544bca0c1c0f84ebf9131935554ebd75e57e24f819f65f7|lp2b1s10source=d544fcfde1cfaa1e7118e0c5959551bdddb1cd477739bcf55376c45fe8388ab9|lp2b1s11source=f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b|campaignsource=d5a7bcac22c16e2bf3beda9d0b0cd29d650eaf510864cb6f7dfaf277c2785eb1|parent=1d0a8e23de1932e246bd02824a9bdd0a210f54ef384f8d77acfaf12d7086ed22|qualification=c5e484c07ab8c9bfdf2cdf70737ecf3f9bb3ea038f27a619f3dea5af96c2464f|s10campaign=76a082d123e9a058d5f6c20c20415400bbeae2c1e569bb93b88373bbe5ac75c9|case=soft1|state=S11|admissions=1|seed=0.40|campaign=G2-LP2B1-S11-001|run=run_lp2b1_s11_v1",
+    "run": false,
+    "solveCalls": 0,
+    "admissions": 0,
+    "stage": "TARGET_QUALIFIED",
+    "target": {
+      "pass": true,
+      "checks": {
+        "parentRecords": true,
+        "parentIdentity": true,
+        "parentLinks": true,
+        "mtsIndependent": true,
+        "forecast": true,
+        "terminal": true,
+        "nominalClearance": true
+      },
+      "parentSHA256": "58705b2db430caf5eb98224153445da131a9a2af8a3622373a72b5a9f5cb50f3",
+      "info": {
+        "mts": {
+          "theta_deg": -1.8166691157234713,
+          "thetaIndependent_deg": -1.8166691157234713,
+          "diff_rad": 0,
+          "stationarity": 0,
+          "stateMTS_deg": -1.8166691157234713
+        },
+        "forecast": {
+          "tip_mm": [
+            116.16893588019792,
+            66.719720871857632
+          ],
+          "tangent": [
+            0.46837176049321605,
+            0.88353149008537624
+          ],
+          "heading_deg": 62.071344203433306,
+          "arc_mm": 69.399999999999991,
+          "parentMTS_deg": -1.8166691157234713,
+          "independentTipDiff_mm": 0,
+          "stepLength_mm": 4
+        },
+        "nominal": {
+          "classification": "MATRIX_ADVANCE",
+          "guideRingGap_mm": [
+            2.3160371043270764,
+            30.920493411182889,
+            76.770220959497379
+          ],
+          "nominalRing1Distance_mm": 17.316037104327076,
+          "clearance": {
+            "segmentToRingPolygon_mm": [
+              17.316493911489047,
+              45.923033984204636,
+              91.770250852841386
+            ],
+            "segmentToHolePolygon_mm": [
+              30.016124610395089,
+              58.6213593601785,
+              104.4702263444012
+            ],
+            "tipToRingPolygon_mm": [
+              17.316493911489047,
+              45.923033984204636,
+              91.770250852841386
+            ],
+            "tipToHolePolygon_mm": [
+              30.016124610395089,
+              58.6213593601785,
+              104.4702263444012
+            ],
+            "segmentToNominalRing_mm": [
+              17.316037104327076,
+              45.920493411182889,
+              91.770220959497379
+            ],
+            "tipToNominalRing_mm": [
+              17.316037104327076,
+              45.920493411182889,
+              91.770220959497379
+            ],
+            "guideRingMargin_mm": [
+              2.3160371043270764,
+              30.920493411182889,
+              76.770220959497379
+            ],
+            "qRingMargin_mm": [
+              13.716037104327077,
+              42.320493411182888,
+              88.170220959497385
+            ],
+            "segmentPlate_mm": [
+              114.29544883822506,
+              391.83106411980208,
+              63.185594911516127,
+              136.48027912814234
+            ],
+            "tipPlate_mm": [
+              116.16893588019792,
+              391.83106411980208,
+              66.719720871857632,
+              136.48027912814234
+            ],
+            "guidePlateMargin_mm": [
+              101.16893588019792,
+              376.83106411980208,
+              51.719720871857632,
+              121.48027912814234
+            ],
+            "qPlateMargin_mm": [
+              112.56893588019793,
+              388.23106411980206,
+              63.119720871857638,
+              132.88027912814235
+            ],
+            "nonadjacentSegment_mm": 3.9999999999999964,
+            "tipEarlierSegment_mm": 7.9989946962438045,
+            "rimEarlierMargin_mm": 4.3551480456828466,
+            "miterDenominator": 1.9994973797042679
+          },
+          "tipToRingCircle_mm": [
+            17.316037104327076,
+            45.920493411182889,
+            91.770220959497379
+          ]
+        }
+      }
+    },
+    "geometry": []
+  },
+  "lint": [
+    {
+      "file": "g2_lp2b1s11_block.m",
+      "messages": []
+    },
+    {
+      "file": "g2_lp2b1s11_checks.m",
+      "messages": [
+        "1 INUSD Input argument might be unused. Consider replacing the argument with ~ instead.",
+        "51 NASGU Value assigned to variable might be unused."
+      ]
+    },
+    {
+      "file": "g2_lp2b1s11_geometry.m",
+      "messages": [
+        "17 NASGU Value assigned to variable might be unused.",
+        "39 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "40 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated."
+      ]
+    },
+    {
+      "file": "g2_lp2b1s11_loops.m",
+      "messages": []
+    },
+    {
+      "file": "g2_lp2b1s11_phase.m",
+      "messages": []
+    },
+    {
+      "file": "g2_lp2b1s11_target.m",
+      "messages": [
+        "22 NASGU Value assigned to variable might be unused."
+      ]
+    },
+    {
+      "file": "g2_lp2b1s11_wp1.m",
+      "messages": []
+    },
+    {
+      "file": "g2_lp2b1s11_admit.m",
+      "messages": [
+        "24 NASGU Value assigned to variable might be unused."
+      ]
+    },
+    {
+      "file": "g2_lp2b1s11_context.m",
+      "messages": []
+    },
+    {
+      "file": "g2_lp2b1s11_external_run.m",
+      "messages": []
+    },
+    {
+      "file": "g2_lp2b1s11_go_validate.m",
+      "messages": []
+    },
+    {
+      "file": "g2_lp2b1s11_run.m",
+      "messages": [
+        "81 ISCLSTR To support string in addition to cellstr, include a call to 'isstring'.",
+        "85 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "166 NOCOMMA Extra comma is unnecessary.",
+        "184 ALIGN This keyword might not be aligned with its matching END on line 186."
+      ]
+    },
+    {
+      "file": "g2_lp2b1s11_tests.m",
+      "messages": [
+        "53 DATST 'datestr' is not recommended. With appropriate code changes, use 'datetime' instead.",
+        "53 TNOW1 'now' is not recommended. With appropriate code changes, use 'datetime(\"now\")' instead.",
+        "142 NOCOMMA Extra comma is unnecessary.",
+        "167 NOCOMMA Extra comma is unnecessary.",
+        "206 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "207 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "208 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "209 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "217 NOCOMMA Extra comma is unnecessary.",
+        "242 NOCOMMA Extra comma is unnecessary.",
+        "249 NASGU Value assigned to variable might be unused.",
+        "255 NASGU Value assigned to variable might be unused.",
+        "255 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "256 STOUT Function return value might be unset.",
+        "256 NASGU Value assigned to variable might be unused.",
+        "261 NASGU Value assigned to variable might be unused.",
+        "270 NASGU Value assigned to variable might be unused.",
+        "295 DATST 'datestr' is not recommended. With appropriate code changes, use 'datetime' instead.",
+        "295 TNOW1 'now' is not recommended. With appropriate code changes, use 'datetime(\"now\")' instead.",
+        "324 NOCOMMA Extra comma is unnecessary.",
+        "329 NOCOMMA Extra comma is unnecessary."
+      ]
+    },
+    {
+      "file": "g2_lp2b1s11_verify.m",
+      "messages": [
+        "38 NOCOMMA Extra comma is unnecessary."
+      ]
+    }
+  ],
+  "rootsAbsent": true
+}

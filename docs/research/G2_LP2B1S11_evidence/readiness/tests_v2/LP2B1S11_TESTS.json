@@ -1,0 +1,934 @@
+{
+  "schema": "NewMetacomp.G2.LP2B1S11.Tests.v1",
+  "passed": 113,
+  "total": 113,
+  "failedTests": [],
+  "physicalSolves": 0,
+  "token": "G2LP2B1S11|policy=8f31da2682093282cc17347deea0f4ad194670758d4e61fc87a5629878a278fa|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|lp2b1source=9c7a1260e3bde5b59e1d93c47bc99cc4d7b89f9b0cc6e874572fb378f1717bee|lp2b1eqsource=74a0edd827daca5714a1347705abc1429a7a573116ad3c438f9e5a1c12dfbf1f|closure=76614f269810c6970544bca0c1c0f84ebf9131935554ebd75e57e24f819f65f7|lp2b1s10source=d544fcfde1cfaa1e7118e0c5959551bdddb1cd477739bcf55376c45fe8388ab9|lp2b1s11source=f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b|campaignsource=b3d2e65b0ce3c6cb30edda1c3636145520086f48e972113db02296a98c9c667a|parent=1d0a8e23de1932e246bd02824a9bdd0a210f54ef384f8d77acfaf12d7086ed22|qualification=c5e484c07ab8c9bfdf2cdf70737ecf3f9bb3ea038f27a619f3dea5af96c2464f|s10campaign=76a082d123e9a058d5f6c20c20415400bbeae2c1e569bb93b88373bbe5ac75c9|case=soft1|state=S11|admissions=1|seed=0.40|campaign=G2-LP2B1-S11-001|run=run_lp2b1_s11_v1",
+  "policySHA256": "8f31da2682093282cc17347deea0f4ad194670758d4e61fc87a5629878a278fa",
+  "lp2b1s11SourceSHA256": "f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b",
+  "campaignSourceSHA256": "b3d2e65b0ce3c6cb30edda1c3636145520086f48e972113db02296a98c9c667a",
+  "sourceCommit": "2929f4bd1499dec017f31a5a43104cc2055b3eb2",
+  "tests": [
+    {
+      "name": "A0_no_GO_correct_token_refused_real_preflight",
+      "pass": true
+    },
+    {
+      "name": "A1_token_status_no_GO",
+      "pass": true
+    },
+    {
+      "name": "A2_run_receipt_summary_absent",
+      "pass": true
+    },
+    {
+      "name": "A3_single_target_one_attempt_seed040",
+      "pass": true
+    },
+    {
+      "name": "A4_preflight_bypass_refused",
+      "pass": true
+    },
+    {
+      "name": "A5_historical_roots_include_S10_and_WP1_exclude_new",
+      "pass": true
+    },
+    {
+      "name": "A6_expected_quality_and_limits_WP1",
+      "pass": true
+    },
+    {
+      "name": "A7_S10_campaign_evidence_16_outputs_archive_token",
+      "pass": true
+    },
+    {
+      "name": "A8_parent_pins_issue",
+      "pass": true
+    },
+    {
+      "name": "A9_forbidden_names_include_S10_EQ_A3",
+      "pass": true
+    },
+    {
+      "name": "A10_WP1_source_digest_equals_preregistration",
+      "pass": true
+    },
+    {
+      "name": "A11_source_digest_mismatch_refused",
+      "pass": true
+    },
+    {
+      "name": "A12_parent_differs_from_preregistration_refused",
+      "pass": true
+    },
+    {
+      "name": "A13_qualification_pin_mismatch_refused",
+      "pass": true
+    },
+    {
+      "name": "A14_S10_token_mismatch_refused",
+      "pass": true
+    },
+    {
+      "name": "A15_WP1_source_digest_mismatch_refused",
+      "pass": true
+    },
+    {
+      "name": "A16_S10_output_pin_mismatch_refused",
+      "pass": true
+    },
+    {
+      "name": "A17_whitespace_policy_copy_accepted_token_differs_only_by_policy_hash",
+      "pass": true
+    },
+    {
+      "name": "A18_policy_override_outside_tempdir_refused",
+      "pass": true
+    },
+    {
+      "name": "B1_target_qualification_all_checks",
+      "pass": true
+    },
+    {
+      "name": "B2_tip_bitwise_S11_arc_69p4",
+      "pass": true
+    },
+    {
+      "name": "B3_guide_gaps_and_ring_distances_bitwise",
+      "pass": true
+    },
+    {
+      "name": "B4_independent_MTS_and_recurrence",
+      "pass": true
+    },
+    {
+      "name": "B5_forecast_equals_S10_TERMINAL_candidate",
+      "pass": true
+    },
+    {
+      "name": "B6_wrong_parent_STATE_pin_fails",
+      "pass": true
+    },
+    {
+      "name": "B7_wrong_parent_MESH_pin_fails",
+      "pass": true
+    },
+    {
+      "name": "B8_wrong_TERMINAL_pin_fails",
+      "pass": true
+    },
+    {
+      "name": "B9_shifted_tip_fails",
+      "pass": true
+    },
+    {
+      "name": "B10_guide_gap_one_ulp_fails",
+      "pass": true
+    },
+    {
+      "name": "B11_wrong_original_S9_fails",
+      "pass": true
+    },
+    {
+      "name": "B12_wrong_S10_token_fails",
+      "pass": true
+    },
+    {
+      "name": "B13_wrong_parent_MTS_fails",
+      "pass": true
+    },
+    {
+      "name": "B14_polygon_distance_one_ulp_fails",
+      "pass": true
+    },
+    {
+      "name": "D1_qualification_canonical_equals_pin",
+      "pass": true
+    },
+    {
+      "name": "D2_repeat_arrays_canonical_equal",
+      "pass": true
+    },
+    {
+      "name": "D3_metadata_digest_equals_pin_both",
+      "pass": true
+    },
+    {
+      "name": "M1_exactly_7_passes",
+      "pass": true
+    },
+    {
+      "name": "M2_below_refuses",
+      "pass": true
+    },
+    {
+      "name": "M3_nan_refuses",
+      "pass": true
+    },
+    {
+      "name": "G1_no_GO_refused_real_gate",
+      "pass": true
+    },
+    {
+      "name": "G2_inert_GO_file_without_binding_refused",
+      "pass": true
+    },
+    {
+      "name": "G2b_malformed_JSON_GO_refused",
+      "pass": true
+    },
+    {
+      "name": "G3_no_receipt_refused",
+      "pass": true
+    },
+    {
+      "name": "G4_receipt_other_token_refused",
+      "pass": true
+    },
+    {
+      "name": "G5_existing_ledger_ADMIT_refused_one_attempt",
+      "pass": true
+    },
+    {
+      "name": "G6_existing_case_folder_refused_one_attempt",
+      "pass": true
+    },
+    {
+      "name": "G7_historical_root_refused",
+      "pass": true
+    },
+    {
+      "name": "G8_memory_refusal_before_folder_and_admission",
+      "pass": true
+    },
+    {
+      "name": "G9_target_failure_HOLD_before_folder",
+      "pass": true
+    },
+    {
+      "name": "G10_injection_outside_tempdir_refused",
+      "pass": true
+    },
+    {
+      "name": "G11_test_roots_outside_test_root_refused",
+      "pass": true
+    },
+    {
+      "name": "G12_replay_root_inside_run_root_refused",
+      "pass": true
+    },
+    {
+      "name": "G12b_replay_root_under_historical_root_refused",
+      "pass": true
+    },
+    {
+      "name": "G13_real_geometry_digest_mismatch_HOLD_before_FEM",
+      "pass": true
+    },
+    {
+      "name": "G13b_hold_stage_geometry_attempt_40_real_digest",
+      "pass": true
+    },
+    {
+      "name": "G13c_verifier_partial_hold",
+      "pass": true
+    },
+    {
+      "name": "G14_real_geometry_fabricated_K_synthetic_STATE_TERMINAL",
+      "pass": true
+    },
+    {
+      "name": "G14b_verifier_accepts_synthetic_closure",
+      "pass": true
+    },
+    {
+      "name": "G14c_STATE_links_accepted_S10_and_qualification",
+      "pass": true
+    },
+    {
+      "name": "G14d_TERMINAL_campaign_limit_S12_information_only",
+      "pass": true
+    },
+    {
+      "name": "G15_one_attempt_no_retry_after_success",
+      "pass": true
+    },
+    {
+      "name": "G16_failed_solver_gates_HOLD_no_STATE",
+      "pass": true
+    },
+    {
+      "name": "G16b_verifier_partial_hold",
+      "pass": true
+    },
+    {
+      "name": "G17_negative_KI_MTS_HOLD_no_STATE",
+      "pass": true
+    },
+    {
+      "name": "G18_S12_forecast_failure_information_unavailable",
+      "pass": true
+    },
+    {
+      "name": "G18b_verifier_flags_forecast_discrepancy",
+      "pass": true
+    },
+    {
+      "name": "G19_pre_solve_memory_HOLD_after_MESH_PHASE",
+      "pass": true
+    },
+    {
+      "name": "G20_cached_operation_meshed_once_two_real_meshings_total",
+      "pass": true
+    },
+    {
+      "name": "J1_copy_verifies",
+      "pass": true
+    },
+    {
+      "name": "J2_extra_file_hold",
+      "pass": true
+    },
+    {
+      "name": "J3_missing_manifest_hold",
+      "pass": true
+    },
+    {
+      "name": "J4_tampered_MESH_link_hold",
+      "pass": true
+    },
+    {
+      "name": "J5_missing_ledger_ADMIT_hold",
+      "pass": true
+    },
+    {
+      "name": "J6_other_token_hold",
+      "pass": true
+    },
+    {
+      "name": "J7_other_parent_hold",
+      "pass": true
+    },
+    {
+      "name": "J8_stray_run_root_file_hold",
+      "pass": true
+    },
+    {
+      "name": "J10_other_metadata_pin_hold",
+      "pass": true
+    },
+    {
+      "name": "J9_no_records_outcome",
+      "pass": true
+    },
+    {
+      "name": "H1_valid_record_passes",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_decision",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_decisionUrl",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_token",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_campaignId",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_runName",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_target",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_admissions",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_physicalSolves",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_attemptsPerSolve",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_seedSpacing_mm",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_approvedHead",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_contractEvidenceFile",
+      "pass": true
+    },
+    {
+      "name": "H2_mutation_refused_target_S12",
+      "pass": true
+    },
+    {
+      "name": "H3_caller_token_mismatch_refused",
+      "pass": true
+    },
+    {
+      "name": "H4_missing_field_refused",
+      "pass": true
+    },
+    {
+      "name": "H5_extra_activation_file_refused",
+      "pass": true
+    },
+    {
+      "name": "H6_wrong_parent_refused",
+      "pass": true
+    },
+    {
+      "name": "H7_not_ancestor_refused",
+      "pass": true
+    },
+    {
+      "name": "H8_evidence_sha_mismatch_refused",
+      "pass": true
+    },
+    {
+      "name": "H9_evidence_failed_tests_refused",
+      "pass": true
+    },
+    {
+      "name": "H10_evidence_physical_solve_refused",
+      "pass": true
+    },
+    {
+      "name": "H11_evidence_other_token_refused",
+      "pass": true
+    },
+    {
+      "name": "H12_non_struct_refused",
+      "pass": true
+    },
+    {
+      "name": "H13_S10_token_as_caller_refused",
+      "pass": true
+    },
+    {
+      "name": "I_real_git_valid",
+      "pass": true
+    },
+    {
+      "name": "I_real_git_wrong_parent",
+      "pass": true
+    },
+    {
+      "name": "I_real_git_extra_file",
+      "pass": true
+    },
+    {
+      "name": "I_real_git_post_revocation",
+      "pass": true
+    },
+    {
+      "name": "I_real_git_root_commit",
+      "pass": true
+    },
+    {
+      "name": "I_real_git_not_a_repo",
+      "pass": true
+    },
+    {
+      "name": "I_cmd_caret_defect_still_reproduced_HEAD_tilde_used",
+      "pass": true
+    },
+    {
+      "name": "I_metacharacter_argument_refused",
+      "pass": true
+    },
+    {
+      "name": "Z_no_physical_solve_sentinel_never_called",
+      "pass": true
+    },
+    {
+      "name": "Z_repository_roots_still_absent",
+      "pass": true
+    }
+  ],
+  "target": {
+    "checks": {
+      "parentRecords": true,
+      "parentIdentity": true,
+      "parentLinks": true,
+      "mtsIndependent": true,
+      "forecast": true,
+      "terminal": true,
+      "nominalClearance": true
+    },
+    "info": {
+      "mts": {
+        "theta_deg": -1.8166691157234713,
+        "thetaIndependent_deg": -1.8166691157234713,
+        "diff_rad": 0,
+        "stationarity": 0,
+        "stateMTS_deg": -1.8166691157234713
+      },
+      "forecast": {
+        "tip_mm": [
+          116.16893588019792,
+          66.719720871857632
+        ],
+        "tangent": [
+          0.46837176049321605,
+          0.88353149008537624
+        ],
+        "heading_deg": 62.071344203433306,
+        "arc_mm": 69.399999999999991,
+        "parentMTS_deg": -1.8166691157234713,
+        "independentTipDiff_mm": 0,
+        "stepLength_mm": 4
+      },
+      "nominal": {
+        "classification": "MATRIX_ADVANCE",
+        "guideRingGap_mm": [
+          2.3160371043270764,
+          30.920493411182889,
+          76.770220959497379
+        ],
+        "nominalRing1Distance_mm": 17.316037104327076,
+        "clearance": {
+          "segmentToRingPolygon_mm": [
+            17.316493911489047,
+            45.923033984204636,
+            91.770250852841386
+          ],
+          "segmentToHolePolygon_mm": [
+            30.016124610395089,
+            58.6213593601785,
+            104.4702263444012
+          ],
+          "tipToRingPolygon_mm": [
+            17.316493911489047,
+            45.923033984204636,
+            91.770250852841386
+          ],
+          "tipToHolePolygon_mm": [
+            30.016124610395089,
+            58.6213593601785,
+            104.4702263444012
+          ],
+          "segmentToNominalRing_mm": [
+            17.316037104327076,
+            45.920493411182889,
+            91.770220959497379
+          ],
+          "tipToNominalRing_mm": [
+            17.316037104327076,
+            45.920493411182889,
+            91.770220959497379
+          ],
+          "guideRingMargin_mm": [
+            2.3160371043270764,
+            30.920493411182889,
+            76.770220959497379
+          ],
+          "qRingMargin_mm": [
+            13.716037104327077,
+            42.320493411182888,
+            88.170220959497385
+          ],
+          "segmentPlate_mm": [
+            114.29544883822506,
+            391.83106411980208,
+            63.185594911516127,
+            136.48027912814234
+          ],
+          "tipPlate_mm": [
+            116.16893588019792,
+            391.83106411980208,
+            66.719720871857632,
+            136.48027912814234
+          ],
+          "guidePlateMargin_mm": [
+            101.16893588019792,
+            376.83106411980208,
+            51.719720871857632,
+            121.48027912814234
+          ],
+          "qPlateMargin_mm": [
+            112.56893588019793,
+            388.23106411980206,
+            63.119720871857638,
+            132.88027912814235
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999964,
+          "tipEarlierSegment_mm": 7.9989946962438045,
+          "rimEarlierMargin_mm": 4.3551480456828466,
+          "miterDenominator": 1.9994973797042679
+        },
+        "tipToRingCircle_mm": [
+          17.316037104327076,
+          45.920493411182889,
+          91.770220959497379
+        ]
+      }
+    },
+    "parentSHA256": "58705b2db430caf5eb98224153445da131a9a2af8a3622373a72b5a9f5cb50f3"
+  },
+  "driverRealGeometry": {
+    "stage": "STATE_ACCEPTED",
+    "geometry": {
+      "pass": true,
+      "checks": {
+        "attempt40": true,
+        "attemptCanonicalEqualsPin": true,
+        "attemptMetadataEqualsPin": true,
+        "joinPass": true,
+        "pairing": true,
+        "kinkedAudit34": true,
+        "phaseAudit": true,
+        "chords76": true,
+        "canonicalEqualsPin": true,
+        "canonicalEqualsAttempt": true,
+        "metadataEqualsPin": true,
+        "qualificationFilePin": true,
+        "qualificationArraysEqual": true,
+        "attemptArraysEqual": true,
+        "protectedBlock16": true,
+        "phaseAreas": true,
+        "nearTipStations": true
+      },
+      "expected": {
+        "expectedT3": true,
+        "expectedMinAngle": true,
+        "expectedMaxRatio": true,
+        "expectedChords": true,
+        "qParents2443": true,
+        "T3Limit": true,
+        "attemptGuide1mm": true
+      },
+      "canonicalSHA256": "74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f",
+      "metadataSHA256": "54b202dd67dd76ee4b700d6b544af62572ad7153a6c2f941820a2f2fc74b9562",
+      "chordsPerCircle": [
+        76,
+        76,
+        76
+      ],
+      "activeAreaGeometric_mm2": 1012.1525285981618,
+      "stations": {
+        "nearTip": 57,
+        "total": 389
+      },
+      "attemptChecks": "40/40",
+      "attemptCanonicalSHA256": "74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f",
+      "attemptArraysSHA256": "5364f725fce74f63d027268cb1bf4bee69a8da3fa519e3f20f43bc3038732f81",
+      "T3": 30561,
+      "minAngle_deg": 23.247398698222614,
+      "maxNeighborRatio": 1.7641171511502325,
+      "block": {
+        "pass": true,
+        "failed": [],
+        "passed": 16,
+        "total": 16,
+        "info": {
+          "collarOuterMaxError_mm": 0,
+          "innerRingMaxError_mm": 2.0097183471152322E-14,
+          "kernelNodes": 1454,
+          "blockNodes": 1519,
+          "collarEdges": {
+            "seam": 64,
+            "rim": 64,
+            "oneOwner": 2
+          },
+          "midsideMaxError_mm": 0,
+          "nodalQ": {
+            "maxAbsDiff": 0,
+            "bitwiseEqual": true,
+            "nonzero": 5175
+          },
+          "qSupportMaxRadius_mm": 2.7691874098746787,
+          "banks": {
+            "problems": [],
+            "stations": 389,
+            "tipNode": 1114,
+            "coincidentPairs": 388
+          },
+          "nearTipStations": 57,
+          "blockLocalMaxDiff_mm": 3.0343026942051664E-14,
+          "blockGlobalIdentical_informative": false,
+          "blockT6LocalMaxDiff_mm": 3.5091654264249828E-14,
+          "qLocalMaxDiff": 1.4266365866433262E-14,
+          "nearTipLocalMaxDiff_mm": 2.4637438855674609E-14,
+          "nearTipStationsRef": 57,
+          "ringPolygonsIdenticalToRef_informative": true
+        }
+      },
+      "phase": {
+        "pass": true,
+        "checks": {
+          "positiveAreas": true,
+          "ringAnnuliTiled": true,
+          "totalArea": true,
+          "activeAreaEqualsActiveAnnuli": true,
+          "counts": true
+        },
+        "failed": [],
+        "info": {
+          "ringArea_mm2": [
+            1012.1525285981618,
+            1012.152528598161,
+            1012.1525285981613
+          ],
+          "ringPolygonArea_mm2": [
+            1138.7931012206536,
+            1138.7931012206532,
+            1138.7931012206529
+          ],
+          "holePolygonArea_mm2": [
+            126.6405726224918,
+            126.64057262249169,
+            126.64057262249176
+          ],
+          "ringVertices": [
+            76,
+            76,
+            76
+          ],
+          "holeVertices": [
+            152,
+            152,
+            152
+          ],
+          "totalArea_mm2": 102845.67828213281,
+          "expectedTotalArea_mm2": 102845.67828213252,
+          "activeArea_mm2": 1012.1525285981618,
+          "counts": {
+            "matrix": 18295,
+            "ring": [
+              4094,
+              4084,
+              4088
+            ],
+            "active": 4094,
+            "elements": 30561
+          }
+        }
+      },
+      "actualClassification": "MATRIX_ADVANCE",
+      "guideRingGap_mm": [
+        2.3160371043270764,
+        30.920493411182889,
+        76.770220959497379
+      ]
+    },
+    "S12": {
+      "polyline_mm": [
+        [
+          101.6,
+          0
+        ],
+        [
+          101.6,
+          25.4
+        ],
+        [
+          102.39826203613242,
+          29.319537947471577
+        ],
+        [
+          103.25866686020588,
+          33.225904998672874
+        ],
+        [
+          104.24504715803435,
+          37.102379415982476
+        ],
+        [
+          105.35058232560786,
+          40.946568796496685
+        ],
+        [
+          106.57091154428718,
+          44.75587274840673
+        ],
+        [
+          107.90161973099126,
+          48.528036016591017
+        ],
+        [
+          109.33966475408087,
+          52.260599011580808
+        ],
+        [
+          110.883847446255,
+          55.950517684558555
+        ],
+        [
+          112.53494070252768,
+          59.5938528405785
+        ],
+        [
+          114.29544883822506,
+          63.185594911516127
+        ],
+        [
+          116.16893588019792,
+          66.719720871857632
+        ],
+        [
+          118.15351852322409,
+          70.192678074732328
+        ]
+      ],
+      "classification": "INTERFACE_APPROACH",
+      "guideRingGap_mm": [
+        0.19819589120071512,
+        26.931659779061889,
+        72.8418459800206
+      ],
+      "clearancePass": true,
+      "tipToRingCircle_mm": [
+        15.198195891200715,
+        41.931659779061889,
+        87.8418459800206
+      ],
+      "note": "S11 accepted; S12 candidate forecast for information only (outside the campaign; no admission, mesh or FEM)"
+    },
+    "files": 11,
+    "ledgerFiles": 4
+  },
+  "verifier": {
+    "j1": "VERIFIED_ACCEPTED",
+    "j2": [
+      "RECORD_SET: expected 11 files, found [S11/EXTRA.txt, S11/GEOMETRY_h040/ATTEMPT.json, S11/GEOMETRY_h040/ATTEMPT_ARRAYS.mat, S11/MESH.mat, S11/PHASE.mat, S11/PHASE.mat.manifest.json, S11/SOLUTION.mat, S11/SOLUTION.mat.manifest.json, S11/STATE.mat, S11/STATE.mat.manifest.json, TERMINAL.mat, TERMINAL.mat.manifest.json]"
+    ],
+    "j3": [
+      "RECORD_SET: expected 11 files, found [S11/GEOMETRY_h040/ATTEMPT.json, S11/GEOMETRY_h040/ATTEMPT_ARRAYS.mat, S11/MESH.mat, S11/PHASE.mat, S11/PHASE.mat.manifest.json, S11/SOLUTION.mat, S11/SOLUTION.mat.manifest.json, S11/STATE.mat, S11/STATE.mat.manifest.json, TERMINAL.mat]",
+      "MANIFEST: a record fails its manifest",
+      "READ: MATLAB:structRefFromNonStruct: Dot indexing is not supported for variables of this type."
+    ],
+    "j4": [
+      "CHECK_LINKS"
+    ],
+    "j5": [
+      "LEDGER: ADMIT keys must be exactly soft1_S11"
+    ],
+    "j6": [
+      "LEDGER: integrity, receipt or token",
+      "CHECK_TOKEN"
+    ],
+    "j7": [
+      "CHECK_PARENT",
+      "CHECK_TERMINAL"
+    ],
+    "j8": [
+      "RECORD_SET: run root must contain only soft1/"
+    ],
+    "j10": [
+      "CHECK_CANONICAL"
+    ]
+  },
+  "realGit": {
+    "matlab": "9.14.0.2206163 (R2023a)",
+    "comSpec": "C:\\WINDOWS\\system32\\cmd.exe",
+    "git": "git version 2.53.0.windows.1",
+    "cases": [
+      {
+        "case": "valid",
+        "approvedHead": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "parentStatus": 0,
+        "parentValue": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "command": "git -C \"<fixture>\" rev-parse --verify HEAD~1",
+        "validatorPass": true,
+        "failed": [],
+        "externalPass": true
+      },
+      {
+        "case": "wrong_parent",
+        "approvedHead": "9b6e6f2a0349d9a1c227ee2ace3b9400c1f4c9b5",
+        "parentStatus": 0,
+        "parentValue": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "command": "git -C \"<fixture>\" rev-parse --verify HEAD~1",
+        "validatorPass": false,
+        "failed": [
+          "activationBinding"
+        ],
+        "externalPass": false
+      },
+      {
+        "case": "extra_file",
+        "approvedHead": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "parentStatus": 0,
+        "parentValue": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "command": "git -C \"<fixture>\" rev-parse --verify HEAD~1",
+        "validatorPass": false,
+        "failed": [
+          "activationBinding"
+        ],
+        "externalPass": false
+      },
+      {
+        "case": "post_revocation",
+        "approvedHead": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "parentStatus": 0,
+        "parentValue": "16892c81147ec72887d2a9ee1e3a989a35d69d0e",
+        "command": "git -C \"<fixture>\" rev-parse --verify HEAD~1",
+        "validatorPass": false,
+        "failed": [
+          "activationBinding"
+        ],
+        "externalPass": false
+      },
+      {
+        "case": "root_commit",
+        "approvedHead": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "parentStatus": 128,
+        "parentValue": "",
+        "command": "git -C \"<fixture>\" rev-parse --verify HEAD~1",
+        "validatorPass": false,
+        "failed": [
+          "ancestor",
+          "activationBinding"
+        ],
+        "externalPass": false
+      },
+      {
+        "case": "not_a_repo",
+        "approvedHead": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+        "parentStatus": 128,
+        "parentValue": "",
+        "command": "git -C \"<fixture>\" rev-parse --verify HEAD~1",
+        "validatorPass": false,
+        "failed": [
+          "ancestor",
+          "activationBinding"
+        ],
+        "externalPass": false
+      }
+    ],
+    "commits": {
+      "c0": "9b6e6f2a0349d9a1c227ee2ace3b9400c1f4c9b5",
+      "c1": "6f249a3752566ba3f044a9c53a50ca76685ccd4d",
+      "cA": "16892c81147ec72887d2a9ee1e3a989a35d69d0e",
+      "cX": "d52aba9a9c9740f5daee9a60d638802a852c7c9f",
+      "cV": "1971c5a00ed3aefcc0377ccf6bf07187a70c25c2",
+      "cR": "2c563d208187c1512545e0cdb2589b759f2d4418"
+    }
+  },
+  "tempRootRemoved": true,
+  "wallSeconds": 57.5738656,
+  "options": {
+    "OutFile": "<repo>\\outputs\\g2_lp2b1s11_readiness_v1\\tests_v2\\LP2B1S11_TESTS.json",
+    "RealGeometry": true,
+    "RealGit": true
+  },
+  "matlab": "9.14.0.2206163 (R2023a)"
+}
