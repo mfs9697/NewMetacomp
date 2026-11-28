@@ -16,12 +16,12 @@ ip=inputParser;addParameter(ip,'Preflight',true,@islogical);addParameter(ip,'Pol
 md=fileparts(mfilename('fullpath'));s11=fileparts(md);here=fileparts(s11);repo=fileparts(fileparts(here));
 addpath(fullfile(here,'lp2b1s10'));addpath(s11);addpath(md);
 SRC='G2LP2B1S11:HOLD_SOURCE';
+C10=g2_lp2b1s10_context('Preflight',false);C3=C10.a3;a3=C3.policy;   % also sets the inherited paths (g2, lp2, ..., lp2b1s10)
 if ip.Results.Preflight
  Pf=g2_lp0_preflight();assert(Pf.pass,'G2LP2B1S11:Preflight','%s: %s (RAM %.6f GiB)',Pf.status,Pf.cause,Pf.freePhysicalRAM_GiB);
 else
  Pf=struct('pass',false,'status','SKIPPED_READ_ONLY','sourceCommit','','matlabProcesses',NaN);
 end
-C10=g2_lp2b1s10_context('Preflight',false);C3=C10.a3;a3=C3.policy;
 pf=fullfile(md,'G2_LP2B1S11_POLICY_v1.json');
 if ~isempty(ip.Results.PolicyFile)
  pf=char(java.io.File(ip.Results.PolicyFile).getCanonicalPath());tdir=char(java.io.File(tempdir).getCanonicalPath());
