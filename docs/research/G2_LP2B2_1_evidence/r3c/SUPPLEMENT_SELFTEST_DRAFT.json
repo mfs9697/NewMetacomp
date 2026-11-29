@@ -1,0 +1,151 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentSupplementSelftest.v1",
+ "cases": {
+  "E0_pass": {
+   "verdict": "E0_PASS",
+   "expected": "E0_PASS",
+   "asExpected": true
+  },
+  "E0_wrongHead": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E0_wrongReadinessSHA": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E0_oneCADBuild": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E0_solverCall": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E0_exception": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E0_wrongArm": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E0_initFalse": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E1_reproduced": {
+   "verdict": "REPRODUCED",
+   "expected": "REPRODUCED",
+   "asExpected": true
+  },
+  "E1_unexplainedQ03": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_auditEFailed": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_phaseMapFailed": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_failureSetMismatch": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_parentByteMismatch": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_elevenQuadrants": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_quadrantContradiction": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_L02withinFifteen": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_A04nonInterfaceFailure": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_noE0": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E2_pass": {
+   "verdict": "E2_PASS",
+   "expected": "E2_PASS",
+   "asExpected": true
+  },
+  "E2_missingNamedCheck": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_missingAuditCheck": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_nonInformativeFailure": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_pythonI3False": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_noPrerequisites": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_parentByteMismatch": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  }
+ },
+ "allAsExpected": true,
+ "verifierOnSyntheticE1": {
+  "pass": false,
+  "failed": [
+   "I1_count76",
+   "I2_parentCoordinates",
+   "I4_ownershipSides",
+   "I5_equalCountsAllRings"
+  ]
+ },
+ "verifierOnSyntheticE2": {
+  "pass": true,
+  "failed": []
+ },
+ "meshesGenerated": 0,
+ "cadBuilds": 0
+}

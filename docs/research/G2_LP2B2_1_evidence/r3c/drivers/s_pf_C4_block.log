@@ -1,0 +1,5 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=e3569259efc0a8836b94a1ff61e1ced41b360ba8
+SOURCE_STATUS=[]
+V2B_CONTROL C4_block pass=1 calls: generateMesh=0 decsg=0 geometryFromEdges=0 exterior=0 join=0 block=1 vendor=1 solver=0

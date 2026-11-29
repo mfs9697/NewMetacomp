@@ -1,0 +1,160 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentManifest.v1",
+ "experiment": "LP2B2-V2C-E",
+ "release": {
+  "title": "LP2-B2.1-WP2-R3C Controlled v2c Interface Experiment",
+  "source": "investigator release in the research conversation (pasted verbatim, r3c/RELEASE_ASSIGNMENT.md)",
+  "sha256": "888b8cef3b725a02020367467f41bb5e20f3de1166ba5b1d9a377b91fae215cf",
+  "scope": "non-S12 experiment E0-E2 on the pinned soft1 S11 fixture only; at most two generateMesh method calls; cumulative <= 3 of 4; no S12 CAD or mesh, FEM, SIF, G, GO, STATE, S13, crack extension or merge"
+ },
+ "independentReview": {
+  "url": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6102953223",
+  "commit": "e3569259efc0a8836b94a1ff61e1ced41b360ba8"
+ },
+ "reviewedHead": "e3569259efc0a8836b94a1ff61e1ced41b360ba8",
+ "readiness": {
+  "path": "matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_EXPERIMENT_READINESS.json",
+  "sha256": "66c6bca01e56ed7aff65c843877bb497faf0b3f131d86d4d7b36a2d8546ecde5",
+  "status": "V2C_EXPERIMENT_READY_NOT_RELEASED",
+  "pinsInRepo": 31,
+  "pinsChanged": [],
+  "pinsNotFiles": []
+ },
+ "drivers": {
+  "template": {
+   "path": "matlab/g2/lp2b2v2c/s_lp2b2v2c_experiment_template.m",
+   "sha256": "d5e0baadd7d341b74f997f36e248707ddd7c396b70347a3c3cdc84e89e40b4f7"
+  },
+  "instantiation": "placeholders __HEAD__, __RSHA__, __ARM__ only",
+  "sha256": {
+   "E0": "cf02d842856ee163dbb9f5801c1468db0a86997f97da9cfface9d3a17e8451fc",
+   "E1": "c111906a7b90e7234f36223f47b09c399529029ab4a2e32c595f2a91b70fdd8c",
+   "E2": "679c4fbe02ef18f38a61f2f575c267877fc2cf0efa7fb8835df2df0094b5de04"
+  },
+  "outputRoot": "outputs/g2_lp2b2_1_v2/experiment_v2c"
+ },
+ "acceptance": {
+  "pinnedClassifier": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_experiment_accept.py",
+   "sha256": "3f0319ccd6aff518cb14621635b6e9471defcdece00e7ebdfcbc9545a239ddb7",
+   "role": "required, unchanged"
+  },
+  "supplement": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_experiment_supplement.py",
+   "sha256": "dc26cc9e48f0227acb1e27e1e0c97e09a2af9adf2c586a24fb21cecdf51192b3",
+   "role": "required supplementary safeguards of review 6102953223 (frozen before E0; read-only)"
+  },
+  "supplementSelftest": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_experiment_supplement_selftest.py",
+   "sha256": "6bce263630a68c0a8605765ef565cd7cf91dc46948095527decb8f6a78e348d9",
+   "record": "r3c/SUPPLEMENT_SELFTEST.json",
+   "recordSHA256": "27ecc60bdc031dd348ca98b2da1879b955b7d6d1b426f10fb1ab5e97fd23fda9",
+   "cases": 26,
+   "allAsExpected": true,
+   "meshes": 0
+  },
+  "verifier": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py",
+   "sha256": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde"
+  },
+  "audit": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py",
+   "sha256": "698b5ff75e715c4643477880123aa0aabeab83a6dbf7a58a76ae0b3911895c3a"
+  },
+  "armVerdict": "an arm passes only if BOTH the pinned classifier and the supplement give the passing verdict (E0_PASS; REPRODUCED for E1; E2_PASS)"
+ },
+ "preflight": {
+  "initializationControls": {
+   "C2": true,
+   "C4": true,
+   "C4block": {
+    "gatesPassed": 12,
+    "gatesTotal": 12,
+    "kernelT3": 2788,
+    "collarT3": 128,
+    "topologyEqualsAcceptedS11": true
+   }
+  },
+  "callGraphs": {
+   "g2_lp2b2v2c_join": {
+    "files": 9,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_exterior_mesh": {
+    "files": 7,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_ring_subdivide_v2": {
+    "files": 1,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2_join": {
+    "files": 8,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_experiment": {
+    "files": 27,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2_exterior_mesh": {
+    "files": 6,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_checks": {
+    "files": 18,
+    "solverReachable": []
+   }
+  },
+  "callGraphPass": true,
+  "protected": {
+   "pass": true,
+   "unionFiles": 1446,
+   "unionManifestSHA256": "664a2d30083a5218ab9ed171893d6d2cac2d7850e768f4b388010be94b328aec",
+   "unchangedSinceR3B": true
+  },
+  "archives": {
+   "pass": true,
+   "count": 23,
+   "offDeviceRemovable": true
+  },
+  "historicalAttempts": {
+   "pilot_v1/H": "present, empty",
+   "pilot_v2b": [
+    "H",
+    "H_driver",
+    "H_export"
+   ],
+   "experimentRootAbsent": true
+  },
+  "softwareQualification": {
+   "path": "outputs/g2_lp2b2_1_v2/v2c_r3b_software_controls_run3/V2C_R3B_SOFTWARE_CONTROLS.json",
+   "sha256": "845a3becc3324e8039f7d881ff1038f51b9f3b78f647c6ae6559b78a4754bc0c"
+  }
+ },
+ "budget": {
+  "cumulativeConsumedBefore": 1,
+  "cap": 4,
+  "maxThisAssignment": 2,
+  "cumulativeMaxAfter": 3,
+  "accounting": "one generation = one call of the +pde/@EquationModel/generateMesh.m method row (non-nested, non-sub) from the profiler table written by the driver (ARM_CALLS.json); regex totals are reconciled, not counted"
+ },
+ "execution": {
+  "order": [
+   "E0",
+   "E1",
+   "E2"
+  ],
+  "perLaunch": "pre-start check (>= 8.2 GiB, no MATLAB process, removable D:) before every MATLAB launch; one clean session per arm; exec clone exactly at the reviewed commit and clean",
+  "postArm": {
+   "E0": "pinned classifier E0 + supplement E0 (+ protected check)",
+   "E1": "verifier --attempt -> audit -> protected check -> pinned classifier E1 --previous E0 -> supplement E1 --previous supE0",
+   "E2": "verifier --attempt -> audit -> protected check -> pinned classifier E2 --previous E0 E1 -> supplement E2 --previous supE0 supE1"
+  },
+  "stop": "E0 not PASS in both -> HOLD before E1; E1 not REPRODUCED in both -> stop (NOT_REPRODUCED review stop, or HOLD for UNRELATED); E2 not PASS in both -> HOLD; no retry, tuning, fallback or repair",
+  "protectedUnion": {
+   "files": 1446,
+   "prefix": "664a2d30083a"
+  }
+ },
+ "pass": true
+}
