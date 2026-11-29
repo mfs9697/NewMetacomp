@@ -73,6 +73,18 @@
    "sourceSHA256": "00c12e68de0d4cf40fdac47486eea95d9e2c5e66600428cd7a8b11599d7dfa06",
    "publishedSHA256": "00c12e68de0d4cf40fdac47486eea95d9e2c5e66600428cd7a8b11599d7dfa06",
    "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_FINAL_bfcf31f.json",
+   "sourceSHA256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+   "publishedSHA256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_FINAL_ADJUDICATION_bfcf31f.json",
+   "sourceSHA256": "eb12df30069f332796cc941a91440d7d75c22c58a22125b5a7d18c0b8206827d",
+   "publishedSHA256": "eb12df30069f332796cc941a91440d7d75c22c58a22125b5a7d18c0b8206827d",
+   "replacements": {}
   }
  ]
 }
