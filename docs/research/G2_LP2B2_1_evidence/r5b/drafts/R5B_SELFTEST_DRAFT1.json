@@ -1,0 +1,305 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.R5BSelftest.v1",
+ "cases": {
+  "cadverify_pass": {
+   "pass": true,
+   "failed": [],
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "cadverify_swapped_void_label": {
+   "pass": false,
+   "failed": [
+    "c_holeArcs",
+    "c_faceAreas"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_endpoint_2e-12": {
+   "pass": false,
+   "failed": [
+    "c_endpoints"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_missing_subarc": {
+   "pass": false,
+   "failed": [
+    "c_partition",
+    "c_endpoints",
+    "c_faceAreas",
+    "c_edgeIDs"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_duplicate_hole_id": {
+   "pass": false,
+   "failed": [
+    "c_edgeIDs"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_ring_hole_id_overlap": {
+   "pass": false,
+   "failed": [
+    "c_edgeIDs"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_load_vertex_moved": {
+   "pass": false,
+   "failed": [
+    "c_partition",
+    "c_physicalPoints"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_ring_subarc_changed": {
+   "pass": false,
+   "failed": [
+    "c_partition",
+    "c_faceAreas"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_extra_column": {
+   "pass": false,
+   "failed": [
+    "c_partition",
+    "c_physicalPoints",
+    "c_edgeIDs"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_sideLabels_false": {
+   "pass": false,
+   "failed": [
+    "c_subdivision"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "cadverify_parentOrdered_2e-12": {
+   "pass": false,
+   "failed": [
+    "c_subdivision"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_pass": {
+   "pass": true,
+   "failed": [],
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "gate_verdict_hold": {
+   "pass": false,
+   "failed": [
+    "g_pinnedVerdict"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_verdict_readiness_wrong": {
+   "pass": false,
+   "failed": [
+    "g_pinnedVerdict"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_13_gates": {
+   "pass": false,
+   "failed": [
+    "g_14gates"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_gate_false": {
+   "pass": false,
+   "failed": [
+    "g_14gates"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_wrong_head": {
+   "pass": false,
+   "failed": [
+    "g_identity"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_decsg_1": {
+   "pass": false,
+   "failed": [
+    "g_accounting"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_one_generation": {
+   "pass": false,
+   "failed": [
+    "g_accounting"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_verify_failed": {
+   "pass": false,
+   "failed": [
+    "g_independent"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_digest_abbreviated": {
+   "pass": false,
+   "failed": [
+    "g_protection"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "gate_e4_folder_present": {
+   "pass": false,
+   "failed": [
+    "g_protection"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "supplement_pass": {
+   "verdict": "E4_PASS",
+   "failed": [],
+   "expected": "E4_PASS",
+   "asExpected": true
+  },
+  "supplement_pinned_hold": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_pinned"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_e4cad_changed_after_gate": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_gate"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_cad_binding_ring_ids": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_cadBinding"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_hface_changed_vs_e3": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_cadBinding",
+    "s_settingsVsE3"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_hgrad_1p12": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_cadBinding",
+    "s_settingsVsE3"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_profiler_path": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_profiler"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_duplicate_pin_node": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_bcNodes"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_python_hole_failed_list_inconsistent": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_interfaceHoles"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_matlab_hole_error_2e-12": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_interfaceHoles"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_audit_pass_false": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_audit"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_owner_changed": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_phaseAreas"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_digest_abbreviated": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_protectedDigest"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "supplement_e4_folder_missing": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "s_protectedDigest"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  }
+ },
+ "count": 36,
+ "allAsExpected": true,
+ "meshes": 0,
+ "cadBuilds": 0,
+ "verifiersOnSyntheticE4": {
+  "interface": true,
+  "holes": true
+ }
+}
