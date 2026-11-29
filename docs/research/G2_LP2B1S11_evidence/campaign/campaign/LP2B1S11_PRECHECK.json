@@ -1,0 +1,40 @@
+{
+  "approvedHead": "0d80cc17a7f6f717676c2d99006fce14f8388bae",
+  "campaignId": "G2-LP2B1-S11-001",
+  "parentCheck": {
+    "approvedHead": "0d80cc17a7f6f717676c2d99006fce14f8388bae",
+    "head": "2b86d4fa5359915f37f5d478ddf595bc1d2bbb04",
+    "parent": "0d80cc17a7f6f717676c2d99006fce14f8388bae",
+    "commands": [
+      "git -C \"<repo>\" rev-parse --verify HEAD",
+      "git -C \"<repo>\" rev-parse --verify HEAD~1",
+      "git -C \"<repo>\" diff --name-only 0d80cc17a7f6f717676c2d99006fce14f8388bae HEAD"
+    ],
+    "statuses": [
+      0,
+      0,
+      0
+    ],
+    "outputs": [
+      "2b86d4fa5359915f37f5d478ddf595bc1d2bbb04",
+      "0d80cc17a7f6f717676c2d99006fce14f8388bae",
+      "matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json"
+    ],
+    "changedFiles": [
+      "matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json"
+    ],
+    "parentOk": true,
+    "filesOk": true,
+    "pass": true
+  },
+  "engines": 1,
+  "release": "2023a",
+  "pde": "3.10",
+  "tokenEqualsContext": true,
+  "memgate": {
+    "pass": true,
+    "minGiB": 7,
+    "freeGiB": 8.1737899780273438,
+    "reason": "OK"
+  }
+}

@@ -1,0 +1,78 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "LP2B1S11_ARCHIVES_POSTCAMPAIGN.json",
+   "sourceSHA256": "07f1b48a19088a6d18ecbe441deea07d35632bead8d337c6a37592eb7ea0c042",
+   "publishedSHA256": "07f1b48a19088a6d18ecbe441deea07d35632bead8d337c6a37592eb7ea0c042",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_CAMPAIGN_ARCHIVE_RECORD.json",
+   "sourceSHA256": "c475ee160fb7f2415d7d2063788b15847ce338763706e7d883ede0ff25581b45",
+   "publishedSHA256": "c475ee160fb7f2415d7d2063788b15847ce338763706e7d883ede0ff25581b45",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_POST_REVOCATION.json",
+   "sourceSHA256": "b2784084ad5d1237ffd70e663bffab4dfc4501c7a78ec95984297258281194b5",
+   "publishedSHA256": "b2784084ad5d1237ffd70e663bffab4dfc4501c7a78ec95984297258281194b5",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_POSTCAMPAIGN.json",
+   "sourceSHA256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+   "publishedSHA256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_POSTCAMPAIGN_ADJUDICATION.json",
+   "sourceSHA256": "cce499c813d16d706d17c2f6f42f3c67f9209a323567b83a508a0146e75f7374",
+   "publishedSHA256": "cce499c813d16d706d17c2f6f42f3c67f9209a323567b83a508a0146e75f7374",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_POSTCAMPAIGN_ADJUDICATION_attempt1_s11PinsNew_is_list.json",
+   "sourceSHA256": "584e2744889023ca070b7f6c9e8db3d9d9f5a16e100757942d02d175f92bb27a",
+   "publishedSHA256": "584e2744889023ca070b7f6c9e8db3d9d9f5a16e100757942d02d175f92bb27a",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_04_closure.json",
+   "sourceSHA256": "b2cb66c7b637333644f37d41bf20dd89adc12c9de60643ef00e805e2ef3464af",
+   "publishedSHA256": "9520e32ebce56f4a917fb71c3e4ad7c0839989097d149c170694f7e70ec5007e",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_05_figures.json",
+   "sourceSHA256": "84ca11f2fd8d91dd4edaa016ccc8953b7010f8f053c86b0a7ebd79e95b0ede92",
+   "publishedSHA256": "398cda5d6c221e9eb94c64023b5593072c89c348ea32f9bf383d351d25940ece",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_06_figures2.json",
+   "sourceSHA256": "37b9a6f9d4a8bca59571b22b1cd6945485ec86487230551cbaa20a7cd59e57f1",
+   "publishedSHA256": "f51564f1e34ddb84a61d340d5777bfb0fa28bdee32df8e46b8cc7cd0fa45a824",
+   "replacements": {}
+  },
+  {
+   "file": "REVOCATION_TREE_CHECK.txt",
+   "sourceSHA256": "c028c156212b2e8ed20e044dc5f0fcbd5a65b0ea17ae7d7a3c4fe65abb491719",
+   "publishedSHA256": "c028c156212b2e8ed20e044dc5f0fcbd5a65b0ea17ae7d7a3c4fe65abb491719",
+   "replacements": {}
+  },
+  {
+   "file": "memo_as_archived_v1.md",
+   "sourceSHA256": "8960a4b115b0bed376a47ebb4acd64ce9363e4597d2cf0f6e0213dc3c143bad6",
+   "publishedSHA256": "8960a4b115b0bed376a47ebb4acd64ce9363e4597d2cf0f6e0213dc3c143bad6",
+   "replacements": {}
+  },
+  {
+   "file": "msgRev.txt",
+   "sourceSHA256": "00c12e68de0d4cf40fdac47486eea95d9e2c5e66600428cd7a8b11599d7dfa06",
+   "publishedSHA256": "00c12e68de0d4cf40fdac47486eea95d9e2c5e66600428cd7a8b11599d7dfa06",
+   "replacements": {}
+  }
+ ]
+}

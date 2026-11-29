@@ -1,0 +1,54 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "LP2B1S11_AUDIT_attempt1_CRASH.txt",
+   "sourceSHA256": "f3f952f02eae4443c61179e6d44cdc2c49b6e9fce8d3eb930917aa1915f7aed8",
+   "publishedSHA256": "f3f952f02eae4443c61179e6d44cdc2c49b6e9fce8d3eb930917aa1915f7aed8",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_AUDIT_v2.json",
+   "sourceSHA256": "46ba4a34ccca7bb19684c1bac625e06146056582acd15287c2396cad7b782143",
+   "publishedSHA256": "46ba4a34ccca7bb19684c1bac625e06146056582acd15287c2396cad7b782143",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_HISTORIES.json",
+   "sourceSHA256": "f70abdd9d4ac9de7c383d1d591cb4b2def9e34ba66e667500831ee359e6649b9",
+   "publishedSHA256": "f70abdd9d4ac9de7c383d1d591cb4b2def9e34ba66e667500831ee359e6649b9",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_RECORD_DUMP.json",
+   "sourceSHA256": "3bf5e8371bdbacbe7aae87b0c9503d632258c1862b0de050e5d53e2230e4b85b",
+   "publishedSHA256": "3bf5e8371bdbacbe7aae87b0c9503d632258c1862b0de050e5d53e2230e4b85b",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_TERMINALS.json",
+   "sourceSHA256": "e606af8cae4de7c9f913b37390670122aee2f6abecfb880af2a78297486ed9c2",
+   "publishedSHA256": "e606af8cae4de7c9f913b37390670122aee2f6abecfb880af2a78297486ed9c2",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_VERIFY_POSTREV.json",
+   "sourceSHA256": "e0e9086bfe1381fe09aefc2df7a64304f591143d7f3c1680fb3d194c13dfba30",
+   "publishedSHA256": "e0e9086bfe1381fe09aefc2df7a64304f591143d7f3c1680fb3d194c13dfba30",
+   "replacements": {}
+  },
+  {
+   "file": "RAW_INDEX.json",
+   "sourceSHA256": "be8dd61ab7807334eb756b0dbdab0973970f80e5e405355029c08f9e30dd5be7",
+   "publishedSHA256": "be8dd61ab7807334eb756b0dbdab0973970f80e5e405355029c08f9e30dd5be7",
+   "replacements": {}
+  },
+  {
+   "file": "RAW_INDEX_hist.json",
+   "sourceSHA256": "73ce7029bbdf3fb8d780abdeaf84682e824505ec39f5c1ead505eedb0b5ec1ca",
+   "publishedSHA256": "73ce7029bbdf3fb8d780abdeaf84682e824505ec39f5c1ead505eedb0b5ec1ca",
+   "replacements": {}
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+LP2-B1-S11 independent audit, attempts before v2 (no output file was written by either; preserved here verbatim).
+
+Attempt 0 (python -I s11_audit.py ...):
+  File "...\scratchpad\lp2b1s11run\s11_audit.py", line 12, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+Cause: isolated mode (-I) hides the user site-packages that hold numpy. Rerun with python -P (script is in the scratch folder).
+
+Attempt 1 (python -P s11_audit.py ... LP2B1S11_AUDIT_v1.json):
+  File "...\scratchpad\lp2b1s11run\s11_audit.py", line 398, in <module>
+    and np.max(np.abs(gap - np.array(cand['guideRingGap_mm']))) <= 1e-12 and np.max(np.abs(dcc - Rr - np.array(cand['tipToRingCircle_mm']))) <= 1e-12
+KeyError: 'guideRingGap_mm'
+Cause: the LP2-A3 TERMINAL candidates (H, stiff13, soft2) store the guide margin and nominal distances only under candidate.clearance
+(guideRingMargin_mm, tipToNominalRing_mm); the new soft1 record has both. Audit defect, not a record defect. v2 compares the common
+fields candidate.clearance.guideRingMargin_mm and candidate.clearance.tipToNominalRing_mm with the same 1e-12 tolerance; no criterion changed.

@@ -1,0 +1,26 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.ProtectedPostCampaignAdjudication.v1",
+ "checkerOutput": "LP2B1S11_PROTECTED_POSTCAMPAIGN.json",
+ "checkerOutputSHA256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+ "checkerOverallFlagReadinessOnly": false,
+ "archive": "NewMetacomp_G2_LP2B1S11_Campaign_20261129.zip",
+ "archiveSHA256": "69ea84ca4f0a0ad739938be885afce939aa172f987ec22d7034f0eee6569b07f",
+ "s11CampaignOutputs": 16,
+ "subchecks": {
+  "lp2b1s10Subchecks": true,
+  "union918": true,
+  "s10CampaignOutputs16": true,
+  "s10CampaignArchives": true,
+  "wp1Outputs7": true,
+  "s11Pins": false,
+  "union945Unchanged": true,
+  "noOverlap": true,
+  "readinessArchiveCopies": true,
+  "removable": true,
+  "absencePatternPostCampaign": true,
+  "s11CampaignOutputs16EqualArchiveRecord": true,
+  "s11CampaignOutputsEqualBytesInBothArchiveCopies": true
+ },
+ "note": "the readiness predicate \"S11 roots absent\" is obsolete after the authorized campaign; it is adjudicated, never satisfied by moving records",
+ "pass": false
+}

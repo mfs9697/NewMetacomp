@@ -1,0 +1,9 @@
+{
+  "schema": "NewMetacomp.G2.TrajectoryRecordManifest.v1",
+  "file": "STATE.mat",
+  "SHA256": "71DEED2B8E742B2C20E3EF0BCD04F867636E325F00602FAE480C50BF2419B5F0",
+  "bytes": 66264,
+  "recordSchema": "NewMetacomp.G2.LP2B1S11.State.v1",
+  "stateIndex": 11,
+  "physicalFractureGrowthProven": false
+}

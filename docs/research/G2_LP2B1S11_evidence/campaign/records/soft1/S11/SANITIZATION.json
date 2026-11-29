@@ -1,0 +1,24 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "PHASE.mat.manifest.json",
+   "sourceSHA256": "cc595bb099a55f2a244bde56110b6e3180a1b011f03078b139291a81bcf591c1",
+   "publishedSHA256": "cc595bb099a55f2a244bde56110b6e3180a1b011f03078b139291a81bcf591c1",
+   "replacements": {}
+  },
+  {
+   "file": "SOLUTION.mat.manifest.json",
+   "sourceSHA256": "c430dab128a793a13b427fa9ae6a6472890cd6c6bcfd59147ac728f1cb05defe",
+   "publishedSHA256": "c430dab128a793a13b427fa9ae6a6472890cd6c6bcfd59147ac728f1cb05defe",
+   "replacements": {}
+  },
+  {
+   "file": "STATE.mat.manifest.json",
+   "sourceSHA256": "52f324aa405e37b8701ed1e6d906c7f51cbf10c964469f8b3666900ff7f937ca",
+   "publishedSHA256": "52f324aa405e37b8701ed1e6d906c7f51cbf10c964469f8b3666900ff7f937ca",
+   "replacements": {}
+  }
+ ]
+}

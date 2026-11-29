@@ -1,6 +1,6 @@
-# G2-LP2-B1-S11 evidence (readiness only; no physical FEM, no GO, no STATE)
+# G2-LP2-B1-S11 evidence (readiness, then the authorized campaign G2-LP2B1-S11-001)
 
-All text evidence below is sanitized: absolute local paths are replaced by placeholders, as recorded in each folder's `SANITIZATION.json`. Binary records (`.mat`, `.f64`) are only in the readiness archive `NewMetacomp_G2_LP2B1S11_Readiness_20261129.zip` (`e0a9e715…`, 80 members, two verified copies).
+All text evidence below is sanitized: absolute local paths are replaced by placeholders, as recorded in each folder's `SANITIZATION.json`. Binary records (`.mat`, `.f64`) are only in the readiness archive `NewMetacomp_G2_LP2B1S11_Readiness_20261129.zip` (`e0a9e715…`, 80 members, two verified copies); those of the campaign are only in `NewMetacomp_G2_LP2B1S11_Campaign_20261129.zip` (`69ea84ca…`, 167 members, two verified copies).
 
 | Folder | Content |
 |---|---|
@@ -15,6 +15,7 @@ All text evidence below is sanitized: absolute local paths are replaced by place
 | `readiness/export_v1` | export index of the raw little-endian arrays (the arrays themselves are in the archive) |
 | `readiness/closure` | independent hashcheck 16/16; protected records before and after archiving; archive record |
 | `readiness/logs` | stage scripts, MATLAB logs (stage 1 attempt 1 preserved), pre-start checks, publisher, archive-tool derivation |
+| `campaign/` | the authorized campaign G2-LP2B1-S11-001 (GO `2b86d4f`, revocation `a9386da`): STATE_ACCEPTED, audit 55/55, archive `69ea84ca…`; see `campaign/README.md` |
 
 Reading order:
 1. The preregistration `matlab/g2/lp2b1s11/G2_LP2B1S11_PREREG_v1.json` (commit `55829d5`, before any S11 mesh).

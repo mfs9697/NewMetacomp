@@ -1,0 +1,9 @@
+{
+  "schema": "NewMetacomp.G2.TrajectoryRecordManifest.v1",
+  "file": "RECEIPT.mat",
+  "SHA256": "F3FA9F8A01A66E935630882A27459FAC3058253D79866AA5640BB1D7508E7359",
+  "bytes": 14976,
+  "recordSchema": "NewMetacomp.G2.LP1.CampaignLedger.RECEIPT.v1",
+  "stateIndex": -1,
+  "physicalFractureGrowthProven": false
+}

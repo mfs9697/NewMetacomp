@@ -1,0 +1,752 @@
+{
+  "H": {
+    "path": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/H/TERMINAL.mat",
+    "sha256": "5DFC398F5ECF4881C9177D0F0BE775331F7A475EA124E2F7ACC255CEB038D197",
+    "manifestOK": true,
+    "record": {
+      "schema": "NewMetacomp.G2.LP2A3.Terminal.v1",
+      "caseId": "H",
+      "mask": [
+        0,
+        0,
+        0
+      ],
+      "classification": "CAMPAIGN_LIMIT_REACHED",
+      "lastAcceptedState": 11,
+      "acceptedPrefixLength": 3,
+      "lastTip_mm": [
+        116.53715206030587,
+        66.634693166819289
+      ],
+      "lastArc_mm": 69.4,
+      "lastTipToRingCircle_mm": [
+        16.956694660536709,
+        45.786696666535093,
+        91.73083051177872
+      ],
+      "lastTipToHoleCircle_mm": [
+        29.656694660536708,
+        58.486696666535089,
+        104.43083051177872
+      ],
+      "nearestRing": 1,
+      "nearestRingActive": false,
+      "candidate": {
+        "polyline_mm": [
+          [
+            101.6,
+            0
+          ],
+          [
+            101.6,
+            25.4
+          ],
+          [
+            102.47228398131915,
+            29.30373163216095
+          ],
+          [
+            103.4091548344762,
+            33.192468317063231
+          ],
+          [
+            104.47045098146482,
+            37.049105516539882
+          ],
+          [
+            105.64746005474672,
+            40.872016664004875
+          ],
+          [
+            106.93272250534098,
+            44.659905315099628
+          ],
+          [
+            108.31820718188585,
+            48.412295514833573
+          ],
+          [
+            109.79660566817732,
+            52.129059956620424
+          ],
+          [
+            111.36179591382988,
+            55.810116801456438
+          ],
+          [
+            113.0090467767817,
+            59.455190819155462
+          ],
+          [
+            114.73497161080275,
+            63.063678517251361
+          ],
+          [
+            116.53715206030587,
+            66.634693166819289
+          ],
+          [
+            118.41326101517032,
+            70.167427969982043
+          ]
+        ],
+        "classification": "PASSIVE_CONTOUR_APPROACH",
+        "constraints": [
+          {
+            "object": "ring1",
+            "type": "NUMERICAL_RING",
+            "guard": "tipGuideRadius",
+            "margin_mm": -0.061778697038750607
+          },
+          {
+            "object": "ring1",
+            "type": "NUMERICAL_RING",
+            "guard": "guideRingGap1mm",
+            "margin_mm": -1.0617786970387506
+          }
+        ],
+        "clearance": {
+          "segmentToRingPolygon_mm": [
+            14.940111512872264,
+            41.810115985022925,
+            87.783535525841543
+          ],
+          "segmentToHolePolygon_mm": [
+            27.638561869817543,
+            54.5081002813736,
+            100.48306803594248
+          ],
+          "tipToRingPolygon_mm": [
+            14.940111512872264,
+            41.810115985022925,
+            87.783535525841543
+          ],
+          "tipToHolePolygon_mm": [
+            27.638561869817543,
+            54.5081002813736,
+            100.48306803594248
+          ],
+          "segmentToNominalRing_mm": [
+            14.938221302961249,
+            41.807115488567916,
+            87.7828499284687
+          ],
+          "tipToNominalRing_mm": [
+            14.938221302961249,
+            41.807115488567916,
+            87.7828499284687
+          ],
+          "guideRingMargin_mm": [
+            -0.061778697038750607,
+            26.807115488567916,
+            72.7828499284687
+          ],
+          "qRingMargin_mm": [
+            11.33822130296125,
+            38.207115488567915,
+            84.182849928468713
+          ],
+          "segmentPlate_mm": [
+            116.53715206030587,
+            389.58673898482971,
+            66.634693166819289,
+            133.03257203001795
+          ],
+          "tipPlate_mm": [
+            118.41326101517032,
+            389.58673898482971,
+            70.167427969982043,
+            133.03257203001795
+          ],
+          "guidePlateMargin_mm": [
+            103.41326101517032,
+            374.58673898482971,
+            55.167427969982043,
+            118.03257203001795
+          ],
+          "qPlateMargin_mm": [
+            114.81326101517033,
+            385.98673898482969,
+            66.567427969982049,
+            129.43257203001795
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999982,
+          "tipEarlierSegment_mm": 7.9995668151128179,
+          "rimEarlierMargin_mm": 4.35572016455186,
+          "miterDenominator": 1.9997834134204449
+        }
+      },
+      "failure": {
+        "identifier": "",
+        "message": "",
+        "stage": "limit"
+      },
+      "truncatedByCeiling": true,
+      "candidateIsInformationOnly": true,
+      "parentSHA256": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+      "token": "G2LP2A3|policy=7a6e17f8baa85c6e6f10186bfab3a9c10c9363e0acb5e532c00095961bf45d43|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|parentsS8=da951c99c0d8c1d5dd731986d8f3b30e3db3f71854166a634d35b739757def8d|qualification=a77f49200f9f95b36260f44306afd4b05690d8ec9353c4fa71f4b5adbe5d4ded|cases=H,stiff13,soft2,soft1|states=S9-S11|maxAdmissions=12|seed=0.45|campaign=G2-LP2A3-001|run=run_lp2a3_s9_s11_v1",
+      "note": "S11 accepted; S12 candidate forecast for information only (outside the campaign; no admission, mesh or FEM)",
+      "interfaceEncounter": false,
+      "physicalArrest": false
+    }
+  },
+  "stiff13": {
+    "path": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/stiff13/TERMINAL.mat",
+    "sha256": "26DD99BDCA58F8096FBC462CA84B78B612C4401387BE72542BB13C413C36AC07",
+    "manifestOK": true,
+    "record": {
+      "schema": "NewMetacomp.G2.LP2A3.Terminal.v1",
+      "caseId": "stiff13",
+      "mask": [
+        1,
+        0,
+        1
+      ],
+      "classification": "CAMPAIGN_LIMIT_REACHED",
+      "lastAcceptedState": 11,
+      "acceptedPrefixLength": 3,
+      "lastTip_mm": [
+        116.62670713185807,
+        66.639759549372314
+      ],
+      "lastArc_mm": 69.4,
+      "lastTipToRingCircle_mm": [
+        16.867045067498257,
+        45.732980451384563,
+        91.697076647414249
+      ],
+      "lastTipToHoleCircle_mm": [
+        29.567045067498256,
+        58.432980451384559,
+        104.39707664741425
+      ],
+      "nearestRing": 1,
+      "nearestRingActive": true,
+      "candidate": {
+        "polyline_mm": [
+          [
+            101.6,
+            0
+          ],
+          [
+            101.6,
+            25.4
+          ],
+          [
+            102.51737532716155,
+            29.293381885856462
+          ],
+          [
+            103.50270915027406,
+            33.170122431344446
+          ],
+          [
+            104.61095410120757,
+            37.013531481748835
+          ],
+          [
+            105.83199310467963,
+            40.822607977699
+          ],
+          [
+            107.1557497480221,
+            44.59721634800799
+          ],
+          [
+            108.57091380134817,
+            48.3385143449836
+          ],
+          [
+            110.06599655454902,
+            52.048598920984716
+          ],
+          [
+            111.62967944430136,
+            55.730296331187759
+          ],
+          [
+            113.2510381957138,
+            59.386960904158364
+          ],
+          [
+            114.91979582056622,
+            63.022239158913692
+          ],
+          [
+            116.62670713185807,
+            66.639759549372314
+          ],
+          [
+            118.36404023088942,
+            70.24276852840778
+          ]
+        ],
+        "classification": "INTERFACE_APPROACH",
+        "constraints": [
+          {
+            "object": "ring1",
+            "type": "PHYSICAL_INTERFACE",
+            "guard": "tipGuideRadius",
+            "margin_mm": -0.011774069123074327
+          },
+          {
+            "object": "ring1",
+            "type": "PHYSICAL_INTERFACE",
+            "guard": "guideRingGap1mm",
+            "margin_mm": -1.0117740691230743
+          }
+        ],
+        "clearance": {
+          "segmentToRingPolygon_mm": [
+            14.991105940467143,
+            41.775746433552861,
+            87.72767829722487
+          ],
+          "segmentToHolePolygon_mm": [
+            27.688745646087295,
+            54.473315767326817,
+            100.42728919607721
+          ],
+          "tipToRingPolygon_mm": [
+            14.991105940467143,
+            41.775746433552861,
+            87.72767829722487
+          ],
+          "tipToHolePolygon_mm": [
+            27.688745646087295,
+            54.473315767326817,
+            100.42728919607721
+          ],
+          "segmentToNominalRing_mm": [
+            14.988225930876926,
+            41.772163246921693,
+            87.727105502766662
+          ],
+          "tipToNominalRing_mm": [
+            14.988225930876926,
+            41.772163246921693,
+            87.727105502766662
+          ],
+          "guideRingMargin_mm": [
+            -0.011774069123074327,
+            26.772163246921693,
+            72.727105502766662
+          ],
+          "qRingMargin_mm": [
+            11.388225930876926,
+            38.172163246921691,
+            84.127105502766668
+          ],
+          "segmentPlate_mm": [
+            116.62670713185807,
+            389.63595976911057,
+            66.639759549372314,
+            132.95723147159219
+          ],
+          "tipPlate_mm": [
+            118.36404023088942,
+            389.63595976911057,
+            70.24276852840778,
+            132.95723147159219
+          ],
+          "guidePlateMargin_mm": [
+            103.36404023088942,
+            374.63595976911057,
+            55.24276852840778,
+            117.95723147159219
+          ],
+          "qPlateMargin_mm": [
+            114.76404023088942,
+            386.03595976911055,
+            66.642768528407785,
+            129.3572314715922
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999951,
+          "tipEarlierSegment_mm": 7.9999289955454751,
+          "rimEarlierMargin_mm": 4.3560823449845172,
+          "miterDenominator": 1.9999644979302889
+        }
+      },
+      "failure": {
+        "identifier": "",
+        "message": "",
+        "stage": "limit"
+      },
+      "truncatedByCeiling": true,
+      "candidateIsInformationOnly": true,
+      "parentSHA256": "dfe386d5a48f0421489715a2b050b8dda960c5535c8b6c53151441107160599f",
+      "token": "G2LP2A3|policy=7a6e17f8baa85c6e6f10186bfab3a9c10c9363e0acb5e532c00095961bf45d43|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|parentsS8=da951c99c0d8c1d5dd731986d8f3b30e3db3f71854166a634d35b739757def8d|qualification=a77f49200f9f95b36260f44306afd4b05690d8ec9353c4fa71f4b5adbe5d4ded|cases=H,stiff13,soft2,soft1|states=S9-S11|maxAdmissions=12|seed=0.45|campaign=G2-LP2A3-001|run=run_lp2a3_s9_s11_v1",
+      "note": "S11 accepted; S12 candidate forecast for information only (outside the campaign; no admission, mesh or FEM)",
+      "interfaceEncounter": false,
+      "physicalArrest": false
+    }
+  },
+  "soft2": {
+    "path": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/soft2/TERMINAL.mat",
+    "sha256": "1866FEE8FDD3FD576D72FD28B082F73D16E76B837103A5846B5520E982D55DC1",
+    "manifestOK": true,
+    "record": {
+      "schema": "NewMetacomp.G2.LP2A3.Terminal.v1",
+      "caseId": "soft2",
+      "mask": [
+        0,
+        1,
+        0
+      ],
+      "classification": "CAMPAIGN_LIMIT_REACHED",
+      "lastAcceptedState": 11,
+      "acceptedPrefixLength": 3,
+      "lastTip_mm": [
+        116.83486768985694,
+        66.519183149777575
+      ],
+      "lastArc_mm": 69.4,
+      "lastTipToRingCircle_mm": [
+        16.67076394938535,
+        45.719004694454796,
+        91.7442009362083
+      ],
+      "lastTipToHoleCircle_mm": [
+        29.370763949385349,
+        58.419004694454792,
+        104.4442009362083
+      ],
+      "nearestRing": 1,
+      "nearestRingActive": false,
+      "candidate": {
+        "polyline_mm": [
+          [
+            101.6,
+            0
+          ],
+          [
+            101.6,
+            25.4
+          ],
+          [
+            102.48885131468673,
+            29.299992735939345
+          ],
+          [
+            103.4449885170134,
+            33.184037232379481
+          ],
+          [
+            104.528277910323,
+            37.034554611945886
+          ],
+          [
+            105.72974312219405,
+            40.849850320624789
+          ],
+          [
+            107.04158625847126,
+            44.628615672668019
+          ],
+          [
+            108.45543591025044,
+            48.370410584493605
+          ],
+          [
+            109.96367516396928,
+            52.075166224686576
+          ],
+          [
+            111.55993396965808,
+            55.742857300180944
+          ],
+          [
+            113.23932135822288,
+            59.373237169992024
+          ],
+          [
+            114.99840690534252,
+            62.9656761796225
+          ],
+          [
+            116.83486768985694,
+            66.519183149777575
+          ],
+          [
+            118.74660097116804,
+            70.032767624516651
+          ]
+        ],
+        "classification": "PASSIVE_CONTOUR_APPROACH",
+        "constraints": [
+          {
+            "object": "ring1",
+            "type": "NUMERICAL_RING",
+            "guard": "tipGuideRadius",
+            "margin_mm": -0.39610468016576661
+          },
+          {
+            "object": "ring1",
+            "type": "NUMERICAL_RING",
+            "guard": "guideRingGap1mm",
+            "margin_mm": -1.3961046801657666
+          }
+        ],
+        "clearance": {
+          "segmentToRingPolygon_mm": [
+            14.604542690541956,
+            41.734782689250679,
+            87.80648647840944
+          ],
+          "segmentToHolePolygon_mm": [
+            27.304010740772028,
+            54.4340975236047,
+            100.50550984837966
+          ],
+          "tipToRingPolygon_mm": [
+            14.604542690541956,
+            41.734782689250679,
+            87.80648647840944
+          ],
+          "tipToHolePolygon_mm": [
+            27.304010740772028,
+            54.4340975236047,
+            100.50550984837966
+          ],
+          "segmentToNominalRing_mm": [
+            14.603895319834233,
+            41.733677739566474,
+            87.805071423384362
+          ],
+          "tipToNominalRing_mm": [
+            14.603895319834233,
+            41.733677739566474,
+            87.805071423384362
+          ],
+          "guideRingMargin_mm": [
+            -0.39610468016576661,
+            26.733677739566474,
+            72.805071423384362
+          ],
+          "qRingMargin_mm": [
+            11.003895319834234,
+            38.133677739566473,
+            84.205071423384368
+          ],
+          "segmentPlate_mm": [
+            116.83486768985694,
+            389.25339902883195,
+            66.519183149777575,
+            133.16723237548334
+          ],
+          "tipPlate_mm": [
+            118.74660097116804,
+            389.25339902883195,
+            70.032767624516651,
+            133.16723237548334
+          ],
+          "guidePlateMargin_mm": [
+            103.74660097116804,
+            374.25339902883195,
+            55.032767624516651,
+            118.16723237548334
+          ],
+          "qPlateMargin_mm": [
+            115.14660097116804,
+            385.65339902883193,
+            66.432767624516657,
+            129.56723237548334
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999973,
+          "tipEarlierSegment_mm": 7.9995462524811831,
+          "rimEarlierMargin_mm": 4.3556996019202252,
+          "miterDenominator": 1.9997731326745547
+        }
+      },
+      "failure": {
+        "identifier": "",
+        "message": "",
+        "stage": "limit"
+      },
+      "truncatedByCeiling": true,
+      "candidateIsInformationOnly": true,
+      "parentSHA256": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+      "token": "G2LP2A3|policy=7a6e17f8baa85c6e6f10186bfab3a9c10c9363e0acb5e532c00095961bf45d43|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|parentsS8=da951c99c0d8c1d5dd731986d8f3b30e3db3f71854166a634d35b739757def8d|qualification=a77f49200f9f95b36260f44306afd4b05690d8ec9353c4fa71f4b5adbe5d4ded|cases=H,stiff13,soft2,soft1|states=S9-S11|maxAdmissions=12|seed=0.45|campaign=G2-LP2A3-001|run=run_lp2a3_s9_s11_v1",
+      "note": "S11 accepted; S12 candidate forecast for information only (outside the campaign; no admission, mesh or FEM)",
+      "interfaceEncounter": false,
+      "physicalArrest": false
+    }
+  },
+  "soft1": {
+    "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/TERMINAL.mat",
+    "sha256": "5F8EE80E44BE22AF5B327AC1DF51BBB3D2691BD5C1905AAFC39D96268CFAD635",
+    "manifestOK": true,
+    "record": {
+      "schema": "NewMetacomp.G2.LP2B1S11.Terminal.v1",
+      "caseId": "soft1",
+      "mask": [
+        1,
+        0,
+        0
+      ],
+      "classification": "CAMPAIGN_LIMIT_REACHED",
+      "lastAcceptedState": 11,
+      "parentSHA256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+      "stateSHA256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+      "originalParentSHA256": "58705b2db430caf5eb98224153445da131a9a2af8a3622373a72b5a9f5cb50f3",
+      "lastTip_mm": [
+        116.16893588019792,
+        66.719720871857632
+      ],
+      "lastArc_mm": 69.399999999999991,
+      "lastTipToRingCircle_mm": [
+        17.316037104327076,
+        45.920493411182889,
+        91.770220959497379
+      ],
+      "candidate": {
+        "polyline_mm": [
+          [
+            101.6,
+            0
+          ],
+          [
+            101.6,
+            25.4
+          ],
+          [
+            102.39826203613242,
+            29.319537947471577
+          ],
+          [
+            103.25866686020588,
+            33.225904998672874
+          ],
+          [
+            104.24504715803435,
+            37.102379415982476
+          ],
+          [
+            105.35058232560786,
+            40.946568796496685
+          ],
+          [
+            106.57091154428718,
+            44.75587274840673
+          ],
+          [
+            107.90161973099126,
+            48.528036016591017
+          ],
+          [
+            109.33966475408087,
+            52.260599011580808
+          ],
+          [
+            110.883847446255,
+            55.950517684558555
+          ],
+          [
+            112.53494070252768,
+            59.5938528405785
+          ],
+          [
+            114.29544883822506,
+            63.185594911516127
+          ],
+          [
+            116.16893588019792,
+            66.719720871857632
+          ],
+          [
+            118.15878234437274,
+            70.189664826593926
+          ]
+        ],
+        "classification": "INTERFACE_APPROACH",
+        "guideRingGap_mm": [
+          0.19290231178521466,
+          26.931197203339025,
+          72.843014112104527
+        ],
+        "clearancePass": true,
+        "clearance": {
+          "segmentToRingPolygon_mm": [
+            15.195014513157503,
+            41.935874654558283,
+            87.843348018520331
+          ],
+          "segmentToHolePolygon_mm": [
+            27.893285832042086,
+            54.6326334170064,
+            100.54312436077103
+          ],
+          "tipToRingPolygon_mm": [
+            15.195014513157503,
+            41.935874654558283,
+            87.843348018520331
+          ],
+          "tipToHolePolygon_mm": [
+            27.893285832042086,
+            54.6326334170064,
+            100.54312436077103
+          ],
+          "segmentToNominalRing_mm": [
+            15.192902311785215,
+            41.931197203339025,
+            87.843014112104527
+          ],
+          "tipToNominalRing_mm": [
+            15.192902311785215,
+            41.931197203339025,
+            87.843014112104527
+          ],
+          "guideRingMargin_mm": [
+            0.19290231178521466,
+            26.931197203339025,
+            72.843014112104527
+          ],
+          "qRingMargin_mm": [
+            11.592902311785215,
+            38.331197203339023,
+            84.243014112104532
+          ],
+          "segmentPlate_mm": [
+            116.16893588019792,
+            389.84121765562725,
+            66.719720871857632,
+            133.01033517340608
+          ],
+          "tipPlate_mm": [
+            118.15878234437274,
+            389.84121765562725,
+            70.189664826593926,
+            133.01033517340608
+          ],
+          "guidePlateMargin_mm": [
+            103.15878234437274,
+            374.84121765562725,
+            55.189664826593926,
+            118.01033517340608
+          ],
+          "qPlateMargin_mm": [
+            114.55878234437274,
+            386.24121765562722,
+            66.589664826593932,
+            129.41033517340608
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999964,
+          "tipEarlierSegment_mm": 7.9988962460467805,
+          "rimEarlierMargin_mm": 4.3550495954858226,
+          "miterDenominator": 1.9994481610944164
+        },
+        "tipToRingCircle_mm": [
+          15.192902311785215,
+          41.931197203339025,
+          87.843014112104527
+        ],
+        "note": "S11 accepted; S12 candidate forecast for information only (outside the campaign; no admission, mesh or FEM)"
+      },
+      "candidateIsInformationOnly": true,
+      "token": "G2LP2B1S11|policy=8f31da2682093282cc17347deea0f4ad194670758d4e61fc87a5629878a278fa|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|lp2b1source=9c7a1260e3bde5b59e1d93c47bc99cc4d7b89f9b0cc6e874572fb378f1717bee|lp2b1eqsource=74a0edd827daca5714a1347705abc1429a7a573116ad3c438f9e5a1c12dfbf1f|closure=76614f269810c6970544bca0c1c0f84ebf9131935554ebd75e57e24f819f65f7|lp2b1s10source=d544fcfde1cfaa1e7118e0c5959551bdddb1cd477739bcf55376c45fe8388ab9|lp2b1s11source=f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b|campaignsource=b3d2e65b0ce3c6cb30edda1c3636145520086f48e972113db02296a98c9c667a|parent=1d0a8e23de1932e246bd02824a9bdd0a210f54ef384f8d77acfaf12d7086ed22|qualification=c5e484c07ab8c9bfdf2cdf70737ecf3f9bb3ea038f27a619f3dea5af96c2464f|s10campaign=76a082d123e9a058d5f6c20c20415400bbeae2c1e569bb93b88373bbe5ac75c9|case=soft1|state=S11|admissions=1|seed=0.40|campaign=G2-LP2B1-S11-001|run=run_lp2b1_s11_v1",
+      "campaignId": "G2-LP2B1-S11-001",
+      "interfaceEncounter": false,
+      "physicalArrest": false
+    }
+  }
+}
