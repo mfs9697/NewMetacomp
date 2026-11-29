@@ -58,8 +58,16 @@ r(end+1)=struct('name','T12_ring2TooCloseFailsD06','pass',~D2.gates.D06_otherRin
 op=struct('BottomVertices_mm',[25.4 482.6],'TopVertices_mm',254);t11=(P11(end,:)-P11(end-1,:))/norm(P11(end,:)-P11(end-1,:));
 E13=g2_lp2b2_envelope(P11(end,:),15,cen(1,:),R,1);
 [~,X13]=evalc('g2_lp2b2_exterior_mesh(P11,''ExpectedVertices'',13,''ExpectedTangent'',t11,''BottomVertices_mm'',op.BottomVertices_mm,''TopVertices_mm'',op.TopVertices_mm,''SeedSpacing_mm'',0.4,''Envelope'',E13,''CADOnly'',true)');
-ok13=strcmp(X13.stage,'CAD_ONLY_READY')&&X13.cad.pass&&X13.summary.cadFaces==5&&X13.summary.envelopeCrossingPairs==1;
-r(end+1)=struct('name','T13_cadOnlyArcCrossingS11Geometry','pass',ok13,'info',cadInfo(X13));
+% the b = 1 mm envelope (r1 = 16 mm = 4 increments) makes the bank crossing fall next to the polyline vertex four increments behind
+% the tip: the engine must HOLD at the inherited forced-seed rule BEFORE any CAD (negative control of design gate D13)
+ok13=strcmp(X13.stage,'HOLD_GUIDE_CROSSING_UNPAIRED')&&~isfield(X13,'cad');
+r(end+1)=struct('name','T13_b1DegenerateCrossingHoldsBeforeCad','pass',ok13,'info',cadInfo(X13));
+% CAD-insertion CODE control on the same accepted S11 geometry with a tip radius placing the crossing mid-increment (r1 = 18 mm).
+% It verifies the exact insertion only; it is NOT a design proposal and not a parameter choice.
+E13b=g2_lp2b2_envelope(P11(end,:),17,cen(1,:),R,1);
+[~,X13b]=evalc('g2_lp2b2_exterior_mesh(P11,''ExpectedVertices'',13,''ExpectedTangent'',t11,''BottomVertices_mm'',op.BottomVertices_mm,''TopVertices_mm'',op.TopVertices_mm,''SeedSpacing_mm'',0.4,''Envelope'',E13b,''CADOnly'',true)');
+ok13b=strcmp(X13b.stage,'CAD_ONLY_READY')&&X13b.cad.pass&&X13b.summary.cadFaces==5&&X13b.summary.envelopeCrossingPairs==1;
+r(end+1)=struct('name','T13b_cadInsertionCodeControlArc','pass',ok13b,'info',cadInfo(X13b));
 % ---- T14 CAD-only insertion with a tangent-SEGMENT crossing (synthetic centre beside the S11 tip; a code control, not a ring)
 n11=[-t11(2),t11(1)];found=false;
 for del=0:2:12
@@ -97,6 +105,9 @@ function x=bisect(f,a,b)
 fa=f(a);for it=1:200,x=.5*(a+b);fx=f(x);if sign(fx)==sign(fa),a=x;fa=fx;else,b=x;end,end
 end
 function s=cadInfo(X)
-s=struct('stage',X.stage,'faces',X.summary.cadFaces,'edges',X.summary.cadEdges,'cadChecks',X.cad.checks,'faceArea_mm2',X.cad.faceArea_mm2, ...
- 'minNewEdge_mm',X.cad.minNewEdge_mm,'droppedLength_mm',X.cad.droppedLength_mm,'crossingVertexDeviation_mm',X.cad.crossingVertexDeviation_mm);
+s=struct('stage',X.stage,'message',X.message);
+if isfield(X,'summary'),f={'seedStationMismatchForced_mm','minSeedSpacing_mm','guideCrossingPairs','envelopeCrossingPairs','cadFaces','cadEdges','faceIDs','envelopeProbe'};
+ for k=1:numel(f),if isfield(X.summary,f{k}),s.(f{k})=X.summary.(f{k});end,end,end
+if isfield(X,'cad'),s.cadChecks=X.cad.checks;s.faceArea_mm2=X.cad.faceArea_mm2;s.minNewEdge_mm=X.cad.minNewEdge_mm;s.droppedLength_mm=X.cad.droppedLength_mm;
+ s.crossingVertexDeviation_mm=X.cad.crossingVertexDeviation_mm;end
 end
