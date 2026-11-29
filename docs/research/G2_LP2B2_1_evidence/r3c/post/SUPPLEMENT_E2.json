@@ -1,0 +1,96 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentSupplement.v1",
+ "arm": "E2",
+ "readinessSHA256": "66c6bca01e56ed7aff65c843877bb497faf0b3f131d86d4d7b36a2d8546ecde5",
+ "pinnedVerdict": "E2_HOLD",
+ "quadrantsIndependent": {
+  "1/0": true,
+  "1/90": true,
+  "1/180": true,
+  "1/270": true,
+  "2/0": true,
+  "2/90": true,
+  "2/180": true,
+  "2/270": true,
+  "3/0": true,
+  "3/90": true,
+  "3/180": true,
+  "3/270": true
+ },
+ "applicableFalse": [
+  "A01_pairingP1toP10",
+  "A02_auditorAllButLegacyG10",
+  "A03_stateAdapter",
+  "A04_phaseAuditProtectedCollar",
+  "A05_ownerReMap",
+  "A06_chords76",
+  "A07_phase_positiveAreas",
+  "A08_phase_ringAnnuliTiled",
+  "A09_phase_totalArea",
+  "A10_phase_activeAreaEqualsActiveAnnuli",
+  "A11_phase_counts",
+  "A12_physicalClearance",
+  "C_P0_copy3p3",
+  "C_P1_blockMatrix",
+  "C_P2_qSupportMatrix",
+  "C_P3_ringClearance",
+  "C_P4_wholeElements",
+  "C_P5_ownerMap",
+  "C_P6_singleRing",
+  "C_P7_physical",
+  "E06_noMaterialOwnerFromEnvelope",
+  "E07_qSupportOwnerFree",
+  "L02_legacyPhase15AsPredicted",
+  "L03_legacyPhaseCopyEqualsInherited",
+  "L06_legacyStageAttribution",
+  "L07_legacyCopy15EqualsInherited",
+  "Q02_join13",
+  "Q04_maxNeighborRatioAtMost1p8"
+ ],
+ "auditFalse": [
+  "Q_quality"
+ ],
+ "verdict": "E2_HOLD",
+ "checks": {
+  "a_armIdentity": true,
+  "a_reviewedHead": true,
+  "a_fullReadinessSHA": true,
+  "a_initialization": true,
+  "a_noException": true,
+  "a_fixtureState": true,
+  "a_profiler": true,
+  "b_parentBytesEqualProtectedR3A": true,
+  "b_pythonParentPin": true,
+  "c_twelveDistinctQuadrants": true,
+  "c_fiveBooleansBoth": true,
+  "c_failureSetsEqual": true,
+  "c_quadrantsIndependentlyConfirmed": true,
+  "e_prerequisites": true,
+  "e_pinnedPass": false,
+  "e_all60NamedTrue": false,
+  "e_fiveInterfaceBoth": true,
+  "e_elevenAuditHardTrue": false,
+  "e_onlyInformativeFailures": false
+ },
+ "failed": [
+  "e_pinnedPass",
+  "e_all60NamedTrue",
+  "e_elevenAuditHardTrue",
+  "e_onlyInformativeFailures"
+ ],
+ "notes": {
+  "profiler": {
+   "expected(method,decsg,geometryFromEdges)": [
+    1,
+    1,
+    1
+   ],
+   "observed": [
+    1,
+    1,
+    1
+   ],
+   "solver": 0
+  }
+ }
+}

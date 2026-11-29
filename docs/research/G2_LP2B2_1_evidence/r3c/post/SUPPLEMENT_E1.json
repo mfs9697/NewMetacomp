@@ -1,0 +1,72 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentSupplement.v1",
+ "arm": "E1",
+ "readinessSHA256": "66c6bca01e56ed7aff65c843877bb497faf0b3f131d86d4d7b36a2d8546ecde5",
+ "pinnedVerdict": "REPRODUCED",
+ "quadrantsIndependent": {
+  "1/0": false,
+  "1/90": true,
+  "1/180": true,
+  "1/270": false,
+  "2/0": true,
+  "2/90": true,
+  "2/180": true,
+  "2/270": true,
+  "3/0": true,
+  "3/90": true,
+  "3/180": true,
+  "3/270": true
+ },
+ "applicableFalse": [
+  "A04_phaseAuditProtectedCollar",
+  "A06_chords76",
+  "C_P0_copy3p3",
+  "C_P5_ownerMap",
+  "L02_legacyPhase15AsPredicted"
+ ],
+ "auditFalse": [
+  "R_ringHoleConforming"
+ ],
+ "traceRules": {
+  "A06_chords76": true,
+  "A04_phaseAuditProtectedCollar": true,
+  "C_P0_copy3p3": true,
+  "C_P5_ownerMap": true,
+  "L02_legacyPhase15AsPredicted": true
+ },
+ "unexplainedApplicableFailures": [],
+ "auditFailuresAttributable": true,
+ "phaseMapPass": true,
+ "verdict": "REPRODUCED",
+ "checks": {
+  "a_armIdentity": true,
+  "a_reviewedHead": true,
+  "a_fullReadinessSHA": true,
+  "a_initialization": true,
+  "a_noException": true,
+  "a_fixtureState": true,
+  "a_profiler": true,
+  "b_parentBytesEqualProtectedR3A": true,
+  "b_pythonParentPin": true,
+  "c_twelveDistinctQuadrants": true,
+  "c_fiveBooleansBoth": true,
+  "c_failureSetsEqual": true,
+  "c_quadrantsIndependentlyConfirmed": true
+ },
+ "failed": [],
+ "notes": {
+  "profiler": {
+   "expected(method,decsg,geometryFromEdges)": [
+    1,
+    1,
+    1
+   ],
+   "observed": [
+    1,
+    1,
+    1
+   ],
+   "solver": 0
+  }
+ }
+}

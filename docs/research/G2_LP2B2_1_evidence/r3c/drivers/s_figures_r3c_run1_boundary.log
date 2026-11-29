@@ -1,0 +1,25 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+matlab.exe : FIGURES_R3C_ERROR MATLAB:boundary:Non2D3DInputErrId: The input points must be 2D or 3D coordinates in nump
+oints-by-ndim format.
+At <scratch>\sr1\too
+ls\runml.ps1:12 char:3
++   & $exe -batch ("run('" + $Script.Replace("'", "''") + "')") *> $log
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (FIGURES_R3C_ERR...by-ndim format.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error using boundary>sanityCheckPoints
+The input points must be 2D or 3D coordinates in numpoints-by-ndim format.
+
+Error in boundary>sanityCheckInput (line 117)
+    sanityCheckPoints(P);
+
+Error in boundary (line 54)
+[P, S] = sanityCheckInput(varargin{:});
+
+Error in s_figures_r3c (line 12)
+ P=E2.crackPolyline;tip=P(end,:);Env=g2_lp2b2v2_envelope(tip,15,0,c1,19.05,1);EB=boundary(Env);
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));

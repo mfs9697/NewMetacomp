@@ -81,3 +81,16 @@ Reading order: `docs/research/G2_LP2B2_1_V2C_INTERFACE_MEMO_UA.md`, `matlab/g2/l
 | `r3b/post/`, `r3b/final/` | archive record, protection and archive checks |
 
 Reading order: `docs/research/G2_LP2B2_1_V2C_READINESS_UA.md`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_EXPERIMENT_READINESS.json`, `r3b/SOURCE_DIFFS.md`, `r3b/controls/V2C_R3B_SOFTWARE_CONTROLS.json`.
+
+## r3c (LP2-B2.1-WP2-R3C controlled v2c interface experiment; HOLD_LP2B2_1_V2C_E2_GLOBAL_NEIGHBOR_RATIO; 2 meshes, cumulative 3 of 4)
+
+| Path | Content |
+|---|---|
+| `r3c/RELEASE_ASSIGNMENT.md`, `r3c/EXPERIMENT_MANIFEST.json`, `r3c/DRIVERS.json` | the release (verbatim), the execution manifest committed before E0 (`39257f5`), the three drivers |
+| `r3c/SUPPLEMENT_SELFTEST.json`, `r3c/preflight/` | zero-mesh controls of the supplementary verification (26/26), preflight (C2, C4, call graphs, protected 1446, 23 archives) |
+| `r3c/arms/` | ARM.json, ARM_CALLS.json (profiler rows) and export indexes of E0, E1, E2 (binary arrays only in the archive) |
+| `r3c/post/` | verifier, audit, pinned classifier and supplement verdicts of each arm, protected checks after each arm, EXPERIMENT_RESULT.json (comparison and attribution), archive record |
+| `r3c/figures/` | Ukrainian diagnostic figures (interface, quality, gap / ownership / block) |
+| `r3c/drivers/`, `r3c/logs/` | MATLAB scripts and logs (failed first figure run and superseded layout preserved), pre-start checks |
+
+Reading order: `docs/research/G2_LP2B2_1_V2C_EXPERIMENT_MEMO_UA.md`, `r3c/post/EXPERIMENT_RESULT.json`, `r3c/EXPERIMENT_MANIFEST.json`.

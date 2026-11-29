@@ -1,0 +1,50 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentVerdict.v1",
+ "arm": "E2",
+ "noException": true,
+ "protectedUnchanged": true,
+ "generateMeshMethodCalls": 1,
+ "solverCalls": 0,
+ "recordsComplete": true,
+ "oneGeneration": true,
+ "joinPass": false,
+ "matlabInterfaceFailed": [],
+ "pythonInterfaceFailed": [],
+ "pythonParentPinVerified": true,
+ "criteria": {
+  "prerequisites": true,
+  "noException": true,
+  "oneGeneration": true,
+  "joinPass": false,
+  "applicable60Pass": false,
+  "matlabI1toI5": true,
+  "pythonI1toI5": true,
+  "independentAuditHard": false,
+  "recordsComplete": true,
+  "protectedUnchanged": true
+ },
+ "informativeS12Specific": {
+  "L01_legacyAuditorK9AsPredicted": false,
+  "L04_legacyClearanceTipGuideAsPredicted": false,
+  "L05_legacyClassificationAsFrozen": false,
+  "E01_designGatesPass": false
+ },
+ "bitwiseInterface_informative": {
+  "matlab": [
+   false,
+   false,
+   false
+  ],
+  "python": [
+   false,
+   false,
+   false
+  ]
+ },
+ "verdict": "E2_HOLD",
+ "failed": [
+  "joinPass",
+  "applicable60Pass",
+  "independentAuditHard"
+ ]
+}
