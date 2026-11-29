@@ -21,9 +21,9 @@ Reading order:
 
 | Folder | Content |
 |---|---|
-| `v2/controls/` | 19/19 controls (no S12 geometry, no mesh): asymmetric geometry and buffer validation, actual seeding (symmetric b = 1 mm fails, asymmetric passes) and CAD-only insertion on the S11 geometry, phase contract on the accepted soft1 and H S11 meshes with fixtures and fault injections. Run 1 crashed (empty `controls_v1` in the archive) |
-| `v2/analysis/` | four-candidate analytic verification under preregistration v2a (`V2_ANALYSIS.json`: V2_DESIGN_READY) and its independent Python check (agreement <= 2.3e-12 mm). Attempt 1 crashed before any result (empty `analysis_v1`), which led to amendment v2a |
+| `v2/controls/` | 19/19 controls (no S12 geometry, no mesh): asymmetric geometry and buffer validation, actual seeding (symmetric b = 1 mm fails, asymmetric passes) and CAD-only insertion on the S11 geometry, phase contract on the accepted soft1 and H S11 meshes with fixtures and fault injections. Run 1 crashed before writing (its empty folder `outputs/g2_lp2b2_1_v2/controls_v1` is preserved in the execution clone; empty folders cannot be ZIP members) |
+| `v2/analysis/` | four-candidate analytic verification under preregistration v2a (`V2_ANALYSIS.json`: V2_DESIGN_READY) and its independent Python check (agreement <= 2.3e-12 mm). Attempt 1 crashed before any result (empty folder `analysis_v1` preserved in the execution clone), which led to amendment v2a |
 | `v2/logs/` | scripts, MATLAB logs (attempt-1 logs preserved), pre-start checks, publisher |
-| `v2/post/` | protected-record checks (attempt 1 with D: unplugged preserved), archive record |
+| `v2/post/` | protected-record checks (attempt 1 with D: unplugged preserved; final union 1053), archive record (`NewMetacomp_G2_LP2B2_1_V2Design_20261129.zip` `5d70ab01…`, 16 members, two verified copies), recheck of all 18 archives |
 
 Reading order: `docs/research/G2_LP2B2_1_V2_DESIGN_ADDENDUM_UA.md`, `matlab/g2/lp2b2v2/G2_LP2B2_1_PREREG_v2.json` and `..._v2a.json`, `v2/analysis/`, `v2/controls/`, `matlab/g2/lp2b2v2/G2_LP2B2_1_V2_READINESS.json` (pilot not released).

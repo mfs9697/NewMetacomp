@@ -1,0 +1,30 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1EQ.ArchiveRecord.v1",
+ "archive": "NewMetacomp_G2_LP2B2_1_V2Design_20261129.zip",
+ "sha256": "5d70ab019329c131eb1f7946390d1bf8e987982f8ab125c64c7d4c14aa88d3ab",
+ "bytes": 21780,
+ "members": 16,
+ "outputFiles": 3,
+ "logFiles": 12,
+ "manifestSHA256": "2e2b571f0a71f11121338b4af5ff1eb68b410005f58b00c076b5d89a8a5a98d7",
+ "memberSHA256": {
+  "logs/logs/PRESTART_01_v2_tests.json": "6cfc4a92f2c27811253c3e110a07fd1c69ec0d952028ba77db4d873994e59170",
+  "logs/logs/PRESTART_02_v2_tests.json": "0f0d71ee609ec19f4a46a4d1bc6cdff0bf36e600250ebb403f95962d4d54c079",
+  "logs/logs/PRESTART_03_v2_analysis.json": "ff54ddcea9d00b0d4c57547066c3f04d29b05541b135117b0267c671efd9982b",
+  "logs/logs/PRESTART_04_v2_analysis_run2.json": "cb241f35e7106f22dc2925b568d3a2825ae91163b8619bfb60bb10a24a64b460",
+  "logs/post/LP2B2V2_PROTECTED_PREARCHIVE.json": "b5a56b803b588df35488014fefc41c9eac76d60a6f9c8cba687962849e999e82",
+  "logs/post/LP2B2V2_PROTECTED_PREARCHIVE_attempt1_D_absent.json": "bae8693abb287452a394b4284c62c0ee5b63910b5f447283e76dff1b3f8f11a6",
+  "logs/s_v2_analysis.log": "c68844aa448223690c3219c730ed2d629a5d1950e72a6894097e53b6b4804d91",
+  "logs/s_v2_analysis.m": "be4287c89f85305c8177ce86981dedbdde7e0c3d4cc1da76ce7e88fbdbf783f1",
+  "logs/s_v2_analysis_attempt1_missing_w.log": "ad0636448fe6ffd66b1f1124cf3f00b95db7fbf165aac7b2542b4df22657cd9b",
+  "logs/s_v2_tests.log": "a0b10db1b76e49b109e7fb164334c94750f18d987d99360dbed4e62d73f22ec4",
+  "logs/s_v2_tests.m": "fd8aaa934c96fe53b27cecda147be609ef73f258a12487c2e18ea2d15565719e",
+  "logs/s_v2_tests_run2.log": "1255f95ccfbfdcb769e068ca63b842564a88606fdd93fa6131e0ff4bf390afb9",
+  "outputs/g2_lp2b2_1_v2/analysis_v2/V2_ANALYSIS.json": "d3e45e5beb02b4449752ab34d1e2b11bcd0e2982edfead7d1937f9e302d22d64",
+  "outputs/g2_lp2b2_1_v2/controls_v2/LP2B2V2_TESTS.json": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3",
+  "outputs/g2_lp2b2_1_v2/independent_v1/LP2B2V2_INDEPENDENT.json": "882bb7aab763193e6a1022102b348e93755bff0c915a8c34e390c385a58187fb"
+ },
+ "localCopyVerified": true,
+ "offDeviceCopyVerified": true,
+ "pass": true
+}
