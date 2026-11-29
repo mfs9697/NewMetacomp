@@ -1,0 +1,27 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r5a",
+ "phase": "final_run1",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; DESIGN_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "final/superseded/R5A_PROTECTED_FINAL_run1_recoveryGap.json",
+   "sourceSHA256": "50e19de1345c5053c810d814958d1ab87a150d32e2f20f6a430254d6dcf5be92",
+   "publishedSHA256": "50e19de1345c5053c810d814958d1ab87a150d32e2f20f6a430254d6dcf5be92",
+   "replacements": {}
+  },
+  {
+   "file": "final/superseded/r5a_protected_run1_recoveryGap.log",
+   "sourceSHA256": "5f19073960f5cd916fa9d8e86e71febe71505c87f9f8f46c91af057d6ca4c391",
+   "publishedSHA256": "273e06268bb5d7749bc56d78b920f450de954f61b57e910bac758784ebc62065",
+   "replacements": {}
+  },
+  {
+   "file": "drivers/make_r5a_checker_v2.py",
+   "sourceSHA256": "b1a4807ef1e9b6782bf914894e1741d4d8f8fa46cf68eb95b12721653b319fa5",
+   "publishedSHA256": "68835ee20374cd992ddac21d01858b75d967643ac477fcbfef5358c15d5b62f1",
+   "replacements": {
+    "<worktree>": 1
+   }
+  }
+ ]
+}

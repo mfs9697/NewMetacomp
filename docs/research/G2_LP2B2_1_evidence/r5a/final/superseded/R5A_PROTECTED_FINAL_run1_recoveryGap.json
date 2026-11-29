@@ -1,0 +1,56 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r5a",
+ "criteria": {
+  "r4bCheckerPass": true,
+  "r4bUnion1693": true,
+  "union1693Rebuilt": true,
+  "noE4Folder": true,
+  "onlyR5AOutputsNew": false,
+  "r5aOutputsEqualArchiveRecord": false,
+  "archiveCopiesR5A": true,
+  "noGO": true,
+  "r5aEvidenceEqualCommit": true,
+  "noOverlap": true
+ },
+ "r4bChecker": {
+  "pass": true,
+  "unionFiles": 1693,
+  "unionManifestSHA256": "aeac21a642cc033676e00de57d8d4c49d58ad67820df69d6e7d0c84e2be640bc",
+  "r4aCriteria": {
+   "r3cCheckerPassUnion1572": true,
+   "union1572Rebuilt": true,
+   "r4aOutputsEqualArchiveRecord": true,
+   "r4aEvidenceEqualCommit": true,
+   "offDeviceRemovable": true,
+   "archiveCopies": true,
+   "noOverlap": true,
+   "noGO": true,
+   "noNewMeshExceptE3": true,
+   "union1617Full": true
+  }
+ },
+ "r5aOutputs": 3,
+ "newOutputFolders": [
+  "recovery_v2b",
+  "v2d_r5a_software_controls"
+ ],
+ "archiveCopiesR5A": {
+  "local": {
+   "present": true,
+   "sha256": "3154c9efdc78eba57c9fbc0ca85b2a2f878c7c30061c0af0db3be533d06f0051",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "3154c9efdc78eba57c9fbc0ca85b2a2f878c7c30061c0af0db3be533d06f0051",
+   "pass": true
+  }
+ },
+ "r5aEvidenceCommit": "d38538753967d2af2939352c31f1519134992fa4",
+ "r5aEvidenceFiles": 61,
+ "evidenceRootFilesAlreadyProtected": 0,
+ "unionFiles": 1757,
+ "unionManifestSHA256": "bb28d52a41ac17b34a44c7ac66c61ca24cc37f4b5412df34d4fdb625580ed00f",
+ "unionFormula": "1693 (R4B) + R5A outputs + new R5A evidence",
+ "pass": false
+}
