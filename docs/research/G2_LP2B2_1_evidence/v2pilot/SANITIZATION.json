@@ -17,7 +17,7 @@
    }
   },
   {
-   "file": "s_pilot_template.m",
+   "file": "s_pilot_template_v1_superseded.m",
    "sourceSHA256": "c9c699304b64c2f4f9099a0a9972177e60e9247fb8e3f3afcadf81c382bb14f4",
    "publishedSHA256": "e439ba22dbf62ede5c30d6db4c367e7a733ac83598cf4068c5e65c1929ac0853",
    "replacements": {
@@ -25,7 +25,7 @@
    }
   },
   {
-   "file": "s_pilot_H.m",
+   "file": "s_pilot_H_v1_superseded.m",
    "sourceSHA256": "3ff014ebcb7fdcca95b1fb9872320f7a7f94619aa50efcb2ffa4428a3f7d9ec0",
    "publishedSHA256": "5b9ec6c99015f7a61bb4a8233435eb26c14147e1a1813acd1e550d29ea1fda5d",
    "replacements": {
@@ -33,7 +33,7 @@
    }
   },
   {
-   "file": "s_pilot_stiff13.m",
+   "file": "s_pilot_stiff13_v1_superseded.m",
    "sourceSHA256": "3de159334abb314d913629bc7209aad560e3e2aa7c9fc96f4e7236ac8902f062",
    "publishedSHA256": "f5aec852cae862d06b32d28e5febb44ff26e49b4c39f78607905970432b4762e",
    "replacements": {
@@ -41,7 +41,7 @@
    }
   },
   {
-   "file": "s_pilot_soft2.m",
+   "file": "s_pilot_soft2_v1_superseded.m",
    "sourceSHA256": "59b85c65f969f016a75bfa21df1d7b80911d5a2e01122edd6e94aff1c303a1fe",
    "publishedSHA256": "8c1d72532cbe9e46260574bbd2c56549b985a75bf7a57d2b2d65d9a63f5ea682",
    "replacements": {
@@ -49,11 +49,60 @@
    }
   },
   {
-   "file": "s_pilot_soft1.m",
+   "file": "s_pilot_soft1_v1_superseded.m",
    "sourceSHA256": "4e90bd4c1729d4877d1a1958522f7894a41392fd03691d77a8d6379a89619c82",
    "publishedSHA256": "4a5cdfbecf61fff6316452fb907deacd48c9a95fb00fac916448d64b57d2bbac",
    "replacements": {
     "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_template.m",
+   "sourceSHA256": "c147a0f5116ea5fbf056d6a05fd53a27647e18f83db131ec6d80cad158f1f0f4",
+   "publishedSHA256": "b63dd838d7eab5e92c1010afd438b49b601f3048e73e5306465c6d3b39a89a7e",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_H.m",
+   "sourceSHA256": "ea4006d59b7a3dc49c336e3f1ef6c7df9723f300e95d4fba8d27d2d66e9d625d",
+   "publishedSHA256": "5786274dd63eca00120aedb8afe25810a07004c4985ff210838f1c588a344caf",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_stiff13.m",
+   "sourceSHA256": "646550212fe452db06a3aeb8d6d6152009070dc6297d98dadc4d2df7ba115d19",
+   "publishedSHA256": "8b5075789d898866184ce953f42a4ca031e43aa3a71f833ff0247c933c976dcb",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_soft2.m",
+   "sourceSHA256": "9ecbda2461b65f17544436a11cf876910d472f2fc91701e85b851fac9d162815",
+   "publishedSHA256": "d53eb62a681de68b6b699ac95345f0991f5582c21e16dcf5a025bdc02d0b1302",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_soft1.m",
+   "sourceSHA256": "3021b49c5c67bfe493ba1e7bffb349183d8b0bcc7d6a7fa6ccde078d90294d79",
+   "publishedSHA256": "1d0975a68374ecaef0e9e7e87d3f5a7115e098c8b2893c02ec62ac3b293370d6",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_H_attempt0_driver_path.log",
+   "sourceSHA256": "f39597dd92e43ffacd4cb6015894719c32dad6fa789e2f917e4a318154238ba3",
+   "publishedSHA256": "a4f4fd69c1c811583f06f949474cb62052bf39a4d5803780a40727f6ef7c33a9",
+   "replacements": {
+    "<scratch>": 1,
+    "<drive>": 2
    }
   }
  ]

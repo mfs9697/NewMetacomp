@@ -9,9 +9,10 @@ restoredefaultpath;g2d=fullfile(ex,'matlab','g2');addpath(fullfile(g2d,'lp2b1s11
 outRoot=fullfile(ex,'outputs','g2_lp2b2_1_v2','pilot_v1');drv=fullfile(outRoot,[id '_driver']);
 try
  assert(strcmp(c,HEAD)&&isempty(strtrim(st)),'PILOT:Head','Not at the authorized head or not clean.');
+ C=g2_lp2b1s11_context('Preflight',false);   % also puts matlab/g2 (g2_sha256_file) on the path (amendment 1: the hash check followed it)
  rf=fullfile(g2d,'lp2b2v2','G2_LP2B2_1_V2_READINESS.json');assert(strcmpi(g2_sha256_file(rf),RSHA),'PILOT:Readiness','Readiness record changed.');
  assert(~isfolder(drv),'PILOT:Exists','Driver folder exists.');if ~isfolder(outRoot),mkdir(outRoot);end;mkdir(drv);
- C=g2_lp2b1s11_context('Preflight',false);pr=jsondecode(fileread(rf));
+ pr=jsondecode(fileread(rf));
  [~,m0]=memory;profile clear;profile('on','-nohistory');t0=tic;err='';
  try
   R=g2_lp2b2v2_pilot(id,C,pr,outRoot);
