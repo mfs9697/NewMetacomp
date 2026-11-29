@@ -1,7 +1,7 @@
 """Write matlab/g2/lp2b2v2d/G2_LP2B2_1_V2D_E4_READINESS.json: the PREREGISTRATION / readiness record of the v2d hole-boundary experiment
 (arms E4CAD and E4; LP2-B2.1-WP2-R5A). Read by g2_lp2b2v2d_experiment_e4 (fixture pins, Hedge values, informative list, e4.hgrad) and hash-checked
 by the driver at a future release. It releases nothing: the budget is exhausted (4 of 4) and E4 needs an extension to 5.
-usage: python -I lp2b2v2d_make_e4_readiness.py <execRepo> <out.json>"""
+usage: python -P lp2b2v2d_make_e4_readiness.py <execRepo> <out.json>"""
 import hashlib, json, math, os, sys
 import numpy as np
 R, OUT = sys.argv[1:3]
