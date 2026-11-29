@@ -7,6 +7,7 @@ Text evidence is sanitized: absolute local paths are replaced by placeholders, a
 | `wp0/` | supplementary S11 closure archive record and its binding record; 16 archives on both devices; protected records (974 = 945 + 16 + 13; attempt 1 with a too-broad GO scan preserved); the frozen S12 candidates (`S12_CANDIDATES.json`) and their independent check; reduced records of Issue #85 and of the acceptance review |
 | `wp1/` | analytic design records of the four targets (`DESIGN_RECORDS.json`: D13 fails for all four), their independent check with the tip-radius sweep, the geometry-only controls (v2 16/18 with two harness defects preserved; v3 18/18), the draft run of the independent check (uncommitted script, superseded) |
 | `logs/` | every MATLAB script and log, pre-start checks (two refusals preserved), the design probe, the derivation, figure and publication scripts |
+| `post/` | archive record (`c3e71e87…`, 94 members, two copies), final protected check (union 1001; attempt 1 preserved), final recheck of all 17 archives |
 | `figures/` | Ukrainian figures: the four envelopes, the degenerate bank crossing at the polyline vertex, the tip-radius sweep |
 
 Reading order:

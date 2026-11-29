@@ -1,0 +1,36 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v1",
+ "rule": "as publish.py",
+ "files": [
+  {
+   "file": "LP2B2_1_ARCHIVE_RECORD.json",
+   "sourceSHA256": "929c9877214f580e9318ea0a0a68423be60fd962b21bcb02d99d350637e20f01",
+   "publishedSHA256": "929c9877214f580e9318ea0a0a68423be60fd962b21bcb02d99d350637e20f01",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_PROTECTED_FINAL.json",
+   "sourceSHA256": "d52c73ff5b0abeff406dbb87b909391becda959549b29b7c2799d8b4bebd762d",
+   "publishedSHA256": "d52c73ff5b0abeff406dbb87b909391becda959549b29b7c2799d8b4bebd762d",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_PROTECTED_FINAL_attempt1_overlap_included_own_pins.json",
+   "sourceSHA256": "785e77e314e39e1666c382408c33674b9bcb64437c562eed05774f80665b7666",
+   "publishedSHA256": "785e77e314e39e1666c382408c33674b9bcb64437c562eed05774f80665b7666",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_ARCHIVES_FINAL.json",
+   "sourceSHA256": "0707b49c018635b048aa5e1581dc381ad4a73cf008ffc59d3b3f50cde2dbfcf5",
+   "publishedSHA256": "0707b49c018635b048aa5e1581dc381ad4a73cf008ffc59d3b3f50cde2dbfcf5",
+   "replacements": {}
+  },
+  {
+   "file": "publish_post.py",
+   "sourceSHA256": "e92fd2513570b95a9def1270c471d1bb4287d6a79fca52b11f0f67d6df361768",
+   "publishedSHA256": "e92fd2513570b95a9def1270c471d1bb4287d6a79fca52b11f0f67d6df361768",
+   "replacements": {}
+  }
+ ]
+}
