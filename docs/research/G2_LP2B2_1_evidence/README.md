@@ -27,3 +27,19 @@ Reading order:
 | `v2/post/` | protected-record checks (attempt 1 with D: unplugged preserved; final union 1053), archive record (`NewMetacomp_G2_LP2B2_1_V2Design_20261129.zip` `5d70ab01…`, 16 members, two verified copies), recheck of all 18 archives |
 
 Reading order: `docs/research/G2_LP2B2_1_V2_DESIGN_ADDENDUM_UA.md`, `matlab/g2/lp2b2v2/G2_LP2B2_1_PREREG_v2.json` and `..._v2a.json`, `v2/analysis/`, `v2/controls/`, `matlab/g2/lp2b2v2/G2_LP2B2_1_V2_READINESS.json` (pilot not released).
+
+## v2pilot (LP2-B2.1-WP2 geometry pilot; HOLD_LP2B2_1_V2_PILOT_H_EXCEPTION)
+
+`v2pilot/` holds the release assignment, the execution manifest and amendment 1, the preflight, the H attempt and its calls (`H_PILOT_CALLS.json`: 0 generateMesh), the HOLD record, the HOLD archive record (`6dc23833…`, 45 members), the protected and archive checks, and the sanitized drivers and logs. Read it with `docs/research/G2_LP2B2_1_V2_PILOT_HOLD_UA.md`.
+
+## v2b (LP2-B2.1-WP2-R1 initialization recovery; REVIEW_STOP_LP2B2_1_V2B_RECOVERY_READY; pilot not released)
+
+| Path | Content |
+|---|---|
+| `v2b/RECOVERY_ASSIGNMENT.md` | the investigator assignment, verbatim |
+| `v2b/controls/` | regression controls C1 (missing path reproduced and rejected), C2 (corrected initialization resolves the pinned file), C3 (competing vendor rejected by the unchanged guard), C4 run 2 (protected block on the accepted soft1 S11 polyline: 12/12 gates, 2788 + 128 T3, topology and coordinates equal to S11). All 0 generateMesh, decsg, geometryFromEdges, exterior, join and solver calls (MATLAB profiler) |
+| `v2b/readiness_replay/` | clean-session replay: 76/76 design gates, 36/36 seed checks, 19/19 controls, 64 checks, frozen polylines, call graph of `g2_lp2b2v2b_pilot` |
+| `v2b/*.m`, `v2b/*.log`, `v2b/logs/` | drivers, MATLAB logs (C4 run 1 harness failure preserved), pre-start checks (refusal with D: unplugged preserved); `s_pilot_v2b_template.m` is the prospective retry driver and was NOT run |
+| `v2b/V2B_*` | protected checks (union 1127 = 1053 + 20 HOLD outputs + 33 WP2 evidence files + new v2b pins), archive record (`NewMetacomp_G2_LP2B2_1_V2B_Recovery_20261129.zip`, `6e016fa8…`, 32 members, two copies), recheck of all 20 archives |
+
+Reading order: `docs/research/G2_LP2B2_1_V2B_RECOVERY_UA.md`, `matlab/g2/lp2b2v2b/` (initialization, derived entry point, control program), `scripts/g2/lp2b2v2b/` (derivation, protected checker, readiness builder), `matlab/g2/lp2b2v2b/G2_LP2B2_1_V2B_READINESS.json`.
