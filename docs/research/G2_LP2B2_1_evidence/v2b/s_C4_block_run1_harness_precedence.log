@@ -1,0 +1,29 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=0f63e93a83db72e0068278e04f977fbd704ca8ae
+SOURCE_STATUS=[]
+matlab.exe : V2B_CONTROL_ERROR MATLAB:innerdim: Incorrect dimensions for matrix multiplication. Check that the number o
+f columns in the first matrix matches the number of rows in the second matrix. To operate on each element of the matrix
+ individually, use TIMES (.*) for elementwise multiplication.
+At <scratch>\sr1\too
+ls\runml.ps1:12 char:3
++   & $exe -batch ("run('" + $Script.Replace("'", "''") + "')") *> $log
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (V2B_CONTROL_ERR...multiplication.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error using *
+Incorrect dimensions for matrix multiplication. Check that the number of columns in the first matrix matches the number of rows in the second matrix. To operate on each element of
+the matrix individually, use TIMES (.*) for elementwise multiplication.
+
+Error in g2_lp2b2v2b_control>@(X,Pl)[(X-Pl(end,:))*((Pl(end,:)-Pl(end-1,:))/norm(Pl(end,:)-Pl(end-1,:))).',(X-Pl(end,:))*[-1,1].*fliplr((Pl(end,:)-Pl(end-1,:))/norm(Pl(end,:)-Pl(end-1,:))).'] (line 36)
+  loc=@(X,Pl)[(X-Pl(end,:))*((Pl(end,:)-Pl(end-1,:))/norm(Pl(end,:)-Pl(end-1,:))).',(X-Pl(end,:))*[-1 1].*fliplr((Pl(end,:)-Pl(end-1,:))/norm(Pl(end,:)-Pl(end-1,:))).'];
+
+Error in g2_lp2b2v2b_control (line 40)
+   'coordsMaxDiff_mm',max(vecnorm(B.coord3-M.X3(1:nB,:),2,2)),'localFrameMaxDiff_mm',max(vecnorm(loc(B.coord3,P)-loc(M.X3(1:nB,:),P),2,2)), ...
+
+Error in s_C4_block (line 8)
+ K=g2_lp2b2v2b_control('C4_block',C,fullfile(ex,'outputs','g2_lp2b2_1_v2','recovery_v2b','C4_block'));
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));

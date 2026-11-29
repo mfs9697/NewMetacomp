@@ -1,0 +1,245 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2b",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RECOVERY_ASSIGNMENT.md = the pasted assignment text verbatim",
+ "files": [
+  {
+   "file": "RECOVERY_ASSIGNMENT.md",
+   "sourceSHA256": "45f1842562f2ff859cefeca4fc3e7c65be018652e427ef07c373cc48dd4b5602",
+   "publishedSHA256": "45f1842562f2ff859cefeca4fc3e7c65be018652e427ef07c373cc48dd4b5602",
+   "replacements": {}
+  },
+  {
+   "file": "controls/C1_missingPath/C1_missingPath.json",
+   "sourceSHA256": "e45802c8ec4023a1836ff68ce4ec16572578f9e639fbe39c2ceeb2a161e380ac",
+   "publishedSHA256": "cbea14147b06b5b2070300370e589d6b22022ac43806fdc5d2a395ed05a65204",
+   "replacements": {
+    "<repo>": 14,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "controls/C2_corrected/C2_corrected.json",
+   "sourceSHA256": "7a3ee020544b467f30b28612591988da977a95ea735e7a0709674c5006d9686b",
+   "publishedSHA256": "e6e0b94e1757c91c3d01b96fba053fd3d615ae2aa37ca346a5206395d2b3a0bb",
+   "replacements": {
+    "<repo>": 16,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "controls/C3_competing/C3_competing.json",
+   "sourceSHA256": "c952db22386a58f876f49b47e50e7958de405e9696c838945fcd8a0654bc8e1c",
+   "publishedSHA256": "f05dfe027597f349b5a7dcb7a8863802ae58a61ac63e3ef599e72acef515ea30",
+   "replacements": {
+    "<temp>": 2,
+    "<repo>": 18,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "controls/C4_block_run2/C4_block.json",
+   "sourceSHA256": "ce95796fa77e7ab01ae0edb7bec722684fd1a610405c556abd2c58e291609a92",
+   "publishedSHA256": "289cd83cdb46a9b0a1f4a59f11fdbf5e8202411226b1257aa619610ce4fd0a00",
+   "replacements": {
+    "<repo>": 16,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "readiness_replay/READINESS_REPLAY.json",
+   "sourceSHA256": "c57cd2688b6554c3fbaf09a2e3d60efa3c9710937b145cd011ca114e43be53bc",
+   "publishedSHA256": "c57cd2688b6554c3fbaf09a2e3d60efa3c9710937b145cd011ca114e43be53bc",
+   "replacements": {}
+  },
+  {
+   "file": "readiness_replay/analysis/V2_ANALYSIS.json",
+   "sourceSHA256": "d3e45e5beb02b4449752ab34d1e2b11bcd0e2982edfead7d1937f9e302d22d64",
+   "publishedSHA256": "d3e45e5beb02b4449752ab34d1e2b11bcd0e2982edfead7d1937f9e302d22d64",
+   "replacements": {}
+  },
+  {
+   "file": "readiness_replay/controls/LP2B2V2_TESTS.json",
+   "sourceSHA256": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3",
+   "publishedSHA256": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3",
+   "replacements": {}
+  },
+  {
+   "file": "V2B_ARCHIVES_PRE.json",
+   "sourceSHA256": "e718ff7f24ee690c8fc8981a8201a6bfdeaf8b33e7ac300fbed22ac818887731",
+   "publishedSHA256": "e718ff7f24ee690c8fc8981a8201a6bfdeaf8b33e7ac300fbed22ac818887731",
+   "replacements": {}
+  },
+  {
+   "file": "V2B_PROTECTED_PRE.json",
+   "sourceSHA256": "11ebb38f81b106371f829358fd555fbc5e05a9506e05b27f802c19e3d8170b75",
+   "publishedSHA256": "11ebb38f81b106371f829358fd555fbc5e05a9506e05b27f802c19e3d8170b75",
+   "replacements": {}
+  },
+  {
+   "file": "s_C1_missingPath.log",
+   "sourceSHA256": "528f8e0f5cde17c189b3b0e8193cad75ad6574739284ce6f53a650fef79a2a0d",
+   "publishedSHA256": "ef3ea33b1c425c9cb4bd1be5c35f1a3fdb8e4e144e948c1a8b63b49a45ad9265",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_C1_missingPath.m",
+   "sourceSHA256": "1ae31307475748a0589ac4475131ab9654c27618cf56d3206e1cbbbc8d7923ed",
+   "publishedSHA256": "9deae4159df36d9c55eb5b10b0a74f214074eeaf1138205b6188e34e18d4efcc",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_C2_corrected.log",
+   "sourceSHA256": "05c54ad3c20f908aabe87f4d6e6d88e718a9c1201248f72de178c8063c34d915",
+   "publishedSHA256": "f8aadb199d76df61e7b6a409dabcb463ee917ab267474346455188f173faf0d4",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_C2_corrected.m",
+   "sourceSHA256": "6fae0216471a3defde3b1f6955ce08199d4f762872ead719c0429fe9a75df91c",
+   "publishedSHA256": "52da2d2b214adbdebe8ea121ff494b44bbf85300495c3296736c56bf2474bfae",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_C3_competing.log",
+   "sourceSHA256": "7499db3e0c2836342296aafb90a4978e55fa418e4a9b412675e565660c5066ab",
+   "publishedSHA256": "8d976b6e180060f53d6bc51fe2d0303073f9a2672065a1fcc15b659a38267cd2",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_C3_competing.m",
+   "sourceSHA256": "61fa97710f9f1801ab1f5c918b921b8bded2631ef2f6bb2c826324a5ef3b12df",
+   "publishedSHA256": "6534b625dfdcb42a63b8bc8c5da5675b03fe6be483880acd17484f0fddb1c929",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_C4_block.m",
+   "sourceSHA256": "c5ad13e2bbfbbf01f9d5a665e07a4c597b1fc56dad0a8c7014ca59e879e14883",
+   "publishedSHA256": "fba55fd1d4e379211870732469827a783aea9d6d19aa27ca8f14e092bc831617",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_C4_block_run1_harness_precedence.log",
+   "sourceSHA256": "fe671c68dfa108f071f6727c32013f6bb82e0b9742d6844b60d389feb72cfbfe",
+   "publishedSHA256": "a51b9aa1217933f023b13920e613bf02123d1f0b4b4250d8f0c86d94de55c693",
+   "replacements": {
+    "<scratch>": 1,
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_C4_block_run2.log",
+   "sourceSHA256": "2726ff3dc947d39ce6682037251de86ce2341e8e8b0254df5e713f9548a6d0db",
+   "publishedSHA256": "c79472bd08ece250b101f96b33768115977782119ad7bc3b62302f4ae6bf61a2",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_C4_block_run2.m",
+   "sourceSHA256": "67bf51c0f065cd66fa49c5ef6361300c7ba07cda04a237ea248aae9c9274b32b",
+   "publishedSHA256": "fbd2ae9469d583563c7bd520d98d5c0780a44daa6c08db968d559d476995e051",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_v2b_template.m",
+   "sourceSHA256": "b87decf882f2029d46fa8492ade278df2de94bdb6ae810fb580260dd85942973",
+   "publishedSHA256": "73535bb135d0a83f55bf37538bda24fd740d1329e6780a84e5f0a337abcbb3c5",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_v2b_replay.log",
+   "sourceSHA256": "671af3200cee5c674449132891d651353b091c8b73ec5df8a5de63a53702bad0",
+   "publishedSHA256": "b5b23bada8c74ccad61e1631a856777d1d204434907e86c82c58bcdafb76aaa0",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_v2b_replay.m",
+   "sourceSHA256": "4dd379d0d3e48bab4a57edc51a8e17dae2c1e08417c11a51318ebe7dd74af15d",
+   "publishedSHA256": "ed0bb49a8277f6bde4b1009a421069abb768128a940c838d4ec0abd68d311e77",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "logs/PRESTART_00_C1_REFUSED_D_absent.json",
+   "sourceSHA256": "6b3a30ea3ee3c1ec78aabbd5c57cb486ca98287c6fa7fb53310301aec1d726ca",
+   "publishedSHA256": "b1fb88f06a71d1ae163a3c57d552c8e2e53da0c0fdff330d48ee71a535a2339e",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_01_C1_missingPath.json",
+   "sourceSHA256": "c5d2cf87a2cf7a3ceff0a956ae6980defc582564b3c4ce372116e3e999460663",
+   "publishedSHA256": "0138bb80280a5cf8a4772bdab3916bec840aca41f04cf2d38035a84a1cd7f86d",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_02_C2_corrected.json",
+   "sourceSHA256": "dbc8d1170f16c89b9600796443a3dca7f154f88a6983c663a7f7b0977b407496",
+   "publishedSHA256": "04144864c09b1cabad44b0c095f91846d094927ce5a729f3a4fa34c11886a483",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_03_C3_competing.json",
+   "sourceSHA256": "5efab247f53d469185f313fbca32d6b816ad5775a79d740324872bed61c5c4b3",
+   "publishedSHA256": "095724e790808bc9b2234180be3f3f0c2eff22545b8d032109812b2f4a15b05c",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_04_C4_block.json",
+   "sourceSHA256": "22a9d319bbb05ec7ce4e6a75dfa4c994e6f9cab3c6cc160d26a2a6205ee6c787",
+   "publishedSHA256": "8ef9b1cb545be0cf1aacf3defd6612d687c9cf0afdac6fa953c1e2cd2d085970",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_05_C4_block_run2.json",
+   "sourceSHA256": "6be932a48c196854f9d3557f07ec0c91cc114b36757fd832109cb36701477add",
+   "publishedSHA256": "64e19de13d8dc9fbc6ef7158775554989967926327272614f61f93889e818508",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_06_replay.json",
+   "sourceSHA256": "225610de114c73857a1cc9b85797ef27e1ce7d9fbe7a25ac2819bd4b6470c6a7",
+   "publishedSHA256": "144a7a00e8438d9a4730218eac6eea30eba6643bef16f74df9c02be047990275",
+   "replacements": {}
+  },
+  {
+   "file": "publish_v2b.py",
+   "sourceSHA256": "1e3b28ba82b0973766efcedcd01b40e18a90714b6db2123f1465187faafbed7c",
+   "publishedSHA256": "47e44d1607b392bc50ac3b4b8ab97c7597b2190b8c9649984246fbfa0b7c418f",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1,
+    "<repo>": 1,
+    "<worktree>": 1,
+    "<backup>": 1,
+    "<matlabroot>": 2,
+    "<drive>": 1,
+    "<home>": 1
+   }
+  }
+ ]
+}

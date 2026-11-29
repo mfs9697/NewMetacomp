@@ -1,0 +1,5 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=dedcf365dc81e7e851f3c3c82e06644d12248a4b
+SOURCE_STATUS=[]
+V2B_REPLAY design 76/76 seed 36/36 equal=1 controls 19/19 same=1 polylines=1 checks=64 callgraph files=27 solver=[] init=1 vendor=0 pass=1
