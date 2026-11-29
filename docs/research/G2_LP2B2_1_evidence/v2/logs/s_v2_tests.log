@@ -1,0 +1,25 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=bf3e90765df5b8a98934ad7d3a4c3f9e59a3c34a
+SOURCE_STATUS=[]
+matlab.exe : V2_TESTS_ERROR MATLAB:nonExistentField: Unrecognized field name "channelHalfWidth_mm".
+At <scratch>\sr1\too
+ls\runml.ps1:12 char:3
++   & $exe -batch ("run('" + $Script.Replace("'", "''") + "')") *> $log
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (V2_TESTS_ERROR ...lHalfWidth_mm".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Unrecognized field name "channelHalfWidth_mm".
+
+Error in g2_lp2b2v2_seedcheck (line 33)
+ 'forcedMismatchAtMost2w',S.forcedMismatch_mm<=2*X.summary.channelHalfWidth_mm&&S.regularMismatch_mm<=1e-12, ...
+
+Error in g2_lp2b2v2_tests (line 19)
+E1=g2_lp2b2_envelope(P11(end,:),15,cen(1,:),R,1);S1=g2_lp2b2v2_seedcheck(P11,t11,11,E1,op);
+
+Error in s_v2_tests (line 11)
+ T=g2_lp2b2v2_tests(C,prm,op,fullfile(ex,'outputs','g2_lp2b2_1_v2','controls_v1'));
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));

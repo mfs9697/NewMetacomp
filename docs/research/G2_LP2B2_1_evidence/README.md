@@ -16,3 +16,14 @@ Reading order:
 3. `wp1/DESIGN_RECORDS.json` and `wp1/LP2B2_DESIGN_INDEPENDENT.json`.
 4. `wp1/LP2B2_TESTS_v3.json`.
 5. `wp0/`.
+
+## v2 (LP2-B2.1-A1, asymmetric envelope; Issue #87)
+
+| Folder | Content |
+|---|---|
+| `v2/controls/` | 19/19 controls (no S12 geometry, no mesh): asymmetric geometry and buffer validation, actual seeding (symmetric b = 1 mm fails, asymmetric passes) and CAD-only insertion on the S11 geometry, phase contract on the accepted soft1 and H S11 meshes with fixtures and fault injections. Run 1 crashed (empty `controls_v1` in the archive) |
+| `v2/analysis/` | four-candidate analytic verification under preregistration v2a (`V2_ANALYSIS.json`: V2_DESIGN_READY) and its independent Python check (agreement <= 2.3e-12 mm). Attempt 1 crashed before any result (empty `analysis_v1`), which led to amendment v2a |
+| `v2/logs/` | scripts, MATLAB logs (attempt-1 logs preserved), pre-start checks, publisher |
+| `v2/post/` | protected-record checks (attempt 1 with D: unplugged preserved), archive record |
+
+Reading order: `docs/research/G2_LP2B2_1_V2_DESIGN_ADDENDUM_UA.md`, `matlab/g2/lp2b2v2/G2_LP2B2_1_PREREG_v2.json` and `..._v2a.json`, `v2/analysis/`, `v2/controls/`, `matlab/g2/lp2b2v2/G2_LP2B2_1_V2_READINESS.json` (pilot not released).

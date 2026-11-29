@@ -1,0 +1,12 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2",
+ "rule": "as publish.py",
+ "files": [
+  {
+   "file": "LP2B2V2_PROTECTED_PREARCHIVE_attempt1_D_absent.json",
+   "sourceSHA256": "bae8693abb287452a394b4284c62c0ee5b63910b5f447283e76dff1b3f8f11a6",
+   "publishedSHA256": "bae8693abb287452a394b4284c62c0ee5b63910b5f447283e76dff1b3f8f11a6",
+   "replacements": {}
+  }
+ ]
+}

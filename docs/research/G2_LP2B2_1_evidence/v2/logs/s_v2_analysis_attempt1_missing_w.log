@@ -1,0 +1,26 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=bc9a9101abaa95944ccd1f23e9c6d0eab87f246f
+SOURCE_STATUS=[]
+PREREG_V2_SHA256=4f94a1d4fd07233913507a39e76300f0c64202954a07651dab9cc2c379df32b2
+matlab.exe : V2_ANALYSIS_ERROR MATLAB:nonExistentField: Unrecognized field name "ChannelHalfWidth_mm".
+At <scratch>\sr1\too
+ls\runml.ps1:12 char:3
++   & $exe -batch ("run('" + $Script.Replace("'", "''") + "')") *> $log
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (V2_ANALYSIS_ERR...lHalfWidth_mm".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Unrecognized field name "ChannelHalfWidth_mm".
+
+Error in g2_lp2b2v2_seedcheck (line 33)
+ 'forcedMismatchAtMost2w',S.forcedMismatch_mm<=2*op.ChannelHalfWidth_mm&&S.regularMismatch_mm<=1e-12, ...   % w: the inherited 0.02 mm (SeedOnly returns before the summary records it)
+
+Error in g2_lp2b2v2_analysis (line 22)
+ S=g2_lp2b2v2_seedcheck(P,t,12,Dz.envelope,op);
+
+Error in s_v2_analysis (line 9)
+ A=g2_lp2b2v2_analysis(C,pr,fullfile(ex,'outputs','g2_lp2b2_1_v2','analysis_v1'));
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));
