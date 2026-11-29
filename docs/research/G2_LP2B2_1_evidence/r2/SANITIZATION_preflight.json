@@ -1,0 +1,285 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r2",
+ "phase": "preflight",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "RELEASE_ASSIGNMENT.md",
+   "sourceSHA256": "eb862130b620e9dcb82673a8cec7c93d71bb72bedabf6d4dcf03f0a7f599ec7a",
+   "publishedSHA256": "eb862130b620e9dcb82673a8cec7c93d71bb72bedabf6d4dcf03f0a7f599ec7a",
+   "replacements": {}
+  },
+  {
+   "file": "DRIVERS.json",
+   "sourceSHA256": "278ae4d0a33ed7f8144d0b976979ac8ac443d267814d3d296e530fe71486f2db",
+   "publishedSHA256": "278ae4d0a33ed7f8144d0b976979ac8ac443d267814d3d296e530fe71486f2db",
+   "replacements": {}
+  },
+  {
+   "file": "make_drivers.py",
+   "sourceSHA256": "6bf1af9ea05178d5bc93583cbee75e82714a09520555471a332174a681be2484",
+   "publishedSHA256": "4865bccbbbe08760e4b44fec84f529870e2c95569c30510450f2b04c27a829d2",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "PILOT_PROTECTED_PRE.json",
+   "sourceSHA256": "9a21c4b9008eaa830ea8ae248175cdf832788e2b9962cbd14d44d9a22551b10b",
+   "publishedSHA256": "9a21c4b9008eaa830ea8ae248175cdf832788e2b9962cbd14d44d9a22551b10b",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_ARCHIVES_PRE.json",
+   "sourceSHA256": "f7a2974f7d1b233188555089fb8a86d5e4872b04768ee3ebdf72fe5aa530d907",
+   "publishedSHA256": "f7a2974f7d1b233188555089fb8a86d5e4872b04768ee3ebdf72fe5aa530d907",
+   "replacements": {}
+  },
+  {
+   "file": "AUDIT_CONTROL_S11.json",
+   "sourceSHA256": "114aec05024e6b0fce9d45b08aaee7567f25acbb85ae687674c81fada7c662a5",
+   "publishedSHA256": "114aec05024e6b0fce9d45b08aaee7567f25acbb85ae687674c81fada7c662a5",
+   "replacements": {}
+  },
+  {
+   "file": "drivers/s_pf_C1_missingPath.log",
+   "sourceSHA256": "7f612b805466bc69d5dbeecb1a82543864f20cdd4ed91ccf94fa88b64f8c4b1c",
+   "publishedSHA256": "439bf90f7f0eda3c0b21e32d9822e3be69bfbc937d8309a59b13628f497ea419",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_pf_C1_missingPath.m",
+   "sourceSHA256": "6ec6344f8af69153409c6a5acaeb223e8c1a7e81af3508b41d58391bd8cc195b",
+   "publishedSHA256": "d7f705b4e6c6ecb224c2ea7a61ce6a380f924f194b825a894ed0a55fa1d2aeef",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pf_C2_corrected.log",
+   "sourceSHA256": "e9f6d6147b828f64044844add0cd8f76791273f542579a1bfb44a1dfd5e7398f",
+   "publishedSHA256": "47383e32c6ec0796ff10e4ec5028de3a465fe75bdd1ab3aeaa1f0cb9cd6b1e3c",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_pf_C2_corrected.m",
+   "sourceSHA256": "b4b133a20d5b452c86d1816b04543d5ebe58202daeb84e06d3f3f9f8eafd9e9a",
+   "publishedSHA256": "a544c0dd0c20a7b3a9ff056830f041df0ed1bc9bea987f904fe4b76c44f501f7",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pf_C3_competing.log",
+   "sourceSHA256": "a663cc99ee6c13896f882a1da6dc8f0ba683821ae02d4ef41b36661a9bd8efd4",
+   "publishedSHA256": "865e6d03a2adeadad6ecfea01698bd92e2c25890de5b7892224c6f9ae17c2790",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_pf_C3_competing.m",
+   "sourceSHA256": "32c1eb70df5219bce6febc248ba9997e56b1a8f734ce9e06ee7061b6c4c62f93",
+   "publishedSHA256": "7d1b1c9d171c3a42bd5122a0ce71fdca446889c1de980e528fcbfd4afdcfe36a",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pf_C4_block.log",
+   "sourceSHA256": "1721aa3a29a61bb719a2479f98bf13a128f1d5d77aa16134d8bbdd7fc60b0631",
+   "publishedSHA256": "d01dedb5b757b667da77ceaba7821b1b71364ed9a64ccac318771850b5bed43c",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_pf_C4_block.m",
+   "sourceSHA256": "02186f20df7f04862deb536d2e3a8e9cfef40eb93c87fefa334021188b41da89",
+   "publishedSHA256": "42ad6d9a42547441c4c739c6b9e511198a744607303797121a6ca7d9634ef65c",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pilot_H.m",
+   "sourceSHA256": "4ee5df22db799732d5e6e12ef7d7176976b4a8ab792834f966a8cac67eb1b28e",
+   "publishedSHA256": "a4baa892da359fe45d2dc3a9c384b172d1bffa8b25517aa41a6365f3f02171d2",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pilot_soft1.m",
+   "sourceSHA256": "166279f2621a244e8f59cb88f833f01d96a160aebdd4887f7a860a191cc98671",
+   "publishedSHA256": "095e20369fca5866b1b9e9af006cd29eda7fbd45180c7f25572ab39757d55a2f",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pilot_soft2.m",
+   "sourceSHA256": "cafefcef846e698d5f5b8cbf6b9668ae1ab266fd360c3dd000f55579fc7cda50",
+   "publishedSHA256": "60dda5b6ffae546207e740dd53e251dd68db6c9c0234c220092fb676280c4080",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pilot_stiff13.m",
+   "sourceSHA256": "8e26137677f24674a980eb3320b500f257e2d81499551bf77db9972c187a7f04",
+   "publishedSHA256": "fc2d0a76964b08a88072e7bc3934fac373f9be8692c82ccdb2c55b190c1c24d3",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_preflight_v2b.log",
+   "sourceSHA256": "08127e25afe154da82e2898e546b9e06fff95d14e40e82ab143e8ea5ef154594",
+   "publishedSHA256": "bba46e3ea786db283637cf7d12f9ca4e8501c28fabc71dcf2b34d92fbaed5c26",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_preflight_v2b.m",
+   "sourceSHA256": "0d45ac0b29f7b9f5e4ba13dc3a7d507c3732597b497a73d4832014db5b269f81",
+   "publishedSHA256": "f73039c5101b11b1cff497714c25c092b065449045d82ed1cf495866cd020a96",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_run_pilot_H.m",
+   "sourceSHA256": "7c34f044829f757e1c4c305a04716e6b0bd65f778ce4ba969db905171b70eaa0",
+   "publishedSHA256": "d5b594bea3aeec2eaccfb5bc5557845efa1be30494b54186ed81441048308acd",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_run_pilot_soft1.m",
+   "sourceSHA256": "2407afb541feb22d4114034afc9dda3c5f2c5424bc21a39672895006db25d483",
+   "publishedSHA256": "96fd36a4611cfc103a18e617cda2ae82e3b545839fecd54225c9648616986c1e",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_run_pilot_soft2.m",
+   "sourceSHA256": "a4aee2e9f79d51580d0cee9e756c94087e2361cfe5cfad0d9bc1c1008c9c0a47",
+   "publishedSHA256": "e74e2b30197a244c17adc8c22b7aaae14726408d94e0224da223642c0b0ab66f",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_run_pilot_stiff13.m",
+   "sourceSHA256": "f1126aa7df059cef880990221b887e28700909a215034e61e198141eb07dd4d3",
+   "publishedSHA256": "629c2e2dcc683b1e45ec24832c97c7e5830d7bc2733f27e6e59d699691443cf8",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "logs/PRESTART_01_pf_C1_missingPath.json",
+   "sourceSHA256": "0e18065a6ef1d109f32cdbbf437651ad1f2f5141abb0f8cd9c88ca77842c98a1",
+   "publishedSHA256": "8615feeffd2a198ed58f89c43adcffb0df4ad17470b97f6a7a8fb692268a0b4d",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_02_pf_C2_corrected.json",
+   "sourceSHA256": "da58e4766b500fe60b550fb9b066cec73b73009f30b6ca34c44b6098c3d4b1b4",
+   "publishedSHA256": "a8e2d61b783da0921db731dd6f165edf6b991b4d54a488be1aa319a333503db3",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_03_pf_C3_competing.json",
+   "sourceSHA256": "fbf838bae58eb9d07f91493913807692a42cec05d8c74fe924a0ec2ac660c8a0",
+   "publishedSHA256": "13c5ce05e6340d15223346a86f72aaeddc16438f85a5f22e19f5542d0a434bb1",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_04_pf_C4_block.json",
+   "sourceSHA256": "834cd12f8cacfe83718e7b8177d8c64fb0ba38f7dfe1ff15702927ff56cde028",
+   "publishedSHA256": "6784807756a125182b83bb41f7844421df76d38593b9b5a876798adc87a0eace",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_05_preflight_main.json",
+   "sourceSHA256": "fb5ef9dd09268fa852f063c1ab469e5ccd83121bf745f5f4555faa1b1e27b2f9",
+   "publishedSHA256": "3db55e5d1c3affc864950b38a84cabaaea3ffe66b2d9ae8965f60fe4187db3a5",
+   "replacements": {}
+  },
+  {
+   "file": "preflight/PILOT_PREFLIGHT.json",
+   "sourceSHA256": "dbb1d71d75e22c9fe94d302e460bcbbb9e55d6093ae2878645d048dd11290a71",
+   "publishedSHA256": "dbb1d71d75e22c9fe94d302e460bcbbb9e55d6093ae2878645d048dd11290a71",
+   "replacements": {}
+  },
+  {
+   "file": "preflight/init_C1_missingPath/C1_missingPath.json",
+   "sourceSHA256": "e45802c8ec4023a1836ff68ce4ec16572578f9e639fbe39c2ceeb2a161e380ac",
+   "publishedSHA256": "cbea14147b06b5b2070300370e589d6b22022ac43806fdc5d2a395ed05a65204",
+   "replacements": {
+    "<repo>": 14,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "preflight/init_C2_corrected/C2_corrected.json",
+   "sourceSHA256": "7a3ee020544b467f30b28612591988da977a95ea735e7a0709674c5006d9686b",
+   "publishedSHA256": "e6e0b94e1757c91c3d01b96fba053fd3d615ae2aa37ca346a5206395d2b3a0bb",
+   "replacements": {
+    "<repo>": 16,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "preflight/init_C3_competing/C3_competing.json",
+   "sourceSHA256": "5132fc7d775c4ad69841486d77e24ccacbbf1c9086c13ac319e6575707822628",
+   "publishedSHA256": "46009a4f73cde6afe4ae056064e6832b24210c2d8a787170fe5bd3526ef92c52",
+   "replacements": {
+    "<temp>": 2,
+    "<repo>": 18,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "preflight/init_C4_block/C4_block.json",
+   "sourceSHA256": "ce95796fa77e7ab01ae0edb7bec722684fd1a610405c556abd2c58e291609a92",
+   "publishedSHA256": "289cd83cdb46a9b0a1f4a59f11fdbf5e8202411226b1257aa619610ce4fd0a00",
+   "replacements": {
+    "<repo>": 16,
+    "<matlabroot>": 516,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "publish_r2.py",
+   "sourceSHA256": "cefc6eb87756f3ec51e24f5ba7490b4ca75ae2da61c6ae5fbb2864b4da76f0c9",
+   "publishedSHA256": "6647944b026caee40114cd0483d04edb0e19c3b3a07b507a16895d0f81d91ee4",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1,
+    "<repo>": 1,
+    "<worktree>": 1,
+    "<backup>": 1,
+    "<matlabroot>": 2,
+    "<drive>": 1,
+    "<home>": 1
+   }
+  }
+ ]
+}

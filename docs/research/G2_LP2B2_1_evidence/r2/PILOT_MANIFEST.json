@@ -1,0 +1,356 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.PilotManifest.v2b",
+ "release": {
+  "title": "LP2-B2.1-WP2-R2 Renewed Asymmetric-Envelope Geometry Pilot",
+  "source": "investigator release in the research conversation (pasted verbatim, r2/RELEASE_ASSIGNMENT.md)",
+  "sha256": "eb862130b620e9dcb82673a8cec7c93d71bb72bedabf6d4dcf03f0a7f599ec7a",
+  "scope": "geometry pilot only, pilot_v2b, H -> stiff13 -> soft2 -> soft1, max one generation per candidate, max four cumulatively; zero FEM, SIF, G; no GO, admission/STATE, S13, crack extension, historical change, criteria change or merge"
+ },
+ "independentReview": {
+  "url": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6102445629",
+  "commit": "d22b0ec7eced1fb9fdd6697de8c50baafa268694",
+  "state": "COMMENTED (PASS for v2b recovery readiness)"
+ },
+ "authorizedHead": "d22b0ec7eced1fb9fdd6697de8c50baafa268694",
+ "readiness": {
+  "path": "matlab/g2/lp2b2v2b/G2_LP2B2_1_V2B_READINESS.json",
+  "sha256": "8187614a69a35eab6dcdcc4ebd9d982ca5addf82720e5da517ae40525d079ef1",
+  "status": "V2B_RECOVERY_READY_PILOT_NOT_RELEASED",
+  "pilotReleasedField": false,
+  "note": "byte-identical; the release is the investigator assignment bound by this manifest"
+ },
+ "entryPoint": "g2_lp2b2v2b_pilot",
+ "executionDirectory": "outputs/g2_lp2b2_1_v2/pilot_v2b",
+ "retryDriverTemplate": {
+  "path": "docs/research/G2_LP2B2_1_evidence/v2b/s_pilot_v2b_template.m",
+  "sha256": "73535bb135d0a83f55bf37538bda24fd740d1329e6780a84e5f0a337abcbb3c5",
+  "sourceSHA256": "b87decf882f2029d46fa8492ade278df2de94bdb6ae810fb580260dd85942973",
+  "note": "prospective; NOT run; published copy with <repo> for the local clone path; HEAD and RSHA placeholders are filled only at a release"
+ },
+ "drivers": {
+  "H": {
+   "driverSHA256": "4ee5df22db799732d5e6e12ef7d7176976b4a8ab792834f966a8cac67eb1b28e",
+   "wrapperSHA256": "7c34f044829f757e1c4c305a04716e6b0bd65f778ce4ba969db905171b70eaa0"
+  },
+  "stiff13": {
+   "driverSHA256": "8e26137677f24674a980eb3320b500f257e2d81499551bf77db9972c187a7f04",
+   "wrapperSHA256": "f1126aa7df059cef880990221b887e28700909a215034e61e198141eb07dd4d3"
+  },
+  "soft2": {
+   "driverSHA256": "cafefcef846e698d5f5b8cbf6b9668ae1ab266fd360c3dd000f55579fc7cda50",
+   "wrapperSHA256": "a4aee2e9f79d51580d0cee9e756c94087e2361cfe5cfad0d9bc1c1008c9c0a47"
+  },
+  "soft1": {
+   "driverSHA256": "166279f2621a244e8f59cb88f833f01d96a160aebdd4887f7a860a191cc98671",
+   "wrapperSHA256": "2407afb541feb22d4114034afc9dda3c5f2c5424bc21a39672895006db25d483"
+  }
+ },
+ "driverDerivation": "driver = pinned template with __HEAD__, __RSHA__, __CASE__ substituted (nothing else); wrapper = run(driver) unchanged, then the profiler table of the same session is written to <case>_driver/PROFILE_DETAIL.json (rows, generateMesh method calls, MATLAB peak working set)",
+ "sources": {
+  "lp2b2v2bFiles": {
+   "g2_lp2b2v2b_control.m": {
+    "path": "matlab/g2/lp2b2v2b/g2_lp2b2v2b_control.m",
+    "sha256": "889ad86ee59d77807d0dc64e573e2410b6ef3f1bfb4326f288eb8c8ce7f2479b"
+   },
+   "g2_lp2b2v2b_init.m": {
+    "path": "matlab/g2/lp2b2v2b/g2_lp2b2v2b_init.m",
+    "sha256": "9f50a642ee0b5029f478265a137e9c7fe6be4072c3042bb5c9c20b1e5a089423"
+   },
+   "g2_lp2b2v2b_pilot.m": {
+    "path": "matlab/g2/lp2b2v2b/g2_lp2b2v2b_pilot.m",
+    "sha256": "733c6b856e342f1a5ee9f63b21ee52c0597dc5390d5bb9b59d43e9b5a6193bd5"
+   }
+  },
+  "lp2b2v2Digest": "a5358d0eca23976584efcab47724652efc3cfba135be50a4f67875e0228119d3",
+  "lp2b2v1Digest": "e1d380d1a0898f65c21fb1cbfbd0303ada220991cf6a30941bf955748c45df7b"
+ },
+ "frozen": {
+  "record": {
+   "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+   "sha256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b"
+  },
+  "polylines": {
+   "H": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/H_S12_poly.f64",
+    "sha256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b"
+   },
+   "stiff13": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/stiff13_S12_poly.f64",
+    "sha256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b"
+   },
+   "soft2": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft2_S12_poly.f64",
+    "sha256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c"
+   },
+   "soft1": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft1_S12_poly.f64",
+    "sha256": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe"
+   }
+  }
+ },
+ "reference": {
+  "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+  "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"
+ },
+ "checkNames": [
+  "Q01_independentAgreesWithJoin",
+  "Q02_join13",
+  "Q03_minAngleAtLeast20",
+  "Q04_maxNeighborRatioAtMost1p8",
+  "Q05_allAreasPositive",
+  "Q06_noNonmanifoldEdges",
+  "Q07_eulerMinus2",
+  "Q08_fourBoundaryLoops",
+  "Q09_allQAnnuliInsideCore",
+  "Q10_exactPolylineTangent",
+  "Q11_T3Budget",
+  "B_A1_layout",
+  "B_A2_frame",
+  "B_A3_collarOuter",
+  "B_A4_innerRing",
+  "B_A5_collarTopology",
+  "B_A6_kernel",
+  "B_A7_blockT6",
+  "B_A8_nodalQ",
+  "B_A9_qActive",
+  "B_A10_banks",
+  "B_X1_blockTopology",
+  "B_X2_blockLocal",
+  "B_X3_blockT6Local",
+  "B_X4_qRows",
+  "B_X5_qLocal",
+  "B_X6_nearTipBanks",
+  "B_nearTipStations57",
+  "A01_pairingP1toP10",
+  "A02_auditorAllButLegacyG10",
+  "A03_stateAdapter",
+  "A04_phaseAuditProtectedCollar",
+  "A05_ownerReMap",
+  "A06_chords76",
+  "A07_phase_positiveAreas",
+  "A08_phase_ringAnnuliTiled",
+  "A09_phase_totalArea",
+  "A10_phase_activeAreaEqualsActiveAnnuli",
+  "A11_phase_counts",
+  "A12_physicalClearance",
+  "L01_legacyAuditorK9AsPredicted",
+  "L02_legacyPhase15AsPredicted",
+  "L03_legacyPhaseCopyEqualsInherited",
+  "L04_legacyClearanceTipGuideAsPredicted",
+  "L05_legacyClassificationAsFrozen",
+  "E01_designGatesPass",
+  "E02_cadExactPartition",
+  "E03_fiveFacesIdentified",
+  "E04_oneEnvelopeCrossingPair",
+  "E05_hface1p5EnvelopeAndRings",
+  "E06_noMaterialOwnerFromEnvelope",
+  "E07_qSupportOwnerFree",
+  "E08_bothOriginalRegionsInRefinedFaces",
+  "C_P0_copy3p3",
+  "C_P1_blockMatrix",
+  "C_P2_qSupportMatrix",
+  "C_P3_ringClearance",
+  "C_P4_wholeElements",
+  "C_P5_ownerMap",
+  "C_P6_singleRing",
+  "C_P7_physical",
+  "L06_legacyStageAttribution",
+  "L07_legacyCopy15EqualsInherited",
+  "S01_actualSeedSpacingBothBanks"
+ ],
+ "checksTotal": 64,
+ "preflight": {
+  "main": {
+   "record": {
+    "path": "outputs/g2_lp2b2_1_v2/pilot_v2b_preflight/main/PILOT_PREFLIGHT.json",
+    "sha256": "dbb1d71d75e22c9fe94d302e460bcbbb9e55d6093ae2878645d048dd11290a71"
+   },
+   "pass": true,
+   "readinessOK": true,
+   "lp2b2v2bPins": {
+    "files": 3,
+    "unchanged": true
+   },
+   "budget": {
+    "cumulativeMaximum": 4,
+    "consumedInRecord": 0,
+    "historicalHgenerateMesh": 0,
+    "pilotV2bAbsent": true,
+    "hGuardPresentEmpty": true,
+    "ok": true
+   },
+   "analysisReplay": {
+    "designGatesPassed": 76,
+    "seedChecksPassed": 36,
+    "equalToCommitted": true,
+    "outcome": "V2_DESIGN_READY"
+   },
+   "frozenCandidatesUnchanged": true,
+   "controlsReplay": {
+    "passed": 19,
+    "total": 19,
+    "sameVerdicts": true
+   },
+   "callGraph": {
+    "files": 27,
+    "solverFunctionsReachable": [],
+    "includesInit": true,
+    "noSolver": true
+   },
+   "dryRun": {
+    "ran": true,
+    "checks": 64,
+    "namesEqualReadiness": true,
+    "falseChecks": [
+     "L05_legacyClassificationAsFrozen",
+     "E01_designGatesPass"
+    ],
+    "auditError": false,
+    "contractError": false
+   }
+  },
+  "initializationControls": {
+   "C1_missingPath": {
+    "record": {
+     "path": "outputs/g2_lp2b2_1_v2/pilot_v2b_preflight/init_C1_missingPath/C1_missingPath.json",
+     "sha256": "e45802c8ec4023a1836ff68ce4ec16572578f9e639fbe39c2ceeb2a161e380ac"
+    },
+    "pass": true,
+    "calls": {
+     "generateMesh": 0,
+     "decsg": 0,
+     "geometryFromEdges": 0,
+     "exteriorEngines": 0,
+     "joins": 0,
+     "blockBuilder": 1,
+     "vendorBuilder": 0,
+     "solverFunctions": 0
+    }
+   },
+   "C2_corrected": {
+    "record": {
+     "path": "outputs/g2_lp2b2_1_v2/pilot_v2b_preflight/init_C2_corrected/C2_corrected.json",
+     "sha256": "7a3ee020544b467f30b28612591988da977a95ea735e7a0709674c5006d9686b"
+    },
+    "pass": true,
+    "calls": {
+     "generateMesh": 0,
+     "decsg": 0,
+     "geometryFromEdges": 0,
+     "exteriorEngines": 0,
+     "joins": 0,
+     "blockBuilder": 0,
+     "vendorBuilder": 0,
+     "solverFunctions": 0
+    }
+   },
+   "C3_competing": {
+    "record": {
+     "path": "outputs/g2_lp2b2_1_v2/pilot_v2b_preflight/init_C3_competing/C3_competing.json",
+     "sha256": "5132fc7d775c4ad69841486d77e24ccacbbf1c9086c13ac319e6575707822628"
+    },
+    "pass": true,
+    "calls": {
+     "generateMesh": 0,
+     "decsg": 0,
+     "geometryFromEdges": 0,
+     "exteriorEngines": 0,
+     "joins": 0,
+     "blockBuilder": 1,
+     "vendorBuilder": 0,
+     "solverFunctions": 0
+    }
+   },
+   "C4_block": {
+    "record": {
+     "path": "outputs/g2_lp2b2_1_v2/pilot_v2b_preflight/init_C4_block/C4_block.json",
+     "sha256": "ce95796fa77e7ab01ae0edb7bec722684fd1a610405c556abd2c58e291609a92"
+    },
+    "pass": true,
+    "calls": {
+     "generateMesh": 0,
+     "decsg": 0,
+     "geometryFromEdges": 0,
+     "exteriorEngines": 0,
+     "joins": 0,
+     "blockBuilder": 1,
+     "vendorBuilder": 1,
+     "solverFunctions": 0
+    }
+   }
+  },
+  "protected": {
+   "pass": true,
+   "unionFiles": 1127,
+   "unionManifestSHA256": "2c039bb3a33c1abe8062d038a25af8aa48a7ec30d6eb66fc231bc57a6ff02eb8",
+   "v2bPinnedUnchanged": true,
+   "hAttemptGuardFolderPresentAndEmpty": true,
+   "unchangedSinceRecoveryHead": true
+  },
+  "archives": {
+   "pass": true,
+   "count": 20,
+   "offDeviceRemovable": true,
+   "offDeviceFreeBytes": 3309551616
+  },
+  "auditControl": {
+   "case": "accepted soft1 S11 mesh export",
+   "failed": [
+    "E_envelopeRealizedConforming"
+   ],
+   "pass": true
+  }
+ },
+ "budget": {
+  "cumulativeMaximum": 4,
+  "consumedBefore": 0,
+  "historicalHgenerateMesh": 0,
+  "perCandidateMaximum": 1
+ },
+ "tools": {
+  "independentAudit": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py",
+   "sha256": "698b5ff75e715c4643477880123aa0aabeab83a6dbf7a58a76ae0b3911895c3a"
+  },
+  "acceptance": {
+   "path": "scripts/g2/lp2b2v2b/lp2b2v2b_pilot_accept.py",
+   "sha256": "99c89c594990f5368d95a3792a733118e8de0c74a894e1307252b0c66db3ff6d"
+  },
+  "protectedChecker": {
+   "path": "scripts/g2/lp2b2v2b/lp2b2v2b_protected.py",
+   "sha256": "9fed4f02a26b5b9a908089e4145cdd10df49d072cef01845b75a0597fafa193c"
+  },
+  "archivesChecker": {
+   "path": "scripts/g2/lp2b1s11/lp2b1s11_archives.py",
+   "sha256": "db784db4591e918983541d78cd32d91cf4a650822c3529453c92fb8b500153d9"
+  },
+  "preflightScripts": {
+   "s_pf_C1_missingPath.log": "7f612b805466bc69d5dbeecb1a82543864f20cdd4ed91ccf94fa88b64f8c4b1c",
+   "s_pf_C1_missingPath.m": "6ec6344f8af69153409c6a5acaeb223e8c1a7e81af3508b41d58391bd8cc195b",
+   "s_pf_C2_corrected.log": "e9f6d6147b828f64044844add0cd8f76791273f542579a1bfb44a1dfd5e7398f",
+   "s_pf_C2_corrected.m": "b4b133a20d5b452c86d1816b04543d5ebe58202daeb84e06d3f3f9f8eafd9e9a",
+   "s_pf_C3_competing.log": "a663cc99ee6c13896f882a1da6dc8f0ba683821ae02d4ef41b36661a9bd8efd4",
+   "s_pf_C3_competing.m": "32c1eb70df5219bce6febc248ba9997e56b1a8f734ce9e06ee7061b6c4c62f93",
+   "s_pf_C4_block.log": "1721aa3a29a61bb719a2479f98bf13a128f1d5d77aa16134d8bbdd7fc60b0631",
+   "s_pf_C4_block.m": "02186f20df7f04862deb536d2e3a8e9cfef40eb93c87fefa334021188b41da89",
+   "s_preflight_v2b.log": "08127e25afe154da82e2898e546b9e06fff95d14e40e82ab143e8ea5ef154594",
+   "s_preflight_v2b.m": "0d45ac0b29f7b9f5e4ba13dc3a7d507c3732597b497a73d4832014db5b269f81"
+  }
+ },
+ "execution": {
+  "order": [
+   "H",
+   "stiff13",
+   "soft2",
+   "soft1"
+  ],
+  "sequential": true,
+  "perLaunch": "pre-start check (>= 8.2 GiB, no MATLAB, removable D:), one R2023a/PDE process running s_run_pilot_<case>.m, exec clone exactly at the authorized head and clean",
+  "callAccounting": "one mesh generation = one call of the generateMesh method (+pde/@EquationModel/generateMesh.m, non-nested/non-sub profiler row; PROFILE_DETAIL.generateMeshMethodCalls). Its only call site is g2_lp2b2v2_exterior_mesh (line 194), called once per g2_lp2b2v2_join. The template aggregate PILOT_CALLS.calls.generateMesh (regex \"generateMesh\") also counts the nested getValidLocalSizes (3 per call) and generateMeshFacettedAnalytic with its local functions; it is reconciled with the profiler rows, not read as the generation count",
+  "acceptance": "scripts/g2/lp2b2v2b/lp2b2v2b_pilot_accept.py: initialization, geometry, exactly one generation, MATLAB 64/64, independent audit pass (JSON), complete records, zero solver, protected 1127 unchanged; JSON verdicts only",
+  "hold": "exception, incomplete record, unexpected call count, missing export, failed audit or failed gate = global HOLD; no repair, retry, parameter change or continuation; the next candidate starts only after the acceptance record of its predecessor is PASS",
+  "afterEachCandidate": "independent audit -> protected check (union 1127 unchanged) -> acceptance record -> only then the next pre-start check",
+  "physicalSolves": 0
+ },
+ "pass": true
+}
