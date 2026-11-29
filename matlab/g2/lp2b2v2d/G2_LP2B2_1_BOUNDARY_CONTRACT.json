@@ -166,7 +166,7 @@
      "right": 35
     }
    },
-   "status": "varies already among accepted meshes; no equality imposed"
+   "status": "identical (115 / 93 / 35 / 35) in the four S11 parents, H and E1; changes with the size field in E2 (top 92) and E3 (121 / 94); no check depends on it; no equality imposed"
   },
   {
    "feature": "hole circles (geometry, traction-free)",
