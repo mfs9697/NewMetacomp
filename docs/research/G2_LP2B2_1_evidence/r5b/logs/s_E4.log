@@ -1,0 +1,6 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=c87ee3dbeb8869aa3c6849c92658f051a82e7a45
+SOURCE_STATUS=[]
+G2_LP2B2V2D_EXPERIMENT E4 stage=KINKED_PROTECTED_MESH_JOIN_PASS pass=1
+ARM_CALLS E4 generateMeshMethod=1 regex=6 decsg=1 geometryFromEdges=1 solver=0 wall=32.3s pass=1 stage=KINKED_PROTECTED_MESH_JOIN_PASS 

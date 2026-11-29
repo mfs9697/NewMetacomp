@@ -1,0 +1,132 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E4Result.v1",
+ "status": "HOLD_LP2B2_1_V2D_E4_SUPPLEMENT_CAD_BINDING_RECORD",
+ "e4cad": {
+  "pinned": "E4CAD_PASS",
+  "independentVerify": true,
+  "launchGate": true,
+  "generations": 0
+ },
+ "e4": {
+  "pinned": "E4_PASS",
+  "pinnedFailed": [],
+  "supplementFrozen": "E4_HOLD",
+  "supplementFrozenFailed": [
+   "s_cadBinding"
+  ],
+  "supplementV2Informative": "E4_PASS",
+  "generations": 1
+ },
+ "budget": {
+  "consumed": 5,
+  "cap": 5,
+  "remaining": 0
+ },
+ "holdCause": {
+  "check": "s_cadBinding (frozen supplement)",
+  "what": "the CAD-binding key list included summary.controls; the CAD-only E4CAD arm never records it (g2_lp2b2v2d_exterior_mesh returns for CADOnly before R.summary.controls is set), so E4 controls were compared with a missing value",
+  "allOtherBindingKeysEqual": true,
+  "e4ControlsEqualE3": true,
+  "nature": "safeguard specification defect (missing record by construction), not a geometric or mesh difference",
+  "decision": "independent review / investigator: accept the informative v2 re-evaluation or keep the HOLD; no retry, no new generation"
+ },
+ "demonstrated": {
+  "holes": [
+   152,
+   152,
+   152
+  ],
+  "rings": [
+   76,
+   76,
+   76
+  ],
+  "maxDiffToParent_mm": 2.842170943040401e-14,
+  "ringAnnulusOwned_mm2": [
+   1012.1525285981617,
+   1012.1525285981617,
+   1012.1525285981618
+  ],
+  "parentAnnulus_mm2": [
+   1012.1525285981616,
+   1012.1525285981679,
+   1012.1525285981588
+  ],
+  "T3": {
+   "S11": 30561,
+   "E3": 31060,
+   "E4": 29182
+  },
+  "maxRatioExterior": {
+   "S11": 1.7641171511502325,
+   "E3": 1.677775269221632,
+   "E4": 1.5302865585479706
+  },
+  "auditQuality": {
+   "T3": 29182,
+   "T3nodes": 15151,
+   "T6nodes": 59486,
+   "estimatedDOF": 118972,
+   "minAngle_deg": 23.982472277629892,
+   "maxNeighborRatio": 1.5918285508614969,
+   "euler": -2,
+   "boundaryLoops": 4,
+   "edges": 44335,
+   "boundaryEdges": 1124
+  },
+  "minAngle_deg": {
+   "S11": 23.247398698222618,
+   "E3": 23.98247227762992,
+   "E4": 23.98247227762992
+  },
+  "nearHole3mm": {
+   "S11": {
+    "T3": 7175,
+    "maxRatio": 1.3748199984704015,
+    "minAngle_deg": 39.54635876988429,
+    "meanLongestEdge_mm": 0.3949333670031774
+   },
+   "E3": {
+    "T3": 6777,
+    "maxRatio": 1.465588208477643,
+    "minAngle_deg": 35.50732589888363,
+    "meanLongestEdge_mm": 0.3985264611554071
+   },
+   "E4": {
+    "T3": 4995,
+    "maxRatio": 1.3521069423758663,
+    "minAngle_deg": 38.5218893341267,
+    "meanLongestEdge_mm": 0.4627273026004196
+   }
+  },
+  "cost": {
+   "E4": {
+    "T3": 29182,
+    "T6nodes": 59486,
+    "estimatedDOF": 118972,
+    "peakWorkingSet_GiB": 1.042144775390625,
+    "joinSeconds": 9.4494486,
+    "nativeMeshingSeconds": 3.8984808,
+    "driverWall_s": 32.2535198
+   },
+   "E3": {
+    "T3": 31060,
+    "T6nodes": 63254,
+    "estimatedDOF": 126508,
+    "peakWorkingSet_GiB": 1.01129150390625,
+    "joinSeconds": 7.4324098,
+    "nativeMeshingSeconds": 2.9273568,
+    "driverWall_s": 31.4661393
+   }
+  },
+  "protection": {
+   "pass": true,
+   "unionManifestSHA256": "662f82bc48341735fff7b5d2d3807b50e2cdd5751cb70ae562401e5a363f9fc8"
+  }
+ },
+ "hypotheses": [
+  "the mesher placed one segment on every prescribed hole sub-arc at Hedge 0.31 (observed here; not a general guarantee)",
+  "the lower T3 and lower exterior ratio of E4 versus E3 follow from the coarser hole edge target (0.31 vs 0.2327 mm) changing the global size field; mechanism not isolated"
+ ],
+ "notDone": "no retry, tuning, fallback, repair, S12 CAD or mesh, FEM, SIF, G, GO, STATE, S13, crack extension, merge"
+}
