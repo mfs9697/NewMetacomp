@@ -94,3 +94,16 @@ Reading order: `docs/research/G2_LP2B2_1_V2C_READINESS_UA.md`, `matlab/g2/lp2b2v
 | `r3c/drivers/`, `r3c/logs/` | MATLAB scripts and logs (failed first figure run and superseded layout preserved), pre-start checks |
 
 Reading order: `docs/research/G2_LP2B2_1_V2C_EXPERIMENT_MEMO_UA.md`, `r3c/post/EXPERIMENT_RESULT.json`, `r3c/EXPERIMENT_MANIFEST.json`.
+
+## r4a (LP2-B2.1-WP2-R4A global mesh-gradation investigation; REVIEW_STOP_LP2B2_1_GRADATION_DESIGN_READY; zero meshes, zero CAD)
+
+| Path | Content |
+|---|---|
+| `r4a/DESIGN_ASSIGNMENT.md` | the investigator assignment, verbatim |
+| `r4a/GRADATION_AUDIT.json` | edge-adjacency ratio audit of the four S11 parents, H S12, E1, E2: tails by region, wake profiles, critical triangles and neighbours, size/shape decomposition, fitted size-field model and T3 predictions (first unfitted run and drafts preserved) |
+| `r4a/E3_SOURCE_DIFFS.md`, `r4a/E3_ACCEPT_SELFTEST.json`, `r4a/E3_STATIC.json` | the derived E3 sources (Hgrad 1.10 only), the zero-mesh acceptance self-test (18/18) and the static MATLAB qualification |
+| `r4a/figures/` | Ukrainian figures: spatial distribution, critical pairs, regions, grading strategy |
+| `r4a/drivers/`, `r4a/logs/` | MATLAB scripts and logs (failed / superseded figure runs preserved), pre-start checks |
+| `r4a/post/`, `r4a/final/` | archive record, protection and archive checks |
+
+Reading order: `docs/research/G2_LP2B2_1_GRADATION_MEMO_UA.md`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_GRADATION_DESIGN.json`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_E3_READINESS.json`, `r4a/GRADATION_AUDIT.json`.

@@ -1,0 +1,50 @@
+{
+  "checkcode": {
+    "g2_lp2b2v2c_experiment_e3": {
+      "messages": 6,
+      "ids": [
+        "FNDSB",
+        "MSNU",
+        "NASGU"
+      ]
+    },
+    "s_lp2b2v2c_e3_template": {
+      "messages": 0,
+      "ids": []
+    }
+  },
+  "callGraph": {
+    "files": 27,
+    "solverReachable": [],
+    "differenceToE2Function": [
+      "g2_lp2b2v2c_experiment",
+      "g2_lp2b2v2c_experiment_e3"
+    ]
+  },
+  "readinessFields": {
+    "hgrad": 1.1,
+    "ringHedge": 1.75,
+    "fixtureFields": [
+      "mesh",
+      "state",
+      "v2bReadiness",
+      "freeze",
+      "definition",
+      "narrowGapQuadrants_deg",
+      "tipSideQuadrants_deg"
+    ],
+    "informative": [
+      "L01_legacyAuditorK9AsPredicted",
+      "L04_legacyClearanceTipGuideAsPredicted",
+      "L05_legacyClassificationAsFrozen",
+      "E01_designGatesPass"
+    ]
+  },
+  "readinessOK": true,
+  "calls": {
+    "generateMesh": 0,
+    "decsg": 0,
+    "geometryFromEdges": 0
+  },
+  "pass": true
+}
