@@ -69,3 +69,15 @@ Reading order: `docs/research/G2_LP2B2_1_V2B_PILOT_MEMO_UA.md`, `r2/post/PILOT_H
 | `r3a/post/`, `r3a/final/` | archive record, protection and archive checks |
 
 Reading order: `docs/research/G2_LP2B2_1_V2C_INTERFACE_MEMO_UA.md`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_DESIGN.json`, `r3a/INTERFACE_AUDIT.json`, `r3a/V2C_SOFTWARE_CONTROLS.json`.
+
+## r3b (LP2-B2.1-WP2-R3B v2c implementation and experiment readiness; REVIEW_STOP_LP2B2_1_V2C_EXPERIMENT_READY; zero CAD, zero meshes)
+
+| Path | Content |
+|---|---|
+| `r3b/READINESS_ASSIGNMENT.md`, `r3b/SOURCE_DIFFS.md` | the investigator assignment (verbatim); unified source differences of the derived v2c exterior, join, pilot and the corrected audit |
+| `r3b/controls/` | MATLAB software qualification run 3 (PASS), run 2 preserved (harness empty-cell comparison defect), static call graphs of the evalc-invoked v2c functions |
+| `r3b/V2C_R3B_PY_CONTROLS.json`, `r3b/V2C_R3B_ACCEPT_SELFTEST.json`, `r3b/INTERFACE_AUDIT_v2.json` | independent Python verifier controls, acceptance-script self-test (synthetic), corrected interface audit; pre-commit drafts preserved |
+| `r3b/drivers/`, `r3b/logs/` | MATLAB scripts and logs (runs 1 and 2 preserved), pre-start checks (two refusals preserved) |
+| `r3b/post/`, `r3b/final/` | archive record, protection and archive checks |
+
+Reading order: `docs/research/G2_LP2B2_1_V2C_READINESS_UA.md`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_EXPERIMENT_READINESS.json`, `r3b/SOURCE_DIFFS.md`, `r3b/controls/V2C_R3B_SOFTWARE_CONTROLS.json`.

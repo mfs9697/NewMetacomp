@@ -1,0 +1,475 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentReadiness.v1",
+ "status": "V2C_EXPERIMENT_READY_NOT_RELEASED",
+ "authority": {
+  "assignment": "LP2-B2.1-WP2-R3B v2c Implementation and Experimental Readiness (pasted verbatim, r3b/READINESS_ASSIGNMENT.md)",
+  "sha256": "659dd5f59b1376aa3bf26c39e93dedcec1448616d0729dd4c24e846e25678a96",
+  "startHead": "5db79a6849a03b719567e951e2cc0b1f703621bc",
+  "review": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6102753972",
+  "implementationCommit": "6f4dbb4863ee314ada464052d2235ea2c93a95df",
+  "scope": "implementation and software qualification only: zero CAD builds, zero generateMesh, zero FEM; E0, E1, E2 not executed"
+ },
+ "investigatorDecision": {
+  "I2": "HARD criterion = max component |dx| <= 1e-12 mm after cyclic parent correspondence (no rotation, fitting or node movement); bitwise coordinate equality is computed and recorded SEPARATELY as informative, not a criterion",
+  "source": "investigator answer in the research conversation, 2026-11-29 (option \"1e-12 mm hard (Recommended)\")"
+ },
+ "scientificDecisions": {
+  "design": "B + C accepted in principle: exact circular sub-arcs at the actual parent interface vertices, Hedge_ring 1.75 mm, hard interface checks I1-I5, the 64 S12 checks unchanged",
+  "feasibility": "to be demonstrated experimentally (E0-E2)"
+ },
+ "reviewCorrections": {
+  "1_quadrantDiagnostic": {
+   "file": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_audit_v2.py",
+    "sha256": "cd4012270a561c86ca1a7b83fd56a1878e07b86728d58df066984085edf349f6"
+   },
+   "record": "r3b/INTERFACE_AUDIT_v2.json",
+   "recordSHA256": "005d9e5f8aaa75d96ee9bba7cdd712f5839c1bf5ed5851120820170c9356fa36",
+   "result": "quadrantBreakpointsPresent (0, 90, 180, 270) = [true x 4]; 45-degree diagonals [false x 4]; every other field identical to the preserved R3A record",
+   "original": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_audit.py and r3a/INTERFACE_AUDIT.json unchanged"
+  },
+  "2_subdivision": {
+   "file": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_ring_subdivide_v2.m",
+    "sha256": "6ec23c34790689eb424f6466c89f7071fc88fb4f0c177a961dbdcd5922471352"
+   },
+   "what": "cyclic parent-index traversal from the matched i0 to i1; endpoints excluded by identity; exactly one parent match within 1e-12 mm per endpoint (no match / nonunique = HOLD); every parent step covered exactly once; no zero arcs; no duplicate endpoints; labels, centre, radius preserved; face areas unchanged",
+   "controls": [
+    "S1 parent",
+    "S5 wrap-around breakpoint within tolerance",
+    "S6 perturbed breakpoints within tolerance",
+    "S10 parent vertex below the zero-angle cut",
+    "S2 78 vertices",
+    "S3 75 vertices",
+    "S4 rotated 76-gon",
+    "S7 breakpoint 2e-12 mm off",
+    "S8 duplicate parent vertex",
+    "S9 nonunique correspondence"
+   ],
+   "E0": "actual CAD labels, face areas and edge IDs verified in E0"
+  },
+  "3_I2cyclic": {
+   "files": [
+    {
+     "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_interface_check_v2.m",
+     "sha256": "6e09f3e9ea3d92097b699facaf7ed1748c0cecc401e0c30b491855ba9e739ef7"
+    },
+    {
+     "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py",
+     "sha256": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde"
+    }
+   ],
+   "what": "loop ordered by connectivity (MATLAB: phase-map chords; Python: mesh edges between on-circle corners), counter-clockwise, anchored at the loop vertex nearest the first parent vertex (anchor <= 1e-12 mm), sequential comparison; actual absolute parent coordinates; no fit",
+   "controls": [
+    "within-tolerance wrap-around positive (5e-13 mm below the cut)",
+    "displaced negative (2e-12 mm)",
+    "rotated 76-gon negative"
+   ],
+   "wording": "bitwise and the 1e-12 mm criterion are separate fields (info.bitwise; maxComponentDiff_mm)"
+  },
+  "4_independentVerifier": {
+   "file": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py",
+    "sha256": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde"
+   },
+   "what": "--attempt single-attempt entry point (raw arrays, parent polygons, recomputed parent STATE SHA-256, JSON hard verdict) for E1, E2 and future S12 pilots; I4 by signed chord-side test; I3 = no unassociated on-circle node + conforming chords (a conforming 78-node loop passes I3 and fails I1 / I2)",
+   "controls": [
+    "wrong owner",
+    "missing chord",
+    "extra on-circle node"
+   ]
+  },
+  "5_signatures": {
+   "E1": "see experiment.arms.E1.signature",
+   "E2": "see experiment.arms.E2"
+  },
+  "6_separation": {
+   "what": "R3B = implementation and software readiness (no CAD, no mesh); E0 CAD-only and E1 / E2 launches need an independent review of the exact implementation commit and a fresh investigator release; corrected S12 pilots need a separate release even if E2 passes",
+   "originalsPreserved": true
+  }
+ },
+ "sources": {
+  "matlab": {
+   "g2_lp2b2v2c_checks.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_checks.m",
+    "sha256": "5abf0ed84c959133419d4619cea7f5df39731ce2ab628372b5f8e693e5049d14"
+   },
+   "g2_lp2b2v2c_experiment.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_experiment.m",
+    "sha256": "6cfabfe5ecb77e120e608d5e7e4b46c614b87ac255f52baba3e4f385afbc5484"
+   },
+   "g2_lp2b2v2c_exterior_mesh.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_exterior_mesh.m",
+    "sha256": "cebce71870f4bebc4ec39bd540ae3fdb2b96887f71ffd82414e5390372140817"
+   },
+   "g2_lp2b2v2c_interface_check.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_interface_check.m",
+    "sha256": "d4e4d1ff853b1f9a212a2c15ededdae966862782fd753d7eaa3e44e290948845"
+   },
+   "g2_lp2b2v2c_interface_check_v2.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_interface_check_v2.m",
+    "sha256": "6e09f3e9ea3d92097b699facaf7ed1748c0cecc401e0c30b491855ba9e739ef7"
+   },
+   "g2_lp2b2v2c_join.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_join.m",
+    "sha256": "524947d2a345d97a61e48512daef1ef71ab99d5b69f95f0d08d96d266f5d3f93"
+   },
+   "g2_lp2b2v2c_pilot.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_pilot.m",
+    "sha256": "e51a893a6355213cf386d8c9ed7725bae69a1be0100df4a7455972454806f01c"
+   },
+   "g2_lp2b2v2c_ring_subdivide.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_ring_subdivide.m",
+    "sha256": "45cfe2351906fc849d61552ead8d25e9cfbe0af9aae753a2bf8ad2b8b635c5b1"
+   },
+   "g2_lp2b2v2c_ring_subdivide_v2.m": {
+    "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_ring_subdivide_v2.m",
+    "sha256": "6ec23c34790689eb424f6466c89f7071fc88fb4f0c177a961dbdcd5922471352"
+   },
+   "s_lp2b2v2c_experiment_template.m": {
+    "path": "matlab/g2/lp2b2v2c/s_lp2b2v2c_experiment_template.m",
+    "sha256": "d5e0baadd7d341b74f997f36e248707ddd7c396b70347a3c3cdc84e89e40b4f7"
+   }
+  },
+  "python": {
+   "lp2b2v2c_derive_sources_r3b.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_derive_sources_r3b.py",
+    "sha256": "3648c53865abe840b7d51f660506237535d504feaf28fc4ef7406a834fc37c73"
+   },
+   "lp2b2v2c_experiment_accept.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_experiment_accept.py",
+    "sha256": "3f0319ccd6aff518cb14621635b6e9471defcdece00e7ebdfcbc9545a239ddb7"
+   },
+   "lp2b2v2c_experiment_accept_selftest.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_experiment_accept_selftest.py",
+    "sha256": "4f66343663f8436ab2e18623a1e628778d1c9322a386995637a2a43ad16f5dd8"
+   },
+   "lp2b2v2c_interface_audit.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_audit.py",
+    "sha256": "74a0da2fab51b8315793bd917b0f86b7d874aaf2e62223257bfebb71c0a749b0"
+   },
+   "lp2b2v2c_interface_audit_v2.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_audit_v2.py",
+    "sha256": "cd4012270a561c86ca1a7b83fd56a1878e07b86728d58df066984085edf349f6"
+   },
+   "lp2b2v2c_interface_verify.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify.py",
+    "sha256": "8b337bfa0114ad7bded47aa27f7b10d83730fd7dbcd92c4e573f8cc2915980e3"
+   },
+   "lp2b2v2c_interface_verify_v2.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py",
+    "sha256": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde"
+   },
+   "lp2b2v2c_make_design.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_make_design.py",
+    "sha256": "7df1f76de7c1410e5a66f301010cdfd5a36b14b36a9cfaad237a34e65abe6b8c"
+   },
+   "lp2b2v2c_r3a_protected.py": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_r3a_protected.py",
+    "sha256": "3151482142fe5b15321929a76f33370369f8b8d13d3fc190feb9382f62e82b16"
+   }
+  },
+  "derivation": {
+   "script": {
+    "path": "scripts/g2/lp2b2v2c/lp2b2v2c_derive_sources_r3b.py",
+    "sha256": "3648c53865abe840b7d51f660506237535d504feaf28fc4ef7406a834fc37c73"
+   },
+   "report": "docs/research/G2_LP2B2_1_evidence/r3b/SOURCE_DIFFS.md",
+   "derived": [
+    "g2_lp2b2v2c_exterior_mesh.m (7 replacements)",
+    "g2_lp2b2v2c_join.m (2)",
+    "g2_lp2b2v2c_pilot.m (6)",
+    "lp2b2v2c_interface_audit_v2.py (4)"
+   ],
+   "unchangedSources": {
+    "matlab/g2/lp2b2v2/g2_lp2b2v2_exterior_mesh.m": {
+     "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_exterior_mesh.m",
+     "sha256": "1a1826205e76388cc18e9be758e9b01e2e02954bdfa96cef322b25613ad1d470"
+    },
+    "matlab/g2/lp2b2v2/g2_lp2b2v2_join.m": {
+     "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_join.m",
+     "sha256": "48a488fdb93c343aca371ee4ddd4d7c5e766f51e7288795c206618e7ca6b3134"
+    },
+    "matlab/g2/lp2b2v2/g2_lp2b2v2_checks.m": {
+     "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_checks.m",
+     "sha256": "911be34b21489f3837d39f7e4cab1c50fa0d3790517245cdfd827786ea57c546"
+    },
+    "matlab/g2/lp2b2v2b/g2_lp2b2v2b_pilot.m": {
+     "path": "matlab/g2/lp2b2v2b/g2_lp2b2v2b_pilot.m",
+     "sha256": "733c6b856e342f1a5ee9f63b21ee52c0597dc5390d5bb9b59d43e9b5a6193bd5"
+    },
+    "matlab/g2/lp2b2v2b/g2_lp2b2v2b_init.m": {
+     "path": "matlab/g2/lp2b2v2b/g2_lp2b2v2b_init.m",
+     "sha256": "9f50a642ee0b5029f478265a137e9c7fe6be4072c3042bb5c9c20b1e5a089423"
+    },
+    "matlab/g2/lp2b2/g2_lp2b2_checks.m": {
+     "path": "matlab/g2/lp2b2/g2_lp2b2_checks.m",
+     "sha256": "01c3a57aadfd99f9a80d974bec69a3427c97df831d051b72437e81e99def5a07"
+    },
+    "matlab/g2/lp2b2v2c/g2_lp2b2v2c_ring_subdivide.m": {
+     "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_ring_subdivide.m",
+     "sha256": "45cfe2351906fc849d61552ead8d25e9cfbe0af9aae753a2bf8ad2b8b635c5b1"
+    },
+    "matlab/g2/lp2b2v2c/g2_lp2b2v2c_interface_check.m": {
+     "path": "matlab/g2/lp2b2v2c/g2_lp2b2v2c_interface_check.m",
+     "sha256": "d4e4d1ff853b1f9a212a2c15ededdae966862782fd753d7eaa3e44e290948845"
+    },
+    "scripts/g2/lp2b2v2c/lp2b2v2c_interface_audit.py": {
+     "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_audit.py",
+     "sha256": "74a0da2fab51b8315793bd917b0f86b7d874aaf2e62223257bfebb71c0a749b0"
+    },
+    "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify.py": {
+     "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify.py",
+     "sha256": "8b337bfa0114ad7bded47aa27f7b10d83730fd7dbcd92c4e573f8cc2915980e3"
+    }
+   }
+  }
+ },
+ "ringHedge_mm": 1.75,
+ "fixture": {
+  "mesh": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+   "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"
+  },
+  "state": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/STATE.mat",
+   "sha256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0"
+  },
+  "v2bReadiness": {
+   "path": "matlab/g2/lp2b2v2b/G2_LP2B2_1_V2B_READINESS.json",
+   "sha256": "8187614a69a35eab6dcdcc4ebd9d982ca5addf82720e5da517ae40525d079ef1"
+  },
+  "freeze": {
+   "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+   "sha256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b"
+  },
+  "definition": "accepted soft1 S11 crack polyline, tip tangent, 13 vertices; envelope g2_lp2b2v2_envelope(T11, 15, 0, c1, 19.05, 1); v2b pilot controls; parent polygons = S11 soft1 STATE clearance polygons; mask [1 0 0]; state index 11; no S12 polyline, tip or CAD",
+  "narrowGapQuadrants_deg": [
+   [
+    270,
+    360
+   ],
+   [
+    0,
+    90
+   ]
+  ],
+  "tipSideQuadrants_deg": [
+   [
+    90,
+    180
+   ],
+   [
+    180,
+    270
+   ]
+  ]
+ },
+ "e2": {
+  "applicable64": [
+   "Q01_independentAgreesWithJoin",
+   "Q02_join13",
+   "Q03_minAngleAtLeast20",
+   "Q04_maxNeighborRatioAtMost1p8",
+   "Q05_allAreasPositive",
+   "Q06_noNonmanifoldEdges",
+   "Q07_eulerMinus2",
+   "Q08_fourBoundaryLoops",
+   "Q09_allQAnnuliInsideCore",
+   "Q10_exactPolylineTangent",
+   "Q11_T3Budget",
+   "B_A1_layout",
+   "B_A2_frame",
+   "B_A3_collarOuter",
+   "B_A4_innerRing",
+   "B_A5_collarTopology",
+   "B_A6_kernel",
+   "B_A7_blockT6",
+   "B_A8_nodalQ",
+   "B_A9_qActive",
+   "B_A10_banks",
+   "B_X1_blockTopology",
+   "B_X2_blockLocal",
+   "B_X3_blockT6Local",
+   "B_X4_qRows",
+   "B_X5_qLocal",
+   "B_X6_nearTipBanks",
+   "B_nearTipStations57",
+   "A01_pairingP1toP10",
+   "A02_auditorAllButLegacyG10",
+   "A03_stateAdapter",
+   "A04_phaseAuditProtectedCollar",
+   "A05_ownerReMap",
+   "A06_chords76",
+   "A07_phase_positiveAreas",
+   "A08_phase_ringAnnuliTiled",
+   "A09_phase_totalArea",
+   "A10_phase_activeAreaEqualsActiveAnnuli",
+   "A11_phase_counts",
+   "A12_physicalClearance",
+   "L02_legacyPhase15AsPredicted",
+   "L03_legacyPhaseCopyEqualsInherited",
+   "E02_cadExactPartition",
+   "E03_fiveFacesIdentified",
+   "E04_oneEnvelopeCrossingPair",
+   "E05_hface1p5EnvelopeAndRings",
+   "E06_noMaterialOwnerFromEnvelope",
+   "E07_qSupportOwnerFree",
+   "E08_bothOriginalRegionsInRefinedFaces",
+   "C_P0_copy3p3",
+   "C_P1_blockMatrix",
+   "C_P2_qSupportMatrix",
+   "C_P3_ringClearance",
+   "C_P4_wholeElements",
+   "C_P5_ownerMap",
+   "C_P6_singleRing",
+   "C_P7_physical",
+   "L06_legacyStageAttribution",
+   "L07_legacyCopy15EqualsInherited",
+   "S01_actualSeedSpacingBothBanks"
+  ],
+  "informative64": [
+   "L01_legacyAuditorK9AsPredicted",
+   "L04_legacyClearanceTipGuideAsPredicted",
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass"
+  ],
+  "informativeAttribution": {
+   "L01_legacyAuditorK9AsPredicted": "compares the auditor K9 gate with the prediction of the frozen S12 candidate soft1",
+   "L04_legacyClearanceTipGuideAsPredicted": "compares HOLD_TIP_GUIDE with the S12 prediction of soft1",
+   "L05_legacyClassificationAsFrozen": "compares the classification with the frozen S12 TERMINAL classification",
+   "E01_designGatesPass": "the analytic design gates are preregistered for the S12 targets; on the S11 polyline they are not the S12 design"
+  },
+  "auditHard": [
+   "A_arrays",
+   "A_straightT6PositiveJacobian",
+   "Q_quality",
+   "E_envelopeRealizedConforming",
+   "R_ringHoleConforming",
+   "P_phaseOwnersLabelsAreas",
+   "B_protectedBlock",
+   "I_integrationDomainsExact",
+   "C_ringPolygonClearance",
+   "S_seedsRealized",
+   "M_agreesWithMatlab"
+  ],
+  "auditInformative": [
+   "Z_refinedRegionsAtMostHface"
+  ],
+  "note": "no actual S12 acceptance requirement is weakened: the four informative checks are S12-specific and cannot be judged on S11; the S12 pilot keeps all 64 AND I1-I5"
+ },
+ "experiment": {
+  "id": "LP2B2-V2C-E",
+  "status": "READY_NOT_RELEASED",
+  "outputRoot": "outputs/g2_lp2b2_1_v2/experiment_v2c",
+  "order": [
+   "E0",
+   "E1",
+   "E2"
+  ],
+  "sequentialStop": true,
+  "arms": {
+   "E0": {
+    "generations": 0,
+    "cadBuilds": 2,
+    "what": "v2c CAD (decsg + envelope + subdivision + geometryFromEdges, CADOnly) and the unchanged v2 CAD as reference",
+    "pass": "ARM.e0 all true: stage CAD_ONLY_READY (both), subdivision pass with 76 sub-arcs per ring and breakpoint mismatch <= 1e-12 mm, CAD partition exact, five faces, 76 distinct ring edges per ring, lip / rim / hole edges as v2, CAD edges and vertices +216, face IDs as v2, Hedge_ring 1.75; generateMesh method calls 0",
+    "verdict": "E0_PASS or E0_HOLD (design HOLD; no E1)"
+   },
+   "E1": {
+    "generations": 1,
+    "what": "unchanged v2 join on the fixture (negative control)",
+    "signature": {
+     "REPRODUCED": "exactly one generateMesh method call, no exception, join pass, complete arrays / export, rings 2 and 3 equal to the parent in all four quadrants, ring 1 equal on [90,180] and [180,270], ring 1 different on [270,360] and / or [0,90], I1 or I2 failed in BOTH MATLAB and Python, parent pin verified, protected unchanged, E0_PASS",
+     "NOT_REPRODUCED": "same completeness, every quadrant of every ring equal to the parent, I1 and I2 pass in both implementations",
+     "UNRELATED": "anything else (numerical or implementation failure, exception, count != 1, join HOLD, change outside the narrow-gap quadrants, implementation disagreement, missing record, protected change) = HOLD"
+    },
+    "permitsE2": "REPRODUCED only",
+    "interpretation": "REPRODUCED supports the correlation with the narrow-gap quadrants and the fixture relevance, not a unique internal mechanism of the mesher"
+   },
+   "E2": {
+    "generations": 1,
+    "what": "v2c join (B + C, Hedge_ring 1.75 mm) on the fixture (positive control)",
+    "pass": "E0_PASS and E1 REPRODUCED; one generateMesh method call; no exception; join pass; the 60 applicable checks pass and the 64 names equal the readiness; MATLAB I1-I5 pass; Python I1-I5 pass (parent pin verified); independent audit passes every hard check; zero solver; records complete; protected unchanged",
+    "informative": "L01, L04, L05, E01 (S12-specific), audit Z, bitwise interface reproduction",
+    "onFailure": "design HOLD; no retry, no Hedge tuning, no fallback"
+   }
+  },
+  "tolerances": {
+   "I2_hard_mm": 1e-12,
+   "breakpointMatch_mm": 1e-12,
+   "onCircle_mm": 1e-09,
+   "centroid_mm": 1e-06,
+   "midside_mm": 1e-09,
+   "quality": "existing thresholds (min angle 20 deg, neighbour ratio 1.8, T3 <= 40000)"
+  },
+  "driverTemplate": {
+   "path": "matlab/g2/lp2b2v2c/s_lp2b2v2c_experiment_template.m",
+   "sha256": "d5e0baadd7d341b74f997f36e248707ddd7c396b70347a3c3cdc84e89e40b4f7"
+  },
+  "driverInstantiation": "substitute __HEAD__ (the reviewed implementation commit), __RSHA__ (SHA-256 of this record) and __ARM__ only; pin the three drivers in the experiment manifest before E0",
+  "accounting": "one generation = one call of the +pde/@EquationModel/generateMesh.m method row (non-nested, non-sub) from the profiler table written by the driver (ARM_CALLS.json); regex totals are reconciled, not counted",
+  "procedure": [
+   "pre-start check (>= 8.2 GiB, no MATLAB process, removable D:) before every MATLAB launch; one clean session per arm; exec clone exactly at the reviewed commit and clean",
+   "E0 -> lp2b2v2c_experiment_accept.py E0 (+ protected check) -> only E0_PASS continues",
+   "E1 -> python -P lp2b2v2c_interface_verify_v2.py --attempt <E1>/export <repo> <out> -> independent audit (informative for E1) -> protected check -> accept E1 --previous E0 -> only REPRODUCED continues",
+   "E2 -> verifier --attempt -> python -P scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py <E2>/export <E2>/ARM.json <freezeDir> soft1 <out> -> protected check -> accept E2 --previous E0 E1",
+   "archive outputs/g2_lp2b2_1_v2/experiment_v2c and the scratch evidence on both devices (lp2b1s11_archive.py); extend the protection ledger with a new versioned checker that runs the R3B checker unchanged; recheck all archives"
+  ],
+  "resources": "about 20 s and 1.0-1.2 GiB peak working set per mesh arm (H S12: 1.01 GiB); E0 CAD only",
+  "stopConditions": [
+   "exception or incomplete record",
+   "method calls != 0 (E0) or != 1 (E1, E2)",
+   "E0_HOLD",
+   "E1 NOT_REPRODUCED or UNRELATED",
+   "E2_HOLD",
+   "protected records changed"
+  ]
+ },
+ "budget": {
+  "consumed": 1,
+  "experimentRequires": 2,
+  "cumulativeAfterExperiment": 3,
+  "currentCap": 4,
+  "proposedCap": 7,
+  "proposedCapApproved": false,
+  "note": "R3B consumes zero generations; the experiment fits the current cap only if separately released; the complete four-candidate corrected pilot after the experiment needs the cap of 7 approved"
+ },
+ "softwareQualification": {
+  "matlab": {
+   "path": "outputs/g2_lp2b2_1_v2/v2c_r3b_software_controls_run3/V2C_R3B_SOFTWARE_CONTROLS.json",
+   "sha256": "845a3becc3324e8039f7d881ff1038f51b9f3b78f647c6ae6559b78a4754bc0c"
+  },
+  "python": {
+   "record": "r3b/V2C_R3B_PY_CONTROLS.json",
+   "sha256": "e5284b1dcd64a21ca27ed5a06f40c82b72cd4979d11f6d5677d7378a08865f20"
+  },
+  "acceptSelftest": {
+   "record": "r3b/V2C_R3B_ACCEPT_SELFTEST.json",
+   "sha256": "5ca1a847974532487d48d00a3667b9683be82cce7b38e5a0acb30a28be392120"
+  },
+  "callGraphEvalcInvoked": {
+   "path": "outputs/g2_lp2b2_1_v2/v2c_r3b_callgraph/V2C_R3B_CALLGRAPH.json",
+   "sha256": "9dcc7fd9b6e614a33924232f9e4bde76e7e9e0d6cfeaecdd314f6f91b36f1cd6"
+  },
+  "preservedHarnessFailures": [
+   "run 1: invalid struct field name in the control script (no record; empty folder v2c_r3b_software_controls)",
+   "run 2: empty-cell comparison defect in the control script (record written with pass false; every verdict itself as expected)",
+   "two pre-start refusals (7.82, 7.73 GiB)"
+  ],
+  "matlabCalls": {
+   "generateMesh": 0,
+   "decsg": 0,
+   "geometryFromEdges": 0,
+   "exteriorEngines": 0,
+   "joins": 0
+  },
+  "checkcodeMessages": 14,
+  "callGraphNoSolver": true
+ },
+ "releaseRequires": "independent review of the exact implementation commit and readiness, then a fresh investigator release of the experiment; corrected S12 pilots need a separate release and a v2c pilot readiness",
+ "stop": "REVIEW_STOP_LP2B2_1_V2C_EXPERIMENT_READY",
+ "meshesGenerated": 0,
+ "cadBuilds": 0,
+ "physicalSolves": 0
+}
