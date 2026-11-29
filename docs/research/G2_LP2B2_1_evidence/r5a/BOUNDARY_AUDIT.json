@@ -1,0 +1,1616 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.BoundaryAudit.r5a",
+ "meshes": {
+  "S11_H": {
+   "holes": [
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 0.0,
+      "bitwise": true
+     },
+     "vsParentState": {
+      "parent": "S11_H",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 2.842170943040401e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_H",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135427,
+     "maxRadialDeviation_mm": 1.5987211554602254e-14,
+     "sagitta_mm": [
+      0.0011290060180133565,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 4.263256414560601e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_H",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 115,
+    "top": 93,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": null,
+   "boundaryNodes": 1083,
+   "T3": 30559
+  },
+  "S11_stiff13": {
+   "holes": [
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 0.0,
+      "bitwise": true
+     },
+     "vsParentState": {
+      "parent": "S11_stiff13",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 2.842170943040401e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_stiff13",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135427,
+     "maxRadialDeviation_mm": 1.5987211554602254e-14,
+     "sagitta_mm": [
+      0.0011290060180133565,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 4.263256414560601e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_stiff13",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 115,
+    "top": 93,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": null,
+   "boundaryNodes": 1083,
+   "T3": 30509
+  },
+  "S11_soft2": {
+   "holes": [
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 0.0,
+      "bitwise": true
+     },
+     "vsParentState": {
+      "parent": "S11_soft2",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 2.842170943040401e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft2",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.895368471354274,
+     "maxRadialDeviation_mm": 1.5987211554602254e-14,
+     "sagitta_mm": [
+      0.0011290060180133565,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 4.263256414560601e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft2",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 115,
+    "top": 93,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": null,
+   "boundaryNodes": 1083,
+   "T3": 30551
+  },
+  "S11_soft1": {
+   "holes": [
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.895368471354246,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 0.0,
+      "bitwise": true
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.895368471354246,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 2.842170943040401e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.895368471354274,
+     "maxRadialDeviation_mm": 1.5987211554602254e-14,
+     "sagitta_mm": [
+      0.0011290060180133565,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 4.263256414560601e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 115,
+    "top": 93,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": null,
+   "boundaryNodes": 1117,
+   "T3": 30561
+  },
+  "H_S12_pilot": {
+   "holes": [
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.895368471354246,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 0.0,
+      "bitwise": true
+     },
+     "vsParentState": {
+      "parent": "S11_H",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 2.842170943040401e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_H",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135427,
+     "maxRadialDeviation_mm": 1.5987211554602254e-14,
+     "sagitta_mm": [
+      0.0011290060180133565,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 4.263256414560601e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_H",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 115,
+    "top": 93,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": {
+    "tangentPointsAreNodes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "boundaryNodes": 1137,
+   "T3": 30927
+  },
+  "E1": {
+   "holes": [
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.895368471354246,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 0.0,
+      "bitwise": true
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 2.842170943040401e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.895368471354274,
+     "maxRadialDeviation_mm": 1.5987211554602254e-14,
+     "sagitta_mm": [
+      0.0011290060180133565,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 4.263256414560601e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 115,
+    "top": 93,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": {
+    "tangentPointsAreNodes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "boundaryNodes": 1117,
+   "T3": 30825
+  },
+  "E2": {
+   "holes": [
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 0.0,
+      "bitwise": true
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135425,
+     "maxRadialDeviation_mm": 1.509903313490213e-14,
+     "sagitta_mm": [
+      0.0011290060180275674,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 2.842170943040401e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    },
+    {
+     "vertices": 152,
+     "boundaryEdges": 152,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89536847135427,
+     "maxRadialDeviation_mm": 1.5987211554602254e-14,
+     "sagitta_mm": [
+      0.0011290060180133565,
+      0.0015682492575912477
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0015682492575912477,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": true,
+      "anchorDistance_mm": 0.0,
+      "maxDiff_mm": 4.263256414560601e-14,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": true,
+      "maxComponentDiff_mm": 0.0,
+      "bitwise": true
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 115,
+    "top": 92,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": {
+    "tangentPointsAreNodes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "boundaryNodes": 1116,
+   "T3": 29806
+  },
+  "E3": {
+   "holes": [
+    {
+     "vertices": 156,
+     "boundaryEdges": 156,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115160102,
+      0.27293651120727597
+     ],
+     "polygonArea_mm2": 126.64246336524502,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89551736792387,
+     "maxRadialDeviation_mm": 1.4210854715202004e-14,
+     "sagitta_mm": [
+      0.0010981850573843488,
+      0.0014665933609254722
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0014665933609254722,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": false,
+      "maxDiff_mm": null,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": false,
+      "maxComponentDiff_mm": null,
+      "bitwise": false,
+      "byQuadrant": [
+       {
+        "quadrant": 0,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 90,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 180,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 270,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       }
+      ]
+     }
+    },
+    {
+     "vertices": 156,
+     "boundaryEdges": 156,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115160102,
+      0.27293651120727597
+     ],
+     "polygonArea_mm2": 126.64246336525866,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89551736792387,
+     "maxRadialDeviation_mm": 1.4210854715202004e-14,
+     "sagitta_mm": [
+      0.0010981850573843488,
+      0.0014665933609254722
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0014665933609254722,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": false,
+      "maxDiff_mm": null,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": false,
+      "maxComponentDiff_mm": null,
+      "bitwise": false,
+      "byQuadrant": [
+       {
+        "quadrant": 0,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 90,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 180,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 270,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       }
+      ]
+     }
+    },
+    {
+     "vertices": 156,
+     "boundaryEdges": 156,
+     "singleCycle": true,
+     "quadrantPointsPresent": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115161107,
+      0.27293651120727597
+     ],
+     "polygonArea_mm2": 126.64246336524229,
+     "circleArea_mm2": 126.67686977437442,
+     "perimeter_mm": 39.89551736792388,
+     "maxRadialDeviation_mm": 1.865174681370263e-14,
+     "sagitta_mm": [
+      0.001098185057395007,
+      0.0014665933609254722
+     ],
+     "midsideToChordMid_max_mm": 0.0,
+     "midsideToCircle_max_mm": 0.0014665933609254722,
+     "adjacentSolidSide": true,
+     "voidOnRightOfCcwElementEdge": true,
+     "adjacentOwnerRingK": true,
+     "elementCentroidsInsideHole": 0,
+     "vsCanonicalS11Hhole1": {
+      "sameCount": false,
+      "maxDiff_mm": null,
+      "bitwise": false
+     },
+     "vsParentState": {
+      "parent": "S11_soft1",
+      "parentVertices": 152,
+      "sameCount": false,
+      "maxComponentDiff_mm": null,
+      "bitwise": false,
+      "byQuadrant": [
+       {
+        "quadrant": 0,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 90,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 180,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       },
+       {
+        "quadrant": 270,
+        "meshVertices": 40,
+        "parentVertices": 39,
+        "meshVerticesEqualParent": 2
+       }
+      ]
+     }
+    }
+   ],
+   "plateEdgeNodes": {
+    "bottom": 121,
+    "top": 94,
+    "left": 35,
+    "right": 35
+   },
+   "bcNodes": {
+    "pin_25p4_0": true,
+    "roller_482p6_0": true,
+    "load_254_203p2": true
+   },
+   "rimNodesAt3p3": 65,
+   "envelope": {
+    "tangentPointsAreNodes": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "boundaryNodes": 1136,
+   "T3": 31060
+  }
+ },
+ "canonical": {
+  "all12S11HolesCount152": true,
+  "all12S11HolesSameAsS11Hhole1_maxDiff_mm": 4.263256414560601e-14,
+  "all12S11HolesBitwiseRelative": false,
+  "all12S11EqualOwnParentState": true,
+  "canonicalAngles_deg": [
+   180.0,
+   182.2173974856942,
+   184.66468443310987,
+   186.99576941502335,
+   189.26141716612662,
+   191.77488657449263,
+   194.21268535265116,
+   196.4970760329984,
+   199.01042983447314,
+   201.44952971056043,
+   203.698197107959,
+   206.1421614446657,
+   208.53397347001817,
+   210.6948767394056,
+   212.99490650228225,
+   215.47773959765564,
+   217.76327665261618,
+   220.10815995659866,
+   222.65497406515027,
+   225.0,
+   227.34502593484999,
+   229.89184004340143,
+   232.2367233473839,
+   234.52226040234444,
+   237.00509349771784,
+   239.30512326059412,
+   241.46602652998178,
+   243.85783855533415,
+   246.30180289204068,
+   248.55047028943943,
+   250.9895701655267,
+   253.50292396700164,
+   255.7873146473488,
+   258.22511342550723,
+   260.73858283387335,
+   263.00423058497665,
+   265.33531556689,
+   267.78260251430595,
+   270.0,
+   272.21739748569405,
+   274.66468443311,
+   276.99576941502335,
+   279.26141716612665,
+   281.77488657449277,
+   284.2126853526515,
+   286.4970760329986,
+   289.0104298344733,
+   291.44952971056057,
+   293.6981971079593,
+   296.1421614446658,
+   298.5339734700182,
+   300.6948767394057,
+   302.99490650228216,
+   305.4777395976553,
+   307.76327665261607,
+   310.10815995659857,
+   312.65497406515,
+   315.0,
+   317.34502593484973,
+   319.8918400434013,
+   322.2367233473838,
+   324.5222604023444,
+   327.0050934977177,
+   329.30512326059426,
+   331.46602652998183,
+   333.8578385553342,
+   336.3018028920409,
+   338.55047028943943,
+   340.98957016552686,
+   343.5029239670015,
+   345.7873146473487,
+   348.22511342550723,
+   350.73858283387335,
+   353.00423058497665,
+   355.33531556689,
+   357.78260251430567,
+   0.0,
+   2.2173974856942027,
+   4.664684433109877,
+   6.995769415023348,
+   9.261417166126632,
+   11.774886574492747,
+   14.2126853526513,
+   16.497076032998518,
+   19.01042983447317,
+   21.449529710560444,
+   23.69819710795903,
+   26.142161444665724,
+   28.53397347001817,
+   30.694876739405842,
+   32.99490650228226,
+   35.47773959765564,
+   37.763276652615914,
+   40.10815995659867,
+   42.654974065150284,
+   45.0,
+   47.3450259348499,
+   49.89184004340143,
+   52.23672334738391,
+   54.522260402344436,
+   57.00509349771785,
+   59.305123260594335,
+   61.466026529981775,
+   63.85783855533417,
+   66.3018028920407,
+   68.55047028943945,
+   70.98957016552691,
+   73.50292396700165,
+   75.78731464734882,
+   78.22511342550726,
+   80.73858283387337,
+   83.00423058497667,
+   85.33531556689,
+   87.78260251430592,
+   90.0,
+   92.21739748569408,
+   94.66468443311001,
+   96.99576941502359,
+   99.26141716612689,
+   101.77488657449278,
+   104.21268535265146,
+   106.49707603299865,
+   109.01042983447309,
+   111.44952971056057,
+   113.69819710795932,
+   116.14216144466585,
+   118.53397347001824,
+   120.69487673940567,
+   122.99490650228215,
+   125.47773959765556,
+   127.7632766526161,
+   130.10815995659857,
+   132.65497406515001,
+   135.0,
+   137.34502593484973,
+   139.89184004340134,
+   142.23672334738382,
+   144.52226040234436,
+   147.00509349771775,
+   149.3051232605944,
+   151.46602652998183,
+   153.85783855533415,
+   156.30180289204085,
+   158.55047028943943,
+   160.98957016552686,
+   163.5029239670015,
+   165.78731464734872,
+   168.22511342550726,
+   170.73858283387327,
+   173.00423058497665,
+   175.33531556689002,
+   177.7826025143057
+  ],
+  "canonicalChords_mm": [
+   0.23947527450206887,
+   0.2822361150919343
+  ],
+  "canonicalArcs_mm": [
+   0.23948946811129646,
+   0.2822593518534831
+  ]
+ },
+ "holeVariants": {
+  "count": 1,
+  "groups": [
+   {
+    "members": [
+     "S11_H/hole1",
+     "S11_H/hole2",
+     "S11_H/hole3",
+     "S11_stiff13/hole1",
+     "S11_stiff13/hole2",
+     "S11_stiff13/hole3",
+     "S11_soft2/hole1",
+     "S11_soft2/hole2",
+     "S11_soft2/hole3",
+     "S11_soft1/hole1",
+     "S11_soft1/hole2",
+     "S11_soft1/hole3",
+     "H_S12_pilot/hole1",
+     "H_S12_pilot/hole2",
+     "H_S12_pilot/hole3",
+     "E1/hole1",
+     "E1/hole2",
+     "E1/hole3",
+     "E2/hole1",
+     "E2/hole2",
+     "E2/hole3"
+    ],
+    "selfSymmetric": {
+     "reflect_x": true,
+     "reflect_y": true,
+     "rotate_90": true
+    }
+   }
+  ],
+  "relation01": {}
+ }
+}

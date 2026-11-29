@@ -1,0 +1,20 @@
+P_S11_H pass [] [152, 152, 152] asExpected True
+P_S11_stiff13 pass [] [152, 152, 152] asExpected True
+P_S11_soft2 pass [] [152, 152, 152] asExpected True
+P_S11_soft1 pass [] [152, 152, 152] asExpected True
+P_H_S12_pilot_holes pass [] [152, 152, 152] asExpected True
+P_E1 pass [] [152, 152, 152] asExpected True
+P_E2 pass [] [152, 152, 152] asExpected True
+N_E3_156 FAIL ['H1_count152', 'H2_parentCoordinates'] [156, 156, 156] asExpected True
+P_parentCyclicShiftAndReversed pass [] [152, 152, 152] asExpected True
+P_wrapAroundWithinTolerance_5e-13 pass [] [152, 152, 152] asExpected True
+N_displaced_2e-12 FAIL ['H2_parentCoordinates'] [152, 152, 152] asExpected True
+N_rotated152_0p5deg FAIL ['H2_parentCoordinates'] [152, 152, 152] asExpected True
+N_translated_5e-10 FAIL ['H2_parentCoordinates'] [152, 152, 152] asExpected True
+N_wrongOwner FAIL ['H4_voidSideOwnership'] [152, 152, 152] asExpected True
+N_wrongOrientationAdjacent FAIL ['H4_voidSideOwnership'] [152, 152, 152] asExpected True
+N_missingChord FAIL ['H1_count152', 'H2_parentCoordinates', 'H3_noUncontrolledNodes', 'H4_voidSideOwnership', 'H5_equalCountsAllHoles'] [150, 152, 152] asExpected True
+N_deletedAdjacentElement FAIL ['H1_count152', 'H2_parentCoordinates', 'H3_noUncontrolledNodes', 'H4_voidSideOwnership', 'H5_equalCountsAllHoles'] [151, 152, 152] asExpected True
+N_extraOnCircleNode FAIL ['H3_noUncontrolledNodes'] [152, 152, 152] asExpected True
+N_elementInsideHole FAIL ['H1_count152', 'H2_parentCoordinates', 'H3_noUncontrolledNodes', 'H4_voidSideOwnership', 'H5_equalCountsAllHoles'] [155, 152, 152] asExpected True
+ALL_AS_EXPECTED True 19
