@@ -13,7 +13,7 @@
 7. LP2-B2.1 roots (outputs/g2_lp2b2*) are disjoint from the union; no GO file of any campaign exists.
 8. Off-device root is a removable drive (type 2). Optional previous-run comparison (identical union manifest, --previous).
 usage: python -I lp2b2_protected.py <execRepo> <out.json> <localBackupDir> <offDeviceDir> [--prereg PATH] [--previous prev.json]"""
-import ctypes, hashlib, json, os, subprocess, sys, zipfile
+import ctypes, hashlib, json, os, re, subprocess, sys, zipfile
 R, out, BK, OFF = sys.argv[1:5]; rest = sys.argv[5:]
 prereg = None; prev = None
 while rest:
@@ -133,7 +133,7 @@ newB2 = sorted(k for k in b2p if k not in base)
 b2roots = sorted(d for d in os.listdir(os.path.join(R, 'outputs')) if d.startswith('g2_lp2b2'))
 overlap = sorted(k for k in union if any(k.startswith('outputs/' + d + '/') for d in b2roots))
 gos = sorted(os.path.relpath(os.path.join(d, n), R).replace('\\', '/') for d, _, fs in os.walk(os.path.join(R, 'matlab')) for n in fs
-             if n.upper().endswith('_GO.JSON'))
+             if re.fullmatch(r'G2_[A-Z0-9_]+_GO\.json', n))   # campaign activation files (attempt 1 also matched evidence/.../pin_go.json)
 dt = ctypes.windll.kernel32.GetDriveTypeW(os.path.splitdrive(os.path.abspath(OFF))[0] + '\\') if os.name == 'nt' else -1
 res = {'schema': 'NewMetacomp.G2.LP2B2_1.ProtectedCheck.v1', 'lp2b1s11CheckerExit': pr.returncode, 'lp2b1s11CheckerStdout': pr.stdout.strip(),
        'lp2b1s11Subchecks': s11Sub, 'lp2b1s11OverallFlagReadinessOnly': E['pass'], 'lp2b1s11Absence': E['s11RootsAndGoAbsent'],
