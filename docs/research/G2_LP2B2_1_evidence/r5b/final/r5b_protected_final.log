@@ -1,0 +1,12 @@
+v2 checker True | 1053 rebuilt True | HOLD outputs 20 True {'local': True, 'offDevice': True} | H guard True | WP2 evidence 33 True | v2b pins 65 True | union 1127 2c039bb3a33c | overlap 0 | GO [] | removable True PASS
+v2b checker True | 1127 rebuilt True | R2 outputs 46 True {'local': True, 'offDevice': True} | only H True | R2 evidence 65 True | union 1238 1440a9d963ac | GO [] | removable True PASS
+R2 checker True | 1238 rebuilt True | R3A outputs 137 True {'local': True, 'offDevice': True} | R3A evidence 23 True | overlap 0 | union 1398 2c559e564942 | GO [] PASS
+R3A checker True | 1398 rebuilt True | R3B outputs 3 True {'local': True, 'offDevice': True} | run1 empty True | R3B evidence 45 True (already protected 7 ) | union 1446 664a2d30083a | GO [] PASS
+R3B checker True | 1446 rebuilt True | R3C outputs 51 True {'local': True, 'offDevice': True} | arms True | R3C evidence 75 True (already 11 ) | union 1572 c92d357ca00e | GO [] PASS
+R3C checker True | 1572 rebuilt True | R4A outputs 1 True {'local': True, 'offDevice': True} | no new mesh False | R4A evidence 44 True (already 28 ) | union 1617 271861c230bc | GO [] FAIL
+R4B final r4a criteria {'r3cCheckerPassUnion1572': True, 'union1572Rebuilt': True, 'r4aOutputsEqualArchiveRecord': True, 'r4aEvidenceEqualCommit': True, 'offDeviceRemovable': True, 'archiveCopies': True, 'noOverlap': True, 'noGO': True, 'noNewMeshExceptE3': True, 'union1617Full': True} | E3 folders ['E3', 'E3_driver'] | union 1693 aeac21a642cc PASS
+R5A criteria {'r4bCheckerPass': True, 'r4bUnion1693': True, 'union1693Rebuilt': True, 'noE4Folder': False, 'onlyR5AOutputsNew': False, 'r5aOutputsEqualArchiveRecord': True, 'archiveCopiesR5A': True, 'noGO': True, 'r5aEvidenceEqualCommit': True, 'noOverlap': True} | union 1791 545de7da143e FAIL
+R5B final {'r4bCheckerPass': True, 'r4bUnion1693': True, 'union1693Rebuilt': True, 'r5aOutputsEqualArchiveRecord': True, 'archiveCopiesR5A': True, 'noGO': True, 'r5aEvidenceEqualCommit': True, 'noOverlap': True, 'union1762RebuiltFullDigest': True, 'preExistingExactlyTwoOriginal': True, 'all1762FilesUnchangedOnDisk': True, 'onlyR5BOutputsNew': True, 'historicalAttemptsPresent': True} | E4 folders ['E4', 'E4CAD', 'E4CAD_driver', 'E4_driver'] | union 1865 a5a4eab7c51a PASS
+rc 0
+
+[exited with code 0]
