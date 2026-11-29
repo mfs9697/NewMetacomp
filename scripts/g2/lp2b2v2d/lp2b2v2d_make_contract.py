@@ -58,7 +58,7 @@ d = {'schema': 'NewMetacomp.G2.LP2B2_1.BoundaryContract.r5a', 'status': 'DESIGN_
  'contract': [
    {'feature': 'plate outer edges (geometry)', 'class': 'A', 'control': 'CAD polygon edges', 'status': 'invariant'},
    {'feature': 'pin, roller, point load', 'class': 'A', 'control': 'extra CAD vertices; nodes present in every audited mesh', 'status': 'invariant'},
-   {'feature': 'plate edge discretization', 'class': 'C', 'control': 'adaptive; quality checks only', 'evidence': {n: M[n]['plateEdgeNodes'] for n in M}, 'status': 'varies already among accepted meshes; no equality imposed'},
+   {'feature': 'plate edge discretization', 'class': 'C', 'control': 'adaptive; quality checks only', 'evidence': {n: M[n]['plateEdgeNodes'] for n in M}, 'status': 'identical (115 / 93 / 35 / 35) in the four S11 parents, H and E1; changes with the size field in E2 (top 92) and E3 (121 / 94); no check depends on it; no equality imposed'},
    {'feature': 'hole circles (geometry, traction-free)', 'class': 'A', 'control': 'exact decsg circles R = 6.35 mm', 'status': 'invariant'},
    {'feature': 'hole boundary discretization (152-gon)', 'class': 'B', 'control': 'v2c: NONE (mesher choice) -> E3 HOLD; v2d: exact sub-arcs at the 152 parent vertices, Hedge_hole 0.31, H1-H5', 'status': 'UNCONTROLLED in v2c (demonstrated by E3); controlled in v2d (prospective, E4)'},
    {'feature': 'material interfaces (ring circles R = 19.05 mm)', 'class': 'A', 'control': 'exact circles', 'status': 'invariant'},
