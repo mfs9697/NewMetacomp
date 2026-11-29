@@ -107,3 +107,16 @@ Reading order: `docs/research/G2_LP2B2_1_V2C_EXPERIMENT_MEMO_UA.md`, `r3c/post/E
 | `r4a/post/`, `r4a/final/` | archive record, protection and archive checks |
 
 Reading order: `docs/research/G2_LP2B2_1_GRADATION_MEMO_UA.md`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_GRADATION_DESIGN.json`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_E3_READINESS.json`, `r4a/GRADATION_AUDIT.json`.
+
+## r4b (LP2-B2.1-WP2-R4B E3 global gradation qualification; HOLD_LP2B2_1_V2C_E3_HOLE_DISCRETIZATION; 1 mesh, cumulative 4 of 4)
+
+| Path | Content |
+|---|---|
+| `r4b/RELEASE_ASSIGNMENT.md`, `r4b/E3_MANIFEST.json`, `r4b/DRIVER.json` | the release (verbatim), the execution manifest committed before MATLAB (`8c3a873`), the instantiated driver |
+| `r4b/E3_SUPPLEMENT_SELFTEST.json`, `r4b/preflight/` | zero-mesh controls of the supplementary checklist (27/27), preflight (call graphs incl. evalc, initialization, protection guard 1617, 25 archives) |
+| `r4b/arms/` | E3 ARM.json, ARM_CALLS.json (profiler rows), export index (binary arrays only in the archive) |
+| `r4b/post/` | verifier, audit, pinned and supplementary verdicts (first run with D: unplugged preserved), protection guards, E3_ANALYSIS.json, E3_RESULT.json, archive record |
+| `r4b/figures/` | Ukrainian figures: quality, boundaries (hole 152 -> 156), ownership / block / summary |
+| `r4b/drivers/`, `r4b/logs/` | MATLAB scripts and logs, pre-start checks (one refusal preserved) |
+
+Reading order: `docs/research/G2_LP2B2_1_E3_MEMO_UA.md`, `r4b/post/E3_RESULT.json`, `r4b/E3_MANIFEST.json`.

@@ -1,0 +1,687 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E3Analysis.v1",
+ "E2": {
+  "T3": 29806,
+  "maxRatioExterior": 1.8703027327661357,
+  "maxRatioAll": 1.8703027327661357,
+  "exteriorAbove1.4": 33,
+  "exteriorAbove1.5": 8,
+  "exteriorAbove1.6": 3,
+  "exteriorAbove1.7": 1,
+  "exteriorAbove1.8": 1,
+  "regions": {
+   "block": {
+    "pairs": 4314,
+    "max": 1.5918285508614969,
+    "above1.4": 94,
+    "above1.5": 6,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "farExterior": {
+    "pairs": 26627,
+    "max": 1.4738373554176196,
+    "above1.4": 5,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "nearTip": {
+    "pairs": 3414,
+    "max": 1.4333998879488146,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "ringZone": {
+    "pairs": 4798,
+    "max": 1.4481150467329467,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_0_2mm": {
+    "pairs": 2360,
+    "max": 1.4058511862360457,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_10_15mm": {
+    "pairs": 396,
+    "max": 1.66183148653096,
+    "above1.4": 1,
+    "above1.5": 1,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_2_4mm": {
+    "pairs": 1107,
+    "max": 1.3418164638393992,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_4_6mm": {
+    "pairs": 596,
+    "max": 1.4595467911342785,
+    "above1.4": 6,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_6_8mm": {
+    "pairs": 317,
+    "max": 1.8703027327661357,
+    "above1.4": 11,
+    "above1.5": 4,
+    "above1.6": 1,
+    "above1.7": 1,
+    "above1.8": 1
+   },
+   "wake_8_10mm": {
+    "pairs": 222,
+    "max": 1.603269012966342,
+    "above1.4": 4,
+    "above1.5": 3,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   }
+  },
+  "top": [
+   {
+    "ratio": 1.8703027327661357,
+    "midpoint_mm": [
+     95.26226538874396,
+     26.848118783427527
+    ],
+    "distPolyline_mm": 6.499242389610644,
+    "region": "wake_6_8mm",
+    "hSmall_mm": 1.3672877594753212,
+    "hLarge_mm": 2.55724203302438,
+    "sizeShare": 0.5747462335014181,
+    "shapeShare": 0.42525376649858193
+   },
+   {
+    "ratio": 1.66183148653096,
+    "midpoint_mm": [
+     93.33454701832261,
+     34.88793929985951
+    ],
+    "distPolyline_mm": 10.049319273255595,
+    "region": "wake_10_15mm",
+    "hSmall_mm": 2.0744110903308566,
+    "hLarge_mm": 3.4473216659208368,
+    "sizeShare": 0.5961103496666437,
+    "shapeShare": 0.40388965033335655
+   },
+   {
+    "ratio": 1.603269012966342,
+    "midpoint_mm": [
+     94.44821490221473,
+     33.34021121753206
+    ],
+    "distPolyline_mm": 8.628802214254149,
+    "region": "wake_8_10mm",
+    "hSmall_mm": 1.931924530346106,
+    "hLarge_mm": 3.097394734893465,
+    "sizeShare": 0.8509556037364522,
+    "shapeShare": 0.1490443962635479
+   },
+   {
+    "ratio": 1.5943502503327796,
+    "midpoint_mm": [
+     94.66162384942851,
+     31.438445860213523
+    ],
+    "distPolyline_mm": 8.011316772374125,
+    "region": "wake_8_10mm",
+    "hSmall_mm": 1.9635757984908628,
+    "hLarge_mm": 3.1306275658712948,
+    "sizeShare": 0.7686297597415851,
+    "shapeShare": 0.23137024025841474
+   },
+   {
+    "ratio": 1.5939525672942707,
+    "midpoint_mm": [
+     95.49699327048373,
+     28.204939360581783
+    ],
+    "distPolyline_mm": 6.540010768804861,
+    "region": "wake_6_8mm",
+    "hSmall_mm": 1.4867791158459982,
+    "hLarge_mm": 2.3698553887022347,
+    "sizeShare": 0.7933496626164214,
+    "shapeShare": 0.2066503373835784
+   }
+  ],
+  "boundaries": {
+   "ring": [
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.5955657297686725
+     ]
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.5955657297686772
+     ]
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.595565729768682
+     ]
+    }
+   ],
+   "hole": [
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.2394752745020688,
+      0.2822361150919354
+     ]
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.2394752745020688,
+      0.2822361150919354
+     ]
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210343,
+      0.2822361150919574
+     ]
+    }
+   ]
+  }
+ },
+ "E3": {
+  "T3": 31060,
+  "maxRatioExterior": 1.677775269221632,
+  "maxRatioAll": 1.677775269221632,
+  "exteriorAbove1.4": 29,
+  "exteriorAbove1.5": 7,
+  "exteriorAbove1.6": 2,
+  "exteriorAbove1.7": 0,
+  "exteriorAbove1.8": 0,
+  "regions": {
+   "block": {
+    "pairs": 4314,
+    "max": 1.5918285508614969,
+    "above1.4": 94,
+    "above1.5": 6,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "farExterior": {
+    "pairs": 27325,
+    "max": 1.545228299893107,
+    "above1.4": 11,
+    "above1.5": 1,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "nearTip": {
+    "pairs": 3811,
+    "max": 1.5059426578062753,
+    "above1.4": 2,
+    "above1.5": 1,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "ringZone": {
+    "pairs": 4851,
+    "max": 1.3868066578320832,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_0_2mm": {
+    "pairs": 2428,
+    "max": 1.3911832721281019,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_10_15mm": {
+    "pairs": 513,
+    "max": 1.6593376716022892,
+    "above1.4": 6,
+    "above1.5": 4,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_2_4mm": {
+    "pairs": 1280,
+    "max": 1.3216411346957113,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_4_6mm": {
+    "pairs": 769,
+    "max": 1.4573454129429677,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_6_8mm": {
+    "pairs": 456,
+    "max": 1.4817896602632759,
+    "above1.4": 5,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_8_10mm": {
+    "pairs": 275,
+    "max": 1.677775269221632,
+    "above1.4": 3,
+    "above1.5": 1,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   }
+  },
+  "top": [
+   {
+    "ratio": 1.677775269221632,
+    "midpoint_mm": [
+     93.86513294050599,
+     35.47909655747978
+    ],
+    "distPolyline_mm": 9.659987148088298,
+    "region": "wake_8_10mm",
+    "hSmall_mm": 1.7068010140431245,
+    "hLarge_mm": 2.8636285308439575,
+    "sizeShare": 0.5862035141641004,
+    "shapeShare": 0.4137964858358996
+   },
+   {
+    "ratio": 1.6593376716022892,
+    "midpoint_mm": [
+     93.13314076547177,
+     33.884990589344795
+    ],
+    "distPolyline_mm": 10.030275483559935,
+    "region": "wake_10_15mm",
+    "hSmall_mm": 1.9821565321671528,
+    "hLarge_mm": 3.2890670048375115,
+    "sizeShare": 0.5579262780759143,
+    "shapeShare": 0.44207372192408595
+   },
+   {
+    "ratio": 1.5710799787449794,
+    "midpoint_mm": [
+     93.65853063026461,
+     37.02184151743589
+    ],
+    "distPolyline_mm": 10.239729872992461,
+    "region": "wake_10_15mm",
+    "hSmall_mm": 1.694075015943535,
+    "hLarge_mm": 2.6615273400409696,
+    "sizeShare": 0.6677524628619552,
+    "shapeShare": 0.33224753713804533
+   },
+   {
+    "ratio": 1.545228299893107,
+    "midpoint_mm": [
+     192.45274762033324,
+     56.014118201126266
+    ],
+    "distPolyline_mm": 77.03135635666801,
+    "region": "farExterior",
+    "hSmall_mm": 3.4450673761533204,
+    "hLarge_mm": 5.323415604670602,
+    "sizeShare": 0.610814906408283,
+    "shapeShare": 0.3891850935917171
+   },
+   {
+    "ratio": 1.522050786611861,
+    "midpoint_mm": [
+     93.48570074745047,
+     41.69619197276496
+    ],
+    "distPolyline_mm": 11.609896636901013,
+    "region": "wake_10_15mm",
+    "hSmall_mm": 1.9828737562350311,
+    "hLarge_mm": 3.018034560429545,
+    "sizeShare": 0.4808815951307246,
+    "shapeShare": 0.5191184048692753
+   }
+  ],
+  "boundaries": {
+   "ring": [
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.5955657297686725
+     ]
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.5955657297686772
+     ]
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.595565729768682
+     ]
+    }
+   ],
+   "hole": [
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115159805,
+      0.2729365112072736
+     ]
+    },
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115159805,
+      0.2729365112072736
+     ]
+    },
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.2361842011516075,
+      0.27293651120727674
+     ]
+    }
+   ]
+  }
+ },
+ "forecast": {
+  "T3_forecast_E2fixture": 33529,
+  "T3_measured": 31060,
+  "relativeError": -0.0736377464284649,
+  "heuristicRatio_notABound": 1.761,
+  "ratio_measured": 1.677775269221632,
+  "DOF_forecast": 136463,
+  "DOF_measured_estimate": 126508
+ },
+ "memory": {
+  "E2_peakWorkingSet_GiB": 0.9735298156738281,
+  "E3_peakWorkingSet_GiB": 1.01129150390625,
+  "E2_joinSeconds": 7.3034915,
+  "E3_joinSeconds": 7.4324098,
+  "E2_nativeMeshingSeconds": 2.8577237,
+  "E3_nativeMeshingSeconds": 2.9273568,
+  "E3_driverWall_s": 31.4661393
+ },
+ "quality": {
+  "E2": {
+   "T3": 29806,
+   "T3nodes": 15459,
+   "T6nodes": 60726,
+   "estimatedDOF": 121452,
+   "minAngle_deg": 22.449993513925754,
+   "maxNeighborRatio": 1.8703027327661357,
+   "euler": -2,
+   "boundaryLoops": 4,
+   "edges": 45267,
+   "boundaryEdges": 1116
+  },
+  "E3": {
+   "T3": 31060,
+   "T3nodes": 16096,
+   "T6nodes": 63254,
+   "estimatedDOF": 126508,
+   "minAngle_deg": 23.982472277629892,
+   "maxNeighborRatio": 1.677775269221632,
+   "euler": -2,
+   "boundaryLoops": 4,
+   "edges": 47158,
+   "boundaryEdges": 1136
+  }
+ },
+ "interfaceE3": {
+  "chords": [
+   76,
+   76,
+   76
+  ],
+  "maxComponentDiff_mm": [
+   1.4210854715202004e-14,
+   2.842170943040401e-14,
+   2.842170943040401e-14
+  ],
+  "bitwise": [
+   false,
+   false,
+   false
+  ],
+  "centroidOffset_mm": [
+   8.987733679556355e-14,
+   8.644125458514252e-14,
+   1.0247593068766006e-13
+  ]
+ },
+ "phaseE3": {
+  "ownerCounts": [
+   19538,
+   3798,
+   3856,
+   3868
+  ],
+  "ownerAreas_mm2": [
+   1012.1506378554034,
+   1012.1506378554034,
+   1012.1506378554035
+  ],
+  "polygonAnnuli_mm2": [
+   1012.1506378554081,
+   1012.1506378553913,
+   1012.1506378554132
+  ],
+  "labelCounts": {
+   "H": [
+    31060,
+    0
+   ],
+   "stiff13": [
+    23394,
+    7666
+   ],
+   "soft2": [
+    27204,
+    3856
+   ],
+   "soft1": [
+    27262,
+    3798
+   ]
+  }
+ },
+ "blockE3": {
+  "localMaxDiff_mm": 0.0,
+  "blockNodes": 1519
+ },
+ "integrationE3": {
+  "1.0": [
+   1111,
+   true
+  ],
+  "1.6": [
+   1885,
+   true
+  ],
+  "2.4": [
+   2530,
+   true
+  ],
+  "2.6": [
+   2659,
+   true
+  ]
+ },
+ "auditE3": {
+  "checks": {
+   "A_arrays": true,
+   "A_straightT6PositiveJacobian": true,
+   "Q_quality": true,
+   "E_envelopeRealizedConforming": true,
+   "R_ringHoleConforming": false,
+   "P_phaseOwnersLabelsAreas": true,
+   "B_protectedBlock": true,
+   "I_integrationDomainsExact": true,
+   "C_ringPolygonClearance": true,
+   "S_seedsRealized": true,
+   "Z_refinedRegionsAtMostHface": true,
+   "M_agreesWithMatlab": true
+  },
+  "failed": [
+   "R_ringHoleConforming"
+  ],
+  "rings": {
+   "ringNodes": [
+    76,
+    76,
+    76
+   ],
+   "holeNodes": [
+    156,
+    156,
+    156
+   ],
+   "straddlingT3": 0
+  }
+ },
+ "auditE2rings": {
+  "ringNodes": [
+   76,
+   76,
+   76
+  ],
+  "holeNodes": [
+   152,
+   152,
+   152
+  ],
+  "straddlingT3": 0
+ },
+ "matlabE3": {
+  "applicable64Failed": [],
+  "failedChecks": [
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass"
+  ],
+  "joinPass": true,
+  "stage": "KINKED_PROTECTED_MESH_JOIN_PASS"
+ }
+}

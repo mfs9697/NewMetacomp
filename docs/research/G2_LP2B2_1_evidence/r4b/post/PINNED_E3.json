@@ -1,0 +1,42 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentE3Verdict.v1",
+ "checks": {
+  "identity": true,
+  "hgrad110": true,
+  "accounting": true,
+  "parents": true,
+  "interface": true,
+  "checks60": true,
+  "audit11": false,
+  "records": true,
+  "protected": true
+ },
+ "failed": [
+  "audit11"
+ ],
+ "verdict": "E3_HOLD",
+ "readinessSHA256": "1323d2deac76c9c64f4e0732141cf5ddc95a5b341ca64d5d32d56c2f221ec62a",
+ "informativeS12Specific": {
+  "L01_legacyAuditorK9AsPredicted": true,
+  "L04_legacyClearanceTipGuideAsPredicted": true,
+  "L05_legacyClassificationAsFrozen": false,
+  "E01_designGatesPass": false
+ },
+ "applicableFalse": [],
+ "quality": {
+  "T3": 31060,
+  "minAngle_deg": 23.982472277629892,
+  "maxNeighborRatio": 1.677775269221632,
+  "estimatedDOF": 126508
+ },
+ "bitwiseInterface_informative": [
+  false,
+  false,
+  false
+ ],
+ "comparatorE2_informative": {
+  "T3": 29806,
+  "maxNeighborRatio": 1.8703027327661357,
+  "joinStage": "HOLD_KINKED_PROTECTED_MESH_JOIN"
+ }
+}

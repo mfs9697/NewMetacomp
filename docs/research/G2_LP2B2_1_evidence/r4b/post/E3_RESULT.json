@@ -1,0 +1,420 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E3Result.v1",
+ "status": "HOLD_LP2B2_1_V2C_E3_HOLE_DISCRETIZATION",
+ "verdicts": {
+  "pinned": {
+   "verdict": "E3_HOLD",
+   "failed": [
+    "audit11"
+   ]
+  },
+  "supplement": {
+   "verdict": "E3_HOLD",
+   "failed": [
+    "s_pinned",
+    "s_audit"
+   ]
+  }
+ },
+ "measuredViolation": {
+  "check": "independent audit hard check R_ringHoleConforming",
+  "expected": "ring nodes [76, 76, 76] AND hole nodes [152, 152, 152], 0 straddling",
+  "measured": {
+   "ringNodes": [
+    76,
+    76,
+    76
+   ],
+   "holeNodes": [
+    156,
+    156,
+    156
+   ],
+   "straddlingT3": 0
+  },
+  "cause": "every hole circle carries 4 x 39 = 156 boundary nodes (E2: 4 x 38 = 152); the hole edges keep their Hedge target but the mesher chose one more segment per quadrant under Hgrad 1.10",
+  "ringsUnaffected": "rings 76 / 76 / 76 equal the parent (I1-I5 pass, max component error <= 2.8e-14 mm)"
+ },
+ "passed": {
+  "pinnedChecks": [
+   "identity",
+   "hgrad110",
+   "accounting",
+   "parents",
+   "interface",
+   "checks60",
+   "records",
+   "protected"
+  ],
+  "supplementChecks": [
+   "s_64names",
+   "s_60true",
+   "s_interface",
+   "s_interfaceError",
+   "s_quality",
+   "s_blockIntegration",
+   "s_protectedDigest",
+   "s_controlsVsE2",
+   "s_profiler"
+  ],
+  "matlab64": {
+   "evaluated": 64,
+   "applicableTrue": 60,
+   "informativeFalse": [
+    "L05_legacyClassificationAsFrozen",
+    "E01_designGatesPass"
+   ]
+  },
+  "notEvaluatedBecauseOfUpstreamHold": "none (the join passed; every check was evaluated)"
+ },
+ "controlsVsE2": {
+  "differing": [
+   "Hgrad"
+  ],
+  "E3Hgrad": 1.1
+ },
+ "accounting": {
+  "generateMeshMethodCalls": 1,
+  "generateMeshRegexTotal": 6,
+  "decsg": 1,
+  "geometryFromEdges": 1,
+  "solverFunctions": 0
+ },
+ "budget": {
+  "before": 3,
+  "E3": 1,
+  "cumulative": 4,
+  "cap": 4,
+  "remaining": 0
+ },
+ "comparison": {
+  "T3": {
+   "E2": 29806,
+   "E3": 31060,
+   "forecast": 33529,
+   "relativeErrorToForecast": -0.0736377464284649
+  },
+  "estimatedDOF": {
+   "E3": 126508,
+   "forecast": 136463
+  },
+  "maxNeighborRatioExterior": {
+   "E2": 1.8703027327661357,
+   "E3": 1.677775269221632,
+   "heuristic_notABound": 1.761
+  },
+  "locationE3": {
+   "ratio": 1.677775269221632,
+   "midpoint_mm": [
+    93.86513294050599,
+    35.47909655747978
+   ],
+   "distPolyline_mm": 9.659987148088298,
+   "region": "wake_8_10mm",
+   "hSmall_mm": 1.7068010140431245,
+   "hLarge_mm": 2.8636285308439575,
+   "sizeShare": 0.5862035141641004,
+   "shapeShare": 0.4137964858358996
+  },
+  "locationE2": {
+   "ratio": 1.8703027327661357,
+   "midpoint_mm": [
+    95.26226538874396,
+    26.848118783427527
+   ],
+   "distPolyline_mm": 6.499242389610644,
+   "region": "wake_6_8mm",
+   "hSmall_mm": 1.3672877594753212,
+   "hLarge_mm": 2.55724203302438,
+   "sizeShare": 0.5747462335014181,
+   "shapeShare": 0.42525376649858193
+  },
+  "wakeBand": {
+   "E2_6_8": {
+    "pairs": 317,
+    "max": 1.8703027327661357,
+    "above1.4": 11,
+    "above1.5": 4,
+    "above1.6": 1,
+    "above1.7": 1,
+    "above1.8": 1
+   },
+   "E3_6_8": {
+    "pairs": 456,
+    "max": 1.4817896602632759,
+    "above1.4": 5,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "E2_8_10": {
+    "pairs": 222,
+    "max": 1.603269012966342,
+    "above1.4": 4,
+    "above1.5": 3,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "E3_8_10": {
+    "pairs": 275,
+    "max": 1.677775269221632,
+    "above1.4": 3,
+    "above1.5": 1,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   }
+  },
+  "exteriorAbove1p5": {
+   "E2": 8,
+   "E3": 7
+  },
+  "minAngle_deg": {
+   "E2": 22.449993513925754,
+   "E3": 23.982472277629892
+  },
+  "memory": {
+   "E2_peakWorkingSet_GiB": 0.9735298156738281,
+   "E3_peakWorkingSet_GiB": 1.01129150390625,
+   "E2_joinSeconds": 7.3034915,
+   "E3_joinSeconds": 7.4324098,
+   "E2_nativeMeshingSeconds": 2.8577237,
+   "E3_nativeMeshingSeconds": 2.9273568,
+   "E3_driverWall_s": 31.4661393
+  },
+  "holes": {
+   "E2": [
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.2394752745020688,
+      0.2822361150919354
+     ]
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.2394752745020688,
+      0.2822361150919354
+     ]
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210343,
+      0.2822361150919574
+     ]
+    }
+   ],
+   "E3": [
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115159805,
+      0.2729365112072736
+     ]
+    },
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115159805,
+      0.2729365112072736
+     ]
+    },
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.2361842011516075,
+      0.27293651120727674
+     ]
+    }
+   ]
+  },
+  "rings": {
+   "E3": [
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.5955657297686725
+     ]
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.5955657297686772
+     ]
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893705,
+      1.595565729768682
+     ]
+    }
+   ]
+  },
+  "interfaceE3": {
+   "chords": [
+    76,
+    76,
+    76
+   ],
+   "maxComponentDiff_mm": [
+    1.4210854715202004e-14,
+    2.842170943040401e-14,
+    2.842170943040401e-14
+   ],
+   "bitwise": [
+    false,
+    false,
+    false
+   ],
+   "centroidOffset_mm": [
+    8.987733679556355e-14,
+    8.644125458514252e-14,
+    1.0247593068766006e-13
+   ]
+  },
+  "phaseE3": {
+   "ownerCounts": [
+    19538,
+    3798,
+    3856,
+    3868
+   ],
+   "ownerAreas_mm2": [
+    1012.1506378554034,
+    1012.1506378554034,
+    1012.1506378554035
+   ],
+   "polygonAnnuli_mm2": [
+    1012.1506378554081,
+    1012.1506378553913,
+    1012.1506378554132
+   ],
+   "labelCounts": {
+    "H": [
+     31060,
+     0
+    ],
+    "stiff13": [
+     23394,
+     7666
+    ],
+    "soft2": [
+     27204,
+     3856
+    ],
+    "soft1": [
+     27262,
+     3798
+    ]
+   }
+  },
+  "blockE3": {
+   "localMaxDiff_mm": 0.0,
+   "blockNodes": 1519
+  },
+  "integrationE3": {
+   "1.0": [
+    1111,
+    true
+   ],
+   "1.6": [
+    1885,
+    true
+   ],
+   "2.4": [
+    2530,
+    true
+   ],
+   "2.6": [
+    2659,
+    true
+   ]
+  }
+ },
+ "demonstrated": [
+  "Hgrad 1.10 removes the E2 neighbour-ratio violation on the fixture: max exterior ratio 1.678 (E2 1.870), band 6-8 mm max 1.482 (E2 1.870, 4 -> 0 pairs above 1.5); min angle 23.98 deg; 31,060 T3 (7.4 percent below the forecast)",
+  "the v2c interface stays exact under Hgrad 1.10: 76/76/76, I1-I5 in MATLAB and Python, <= 2.8e-14 mm (not bitwise); ownership and phase areas consistent; protected block identical; integration domains unchanged",
+  "all 60 applicable MATLAB checks pass; the actual exterior controls differ from E2 only by Hgrad; exactly one generateMesh method call; zero solver calls",
+  "Hgrad also changes the HOLE boundary discretization from 152 to 156 nodes per hole, which fails the inherited independent-audit criterion R (152 hole nodes)"
+ ],
+ "hypotheses": [
+  "the hole segment count is chosen by the mesher from the combined Hedge / size field and is therefore sensitive to Hgrad, as the ring count was to the narrow gap",
+  "a deterministic hole subdivision analogous to the v2c rings (prescribed parent hole vertices) would fix the count; this is a new design amendment, not tested"
+ ],
+ "records": {
+  "AUDIT_E3.json": "dd61a0c4c1cdbedcc5e1735feb34c547194091fe227f4abdeaa415bb2afc309c",
+  "E3_ANALYSIS.json": "37dd8d71ee1430758b74be1580df54ad55e2738b2e6807e792e1d9cf43000e86",
+  "E3_ANALYSIS_DRAFT.json": "37dd8d71ee1430758b74be1580df54ad55e2738b2e6807e792e1d9cf43000e86",
+  "PINNED_E3.json": "395737d968f8fc682d832550df25141ad6276cd98ddeb466f8a583117ad2efb7",
+  "PINNED_E3_run1_D_absent.json": "478dada78bdc633d39c46c5fa87c497506f9e1115761b48fd3a3e2463820312c",
+  "PROTECTED_GUARD_after_E3.json": "93543190d3d4dbc74daceea712e348ae71fd17e167ae2138b79531990a2bfdc8",
+  "PROTECTED_GUARD_after_E3_run1_D_absent.json": "0c01926a0e8631757aca248e6780c0df8a4974957f195c506f006e72aa47562b",
+  "R4A_DIRECT_after_E3_D_absent.json": "5153b259685f38d332b4b0cdf3837ec3adb713ed1e0b782a82873fc028b6f39d",
+  "SUPPLEMENT_E3.json": "0d3c33dbf2f3cdb205715e49a566afcac3b3f308be4c1160241206a0d31eb9e7",
+  "SUPPLEMENT_E3_run1_D_absent.json": "7520d8c49aa5e52ea95f7b3b3ab7a7eec23b3a593c250e62e45bbc4633e9184c",
+  "VERIFY_E3.json": "5054ee4387d9d2162bd1f1333a48fdc536a5c20a056a28d9ff4beb8401ebc56f"
+ },
+ "preservedFailedChecks": "first post-run protection guard and verdicts with D: unplugged (archive copies unreadable) kept as *_run1_D_absent; rerun with D: connected",
+ "next": "independent scientific review; no retry, alternative Hgrad, fallback or repair; the cumulative budget of 4 is exhausted; any further mesh needs a new design decision, readiness, review, budget extension and release"
+}
