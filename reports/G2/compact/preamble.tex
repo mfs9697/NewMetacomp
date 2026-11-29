@@ -1,0 +1,48 @@
+% XeLaTeX, UTF-8.
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{ukrainian}
+\setotherlanguage{english}
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\setmonofont{Libertinus Mono}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{Libertinus Math}
+\usepackage[a4paper,left=25mm,right=20mm,top=23mm,bottom=23mm]{geometry}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{setspace}
+\setstretch{1.12}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{tikz}
+\usepackage{booktabs,array,tabularx}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\renewcommand{\figurename}{Рисунок}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.7em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.7em}{}
+\usepackage[section]{placeins}
+\usepackage{enumitem}
+\setlist{itemsep=0.25\baselineskip,topsep=0.4\baselineskip}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\bottomfraction}{.82}
+\renewcommand{\textfraction}{.12}
+\renewcommand{\floatpagefraction}{.72}
+\setcounter{tocdepth}{2}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\l@section}{\addvspace{1.0em \@plus\p@}}{\addvspace{.45em \@plus\p@}}{}{}
+\makeatother
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\raggedbottom
+\usepackage[backend=biber,style=numeric,sorting=none,autolang=hyphen,giveninits=true,maxbibnames=12,isbn=false]{biblatex}
+\addbibresource{references.bib}
+\AtBeginBibliography{\raggedright}
+\usepackage[unicode,hidelinks]{hyperref}
