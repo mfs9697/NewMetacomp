@@ -1,0 +1,207 @@
+{
+  "g2_lp2b2v2c_join": {
+    "files": 9,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_kinked_regular_block",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2c_exterior_mesh",
+      "g2_lp2b2v2c_join",
+      "g2_lp2b2v2c_ring_subdivide_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2c_exterior_mesh": {
+    "files": 7,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2c_exterior_mesh",
+      "g2_lp2b2v2c_ring_subdivide_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2c_ring_subdivide_v2": {
+    "files": 1,
+    "names": [
+      "g2_lp2b2v2c_ring_subdivide_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2_join": {
+    "files": 8,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_kinked_regular_block",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_exterior_mesh",
+      "g2_lp2b2v2_join"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2c_experiment": {
+    "files": 27,
+    "names": [
+      "g2_lp0_clearance",
+      "g2_m4b_ring_activation",
+      "g2_polyline_frame",
+      "g2_sha256_file",
+      "g2_trajectory_record",
+      "g2_lp2_classify",
+      "g2_lp2a2_pairing_audit",
+      "g2_lp2a3_classify",
+      "g2_lp2a3_guard",
+      "g2_lp2b1_locate",
+      "g2_lp2b1_metrics",
+      "g2_lp2b1eq_banks",
+      "g2_lp2b1eq_canon",
+      "g2_lp2b1s11_block",
+      "g2_lp2b1s11_loops",
+      "g2_lp2b1s11_phase",
+      "g2_lp2b2_checks",
+      "g2_lp2b2_envelope",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_checks",
+      "g2_lp2b2v2_design",
+      "g2_lp2b2v2_envelope",
+      "g2_lp2b2v2_phase_contract",
+      "g2_lp2b2v2b_init",
+      "g2_lp2b2v2c_checks",
+      "g2_lp2b2v2c_experiment",
+      "g2_lp2b2v2c_interface_check_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2_exterior_mesh": {
+    "files": 6,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_exterior_mesh"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2c_checks": {
+    "files": 18,
+    "names": [
+      "g2_lp0_clearance",
+      "g2_m4b_ring_activation",
+      "g2_lp2_classify",
+      "g2_lp2a2_pairing_audit",
+      "g2_lp2a3_classify",
+      "g2_lp2a3_guard",
+      "g2_lp2b1_locate",
+      "g2_lp2b1_metrics",
+      "g2_lp2b1eq_banks",
+      "g2_lp2b1s11_block",
+      "g2_lp2b1s11_loops",
+      "g2_lp2b1s11_phase",
+      "g2_lp2b2_checks",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_checks",
+      "g2_lp2b2v2_phase_contract",
+      "g2_lp2b2v2c_checks",
+      "g2_lp2b2v2c_interface_check_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2c_experiment_e3": {
+    "files": 27,
+    "names": [
+      "g2_lp0_clearance",
+      "g2_m4b_ring_activation",
+      "g2_polyline_frame",
+      "g2_sha256_file",
+      "g2_trajectory_record",
+      "g2_lp2_classify",
+      "g2_lp2a2_pairing_audit",
+      "g2_lp2a3_classify",
+      "g2_lp2a3_guard",
+      "g2_lp2b1_locate",
+      "g2_lp2b1_metrics",
+      "g2_lp2b1eq_banks",
+      "g2_lp2b1eq_canon",
+      "g2_lp2b1s11_block",
+      "g2_lp2b1s11_loops",
+      "g2_lp2b1s11_phase",
+      "g2_lp2b2_checks",
+      "g2_lp2b2_envelope",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_checks",
+      "g2_lp2b2v2_design",
+      "g2_lp2b2v2_envelope",
+      "g2_lp2b2v2_phase_contract",
+      "g2_lp2b2v2b_init",
+      "g2_lp2b2v2c_checks",
+      "g2_lp2b2v2c_experiment_e3",
+      "g2_lp2b2v2c_interface_check_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "v2cJoinMinusV2Join": [
+    "g2_lp2b2v2c_exterior_mesh",
+    "g2_lp2b2v2c_join",
+    "g2_lp2b2v2c_ring_subdivide_v2"
+  ],
+  "pass": true,
+  "initialization": {
+    "mode": "production",
+    "line": "addpath(fullfile(C.here,'vendor_p010_a14d8872'),'-begin')",
+    "resolved": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+    "expected": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+    "resolvedAll": [
+      "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m"
+    ],
+    "fileSHA256": "03e45ca26bfabf2a9c5ab7b83d693d7abf4eeb655f84a32db03a24cffcafe4aa",
+    "vendorDigest": "f4e82482ba8d1c2d1bb78786ecfd4ea13920377c30a804321896c713fa955fb6",
+    "pinnedFileSHA256": "03e45ca26bfabf2a9c5ab7b83d693d7abf4eeb655f84a32db03a24cffcafe4aa",
+    "pinnedVendorDigest": "f4e82482ba8d1c2d1bb78786ecfd4ea13920377c30a804321896c713fa955fb6",
+    "checks": {
+      "resolvedIsPinnedFile": true,
+      "fileSHA256": true,
+      "vendorDigest": true,
+      "noShadow": true
+    },
+    "pass": true
+  }
+}
