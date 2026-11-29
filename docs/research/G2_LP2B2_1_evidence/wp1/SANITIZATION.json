@@ -1,0 +1,36 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "DESIGN_RECORDS.json",
+   "sourceSHA256": "3f96a60c72f1e5abdcf35c7937531568814f520cfa68c4a209f641a7038ed1b8",
+   "publishedSHA256": "3f96a60c72f1e5abdcf35c7937531568814f520cfa68c4a209f641a7038ed1b8",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_DESIGN_INDEPENDENT.json",
+   "sourceSHA256": "55f89c9383c55450ee4b90a95b8356b69bc3565f345b4b921212d4f534fc68c8",
+   "publishedSHA256": "55f89c9383c55450ee4b90a95b8356b69bc3565f345b4b921212d4f534fc68c8",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_DESIGN_INDEPENDENT_draft_uncommitted_script.json",
+   "sourceSHA256": "55f89c9383c55450ee4b90a95b8356b69bc3565f345b4b921212d4f534fc68c8",
+   "publishedSHA256": "55f89c9383c55450ee4b90a95b8356b69bc3565f345b4b921212d4f534fc68c8",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_TESTS_v2_16of18_harness_defects.json",
+   "sourceSHA256": "d7cfe53ff7be07bb9f26693f424e952d52a0ddcd88edf3eeccf2e0794b75e8bf",
+   "publishedSHA256": "d7cfe53ff7be07bb9f26693f424e952d52a0ddcd88edf3eeccf2e0794b75e8bf",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_TESTS_v3.json",
+   "sourceSHA256": "e8712fd309aadc7119b84b6baa840011a512388bd8b53388ea1be52a5bbe48ad",
+   "publishedSHA256": "e8712fd309aadc7119b84b6baa840011a512388bd8b53388ea1be52a5bbe48ad",
+   "replacements": {}
+  }
+ ]
+}

@@ -1,0 +1,677 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.DesignIndependent.v1",
+ "cases": {
+  "H": {
+   "area_mm2": 2267.5723754652417,
+   "areaClosedForm_mm2": 2267.5723754652427,
+   "tipGuideBuffer_mm": 0.9999999999999947,
+   "ringBuffer_mm": 1.0,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCrossUpper": 1,
+   "nCrossLower": 1,
+   "nCrossCentre": 1,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    9,
+    9
+   ],
+   "stations_mm": [
+    57.39635801320056,
+    57.39462370930889
+   ],
+   "mismatch_mm": 0.0017343038916735054,
+   "angle_deg": [
+    86.80686454213432,
+    86.9503168551316
+   ],
+   "vertexDistance_mm": 0.004509138745270036,
+   "nearestVertexStation_mm": 57.4,
+   "agreementWithMatlab": {
+    "area": 0.0,
+    "closedForm": 9.094947017729282e-13,
+    "tipBuffer": 0.0,
+    "ringBuffer": 0.0,
+    "vertexDistance": 0.0,
+    "mismatch": 0.0
+   },
+   "D13_holds": true,
+   "pass": true
+  },
+  "stiff13": {
+   "area_mm2": 2269.362217585139,
+   "areaClosedForm_mm2": 2269.3622175851388,
+   "tipGuideBuffer_mm": 0.9999999999999929,
+   "ringBuffer_mm": 1.0,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCrossUpper": 1,
+   "nCrossLower": 1,
+   "nCrossCentre": 1,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    9,
+    9
+   ],
+   "stations_mm": [
+    57.39936990169895,
+    57.398370270040516
+   ],
+   "mismatch_mm": 0.0009996316584306442,
+   "angle_deg": [
+    88.04711225408572,
+    88.19042898445333
+   ],
+   "vertexDistance_mm": 0.001129914130274301,
+   "nearestVertexStation_mm": 57.400000000000006,
+   "agreementWithMatlab": {
+    "area": 0.0,
+    "closedForm": 4.547473508864641e-13,
+    "tipBuffer": 1.7763568394002505e-15,
+    "ringBuffer": 0.0,
+    "vertexDistance": 0.0,
+    "mismatch": 0.0
+   },
+   "D13_holds": true,
+   "pass": true
+  },
+  "soft2": {
+   "area_mm2": 2255.606651327914,
+   "areaClosedForm_mm2": 2255.606651327912,
+   "tipGuideBuffer_mm": 1.0,
+   "ringBuffer_mm": 1.0,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCrossUpper": 1,
+   "nCrossLower": 1,
+   "nCrossCentre": 1,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    9,
+    9
+   ],
+   "stations_mm": [
+    57.39619148929535,
+    57.39442504731076
+   ],
+   "mismatch_mm": 0.0017664419845857537,
+   "angle_deg": [
+    86.75023239281063,
+    86.89369250801921
+   ],
+   "vertexDistance_mm": 0.004691731696951251,
+   "nearestVertexStation_mm": 57.400000000000006,
+   "agreementWithMatlab": {
+    "area": 9.094947017729282e-13,
+    "closedForm": 1.8189894035458565e-12,
+    "tipBuffer": 7.105427357601002e-15,
+    "ringBuffer": 1.0658141036401503e-14,
+    "vertexDistance": 0.0,
+    "mismatch": 0.0
+   },
+   "D13_holds": true,
+   "pass": true
+  },
+  "soft1": {
+   "area_mm2": 2276.6886994500237,
+   "areaClosedForm_mm2": 2276.6886994500205,
+   "tipGuideBuffer_mm": 0.9999999999999982,
+   "ringBuffer_mm": 0.9999999999999893,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCrossUpper": 1,
+   "nCrossLower": 1,
+   "nCrossCentre": 1,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    9,
+    9
+   ],
+   "stations_mm": [
+    57.39114909382851,
+    57.38868551401229
+   ],
+   "mismatch_mm": 0.00246357981622225,
+   "angle_deg": [
+    85.57660435335589,
+    85.72025795775704
+   ],
+   "vertexDistance_mm": 0.010082696079592779,
+   "nearestVertexStation_mm": 57.39999999999999,
+   "agreementWithMatlab": {
+    "area": 2.7284841053187847e-12,
+    "closedForm": 3.183231456205249e-12,
+    "tipBuffer": 0.0,
+    "ringBuffer": 1.0658141036401503e-14,
+    "vertexDistance": 0.0,
+    "mismatch": 0.0
+   },
+   "D13_holds": true,
+   "pass": true
+  }
+ },
+ "problems": [],
+ "sweep": {
+  "H": [
+   {
+    "r1_mm": 14.0,
+    "vertexDistance_mm": 1.9966740961289347,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.25,
+    "vertexDistance_mm": 1.7465086220617039,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.5,
+    "vertexDistance_mm": 1.4963488593969814,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.75,
+    "vertexDistance_mm": 1.2461945173603368,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.0,
+    "vertexDistance_mm": 0.9960453245919112,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.25,
+    "vertexDistance_mm": 0.7459010275522289,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.5,
+    "vertexDistance_mm": 0.4957613890826096,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.75,
+    "vertexDistance_mm": 0.24562618710284312,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.0,
+    "vertexDistance_mm": 0.004509138745270036,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.25,
+    "vertexDistance_mm": 0.25487505998951576,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.5,
+    "vertexDistance_mm": 0.505229869140301,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.75,
+    "vertexDistance_mm": 0.7555740651388803,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.0,
+    "vertexDistance_mm": 1.0059081174771407,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.25,
+    "vertexDistance_mm": 1.256232468340194,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.5,
+    "vertexDistance_mm": 1.5065475345643549,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.75,
+    "vertexDistance_mm": 1.7568537094290662,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.0,
+    "vertexDistance_mm": 1.9928486357012858,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.25,
+    "vertexDistance_mm": 1.7425591498709636,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.5,
+    "vertexDistance_mm": 1.4922775011491325,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.75,
+    "vertexDistance_mm": 1.2420033753573065,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.0,
+    "vertexDistance_mm": 0.9917364748975572,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.25,
+    "vertexDistance_mm": 0.7414765176724316,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.5,
+    "vertexDistance_mm": 0.4912232360882669,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.75,
+    "vertexDistance_mm": 0.24097637613441947,
+    "component": 3
+   },
+   {
+    "r1_mm": 20.0,
+    "vertexDistance_mm": 0.009276325659079987,
+    "component": 3
+   }
+  ],
+  "stiff13": [
+   {
+    "r1_mm": 14.0,
+    "vertexDistance_mm": 1.9992071847737023,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.25,
+    "vertexDistance_mm": 1.749159933233834,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.5,
+    "vertexDistance_mm": 1.4991143114684888,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.75,
+    "vertexDistance_mm": 1.2490702365776798,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.0,
+    "vertexDistance_mm": 0.9990276311905077,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.25,
+    "vertexDistance_mm": 0.7489864230117647,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.5,
+    "vertexDistance_mm": 0.4989465444123766,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.75,
+    "vertexDistance_mm": 0.24890793205888428,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.0,
+    "vertexDistance_mm": 0.001129914130274301,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.25,
+    "vertexDistance_mm": 0.2512628489770208,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.5,
+    "vertexDistance_mm": 0.5013917524161116,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.75,
+    "vertexDistance_mm": 0.7515168051414776,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.0,
+    "vertexDistance_mm": 1.001638177204768,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.25,
+    "vertexDistance_mm": 1.2517560287877458,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.5,
+    "vertexDistance_mm": 1.5018705109081765,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.75,
+    "vertexDistance_mm": 1.751981766066173,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.0,
+    "vertexDistance_mm": 1.9979100711636164,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.25,
+    "vertexDistance_mm": 1.7478048735883718,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.5,
+    "vertexDistance_mm": 1.4977025208977608,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.75,
+    "vertexDistance_mm": 1.2476028992045372,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.0,
+    "vertexDistance_mm": 0.9975059006214195,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.25,
+    "vertexDistance_mm": 0.7474114228710818,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.5,
+    "vertexDistance_mm": 0.4973193689260924,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.75,
+    "vertexDistance_mm": 0.24722964667633107,
+    "component": 3
+   },
+   {
+    "r1_mm": 20.0,
+    "vertexDistance_mm": 0.002859715197764956,
+    "component": 3
+   }
+  ],
+  "soft2": [
+   {
+    "r1_mm": 14.0,
+    "vertexDistance_mm": 1.9965370493983556,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.25,
+    "vertexDistance_mm": 1.7463652290920209,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.5,
+    "vertexDistance_mm": 1.4961993394494968,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.75,
+    "vertexDistance_mm": 1.246039078519047,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.0,
+    "vertexDistance_mm": 0.9958841645110255,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.25,
+    "vertexDistance_mm": 0.7457343341420994,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.5,
+    "vertexDistance_mm": 0.49558934114020303,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.75,
+    "vertexDistance_mm": 0.24544895489202645,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.0,
+    "vertexDistance_mm": 0.004691731696951251,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.25,
+    "vertexDistance_mm": 0.25507106004522484,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.5,
+    "vertexDistance_mm": 0.5054388682628286,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.75,
+    "vertexDistance_mm": 0.7557956736646787,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.0,
+    "vertexDistance_mm": 1.0061419630281137,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.25,
+    "vertexDistance_mm": 1.256478194814889,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.5,
+    "vertexDistance_mm": 1.506804801201831,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.75,
+    "vertexDistance_mm": 1.7571221899391603,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.0,
+    "vertexDistance_mm": 1.992569253946833,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.25,
+    "vertexDistance_mm": 1.7422691665915622,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.5,
+    "vertexDistance_mm": 1.4919772038572106,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.75,
+    "vertexDistance_mm": 1.2416930400130042,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.0,
+    "vertexDistance_mm": 0.991416366520113,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.25,
+    "vertexDistance_mm": 0.7411468909115868,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.5,
+    "vertexDistance_mm": 0.49088433575879975,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.75,
+    "vertexDistance_mm": 0.24062843771666564,
+    "component": 3
+   },
+   {
+    "r1_mm": 20.0,
+    "vertexDistance_mm": 0.009633989404896681,
+    "component": 3
+   }
+  ],
+  "soft1": [
+   {
+    "r1_mm": 14.0,
+    "vertexDistance_mm": 1.9924444445278482,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.25,
+    "vertexDistance_mm": 1.7420922075609866,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.5,
+    "vertexDistance_mm": 1.4917521413759829,
+    "component": 3
+   },
+   {
+    "r1_mm": 14.75,
+    "vertexDistance_mm": 1.241423625472514,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.0,
+    "vertexDistance_mm": 0.9911060808511252,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.25,
+    "vertexDistance_mm": 0.7407989665986108,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.5,
+    "vertexDistance_mm": 0.4905017768052531,
+    "component": 3
+   },
+   {
+    "r1_mm": 15.75,
+    "vertexDistance_mm": 0.24021403777690153,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.0,
+    "vertexDistance_mm": 0.010082696079592779,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.25,
+    "vertexDistance_mm": 0.2607944994510021,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.5,
+    "vertexDistance_mm": 0.5114846436692062,
+    "component": 3
+   },
+   {
+    "r1_mm": 16.75,
+    "vertexDistance_mm": 0.7621541037951971,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.0,
+    "vertexDistance_mm": 1.0128037971540422,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.25,
+    "vertexDistance_mm": 1.2634345875511315,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.5,
+    "vertexDistance_mm": 1.514047289123809,
+    "component": 3
+   },
+   {
+    "r1_mm": 17.75,
+    "vertexDistance_mm": 1.7646426698647204,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.0,
+    "vertexDistance_mm": 1.9847785451509026,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.25,
+    "vertexDistance_mm": 1.734215670805355,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.5,
+    "vertexDistance_mm": 1.483668059220463,
+    "component": 3
+   },
+   {
+    "r1_mm": 18.75,
+    "vertexDistance_mm": 1.2331350972587245,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.0,
+    "vertexDistance_mm": 0.9826162042231843,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.25,
+    "vertexDistance_mm": 0.7321108297378061,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.5,
+    "vertexDistance_mm": 0.48161845179214424,
+    "component": 3
+   },
+   {
+    "r1_mm": 19.75,
+    "vertexDistance_mm": 0.23113857493540735,
+    "component": 3
+   },
+   {
+    "r1_mm": 20.0,
+    "vertexDistance_mm": 0.01937082101071752,
+    "component": 3
+   }
+  ]
+ },
+ "pass": true
+}

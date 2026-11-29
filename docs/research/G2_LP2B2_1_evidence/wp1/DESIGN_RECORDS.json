@@ -1,0 +1,1430 @@
+{
+  "schema": "NewMetacomp.G2.LP2B2_1.DesignRecords.v1",
+  "parameters": {
+    "tipGuideRadius_mm": 15,
+    "buffer_mm": 1,
+    "minGap_mm": 1,
+    "minCadEdge_mm": 1.5,
+    "channelHalfWidth_mm": 0.02,
+    "rimRadius_mm": 3.3,
+    "Hmin_mm": 0.12,
+    "maxArcSpan_rad": 1.5707963267948966,
+    "plateMargin_mm": 1,
+    "otherRingMargin_mm": 1
+  },
+  "meshesGenerated": 0,
+  "cases": {
+    "H": {
+      "family": "ENVELOPE",
+      "pass": false,
+      "gates": {
+        "D01_legacyGuardFailsExactlyOneRing": true,
+        "D02_envelopeNonDegenerate": true,
+        "D03_tipGuideInsideWithBuffer": true,
+        "D04_ringDiskInsideWithBuffer": true,
+        "D05_ringContourToBoundaryAtLeastBuffer": true,
+        "D06_otherRingsOutsideWithMargin": true,
+        "D07_insidePlateWithMargin": true,
+        "D08_collarInsideWithBuffer": true,
+        "D09_centrelineCrossesOnce": true,
+        "D10_bankCrossingsPaired": true,
+        "D11_predictedMismatchAtMost2w": true,
+        "D12_crossingsAwayFromJoins": true,
+        "D13_crossingAwayFromPolylineVertices": false,
+        "D14_envelopeCadEdgesNotShort": true,
+        "D15_noArtificialCircleInside": true,
+        "D16_crackClearOfRingContours": true,
+        "D17_envelopeProbeExists": true,
+        "D18_qSupportClearOfRingPolygons": true,
+        "D19_collarClearOfRingPolygons": true
+      },
+      "failedGates": [
+        "D13_crossingAwayFromPolylineVertices"
+      ],
+      "info": {
+        "envelopeArea_mm2": 2267.5723754652417,
+        "envelopeAreaClosedForm_mm2": 2267.5723754652427,
+        "perimeter_mm": 181.71402489524817,
+        "tangentLength_mm": 33.74606180488427,
+        "alpha_deg": 6.8435643972709048,
+        "d_mm": 33.98822130296125,
+        "radii_mm": [
+          16,
+          20.05
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.65516630200027,
+            86.070544110522661
+          ],
+          "Aminus": [
+            116.35843634551095,
+            54.2999235796578
+          ],
+          "Bplus": [
+            150.1968875625588,
+            89.778592413614959
+          ],
+          "Bminus": [
+            149.82504783583312,
+            49.966033560874919
+          ]
+        },
+        "legacyRefinedUnionArea_mm2": 1846.8663214902467,
+        "additionalRefinedArea_mm2": 420.70605397499503,
+        "additionalT3Estimate": 431.81289513274425,
+        "tipGuideBuffer_mm": 0.99999999999999467,
+        "ringDiskBuffer_mm": 1,
+        "ringPolygonToBoundary_mm": 0.99999999999998934,
+        "otherRingMargins_mm": [
+          11.70000000000001,
+          62.5
+        ],
+        "plateMargins_mm": [
+          102.41326101517032,
+          335.54999999999995,
+          49.8,
+          113.3
+        ],
+        "bbox_mm": [
+          102.41326101517032,
+          172.45000000000002,
+          49.8,
+          89.899999999999991
+        ],
+        "collarBuffer_mm": 12.699999999999996,
+        "centrelineCrossing": {
+          "segment": 9,
+          "xi": 0.99886960122043356,
+          "component": 3,
+          "point": [
+            111.36002662468641,
+            55.80595573929152
+          ],
+          "angle_deg": 86.878593146909537,
+          "joinDistance_mm": 5.2438042600577575,
+          "param": 4.2558689948354864,
+          "atJoin": false
+        },
+        "upperCrossing": {
+          "segment": 9,
+          "xi": 0.99908950330014035,
+          "component": 3,
+          "point": [
+            111.34205302479,
+            55.814796937422834
+          ],
+          "angle_deg": 86.806864542134321,
+          "joinDistance_mm": 5.2638346651967964,
+          "param": 4.2546170945142965,
+          "atJoin": false
+        },
+        "lowerCrossing": {
+          "segment": 9,
+          "xi": 0.99865592732722275,
+          "component": 3,
+          "point": [
+            111.37801005069507,
+            55.79713765047736
+          ],
+          "angle_deg": 86.9503168551316,
+          "joinDistance_mm": 5.2237752222943072,
+          "param": 4.2571208096957021,
+          "atJoin": false
+        },
+        "predictedMismatch_mm": 0.0017343038916735054,
+        "crossingStations_mm": [
+          57.396358013200562,
+          57.394623709308888
+        ],
+        "minJoinDistance_mm": 5.2237752222943072,
+        "crossingToPolylineVertex_mm": 0.004509138745270036,
+        "predictedPieces": [
+          {
+            "component": 1,
+            "length": 22.592862076597118
+          },
+          {
+            "component": 1,
+            "length": 22.592862076597118
+          },
+          {
+            "component": 1,
+            "length": 22.592862076597118
+          },
+          {
+            "component": 2,
+            "length": 33.746061804884285
+          },
+          {
+            "component": 3,
+            "length": 20.589740195245732
+          },
+          {
+            "component": 3,
+            "length": 20.589740195245732
+          },
+          {
+            "component": 3,
+            "length": 5.2237752222943072
+          },
+          {
+            "component": 4,
+            "length": 33.746061804884278
+          }
+        ],
+        "crackToNominalRing_mm": [
+          14.938221302961249,
+          41.807115488567916,
+          87.7828499284687
+        ],
+        "tipToRingPolygon_mm": [
+          14.940111512872264,
+          41.810115985022925,
+          87.783535525841543
+        ],
+        "envelopeProbe": [
+          128.06326101517033,
+          70.167427969982043
+        ],
+        "holeCentresInside": [
+          true,
+          false,
+          false
+        ]
+      },
+      "predictions": {
+        "K9_tip15_vs_3R": false,
+        "clearanceHoldTipGuide": true,
+        "guardPass": false,
+        "guardGap_mm": [
+          -0.061778697038750607,
+          26.807115488567916,
+          72.7828499284687
+        ],
+        "ring1VerticesWithin15mm_parentPolygon": 1,
+        "legacyOwnerFree15_pass_ifPolygonsUnchanged": false
+      },
+      "envelope": {
+        "ok": true,
+        "reason": "",
+        "T": [
+          118.41326101517032,
+          70.167427969982043
+        ],
+        "c": [
+          152.4,
+          69.85
+        ],
+        "rT": 15,
+        "rR": 19.05,
+        "b": 1,
+        "r1": 16,
+        "r2": 20.05,
+        "d": 33.98822130296125,
+        "alpha": 0.11944273130463852,
+        "u": [
+          0.99995638729904834,
+          -0.0093393522171280156
+        ],
+        "components": [
+          {
+            "id": 1,
+            "type": "arc",
+            "name": "ringArc",
+            "centre": [
+              152.4,
+              69.85
+            ],
+            "radius": 20.05,
+            "theta0": -1.69957854609049,
+            "theta1": 1.68089957010858,
+            "P0": [
+              149.82504783583312,
+              49.966033560874919
+            ],
+            "P1": [
+              150.1968875625588,
+              89.778592413614959
+            ],
+            "length": 67.778586229791358
+          },
+          {
+            "id": 2,
+            "type": "seg",
+            "name": "tangentPlus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              150.1968875625588,
+              89.778592413614959
+            ],
+            "P1": [
+              116.65516630200027,
+              86.070544110522661
+            ],
+            "length": 33.746061804884285
+          },
+          {
+            "id": 3,
+            "type": "arc",
+            "name": "tipArc",
+            "centre": [
+              118.41326101517032,
+              70.167427969982043
+            ],
+            "radius": 16,
+            "theta0": 1.68089957010858,
+            "theta1": 4.5836067610890963,
+            "P0": [
+              116.65516630200027,
+              86.070544110522661
+            ],
+            "P1": [
+              116.35843634551095,
+              54.2999235796578
+            ],
+            "length": 46.443315055688259
+          },
+          {
+            "id": 4,
+            "type": "seg",
+            "name": "tangentMinus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              116.35843634551095,
+              54.2999235796578
+            ],
+            "P1": [
+              149.82504783583312,
+              49.966033560874919
+            ],
+            "length": 33.746061804884278
+          }
+        ],
+        "uPerp": [
+          0.0093393522171280156,
+          0.99995638729904834
+        ],
+        "phi": -0.0093394879909550459,
+        "nuPlus": [
+          -0.10988091957312801,
+          0.99394475878378863
+        ],
+        "nuMinus": [
+          -0.12842654185371061,
+          -0.99171902439526538
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.65516630200027,
+            86.070544110522661
+          ],
+          "Aminus": [
+            116.35843634551095,
+            54.2999235796578
+          ],
+          "Bplus": [
+            150.1968875625588,
+            89.778592413614959
+          ],
+          "Bminus": [
+            149.82504783583312,
+            49.966033560874919
+          ]
+        },
+        "perimeter": 181.71402489524817,
+        "area": 2267.5723754652417,
+        "tangentLength": 33.74606180488427,
+        "areaClosedForm": 2267.5723754652427,
+        "quad": [
+          [
+            116.65516630200027,
+            86.070544110522661
+          ],
+          [
+            150.1968875625588,
+            89.778592413614959
+          ],
+          [
+            149.82504783583312,
+            49.966033560874919
+          ],
+          [
+            116.35843634551095,
+            54.2999235796578
+          ]
+        ]
+      },
+      "legacyGuardGap_mm": [
+        -0.061778697038750607,
+        26.807115488567916,
+        72.7828499284687
+      ]
+    },
+    "stiff13": {
+      "family": "ENVELOPE",
+      "pass": false,
+      "gates": {
+        "D01_legacyGuardFailsExactlyOneRing": true,
+        "D02_envelopeNonDegenerate": true,
+        "D03_tipGuideInsideWithBuffer": true,
+        "D04_ringDiskInsideWithBuffer": true,
+        "D05_ringContourToBoundaryAtLeastBuffer": true,
+        "D06_otherRingsOutsideWithMargin": true,
+        "D07_insidePlateWithMargin": true,
+        "D08_collarInsideWithBuffer": true,
+        "D09_centrelineCrossesOnce": true,
+        "D10_bankCrossingsPaired": true,
+        "D11_predictedMismatchAtMost2w": true,
+        "D12_crossingsAwayFromJoins": true,
+        "D13_crossingAwayFromPolylineVertices": false,
+        "D14_envelopeCadEdgesNotShort": true,
+        "D15_noArtificialCircleInside": true,
+        "D16_crackClearOfRingContours": true,
+        "D17_envelopeProbeExists": true,
+        "D18_qSupportClearOfRingPolygons": true,
+        "D19_collarClearOfRingPolygons": true
+      },
+      "failedGates": [
+        "D13_crossingAwayFromPolylineVertices"
+      ],
+      "info": {
+        "envelopeArea_mm2": 2269.3622175851392,
+        "envelopeAreaClosedForm_mm2": 2269.3622175851388,
+        "perimeter_mm": 181.81332265502047,
+        "tangentLength_mm": 33.796424729864881,
+        "alpha_deg": 6.8334627255934688,
+        "d_mm": 34.038225930876926,
+        "radii_mm": [
+          16,
+          20.05
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.64373812273567,
+            86.1500172112153
+          ],
+          "Aminus": [
+            116.27711184799048,
+            54.379454564274972
+          ],
+          "Bplus": [
+            150.24424642071983,
+            89.783771005643175
+          ],
+          "Bminus": [
+            149.78481787017978,
+            49.971284688696073
+          ]
+        },
+        "legacyRefinedUnionArea_mm2": 1846.943196651381,
+        "additionalRefinedArea_mm2": 422.41902093375825,
+        "additionalT3Estimate": 433.57108523897512,
+        "tipGuideBuffer_mm": 0.99999999999999467,
+        "ringDiskBuffer_mm": 1,
+        "ringPolygonToBoundary_mm": 0.99999999999998934,
+        "otherRingMargins_mm": [
+          11.70000000000001,
+          62.5
+        ],
+        "plateMargins_mm": [
+          102.36404023088942,
+          335.54999999999995,
+          49.8,
+          113.3
+        ],
+        "bbox_mm": [
+          102.36404023088942,
+          172.45000000000002,
+          49.8,
+          89.899999999999991
+        ],
+        "collarBuffer_mm": 12.699999999999996,
+        "centrelineCrossing": {
+          "segment": 9,
+          "xi": 0.99971440211647344,
+          "component": 3,
+          "point": [
+            111.62923285977755,
+            55.72924484619962
+          ],
+          "angle_deg": 88.118772091095067,
+          "joinDistance_mm": 4.8585536490049464,
+          "param": 4.2779236550755142,
+          "atJoin": false
+        },
+        "upperCrossing": {
+          "segment": 9,
+          "xi": 0.99984247542473459,
+          "component": 3,
+          "point": [
+            111.61108606649206,
+            55.73767941963122
+          ],
+          "angle_deg": 88.047112254085718,
+          "joinDistance_mm": 4.8785648505610624,
+          "param": 4.2766729549782569,
+          "atJoin": false
+        },
+        "lowerCrossing": {
+          "segment": 9,
+          "xi": 0.99959256751012748,
+          "component": 3,
+          "point": [
+            111.64738944190421,
+            55.720833320632458
+          ],
+          "angle_deg": 88.190428984453334,
+          "joinDistance_mm": 4.8385432694713018,
+          "param": 4.279174303796367,
+          "atJoin": false
+        },
+        "predictedMismatch_mm": 0.00099963165843064417,
+        "crossingStations_mm": [
+          57.399369901698947,
+          57.398370270040516
+        ],
+        "minJoinDistance_mm": 4.8385432694713018,
+        "crossingToPolylineVertex_mm": 0.001129914130274301,
+        "predictedPieces": [
+          {
+            "component": 1,
+            "length": 22.59050543393974
+          },
+          {
+            "component": 1,
+            "length": 22.59050543393974
+          },
+          {
+            "component": 1,
+            "length": 22.59050543393974
+          },
+          {
+            "component": 2,
+            "length": 33.796424729864867
+          },
+          {
+            "component": 3,
+            "length": 20.785196021455221
+          },
+          {
+            "component": 3,
+            "length": 20.785196021455221
+          },
+          {
+            "component": 3,
+            "length": 4.8385432694713018
+          },
+          {
+            "component": 4,
+            "length": 33.796424729864874
+          }
+        ],
+        "crackToNominalRing_mm": [
+          14.988225930876926,
+          41.772163246921693,
+          87.727105502766662
+        ],
+        "tipToRingPolygon_mm": [
+          14.991105940467143,
+          41.775746433552861,
+          87.72767829722487
+        ],
+        "envelopeProbe": [
+          128.01404023088941,
+          70.24276852840778
+        ],
+        "holeCentresInside": [
+          true,
+          false,
+          false
+        ]
+      },
+      "predictions": {
+        "K9_tip15_vs_3R": false,
+        "clearanceHoldTipGuide": true,
+        "guardPass": false,
+        "guardGap_mm": [
+          -0.011774069123074327,
+          26.772163246921693,
+          72.727105502766662
+        ],
+        "ring1VerticesWithin15mm_parentPolygon": 1,
+        "legacyOwnerFree15_pass_ifPolygonsUnchanged": false
+      },
+      "envelope": {
+        "ok": true,
+        "reason": "",
+        "T": [
+          118.36404023088942,
+          70.24276852840778
+        ],
+        "c": [
+          152.4,
+          69.85
+        ],
+        "rT": 15,
+        "rR": 19.05,
+        "b": 1,
+        "r1": 16,
+        "r2": 20.05,
+        "d": 34.038225930876926,
+        "alpha": 0.11926642387391181,
+        "u": [
+          0.99993342303529753,
+          -0.011539042287497574
+        ],
+        "components": [
+          {
+            "id": 1,
+            "type": "arc",
+            "name": "ringArc",
+            "centre": [
+              152.4,
+              69.85
+            ],
+            "radius": 20.05,
+            "theta0": -1.7016020490412627,
+            "theta1": 1.6785234522963541,
+            "P0": [
+              149.78481787017978,
+              49.971284688696073
+            ],
+            "P1": [
+              150.24424642071983,
+              89.783771005643175
+            ],
+            "length": 67.771516301819219
+          },
+          {
+            "id": 2,
+            "type": "seg",
+            "name": "tangentPlus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              150.24424642071983,
+              89.783771005643175
+            ],
+            "P1": [
+              116.64373812273567,
+              86.1500172112153
+            ],
+            "length": 33.796424729864867
+          },
+          {
+            "id": 3,
+            "type": "arc",
+            "name": "tipArc",
+            "centre": [
+              118.36404023088942,
+              70.24276852840778
+            ],
+            "radius": 16,
+            "theta0": 1.6785234522963541,
+            "theta1": 4.5815832581383233,
+            "P0": [
+              116.64373812273567,
+              86.1500172112153
+            ],
+            "P1": [
+              116.27711184799048,
+              54.379454564274972
+            ],
+            "length": 46.448956893471504
+          },
+          {
+            "id": 4,
+            "type": "seg",
+            "name": "tangentMinus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              116.27711184799048,
+              54.379454564274972
+            ],
+            "P1": [
+              149.78481787017978,
+              49.971284688696073
+            ],
+            "length": 33.796424729864874
+          }
+        ],
+        "uPerp": [
+          0.011539042287497574,
+          0.99993342303529753
+        ],
+        "phi": -0.011539298372454355,
+        "nuPlus": [
+          -0.10751888175960908,
+          0.99420304267547033
+        ],
+        "nuMinus": [
+          -0.13043302393118333,
+          -0.99145712275830034
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.64373812273567,
+            86.1500172112153
+          ],
+          "Aminus": [
+            116.27711184799048,
+            54.379454564274972
+          ],
+          "Bplus": [
+            150.24424642071983,
+            89.783771005643175
+          ],
+          "Bminus": [
+            149.78481787017978,
+            49.971284688696073
+          ]
+        },
+        "perimeter": 181.81332265502047,
+        "area": 2269.3622175851392,
+        "tangentLength": 33.796424729864881,
+        "areaClosedForm": 2269.3622175851388,
+        "quad": [
+          [
+            116.64373812273567,
+            86.1500172112153
+          ],
+          [
+            150.24424642071983,
+            89.783771005643175
+          ],
+          [
+            149.78481787017978,
+            49.971284688696073
+          ],
+          [
+            116.27711184799048,
+            54.379454564274972
+          ]
+        ]
+      },
+      "legacyGuardGap_mm": [
+        -0.011774069123074327,
+        26.772163246921693,
+        72.727105502766662
+      ]
+    },
+    "soft2": {
+      "family": "ENVELOPE",
+      "pass": false,
+      "gates": {
+        "D01_legacyGuardFailsExactlyOneRing": true,
+        "D02_envelopeNonDegenerate": true,
+        "D03_tipGuideInsideWithBuffer": true,
+        "D04_ringDiskInsideWithBuffer": true,
+        "D05_ringContourToBoundaryAtLeastBuffer": true,
+        "D06_otherRingsOutsideWithMargin": true,
+        "D07_insidePlateWithMargin": true,
+        "D08_collarInsideWithBuffer": true,
+        "D09_centrelineCrossesOnce": true,
+        "D10_bankCrossingsPaired": true,
+        "D11_predictedMismatchAtMost2w": true,
+        "D12_crossingsAwayFromJoins": true,
+        "D13_crossingAwayFromPolylineVertices": false,
+        "D14_envelopeCadEdgesNotShort": true,
+        "D15_noArtificialCircleInside": true,
+        "D16_crackClearOfRingContours": true,
+        "D17_envelopeProbeExists": true,
+        "D18_qSupportClearOfRingPolygons": true,
+        "D19_collarClearOfRingPolygons": true
+      },
+      "failedGates": [
+        "D13_crossingAwayFromPolylineVertices"
+      ],
+      "info": {
+        "envelopeArea_mm2": 2255.6066513279129,
+        "envelopeAreaClosedForm_mm2": 2255.6066513279129,
+        "perimeter_mm": 181.0501844438013,
+        "tangentLength_mm": 33.409312626846436,
+        "alpha_deg": 6.9118800977857973,
+        "d_mm": 33.653895319834234,
+        "radii_mm": [
+          16,
+          20.05
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.90740778712573,
+            85.926708873677356
+          ],
+          "Aminus": [
+            116.73488514248923,
+            54.159740206136661
+          ],
+          "Bplus": [
+            150.095261041247,
+            89.7670951278545
+          ],
+          "Bminus": [
+            149.87906860218689,
+            49.959112516342564
+          ]
+        },
+        "legacyRefinedUnionArea_mm2": 1845.5909231512562,
+        "additionalRefinedArea_mm2": 410.01572817665669,
+        "additionalT3Estimate": 420.84033961737458,
+        "tipGuideBuffer_mm": 0.99999999999999289,
+        "ringDiskBuffer_mm": 0.99999999999998934,
+        "ringPolygonToBoundary_mm": 0.99999999999998934,
+        "otherRingMargins_mm": [
+          11.70000000000001,
+          62.5
+        ],
+        "plateMargins_mm": [
+          102.74660097116804,
+          335.54999999999995,
+          49.8,
+          113.3
+        ],
+        "bbox_mm": [
+          102.74660097116804,
+          172.45000000000002,
+          49.8,
+          89.899999999999991
+        ],
+        "collarBuffer_mm": 12.699999999999992,
+        "centrelineCrossing": {
+          "segment": 9,
+          "xi": 0.99882395336850394,
+          "component": 3,
+          "point": [
+            111.55805669486665,
+            55.73854392444624
+          ],
+          "angle_deg": 86.821964943469425,
+          "joinDistance_mm": 5.4383657716180664,
+          "param": 4.2464252262729483,
+          "atJoin": false
+        },
+        "upperCrossing": {
+          "segment": 9,
+          "xi": 0.99904787232383607,
+          "component": 3,
+          "point": [
+            111.54016640563437,
+            55.747554960622509
+          ],
+          "angle_deg": 86.750232392810616,
+          "joinDistance_mm": 5.4583972786556672,
+          "param": 4.2451732570830982,
+          "atJoin": false
+        },
+        "lowerCrossing": {
+          "segment": 9,
+          "xi": 0.9986062618276893,
+          "component": 3,
+          "point": [
+            111.5759570068918,
+            55.729555917435306
+          ],
+          "angle_deg": 86.893692508019228,
+          "joinDistance_mm": 5.4183356569647714,
+          "param": 4.2476771084387792,
+          "atJoin": false
+        },
+        "predictedMismatch_mm": 0.0017664419845857537,
+        "crossingStations_mm": [
+          57.396191489295347,
+          57.394425047310762
+        ],
+        "minJoinDistance_mm": 5.4183356569647714,
+        "crossingToPolylineVertex_mm": 0.0046917316969512513,
+        "predictedPieces": [
+          {
+            "component": 1,
+            "length": 22.608799606457826
+          },
+          {
+            "component": 1,
+            "length": 22.608799606457826
+          },
+          {
+            "component": 1,
+            "length": 22.608799606457826
+          },
+          {
+            "component": 2,
+            "length": 33.409312626846429
+          },
+          {
+            "component": 3,
+            "length": 20.47338154603964
+          },
+          {
+            "component": 3,
+            "length": 20.47338154603964
+          },
+          {
+            "component": 3,
+            "length": 5.4183356569647714
+          },
+          {
+            "component": 4,
+            "length": 33.409312626846436
+          }
+        ],
+        "crackToNominalRing_mm": [
+          14.603895319834233,
+          41.733677739566474,
+          87.805071423384362
+        ],
+        "tipToRingPolygon_mm": [
+          14.604542690541956,
+          41.734782689250679,
+          87.80648647840944
+        ],
+        "envelopeProbe": [
+          128.39660097116803,
+          70.032767624516651
+        ],
+        "holeCentresInside": [
+          true,
+          false,
+          false
+        ]
+      },
+      "predictions": {
+        "K9_tip15_vs_3R": false,
+        "clearanceHoldTipGuide": true,
+        "guardPass": false,
+        "guardGap_mm": [
+          -0.39610468016576661,
+          26.733677739566474,
+          72.805071423384362
+        ],
+        "ring1VerticesWithin15mm_parentPolygon": 3,
+        "legacyOwnerFree15_pass_ifPolygonsUnchanged": false
+      },
+      "envelope": {
+        "ok": true,
+        "reason": "",
+        "T": [
+          118.74660097116804,
+          70.032767624516651
+        ],
+        "c": [
+          152.4,
+          69.85
+        ],
+        "rT": 15,
+        "rR": 19.05,
+        "b": 1,
+        "r1": 16,
+        "r2": 20.05,
+        "d": 33.653895319834234,
+        "alpha": 0.12063506520942978,
+        "u": [
+          0.99998525308890551,
+          -0.0054308014801763942
+        ],
+        "components": [
+          {
+            "id": 1,
+            "type": "arc",
+            "name": "ringArc",
+            "centre": [
+              152.4,
+              69.85
+            ],
+            "radius": 20.05,
+            "theta0": -1.696862220180509,
+            "theta1": 1.6860005638281435,
+            "P0": [
+              149.87906860218689,
+              49.959112516342564
+            ],
+            "P1": [
+              150.095261041247,
+              89.7670951278545
+            ],
+            "length": 67.82639881937348
+          },
+          {
+            "id": 2,
+            "type": "seg",
+            "name": "tangentPlus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              150.095261041247,
+              89.7670951278545
+            ],
+            "P1": [
+              116.90740778712573,
+              85.926708873677356
+            ],
+            "length": 33.409312626846429
+          },
+          {
+            "id": 3,
+            "type": "arc",
+            "name": "tipArc",
+            "centre": [
+              118.74660097116804,
+              70.032767624516651
+            ],
+            "radius": 16,
+            "theta0": 1.6860005638281435,
+            "theta1": 4.5863230869990774,
+            "P0": [
+              116.90740778712573,
+              85.926708873677356
+            ],
+            "P1": [
+              116.73488514248923,
+              54.159740206136661
+            ],
+            "length": 46.405160370734947
+          },
+          {
+            "id": 4,
+            "type": "seg",
+            "name": "tangentMinus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              116.73488514248923,
+              54.159740206136661
+            ],
+            "P1": [
+              149.87906860218689,
+              49.959112516342564
+            ],
+            "length": 33.409312626846436
+          }
+        ],
+        "uPerp": [
+          0.0054308014801763942,
+          0.99998525308890551
+        ],
+        "phi": -0.0054308281761827346,
+        "nuPlus": [
+          -0.11494957400264384,
+          0.99337132807254425
+        ],
+        "nuMinus": [
+          -0.12573223929242505,
+          -0.99206421364874964
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.90740778712573,
+            85.926708873677356
+          ],
+          "Aminus": [
+            116.73488514248923,
+            54.159740206136661
+          ],
+          "Bplus": [
+            150.095261041247,
+            89.7670951278545
+          ],
+          "Bminus": [
+            149.87906860218689,
+            49.959112516342564
+          ]
+        },
+        "perimeter": 181.0501844438013,
+        "area": 2255.6066513279129,
+        "tangentLength": 33.409312626846436,
+        "areaClosedForm": 2255.6066513279129,
+        "quad": [
+          [
+            116.90740778712573,
+            85.926708873677356
+          ],
+          [
+            150.095261041247,
+            89.7670951278545
+          ],
+          [
+            149.87906860218689,
+            49.959112516342564
+          ],
+          [
+            116.73488514248923,
+            54.159740206136661
+          ]
+        ]
+      },
+      "legacyGuardGap_mm": [
+        -0.39610468016576661,
+        26.733677739566474,
+        72.805071423384362
+      ]
+    },
+    "soft1": {
+      "family": "ENVELOPE",
+      "pass": false,
+      "gates": {
+        "D01_legacyGuardFailsExactlyOneRing": true,
+        "D02_envelopeNonDegenerate": true,
+        "D03_tipGuideInsideWithBuffer": true,
+        "D04_ringDiskInsideWithBuffer": true,
+        "D05_ringContourToBoundaryAtLeastBuffer": true,
+        "D06_otherRingsOutsideWithMargin": true,
+        "D07_insidePlateWithMargin": true,
+        "D08_collarInsideWithBuffer": true,
+        "D09_centrelineCrossesOnce": true,
+        "D10_bankCrossingsPaired": true,
+        "D11_predictedMismatchAtMost2w": true,
+        "D12_crossingsAwayFromJoins": true,
+        "D13_crossingAwayFromPolylineVertices": false,
+        "D14_envelopeCadEdgesNotShort": true,
+        "D15_noArtificialCircleInside": true,
+        "D16_crackClearOfRingContours": true,
+        "D17_envelopeProbeExists": true,
+        "D18_qSupportClearOfRingPolygons": true,
+        "D19_collarClearOfRingPolygons": true
+      },
+      "failedGates": [
+        "D13_crossingAwayFromPolylineVertices"
+      ],
+      "info": {
+        "envelopeArea_mm2": 2276.688699450021,
+        "envelopeAreaClosedForm_mm2": 2276.68869945002,
+        "perimeter_mm": 182.21978489440369,
+        "tangentLength_mm": 34.002556649970678,
+        "alpha_deg": 6.7924247944961014,
+        "d_mm": 34.242902311785215,
+        "radii_mm": [
+          16,
+          20.05
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.4241069615706,
+            86.095352529937671
+          ],
+          "Aminus": [
+            116.10891800392925,
+            54.321518867289853
+          ],
+          "Bplus": [
+            150.22623491092608,
+            89.781814903252624
+          ],
+          "Bminus": [
+            149.83126374838176,
+            49.965229594747072
+          ]
+        },
+        "legacyRefinedUnionArea_mm2": 1846.9501750270736,
+        "additionalRefinedArea_mm2": 429.73852442294742,
+        "additionalT3Estimate": 441.0838271230956,
+        "tipGuideBuffer_mm": 0.99999999999999822,
+        "ringDiskBuffer_mm": 1,
+        "ringPolygonToBoundary_mm": 0.99999999999998934,
+        "otherRingMargins_mm": [
+          11.70000000000001,
+          62.5
+        ],
+        "plateMargins_mm": [
+          102.15878234437274,
+          335.54999999999995,
+          49.8,
+          113.3
+        ],
+        "bbox_mm": [
+          102.15878234437274,
+          172.45000000000002,
+          49.8,
+          89.899999999999991
+        ],
+        "collarBuffer_mm": 12.7,
+        "centrelineCrossing": {
+          "segment": 9,
+          "xi": 0.99747621826156108,
+          "component": 3,
+          "point": [
+            110.87995026617568,
+            55.941205135195368
+          ],
+          "angle_deg": 85.64843458149663,
+          "joinDistance_mm": 5.501130044730786,
+          "param": 4.2400987362570195,
+          "atJoin": false
+        },
+        "upperCrossing": {
+          "segment": 9,
+          "xi": 0.99778727345712881,
+          "component": 3,
+          "point": [
+            110.86209306769844,
+            55.950341612351394
+          ],
+          "angle_deg": 85.576604353355876,
+          "joinDistance_mm": 5.5211888284670181,
+          "param": 4.238845062273505,
+          "atJoin": false
+        },
+        "lowerCrossing": {
+          "segment": 9,
+          "xi": 0.99717137850307325,
+          "component": 3,
+          "point": [
+            110.89781719974772,
+            55.932091920641788
+          ],
+          "angle_deg": 85.720257957757042,
+          "joinDistance_mm": 5.481073174400521,
+          "param": 4.2413522906526611,
+          "atJoin": false
+        },
+        "predictedMismatch_mm": 0.00246357981622225,
+        "crossingStations_mm": [
+          57.391149093828517,
+          57.388685514012295
+        ],
+        "minJoinDistance_mm": 5.481073174400521,
+        "crossingToPolylineVertex_mm": 0.010082696079592779,
+        "predictedPieces": [
+          {
+            "component": 1,
+            "length": 22.580931598827803
+          },
+          {
+            "component": 1,
+            "length": 22.580931598827803
+          },
+          {
+            "component": 1,
+            "length": 22.580931598827803
+          },
+          {
+            "component": 2,
+            "length": 34.002556649970685
+          },
+          {
+            "component": 3,
+            "length": 20.475343984755938
+          },
+          {
+            "component": 3,
+            "length": 20.475343984755938
+          },
+          {
+            "component": 3,
+            "length": 5.481073174400521
+          },
+          {
+            "component": 4,
+            "length": 34.002556649970685
+          }
+        ],
+        "crackToNominalRing_mm": [
+          15.192902311785215,
+          41.931197203339025,
+          87.843014112104527
+        ],
+        "tipToRingPolygon_mm": [
+          15.195014513157503,
+          41.935874654558283,
+          87.843348018520331
+        ],
+        "envelopeProbe": [
+          127.80878234437274,
+          70.189664826593926
+        ],
+        "holeCentresInside": [
+          true,
+          false,
+          false
+        ]
+      },
+      "predictions": {
+        "K9_tip15_vs_3R": true,
+        "clearanceHoldTipGuide": false,
+        "guardPass": false,
+        "guardGap_mm": [
+          0.19290231178521466,
+          26.931197203339025,
+          72.843014112104527
+        ],
+        "ring1VerticesWithin15mm_parentPolygon": 0,
+        "legacyOwnerFree15_pass_ifPolygonsUnchanged": true
+      },
+      "envelope": {
+        "ok": true,
+        "reason": "",
+        "T": [
+          118.15878234437274,
+          70.189664826593926
+        ],
+        "c": [
+          152.4,
+          69.85
+        ],
+        "rT": 15,
+        "rR": 19.05,
+        "b": 1,
+        "r1": 16,
+        "r2": 20.05,
+        "d": 34.242902311785215,
+        "alpha": 0.11855017685805617,
+        "u": [
+          0.99995080276366155,
+          -0.009919276803737255
+        ],
+        "components": [
+          {
+            "id": 1,
+            "type": "arc",
+            "name": "ringArc",
+            "centre": [
+              152.4,
+              69.85
+            ],
+            "radius": 20.05,
+            "theta0": -1.6992659431268928,
+            "theta1": 1.6794270641790126,
+            "P0": [
+              149.83126374838176,
+              49.965229594747072
+            ],
+            "P1": [
+              150.22623491092608,
+              89.781814903252624
+            ],
+            "length": 67.742794796483409
+          },
+          {
+            "id": 2,
+            "type": "seg",
+            "name": "tangentPlus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              150.22623491092608,
+              89.781814903252624
+            ],
+            "P1": [
+              116.4241069615706,
+              86.095352529937671
+            ],
+            "length": 34.002556649970685
+          },
+          {
+            "id": 3,
+            "type": "arc",
+            "name": "tipArc",
+            "centre": [
+              118.15878234437274,
+              70.189664826593926
+            ],
+            "radius": 16,
+            "theta0": 1.6794270641790126,
+            "theta1": 4.5839193640526936,
+            "P0": [
+              116.4241069615706,
+              86.095352529937671
+            ],
+            "P1": [
+              116.10891800392925,
+              54.321518867289853
+            ],
+            "length": 46.471876797978894
+          },
+          {
+            "id": 4,
+            "type": "seg",
+            "name": "tangentMinus",
+            "centre": [],
+            "radius": [],
+            "theta0": [],
+            "theta1": [],
+            "P0": [
+              116.10891800392925,
+              54.321518867289853
+            ],
+            "P1": [
+              149.83126374838176,
+              49.965229594747072
+            ],
+            "length": 34.002556649970685
+          }
+        ],
+        "uPerp": [
+          0.009919276803737255,
+          0.99995080276366155
+        ],
+        "phi": -0.0099194394739401687,
+        "nuPlus": [
+          -0.10841721142513361,
+          0.99410548145898392
+        ],
+        "nuMinus": [
+          -0.12811652127771792,
+          -0.99175912245650466
+        ],
+        "tangentPoints": {
+          "Aplus": [
+            116.4241069615706,
+            86.095352529937671
+          ],
+          "Aminus": [
+            116.10891800392925,
+            54.321518867289853
+          ],
+          "Bplus": [
+            150.22623491092608,
+            89.781814903252624
+          ],
+          "Bminus": [
+            149.83126374838176,
+            49.965229594747072
+          ]
+        },
+        "perimeter": 182.21978489440369,
+        "area": 2276.688699450021,
+        "tangentLength": 34.002556649970678,
+        "areaClosedForm": 2276.68869945002,
+        "quad": [
+          [
+            116.4241069615706,
+            86.095352529937671
+          ],
+          [
+            150.22623491092608,
+            89.781814903252624
+          ],
+          [
+            149.83126374838176,
+            49.965229594747072
+          ],
+          [
+            116.10891800392925,
+            54.321518867289853
+          ]
+        ]
+      },
+      "legacyGuardGap_mm": [
+        0.19290231178521466,
+        26.931197203339025,
+        72.843014112104527
+      ]
+    }
+  }
+}

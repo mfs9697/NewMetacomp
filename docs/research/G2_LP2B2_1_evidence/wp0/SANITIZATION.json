@@ -1,0 +1,70 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "LP2B2_ARCHIVES_WP0.json",
+   "sourceSHA256": "38fa66858625c07e5aa9bf0be8608d8db52625508c96c9a8f6cc5c383cab3952",
+   "publishedSHA256": "38fa66858625c07e5aa9bf0be8608d8db52625508c96c9a8f6cc5c383cab3952",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_PROTECTED_WP0.json",
+   "sourceSHA256": "611656f5f17888dbd896c28689321f4f80b62e27adbd6c7d5993182423df5d61",
+   "publishedSHA256": "611656f5f17888dbd896c28689321f4f80b62e27adbd6c7d5993182423df5d61",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_PROTECTED_WP0_attempt1_GO_scan_too_broad.json",
+   "sourceSHA256": "48c38a00651b66c43239ce58640b76558f568acf3babdf4ae9a416e52d0c65e8",
+   "publishedSHA256": "48c38a00651b66c43239ce58640b76558f568acf3babdf4ae9a416e52d0c65e8",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_S12_CANDIDATES_INDEPENDENT.json",
+   "sourceSHA256": "4a7311567bcf506a78a5ef24e54074b4d5351247ddd8ca557ec03565a1de30ea",
+   "publishedSHA256": "4a7311567bcf506a78a5ef24e54074b4d5351247ddd8ca557ec03565a1de30ea",
+   "replacements": {}
+  },
+  {
+   "file": "make_supplement_record.py",
+   "sourceSHA256": "1cd0d8be08c2a562862658dfdcd7f9e6f53fcf86f22589e2a6c8bcef58b72ec9",
+   "publishedSHA256": "1cd0d8be08c2a562862658dfdcd7f9e6f53fcf86f22589e2a6c8bcef58b72ec9",
+   "replacements": {}
+  },
+  {
+   "file": "s_wp0_freeze.m",
+   "sourceSHA256": "d05735a280979ca00e70da0525b2a5a4a3e28b92c1b2e2eefd84a25d84f30419",
+   "publishedSHA256": "38fc879d8bff791d31ab4106d069a45d01a8fd11e138939a2507d4910381f815",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_wp0_freeze.log",
+   "sourceSHA256": "efff619a164ea095a1bd53b19e39e2ebe8fd78377d2b41ee001cc99150d5d087",
+   "publishedSHA256": "fdad648a12f53a0dac963aae7b1596051018080518ce130555e8e9385a4831db",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "S12_CANDIDATES.json",
+   "sourceSHA256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b",
+   "publishedSHA256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b",
+   "replacements": {}
+  },
+  {
+   "file": "S12_CANDIDATES_RAW_INDEX.json",
+   "sourceSHA256": "c08f4857b41024a8c20358fdf6ee1c18005d0e1469a84c2eb11e0945ad732230",
+   "publishedSHA256": "c08f4857b41024a8c20358fdf6ee1c18005d0e1469a84c2eb11e0945ad732230",
+   "replacements": {}
+  },
+  {
+   "file": "ISSUE_85.reduced.json",
+   "sourceSHA256": "9abc16d4ef74e510a3d46551470893b95270cd177b628fda3e33a6f8d13285c6",
+   "publishedSHA256": "642f07806b06ec6f2b283913dfcef22c17fbede0dcd977e1f954aadbd89d5fd9",
+   "replacements": {}
+  }
+ ]
+}

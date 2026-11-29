@@ -1,0 +1,206 @@
+{
+  "schema": "NewMetacomp.G2.LP2B2_1.Tests.v1",
+  "physicalSolves": 0,
+  "meshesGenerated": 0,
+  "tests": [
+    {
+      "name": "T01_regularTangencyOrientationArea",
+      "pass": true,
+      "info": {
+        "area": 2282.3242105051613,
+        "closedForm": 2282.3242105051613,
+        "alpha_deg": 6.76119548587013
+      }
+    },
+    {
+      "name": "T02_equalRadii",
+      "pass": true,
+      "info": {
+        "area": 2645.442360233099
+      }
+    },
+    {
+      "name": "T03_containmentHold",
+      "pass": true,
+      "info": {
+        "reason": "HOLD_ENVELOPE_CONTAINMENT"
+      }
+    },
+    {
+      "name": "T04_wrongInputsHold",
+      "pass": true,
+      "info": {
+        "cases": 4
+      }
+    },
+    {
+      "name": "T05_separatedIsLegacy",
+      "pass": true,
+      "info": {
+        "gap": 4.182521512257626
+      }
+    },
+    {
+      "name": "T06_nearTouchEnvelopeDesignPasses",
+      "pass": false,
+      "info": {
+        "gap": 0.30986702626582385,
+        "heading": 62.069999999999993
+      }
+    },
+    {
+      "name": "T07_overlapEnvelopeDesignPasses",
+      "pass": true,
+      "info": {
+        "gap": -0.49999999999998934,
+        "heading": -38.028917957574706
+      }
+    },
+    {
+      "name": "T08_crossingAtJoinFlagged",
+      "pass": true,
+      "info": {
+        "n": 2
+      }
+    },
+    {
+      "name": "T09_tangentSegmentCrossing",
+      "pass": true,
+      "info": {
+        "angle": 60.000000000000036
+      }
+    },
+    {
+      "name": "T10_mismatchEquals2wCotBeta",
+      "pass": true,
+      "info": {
+        "beta": [
+          30,
+          45,
+          80
+        ],
+        "mismatch": [
+          0.069282032302758575,
+          0.03999999999999871,
+          0.0070530792283394535
+        ]
+      }
+    },
+    {
+      "name": "T11_twoFailingRingsUnsupported",
+      "pass": true,
+      "info": {
+        "gaps": [
+          -1.7210655913313424,
+          -1.7210655913313424,
+          44.730962167264735
+        ]
+      }
+    },
+    {
+      "name": "T12_ring2TooCloseFailsD06",
+      "pass": true,
+      "info": {
+        "margins": [
+          -0.94999999999999574,
+          62.5
+        ]
+      }
+    },
+    {
+      "name": "T13_b1DegenerateCrossingHoldsBeforeCad",
+      "pass": true,
+      "info": {
+        "stage": "HOLD_GUIDE_CROSSING_UNPAIRED",
+        "message": "Forced-pair mismatch 0.00237 mm (limit 2w), min seed spacing 0.00804 mm (limit Hmin).",
+        "seedStationMismatchForced_mm": 0.002374740089003069,
+        "minSeedSpacing_mm": 0.0080430392639459156,
+        "guideCrossingPairs": 1,
+        "envelopeCrossingPairs": 1
+      }
+    },
+    {
+      "name": "T13b_cadInsertionCodeControlArc",
+      "pass": true,
+      "info": {
+        "stage": "CAD_ONLY_READY",
+        "message": "CAD built and faces identified; no mesh generated.",
+        "seedStationMismatchForced_mm": 0.002619549516722941,
+        "minSeedSpacing_mm": 0.35033272092737555,
+        "guideCrossingPairs": 1,
+        "envelopeCrossingPairs": 1,
+        "cadFaces": 5,
+        "cadEdges": 436,
+        "faceIDs": {
+          "rings": [
+            2,
+            3,
+            4
+          ],
+          "envelope": 5,
+          "exterior": 1
+        },
+        "envelopeProbe": [
+          125.81893588019793,
+          66.719720871857632
+        ],
+        "cadChecks": {
+          "crossingSeedsAreVertices": true,
+          "exactlyOneDroppedPiece": true,
+          "noEdgeWithEqualLabels": true,
+          "labelsExactly0to5": true,
+          "allFaceAreasPositive": true,
+          "partitionAreaIdentity": true,
+          "ringFaceAreasExact": true,
+          "envelopeFaceBelowEnvelopeMinusRing": true
+        },
+        "faceArea_mm2": [
+          98417.032000712,
+          1013.4149581949955,
+          1013.4149581949955,
+          1013.4149581949955,
+          1351.491482667135
+        ],
+        "minNewEdge_mm": 8.3107248609619457,
+        "droppedLength_mm": 0.040085425814460507,
+        "crossingVertexDeviation_mm": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "T14_cadOnlyTangentSegmentCrossing",
+      "pass": false,
+      "info": {
+        "found": false
+      }
+    },
+    {
+      "name": "T15_legacyTipGuideRefused",
+      "pass": true,
+      "info": {
+        "id": "G2LP2B2:HOLD_LEGACY_TIP_GUIDE"
+      }
+    },
+    {
+      "name": "T16_phaseAuditCopyControl",
+      "pass": true,
+      "info": {
+        "inherited": true,
+        "copy15": true,
+        "copy3p3": true
+      }
+    },
+    {
+      "name": "T17_ownerRadiusArithmetic",
+      "pass": true,
+      "info": {
+        "minVertex_mm": 14.940111512872264
+      }
+    }
+  ],
+  "passed": 16,
+  "total": 18,
+  "pass": false
+}

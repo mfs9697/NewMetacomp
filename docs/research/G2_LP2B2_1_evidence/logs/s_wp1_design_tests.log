@@ -1,0 +1,29 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=c5348bceda0764b9005647c46c9a852d443a8273
+SOURCE_STATUS=[]
+DESIGN H family=ENVELOPE pass=0 failed=[D13_crossingAwayFromPolylineVertices] area=2267.572375 addArea=420.706 minJoin=5.2238 mis=0.00173 pieces=5.2238 K9pred=0 ownerPred=0
+DESIGN stiff13 family=ENVELOPE pass=0 failed=[D13_crossingAwayFromPolylineVertices] area=2269.362218 addArea=422.419 minJoin=4.8385 mis=0.001 pieces=4.8385 K9pred=0 ownerPred=0
+DESIGN soft2 family=ENVELOPE pass=0 failed=[D13_crossingAwayFromPolylineVertices] area=2255.606651 addArea=410.016 minJoin=5.4183 mis=0.00177 pieces=5.4183 K9pred=0 ownerPred=0
+DESIGN soft1 family=ENVELOPE pass=0 failed=[D13_crossingAwayFromPolylineVertices] area=2276.688699 addArea=429.739 minJoin=5.4811 mis=0.00246 pieces=5.4811 K9pred=1 ownerPred=1
+matlab.exe : WP1_ERROR MATLAB:nonExistentField: Unrecognized field name "cadFaces".
+At <scratch>\sr1\too
+ls\runml.ps1:12 char:3
++   & $exe -batch ("run('" + $Script.Replace("'", "''") + "')") *> $log
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WP1_ERROR MATLA...ame "cadFaces".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Unrecognized field name "cadFaces".
+
+Error in g2_lp2b2_tests>cadInfo (line 100)
+s=struct('stage',X.stage,'faces',X.summary.cadFaces,'edges',X.summary.cadEdges,'cadChecks',X.cad.checks,'faceArea_mm2',X.cad.faceArea_mm2, ...
+
+Error in g2_lp2b2_tests (line 62)
+r(end+1)=struct('name','T13_cadOnlyArcCrossingS11Geometry','pass',ok13,'info',cadInfo(X13));
+
+Error in s_wp1_design_tests (line 25)
+ T=g2_lp2b2_tests(C,prm,fullfile(ex,'outputs','g2_lp2b2_1_v1','wp1_tests_v1'));
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));

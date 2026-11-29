@@ -1,0 +1,799 @@
+{
+  "schema": "NewMetacomp.G2.LP2B2_1.S12Candidates.v1",
+  "physicalSolves": 0,
+  "meshes": 0,
+  "policySHA256": "8f31da2682093282cc17347deea0f4ad194670758d4e61fc87a5629878a278fa",
+  "token": "G2LP2B1S11|policy=8f31da2682093282cc17347deea0f4ad194670758d4e61fc87a5629878a278fa|g2source=7e5683703bd104547ef5d013aa0253ad2819b59dc58693957e2d04b4707f0947|lp2source=357dfdcdb576d2866b9d1b41a14265300a14c30700d6475f995881041ba822ca|lp2a2source=f1d7e4d67b91968e16ebaead13be86667c7776ce48971ed5206c7f136fae7afd|lp2a3source=fa3bcecfa9cd3044253d5a72253e2058bccd044d32345f51650dcd775f42e002|lp2b1source=9c7a1260e3bde5b59e1d93c47bc99cc4d7b89f9b0cc6e874572fb378f1717bee|lp2b1eqsource=74a0edd827daca5714a1347705abc1429a7a573116ad3c438f9e5a1c12dfbf1f|closure=76614f269810c6970544bca0c1c0f84ebf9131935554ebd75e57e24f819f65f7|lp2b1s10source=d544fcfde1cfaa1e7118e0c5959551bdddb1cd477739bcf55376c45fe8388ab9|lp2b1s11source=f8e4af867c0ff7001276e851f705a58c5fd96eebc7a82c7d90ed0cae670f3f6b|campaignsource=b3d2e65b0ce3c6cb30edda1c3636145520086f48e972113db02296a98c9c667a|parent=1d0a8e23de1932e246bd02824a9bdd0a210f54ef384f8d77acfaf12d7086ed22|qualification=c5e484c07ab8c9bfdf2cdf70737ecf3f9bb3ea038f27a619f3dea5af96c2464f|s10campaign=76a082d123e9a058d5f6c20c20415400bbeae2c1e569bb93b88373bbe5ac75c9|case=soft1|state=S11|admissions=1|seed=0.40|campaign=G2-LP2B1-S11-001|run=run_lp2b1_s11_v1",
+  "a3PolicyCaps": {
+    "firstStateIndex": 9,
+    "maxStateIndex": 11,
+    "statesPerCaseMax": 3,
+    "maxAdmissions": 12,
+    "initialArc_mm": 25.4,
+    "increment_mm": 4,
+    "maxArcLength_mm": 69.4,
+    "arcByState_mm": {
+      "S9": 61.4,
+      "S10": 65.4,
+      "S11": 69.4
+    },
+    "adaptiveStep": false,
+    "retry": false,
+    "resumption": false,
+    "informationOnlyForecast": "S12 (geometry only, no admission, mesh or FEM; outside the campaign)"
+  },
+  "forecastCaps": {
+    "firstStateIndex": 9,
+    "maxStateIndex": 12,
+    "statesPerCaseMax": 3,
+    "maxAdmissions": 12,
+    "initialArc_mm": 25.4,
+    "increment_mm": 4,
+    "maxArcLength_mm": 73.4,
+    "arcByState_mm": {
+      "S9": 61.4,
+      "S10": 65.4,
+      "S11": 69.4
+    },
+    "adaptiveStep": false,
+    "retry": false,
+    "resumption": false,
+    "informationOnlyForecast": "S12 (geometry only, no admission, mesh or FEM; outside the campaign)"
+  },
+  "cases": {
+    "H": {
+      "id": "H",
+      "mask": [
+        0,
+        0,
+        0
+      ],
+      "ratio": 1,
+      "stateFile": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/H/S11/STATE.mat",
+      "terminalFile": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/H/TERMINAL.mat",
+      "stateSHA256": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+      "terminalSHA256": "5dfc398f5ecf4881c9177d0f0be775331f7a475ea124e2f7acc255ceb038d197",
+      "stateManifestOK": true,
+      "terminalManifestOK": true,
+      "parentPinIssue": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+      "parentPinIssueHexDigits": 64,
+      "parentEqualsIssuePin": true,
+      "parentIssuePinIsTranscriptionOfRecord": false,
+      "terminalEqualsIssuePin": true,
+      "links": {
+        "mesh": true,
+        "phase": true,
+        "solution": true
+      },
+      "linkedSHA256": {
+        "MESH": "17d94c5a5c37cb0701f04f382b895b7ca324104e1de8a28fc05eb92d210a7954",
+        "PHASE": "e08a767fb5aae49c0db50ec91bc20290feb83dc4a840a975602484e9264aec8c",
+        "SOLUTION": "72746015934f9827618b763ef9d8f809af3e351e0bffe5b6a0a5475b99b9bbbd"
+      },
+      "terminal": {
+        "classification": "CAMPAIGN_LIMIT_REACHED",
+        "parentEqualsState": true,
+        "informationOnly": true,
+        "interfaceEncounter": false,
+        "physicalArrest": false,
+        "lastAcceptedState": 11,
+        "candidateClassification": "PASSIVE_CONTOUR_APPROACH"
+      },
+      "parent": {
+        "stateIndex": 11,
+        "caseId": "H",
+        "mask": [
+          0,
+          0,
+          0
+        ],
+        "ratio": 1,
+        "arc_mm": 69.4,
+        "tip_mm": [
+          116.53715206030587,
+          66.634693166819289
+        ],
+        "tangent": [
+          0.4505451123757801,
+          0.89275366239198117
+        ],
+        "KI": 0.010966585950524308,
+        "KII": 0.00011415365460466159,
+        "MTS_deg": -1.1925078331893162
+      },
+      "forecast": {
+        "polylineBitwiseEqualsTerminal": true,
+        "vertices": 14,
+        "arc_mm": 73.4,
+        "tip_mm": [
+          118.41326101517032,
+          70.167427969982043
+        ],
+        "tangent": [
+          0.46902723871611296,
+          0.88318370079068964
+        ],
+        "heading_deg": 62.028828993052535,
+        "mtsTheta_deg": -1.1925078331893162,
+        "mtsStatus": "OK",
+        "mtsStationarity": 2.4714698002588822E-18,
+        "tipEqualsIssuePin": true,
+        "parentPolylinePrefix": true
+      },
+      "legacy": {
+        "clearancePass": false,
+        "clearanceReasons": [
+          "HOLD_TIP_GUIDE"
+        ],
+        "clearanceMetricsEqualTerminal": true,
+        "classification": "PASSIVE_CONTOUR_APPROACH",
+        "classificationEqualsTerminal": true,
+        "guardGap_mm": [
+          -0.061778697038750607,
+          26.807115488567916,
+          72.7828499284687
+        ],
+        "guardPass": false,
+        "guardConstraints": {
+          "object": "ring1",
+          "type": "NUMERICAL_RING",
+          "guard": "guideRingGap1mm",
+          "margin_mm": -1.0617786970387506
+        },
+        "gap1EqualsIssuePin": true,
+        "ring1NominalEqualsIssuePin": true,
+        "metrics": {
+          "segmentToRingPolygon_mm": [
+            14.940111512872264,
+            41.810115985022925,
+            87.783535525841543
+          ],
+          "segmentToHolePolygon_mm": [
+            27.638561869817543,
+            54.5081002813736,
+            100.48306803594248
+          ],
+          "tipToRingPolygon_mm": [
+            14.940111512872264,
+            41.810115985022925,
+            87.783535525841543
+          ],
+          "tipToHolePolygon_mm": [
+            27.638561869817543,
+            54.5081002813736,
+            100.48306803594248
+          ],
+          "segmentToNominalRing_mm": [
+            14.938221302961249,
+            41.807115488567916,
+            87.7828499284687
+          ],
+          "tipToNominalRing_mm": [
+            14.938221302961249,
+            41.807115488567916,
+            87.7828499284687
+          ],
+          "guideRingMargin_mm": [
+            -0.061778697038750607,
+            26.807115488567916,
+            72.7828499284687
+          ],
+          "qRingMargin_mm": [
+            11.33822130296125,
+            38.207115488567915,
+            84.182849928468713
+          ],
+          "segmentPlate_mm": [
+            116.53715206030587,
+            389.58673898482971,
+            66.634693166819289,
+            133.03257203001795
+          ],
+          "tipPlate_mm": [
+            118.41326101517032,
+            389.58673898482971,
+            70.167427969982043,
+            133.03257203001795
+          ],
+          "guidePlateMargin_mm": [
+            103.41326101517032,
+            374.58673898482971,
+            55.167427969982043,
+            118.03257203001795
+          ],
+          "qPlateMargin_mm": [
+            114.81326101517033,
+            385.98673898482969,
+            66.567427969982049,
+            129.43257203001795
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999982,
+          "tipEarlierSegment_mm": 7.9995668151128179,
+          "rimEarlierMargin_mm": 4.35572016455186,
+          "miterDenominator": 1.9997834134204449
+        }
+      },
+      "pass": true
+    },
+    "stiff13": {
+      "id": "stiff13",
+      "mask": [
+        1,
+        0,
+        1
+      ],
+      "ratio": 2,
+      "stateFile": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/stiff13/S11/STATE.mat",
+      "terminalFile": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/stiff13/TERMINAL.mat",
+      "stateSHA256": "dfe386d5a48f0421489715a2b050b8dda960c5535c8b6c53151441107160599f",
+      "terminalSHA256": "26dd99bdca58f8096fbc462ca84b78b612c4401387be72542bb13c413c36ac07",
+      "stateManifestOK": true,
+      "terminalManifestOK": true,
+      "parentPinIssue": "dfe386d5a48f0421489715a2b050b8dda960c5535c8b6c53151441107160599f",
+      "parentPinIssueHexDigits": 64,
+      "parentEqualsIssuePin": true,
+      "parentIssuePinIsTranscriptionOfRecord": false,
+      "terminalEqualsIssuePin": true,
+      "links": {
+        "mesh": true,
+        "phase": true,
+        "solution": true
+      },
+      "linkedSHA256": {
+        "MESH": "3d511a0368357c28d937fd0e8e6f54d5fbc82a9bd90305751db772fdd2aae7af",
+        "PHASE": "83d74b1eb8718c269d58927755b7a8510b85cb6f1bc3f0d70f345af9f54edf7d",
+        "SOLUTION": "9440946e024cd1c40a7e5bad02bd0467af10c92748b422f1735be2306e37040c"
+      },
+      "terminal": {
+        "classification": "CAMPAIGN_LIMIT_REACHED",
+        "parentEqualsState": true,
+        "informationOnly": true,
+        "interfaceEncounter": false,
+        "physicalArrest": false,
+        "lastAcceptedState": 11,
+        "candidateClassification": "INTERFACE_APPROACH"
+      },
+      "parent": {
+        "stateIndex": 11,
+        "caseId": "stiff13",
+        "mask": [
+          1,
+          0,
+          1
+        ],
+        "ratio": 2,
+        "arc_mm": 69.4,
+        "tip_mm": [
+          116.62670713185807,
+          66.639759549372314
+        ],
+        "tangent": [
+          0.4267278278229607,
+          0.90438009761465743
+        ],
+        "KI": 0.010274212920575938,
+        "KII": 4.3289211327908371E-5,
+        "MTS_deg": -0.48279832124746269
+      },
+      "forecast": {
+        "polylineBitwiseEqualsTerminal": true,
+        "vertices": 14,
+        "arc_mm": 73.4,
+        "tip_mm": [
+          118.36404023088942,
+          70.24276852840778
+        ],
+        "tangent": [
+          0.434333274757836,
+          0.90075224475886506
+        ],
+        "heading_deg": 64.257123296561559,
+        "mtsTheta_deg": -0.48279832124746269,
+        "mtsStatus": "OK",
+        "mtsStationarity": 1.3190700802162294E-18,
+        "tipEqualsIssuePin": true,
+        "parentPolylinePrefix": true
+      },
+      "legacy": {
+        "clearancePass": false,
+        "clearanceReasons": [
+          "HOLD_TIP_GUIDE"
+        ],
+        "clearanceMetricsEqualTerminal": true,
+        "classification": "INTERFACE_APPROACH",
+        "classificationEqualsTerminal": true,
+        "guardGap_mm": [
+          -0.011774069123074327,
+          26.772163246921693,
+          72.727105502766662
+        ],
+        "guardPass": false,
+        "guardConstraints": {
+          "object": "ring1",
+          "type": "PHYSICAL_INTERFACE",
+          "guard": "guideRingGap1mm",
+          "margin_mm": -1.0117740691230743
+        },
+        "gap1EqualsIssuePin": true,
+        "ring1NominalEqualsIssuePin": true,
+        "metrics": {
+          "segmentToRingPolygon_mm": [
+            14.991105940467143,
+            41.775746433552861,
+            87.72767829722487
+          ],
+          "segmentToHolePolygon_mm": [
+            27.688745646087295,
+            54.473315767326817,
+            100.42728919607721
+          ],
+          "tipToRingPolygon_mm": [
+            14.991105940467143,
+            41.775746433552861,
+            87.72767829722487
+          ],
+          "tipToHolePolygon_mm": [
+            27.688745646087295,
+            54.473315767326817,
+            100.42728919607721
+          ],
+          "segmentToNominalRing_mm": [
+            14.988225930876926,
+            41.772163246921693,
+            87.727105502766662
+          ],
+          "tipToNominalRing_mm": [
+            14.988225930876926,
+            41.772163246921693,
+            87.727105502766662
+          ],
+          "guideRingMargin_mm": [
+            -0.011774069123074327,
+            26.772163246921693,
+            72.727105502766662
+          ],
+          "qRingMargin_mm": [
+            11.388225930876926,
+            38.172163246921691,
+            84.127105502766668
+          ],
+          "segmentPlate_mm": [
+            116.62670713185807,
+            389.63595976911057,
+            66.639759549372314,
+            132.95723147159219
+          ],
+          "tipPlate_mm": [
+            118.36404023088942,
+            389.63595976911057,
+            70.24276852840778,
+            132.95723147159219
+          ],
+          "guidePlateMargin_mm": [
+            103.36404023088942,
+            374.63595976911057,
+            55.24276852840778,
+            117.95723147159219
+          ],
+          "qPlateMargin_mm": [
+            114.76404023088942,
+            386.03595976911055,
+            66.642768528407785,
+            129.3572314715922
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999951,
+          "tipEarlierSegment_mm": 7.9999289955454751,
+          "rimEarlierMargin_mm": 4.3560823449845172,
+          "miterDenominator": 1.9999644979302889
+        }
+      },
+      "pass": true
+    },
+    "soft2": {
+      "id": "soft2",
+      "mask": [
+        0,
+        1,
+        0
+      ],
+      "ratio": 0.5,
+      "stateFile": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/soft2/S11/STATE.mat",
+      "terminalFile": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/soft2/TERMINAL.mat",
+      "stateSHA256": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+      "terminalSHA256": "1866fee8fdd3fd576d72fd28b082f73d16e76b837103a5846b5520e982d55dc1",
+      "stateManifestOK": true,
+      "terminalManifestOK": true,
+      "parentPinIssue": "77f0916df6b2d8f42c007836ab163065c0bebecd94f333ac7fb0fb791d51c1a",
+      "parentPinIssueHexDigits": 63,
+      "parentEqualsIssuePin": false,
+      "parentIssuePinIsTranscriptionOfRecord": true,
+      "terminalEqualsIssuePin": true,
+      "links": {
+        "mesh": true,
+        "phase": true,
+        "solution": true
+      },
+      "linkedSHA256": {
+        "MESH": "e9feca6fce950adee83e97b492eb10526603fe4b8633cc980449431d748a8509",
+        "PHASE": "870c00a428766b55acdcf9514a98f1ce67a97330d1dd3815732930def5a0a2fb",
+        "SOLUTION": "e461cbecef6e8a5577e0dad4df25cbb64235948da3df1d7efb3917f6b2aab504"
+      },
+      "terminal": {
+        "classification": "CAMPAIGN_LIMIT_REACHED",
+        "parentEqualsState": true,
+        "informationOnly": true,
+        "interfaceEncounter": false,
+        "physicalArrest": false,
+        "lastAcceptedState": 11,
+        "candidateClassification": "PASSIVE_CONTOUR_APPROACH"
+      },
+      "parent": {
+        "stateIndex": 11,
+        "caseId": "soft2",
+        "mask": [
+          0,
+          1,
+          0
+        ],
+        "ratio": 0.5,
+        "arc_mm": 69.4,
+        "tip_mm": [
+          116.83486768985694,
+          66.519183149777575
+        ],
+        "tangent": [
+          0.45911519612860324,
+          0.88837674253876908
+        ],
+        "KI": 0.010958772455045965,
+        "KII": 0.00011674977976309677,
+        "MTS_deg": -1.2204832310417044
+      },
+      "forecast": {
+        "polylineBitwiseEqualsTerminal": true,
+        "vertices": 14,
+        "arc_mm": 73.4,
+        "tip_mm": [
+          118.74660097116804,
+          70.032767624516651
+        ],
+        "tangent": [
+          0.47793332032777541,
+          0.87839611868476952
+        ],
+        "heading_deg": 61.449489317267293,
+        "mtsTheta_deg": -1.2204832310417044,
+        "mtsStatus": "OK",
+        "mtsStationarity": 2.4732255705752887E-18,
+        "tipEqualsIssuePin": true,
+        "parentPolylinePrefix": true
+      },
+      "legacy": {
+        "clearancePass": false,
+        "clearanceReasons": [
+          "HOLD_TIP_GUIDE"
+        ],
+        "clearanceMetricsEqualTerminal": true,
+        "classification": "PASSIVE_CONTOUR_APPROACH",
+        "classificationEqualsTerminal": true,
+        "guardGap_mm": [
+          -0.39610468016576661,
+          26.733677739566474,
+          72.805071423384362
+        ],
+        "guardPass": false,
+        "guardConstraints": {
+          "object": "ring1",
+          "type": "NUMERICAL_RING",
+          "guard": "guideRingGap1mm",
+          "margin_mm": -1.3961046801657666
+        },
+        "gap1EqualsIssuePin": true,
+        "ring1NominalEqualsIssuePin": true,
+        "metrics": {
+          "segmentToRingPolygon_mm": [
+            14.604542690541956,
+            41.734782689250679,
+            87.80648647840944
+          ],
+          "segmentToHolePolygon_mm": [
+            27.304010740772028,
+            54.4340975236047,
+            100.50550984837966
+          ],
+          "tipToRingPolygon_mm": [
+            14.604542690541956,
+            41.734782689250679,
+            87.80648647840944
+          ],
+          "tipToHolePolygon_mm": [
+            27.304010740772028,
+            54.4340975236047,
+            100.50550984837966
+          ],
+          "segmentToNominalRing_mm": [
+            14.603895319834233,
+            41.733677739566474,
+            87.805071423384362
+          ],
+          "tipToNominalRing_mm": [
+            14.603895319834233,
+            41.733677739566474,
+            87.805071423384362
+          ],
+          "guideRingMargin_mm": [
+            -0.39610468016576661,
+            26.733677739566474,
+            72.805071423384362
+          ],
+          "qRingMargin_mm": [
+            11.003895319834234,
+            38.133677739566473,
+            84.205071423384368
+          ],
+          "segmentPlate_mm": [
+            116.83486768985694,
+            389.25339902883195,
+            66.519183149777575,
+            133.16723237548334
+          ],
+          "tipPlate_mm": [
+            118.74660097116804,
+            389.25339902883195,
+            70.032767624516651,
+            133.16723237548334
+          ],
+          "guidePlateMargin_mm": [
+            103.74660097116804,
+            374.25339902883195,
+            55.032767624516651,
+            118.16723237548334
+          ],
+          "qPlateMargin_mm": [
+            115.14660097116804,
+            385.65339902883193,
+            66.432767624516657,
+            129.56723237548334
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999973,
+          "tipEarlierSegment_mm": 7.9995462524811831,
+          "rimEarlierMargin_mm": 4.3556996019202252,
+          "miterDenominator": 1.9997731326745547
+        }
+      },
+      "pass": true
+    },
+    "soft1": {
+      "id": "soft1",
+      "mask": [
+        1,
+        0,
+        0
+      ],
+      "ratio": 0.5,
+      "stateFile": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/STATE.mat",
+      "terminalFile": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/TERMINAL.mat",
+      "stateSHA256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+      "terminalSHA256": "5f8ee80e44be22af5b327ac1df51bbb3d2691bd5c1905aafc39d96268cfad635",
+      "stateManifestOK": true,
+      "terminalManifestOK": true,
+      "parentPinIssue": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+      "parentPinIssueHexDigits": 64,
+      "parentEqualsIssuePin": true,
+      "parentIssuePinIsTranscriptionOfRecord": false,
+      "terminalEqualsIssuePin": true,
+      "links": {
+        "mesh": true,
+        "phase": true,
+        "solution": true
+      },
+      "linkedSHA256": {
+        "MESH": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7",
+        "PHASE": "cfc13ece06afd57c4a01e5ffa8327f54feb24077035ab4b5964eb789ff8c82fa",
+        "SOLUTION": "5d30980abb3e3dbc66510e29e57a70c0459d37aeff954d111cf878272cd228f2"
+      },
+      "terminal": {
+        "classification": "CAMPAIGN_LIMIT_REACHED",
+        "parentEqualsState": true,
+        "informationOnly": true,
+        "interfaceEncounter": false,
+        "physicalArrest": false,
+        "lastAcceptedState": 11,
+        "candidateClassification": "INTERFACE_APPROACH"
+      },
+      "parent": {
+        "stateIndex": 11,
+        "caseId": "soft1",
+        "mask": [
+          1,
+          0,
+          0
+        ],
+        "ratio": 0.5,
+        "arc_mm": 69.399999999999991,
+        "tip_mm": [
+          116.16893588019792,
+          66.719720871857632
+        ],
+        "tangent": [
+          0.46837176049321605,
+          0.88353149008537624
+        ],
+        "KI": 0.01163309020228721,
+        "KII": 0.00019336860848084071,
+        "MTS_deg": -1.903547690341306
+      },
+      "forecast": {
+        "polylineBitwiseEqualsTerminal": true,
+        "vertices": 14,
+        "arc_mm": 73.399999999999991,
+        "tip_mm": [
+          118.15878234437274,
+          70.189664826593926
+        ],
+        "tangent": [
+          0.49746161604370476,
+          0.86748598868407412
+        ],
+        "heading_deg": 60.167796513091915,
+        "mtsTheta_deg": -1.903547690341306,
+        "mtsStatus": "OK",
+        "mtsStationarity": 0,
+        "tipEqualsIssuePin": true,
+        "parentPolylinePrefix": true
+      },
+      "legacy": {
+        "clearancePass": true,
+        "clearanceReasons": [],
+        "clearanceMetricsEqualTerminal": true,
+        "classification": "INTERFACE_APPROACH",
+        "classificationEqualsTerminal": true,
+        "guardGap_mm": [
+          0.19290231178521466,
+          26.931197203339025,
+          72.843014112104527
+        ],
+        "guardPass": false,
+        "guardConstraints": {
+          "object": "ring1",
+          "type": "PHYSICAL_INTERFACE",
+          "guard": "guideRingGap1mm",
+          "margin_mm": -0.80709768821478534
+        },
+        "gap1EqualsIssuePin": true,
+        "ring1NominalEqualsIssuePin": true,
+        "metrics": {
+          "segmentToRingPolygon_mm": [
+            15.195014513157503,
+            41.935874654558283,
+            87.843348018520331
+          ],
+          "segmentToHolePolygon_mm": [
+            27.893285832042086,
+            54.6326334170064,
+            100.54312436077103
+          ],
+          "tipToRingPolygon_mm": [
+            15.195014513157503,
+            41.935874654558283,
+            87.843348018520331
+          ],
+          "tipToHolePolygon_mm": [
+            27.893285832042086,
+            54.6326334170064,
+            100.54312436077103
+          ],
+          "segmentToNominalRing_mm": [
+            15.192902311785215,
+            41.931197203339025,
+            87.843014112104527
+          ],
+          "tipToNominalRing_mm": [
+            15.192902311785215,
+            41.931197203339025,
+            87.843014112104527
+          ],
+          "guideRingMargin_mm": [
+            0.19290231178521466,
+            26.931197203339025,
+            72.843014112104527
+          ],
+          "qRingMargin_mm": [
+            11.592902311785215,
+            38.331197203339023,
+            84.243014112104532
+          ],
+          "segmentPlate_mm": [
+            116.16893588019792,
+            389.84121765562725,
+            66.719720871857632,
+            133.01033517340608
+          ],
+          "tipPlate_mm": [
+            118.15878234437274,
+            389.84121765562725,
+            70.189664826593926,
+            133.01033517340608
+          ],
+          "guidePlateMargin_mm": [
+            103.15878234437274,
+            374.84121765562725,
+            55.189664826593926,
+            118.01033517340608
+          ],
+          "qPlateMargin_mm": [
+            114.55878234437274,
+            386.24121765562722,
+            66.589664826593932,
+            129.41033517340608
+          ],
+          "nonadjacentSegment_mm": 3.9999999999999964,
+          "tipEarlierSegment_mm": 7.9988962460467805,
+          "rimEarlierMargin_mm": 4.3550495954858226,
+          "miterDenominator": 1.9994481610944164
+        }
+      },
+      "pass": true
+    }
+  },
+  "pass": true,
+  "order": [
+    "H",
+    "stiff13",
+    "soft2",
+    "soft1"
+  ],
+  "geometry": {
+    "centres_mm": [
+      [
+        152.4,
+        69.85
+      ],
+      [
+        152.4,
+        120.65
+      ],
+      [
+        152.4,
+        171.45
+      ]
+    ],
+    "ringR_mm": 19.05,
+    "holeR_mm": 6.35,
+    "plate_mm": [
+      508,
+      203.2
+    ],
+    "tipGuideRadius_mm": 15,
+    "guard": {
+      "function": "g2_lp2a3_guard",
+      "rule": "min_i(||tip - c_i|| - R_ring - 15 mm) >= 1 mm for EVERY ring i, irrespective of activation; evaluated on the full-precision candidate tip BEFORE any admission or mesh; exactly 1 mm passes, below fails; no rounding",
+      "minGap_mm": 1,
+      "guideRadius_mm": 15,
+      "ringR_mm": 19.05,
+      "objectTypes": "active ring -> PHYSICAL_INTERFACE (INTERFACE_APPROACH), passive ring -> NUMERICAL_RING (PASSIVE_CONTOUR_APPROACH); a proximity stop is neither an interface encounter nor crack arrest"
+    },
+    "qAnnuli_mm": [
+      [
+        0.4,
+        2.6
+      ],
+      [
+        0.2,
+        1
+      ],
+      [
+        0.4,
+        1.6
+      ],
+      [
+        0.8,
+        2.6
+      ],
+      [
+        1.2,
+        2.4
+      ]
+    ]
+  }
+}
