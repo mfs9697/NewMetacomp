@@ -104,11 +104,25 @@ for name, (kind, tag, fam) in MESH.items():
     ext = np.arange(ne) >= 2916; m12 = model(1.12)
     rc = float(np.corrcoef(np.log(m12[ext]), np.log(h[ext]))[0, 1]); ratioHM = h[ext] / m12[ext]
     pred = {str(g): int(round(2916 + np.sum((m12[ext] / model(g)[ext]) ** 2))) for g in (1.12, 1.10, 1.08)}
+    # fitted model (revision 2): h(x; g) = kappa * min(Hmax, min_f(h_f + (g - 1) d_f / c)); c (effective growth divisor: the mesher grows the size
+    # once per element row, about c * h apart) and kappa fitted by least squares on log h over the exterior elements at g = 1.12
+    def modelc(g, cc):
+        return np.minimum.reduce([np.full(ne, HMAX), 0.4 + (g - 1) * cC / cc, 0.2327 + (g - 1) * dHole / cc, 0.3238 + (g - 1) * dRim / cc, 1.5 + (g - 1) * dH15 / cc])
+    best = None
+    for cc in np.arange(0.30, 1.21, 0.01):
+        mm = modelc(1.12, cc)[ext]; lk = float(np.mean(np.log(h[ext]) - np.log(mm))); err = float(np.mean((np.log(h[ext]) - np.log(mm) - lk) ** 2))
+        if best is None or err < best[1]:
+            best = (float(cc), err, math.exp(lk))
+    cF = best[0]; mF = modelc(1.12, cF)
+    predF = {str(g): int(round(2916 + np.sum((mF[ext] / modelc(g, cF)[ext]) ** 2))) for g in (1.12, 1.10, 1.08)}
+    fitted = {'c': cF, 'kappa': best[2], 'rmsLogError': math.sqrt(best[1]), 'rmsLogError_c1': float(np.sqrt(np.mean((np.log(h[ext]) - np.log(m12[ext]) - np.mean(np.log(h[ext]) - np.log(m12[ext]))) ** 2))),
+              'logCorrelation': float(np.corrcoef(np.log(mF[ext]), np.log(h[ext]))[0, 1]), 'predictedT3': predF}
     crit = top[0]['midpoint_mm']; ci = int(np.argmin(np.linalg.norm(cen - np.array(crit), axis=1)))
     res['meshes'][name] = {'T3': int(ne), 'T3nodes': int(n3), 'maxEdgeRatio': float(ratio.max()), 'edgePairs': int(len(ratio)), **{f'edgePairsAbove{t}': int((ratio > t).sum()) for t in (1.4, 1.5, 1.6, 1.7, 1.8)},
                            'maxVertexRatio_informative': float(vr.max()), 'minAngle_deg': float(amin.min()), 'regions': tails, 'wakeProfile': prof, 'topPairs': top,
                            'model': {'logCorrelation_g1p12': rc, 'hOverModel_median': float(np.median(ratioHM)), 'hOverModel_p10_p90': [float(np.percentile(ratioHM, 10)), float(np.percentile(ratioHM, 90))],
-                                     'predictedT3': pred, 'atCriticalPair_model_h_mm': {str(g): float(model(g)[ci]) for g in (1.12, 1.10, 1.08)}}}
+                                     'predictedT3': pred, 'atCriticalPair_model_h_mm': {str(g): float(model(g)[ci]) for g in (1.12, 1.10, 1.08)}},
+                           'modelFitted': {**fitted, 'atCriticalPair_model_h_mm': {str(g): float(best[2] * modelc(g, cF)[ci]) for g in (1.12, 1.10, 1.08)}}}
     STORE[name] = {'mid': mid, 'ratio': ratio}
 e1 = np.array(res['meshes']['E1']['topPairs'][0]['midpoint_mm']); e2 = np.array(res['meshes']['E2']['topPairs'][0]['midpoint_mm'])
 res['E1E2criticalSeparation_mm'] = float(np.linalg.norm(e1 - e2))
@@ -122,5 +136,6 @@ json.dump(res, open(OUT, 'x', encoding='utf-8', newline='\n'), indent=1, default
 for n_, r in res['meshes'].items():
     t = r['topPairs'][0]
     print(f"{n_:12s} T3 {r['T3']} max {r['maxEdgeRatio']:.4f} >1.5 {r['edgePairsAbove1.5']} >1.7 {r['edgePairsAbove1.7']} top@({t['midpoint_mm'][0]:.1f},{t['midpoint_mm'][1]:.1f}) dC {t['distPolyline_mm']:.2f} {t['region']} "
-          f"size {t['decomposition']['sizeShare']:.2f} shape {t['decomposition']['shapeShare']:.2f} | model corr {r['model']['logCorrelation_g1p12']:.3f} h/model {r['model']['hOverModel_median']:.2f} pred {r['model']['predictedT3']} | near5 {near[n_]}")
+          f"size {t['decomposition']['sizeShare']:.2f} shape {t['decomposition']['shapeShare']:.2f} | model corr {r['model']['logCorrelation_g1p12']:.3f} pred {r['model']['predictedT3']} | "
+          f"fitted c {r['modelFitted']['c']:.2f} kappa {r['modelFitted']['kappa']:.2f} rms {r['modelFitted']['rmsLogError']:.3f} (c=1: {r['modelFitted']['rmsLogError_c1']:.3f}) pred {r['modelFitted']['predictedT3']}")
 print('E1-E2 separation', res['E1E2criticalSeparation_mm'])
