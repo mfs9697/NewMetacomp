@@ -131,7 +131,7 @@ union = dict(sorted({**base, **{k: v for k, v in curB.items() if v}}.items()))
 newB2 = sorted(k for k in b2p if k not in base)
 # ---- 7 roots and GO files, 8 drive
 b2roots = sorted(d for d in os.listdir(os.path.join(R, 'outputs')) if d.startswith('g2_lp2b2'))
-overlap = sorted(k for k in union if any(k.startswith('outputs/' + d + '/') for d in b2roots))
+overlap = sorted(k for k in base if any(k.startswith('outputs/' + d + '/') for d in b2roots))   # previously protected files only (attempt 1 also counted the B2 pins under the B2 root)
 gos = sorted(os.path.relpath(os.path.join(d, n), R).replace('\\', '/') for d, _, fs in os.walk(os.path.join(R, 'matlab')) for n in fs
              if re.fullmatch(r'G2_[A-Z0-9_]+_GO\.json', n))   # campaign activation files (attempt 1 also matched evidence/.../pin_go.json)
 dt = ctypes.windll.kernel32.GetDriveTypeW(os.path.splitdrive(os.path.abspath(OFF))[0] + '\\') if os.name == 'nt' else -1
