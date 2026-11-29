@@ -43,3 +43,17 @@ Reading order: `docs/research/G2_LP2B2_1_V2_DESIGN_ADDENDUM_UA.md`, `matlab/g2/l
 | `v2b/V2B_*` | protected checks (union 1127 = 1053 + 20 HOLD outputs + 33 WP2 evidence files + new v2b pins), archive record (`NewMetacomp_G2_LP2B2_1_V2B_Recovery_20261129.zip`, `6e016fa8…`, 32 members, two copies), recheck of all 20 archives |
 
 Reading order: `docs/research/G2_LP2B2_1_V2B_RECOVERY_UA.md`, `matlab/g2/lp2b2v2b/` (initialization, derived entry point, control program), `scripts/g2/lp2b2v2b/` (derivation, protected checker, readiness builder), `matlab/g2/lp2b2v2b/G2_LP2B2_1_V2B_READINESS.json`.
+
+## r2 (LP2-B2.1-WP2-R2 renewed geometry pilot; HOLD_LP2B2_1_V2B_PILOT_H_RING1_INTERFACE)
+
+| Path | Content |
+|---|---|
+| `r2/RELEASE_ASSIGNMENT.md`, `r2/PILOT_MANIFEST.json` | the investigator release (verbatim) and the execution manifest committed before the first S12 geometry (`88dcfbc`) |
+| `r2/preflight/`, `r2/PILOT_*_PRE.json`, `r2/AUDIT_CONTROL_S11.json` | preflight: main record (pins, budget, replays, call graph, dry run), v2b initialization controls C1-C4 reproduced, protected 1127, 20 archives, audit software control |
+| `r2/drivers/`, `r2/DRIVERS.json`, `r2/make_drivers.py` | the four drivers instantiated from the pinned template (three placeholders), the profiler-detail wrappers, all MATLAB scripts and logs |
+| `r2/pilot/` | H attempt record, calls, profiler detail, raw-export index (binary arrays only in the archive) |
+| `r2/post/` | independent audit, acceptance record (HOLD: MATLAB 58/64, audit R), protected check after H, ring-1 diagnosis (superseded first fit preserved), HOLD record, archive record (`2b239bbf…`, 102 members) |
+| `r2/figures/` | Ukrainian diagnostic figures of the H mesh |
+| `r2/logs/` | pre-start checks |
+
+Reading order: `docs/research/G2_LP2B2_1_V2B_PILOT_MEMO_UA.md`, `r2/post/PILOT_HOLD_RECORD.json`, `r2/post/ACCEPT_H.json`, `r2/PILOT_MANIFEST.json`.

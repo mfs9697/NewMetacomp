@@ -1,0 +1,9 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=d22b0ec7eced1fb9fdd6697de8c50baafa268694
+SOURCE_STATUS=[]
+G2_LP2B2_PILOT H stage=KINKED_PROTECTED_MESH_JOIN_PASS T3=30927 minAng=22.744150 ratio=1.655200 checks=58/64 pass=0 (5.0 s)
+G2_LP2B2_PILOT H failed: A04_phaseAuditProtectedCollar, A06_chords76, L04_legacyClearanceTipGuideAsPredicted, L05_legacyClassificationAsFrozen, C_P0_copy3p3, C_P5_ownerMap
+PILOT_CALLS H generateMesh=6 decsg=1 geometryFromEdges=1 join=1 solver=0 wall=17.2s pass=0 stage=KINKED_PROTECTED_MESH_JOIN_PASS 
+PILOT_EXPORT H files=17
+PROFILE_DETAIL H generateMeshMethodCalls=1 regexTotal=6 rows=15 peakWS=1.01 GiB

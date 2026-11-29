@@ -1,0 +1,20 @@
+{
+  "caseId": "H",
+  "head": "d22b0ec7eced1fb9fdd6697de8c50baafa268694",
+  "readinessSHA256": "8187614a69a35eab6dcdcc4ebd9d982ca5addf82720e5da517ae40525d079ef1",
+  "exception": "",
+  "pilotPass": false,
+  "pilotStage": "KINKED_PROTECTED_MESH_JOIN_PASS",
+  "wall_s": 17.2029972,
+  "memoryBefore_GiB": 8.423828125,
+  "memoryAfter_GiB": 8.2109527587890625,
+  "calls": {
+    "generateMesh": 6,
+    "decsg": 1,
+    "geometryFromEdges": 1,
+    "g2_lp2b2v2_join": 1,
+    "g2_lp2b2v2_exterior_mesh": 1,
+    "solverFunctions": 0
+  },
+  "physicalSolves": 0
+}
