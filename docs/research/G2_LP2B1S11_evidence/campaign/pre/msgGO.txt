@@ -1,0 +1,7 @@
+LP2-B1-S11: activate GO_LP2B1_S11 (campaign G2-LP2B1-S11-001)
+
+Investigator authorization: https://github.com/mfs9697/NewMetacomp/pull/84#issuecomment-7251379465
+Approved head 0d80cc17a7f6f717676c2d99006fce14f8388bae; adds only matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json.
+One soft1 S11 admission and one physical solve at 0.40 mm; no retry, fallback, S12 mesh or solve, or LP2-B2.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,122 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries only in the archive",
+ "files": [
+  {
+   "file": "s1_wp0.m",
+   "sourceSHA256": "53dbd9052eb781242c599e25a9c57707b67d11a51c0cdc7b0e51601fe14b1eda",
+   "publishedSHA256": "436d70ddf7f3b8ba1cdd6df1b3af166d457f12ff2d6441f59b3a81446f5936bc",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s11_ready_s1_attempt1_preflight_path.log",
+   "sourceSHA256": "21ce21653b5073ef701ab2703df91e492e0dab8e06be8318985083fc826783f2",
+   "publishedSHA256": "867c17a02dbdfb39cf2bcbecb6c6af2ee7e6b4f15ce507e0cd580a1eb4882a9e",
+   "replacements": {
+    "<scratch>": 1,
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s11_ready_s1.log",
+   "sourceSHA256": "2b1ba10ea951881a330d9acc63bb1494b6b3f90d000cae782fb6e4b46d827b7b",
+   "publishedSHA256": "0b4901cfa78ac3dde5866afadb78a7b1690250fd9a4c246ad4bcf5a624e145ce",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s2_tests.m",
+   "sourceSHA256": "7e6fc492d61c2cabe40364fb0e74ff50f16a25b33cba5cb8f13db8c18b9870c8",
+   "publishedSHA256": "9bf010e4e692441005e1db78aba7256e47617520922a0cc533742995117cc883",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s11_ready_tests_v1_G18b.log",
+   "sourceSHA256": "ed3b32a463ffb43aada1481ca9d68bb1448e4a6ca3da3c52c96612cbc1e261cb",
+   "publishedSHA256": "59ff7301afca9e58e2a7dd06229a64d0d5bdc6c5a499f18618d298570b581948",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s11_ready_tests_v2.log",
+   "sourceSHA256": "a88c30879a0bce6588b907e928855240548f7e916fffd63b6fb2345348b44224",
+   "publishedSHA256": "4254b7dde8268efba4ad14e908a4558b01356b9d21b60b38d23abdbbb84efa17",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s4_final.m",
+   "sourceSHA256": "fd35a1f7ddc1c8a06f33e208b79d531a68131030d18e8bbe6182483f066c2e41",
+   "publishedSHA256": "2e0719f36720df3b3a8edaac12d4398411bb6299cdcc46d10509150de7527aca",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s11_ready_final.log",
+   "sourceSHA256": "13d5700b7aadd68db432b79dd28bca61131dc3a3d56dc430b2d0cb2761a0469c",
+   "publishedSHA256": "72ce331fa32ff2fb220dda76438c11260d311a6f8ba673eddac05a1428c24e81",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "PRESTART_07_s1.json",
+   "sourceSHA256": "57f56aa02f2e19155123e4694e3106677f6b188f32d8ccb5f30f969e974ce90d",
+   "publishedSHA256": "1db6a3ede2609b14ac49d0a83748b2f724a542fa00226a402b2dd6655160786c",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_08_s1b.json",
+   "sourceSHA256": "7a695d1264ae7d16fb6bcf22e4f1bf1e0e54c5830b5aa58366a4e19fe10ec9e2",
+   "publishedSHA256": "da26f264c46a79f0cf041247e835dbc707a3be91c1c141cf5a6c37122bf09a8a",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_09_tests_v1.json",
+   "sourceSHA256": "244f4d5715c655d7ac5b3fd4f6a07093a565789531c3bd5ddbfd77b401b73c2f",
+   "publishedSHA256": "704bb8b2f874aea9159ca6d4a067908a22fd8e64919980d91afeb8f9cfd1c05e",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_10_tests_v2.json",
+   "sourceSHA256": "dcd2cbbf9f5addf7f0c65196c1e6cfc217d9630ffe34d8b26b8a627aa14e6e26",
+   "publishedSHA256": "07d9f552e785d273b14e78b661a47b39a1de1356925317ba4a26d7aa00a08426",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_11_final.json",
+   "sourceSHA256": "e869354790f7e853f183d15af50a3446b2b2253c734225a845b4b8f5a857e897",
+   "publishedSHA256": "8f3e9b47fe7cae62f8087477bf73d68af1dadb21d13862dbdd382764159d4480",
+   "replacements": {}
+  },
+  {
+   "file": "publish.py",
+   "sourceSHA256": "640093c7bd7b9ec12164eaa70f46443eacb4cd71f2f5f97966facb425d1020c1",
+   "publishedSHA256": "5d2b86aa221bce3a428e4073665c9d793c63597796baff7e35902faf77866bd3",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1,
+    "<repo>": 1,
+    "<worktree>": 1,
+    "<backup>": 1,
+    "<matlabroot>": 2,
+    "<drive>": 1,
+    "<home>": 1
+   }
+  },
+  {
+   "file": "make_archive_tool.py",
+   "sourceSHA256": "daf6b7493589dfbb160b90f3f90f9b0844bb3bc49e4dca92aefa7139ad6b7473",
+   "publishedSHA256": "daf6b7493589dfbb160b90f3f90f9b0844bb3bc49e4dca92aefa7139ad6b7473",
+   "replacements": {}
+  }
+ ]
+}

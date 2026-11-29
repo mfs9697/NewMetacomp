@@ -1,0 +1,22 @@
+﻿[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+G2_LP2B1S11_GEOMETRY T_soft1_S11_h040 hs=0.40 stage=KINKED_PROTECTED_MESH_JOIN_PASS join=13/13 T3=30561 minAng=23.247399 ratio=1.764117 checks=40/40 pass=1
+G2_LP2B1S11_WP1 target outcome=QUALIFIED
+QUALIFIED
+                name: 'T_soft1_S11_h040'
+      seedSpacing_mm: 0.4000
+               stage: 'KINKED_PROTECTED_MESH_JOIN_PASS'
+         failedGates: {1x0 cell}
+           joinGates: '13/13'
+                pass: 1
+        failedChecks: {1x0 cell}
+                  T3: 30561
+        checksPassed: 40
+         checksTotal: 40
+     canonicalSHA256: '74f80a50d9b174854745419a38302ca38b1071e2f8440bdc15129fb3730fb69f'
+      metadataSHA256: '54b202dd67dd76ee4b700d6b544af62572ad7153a6c2f941820a2f2fc74b9562'
+    arraysFileSHA256: '3b444ba318aa390c8225f3f2fb13b211ddd5ea1a1699355755e94609fb87c33f'
+    maxNeighborRatio: 1.7641
+        minAngle_deg: 23.2474
+          violations: 0
+

@@ -1,0 +1,24 @@
+﻿HEAD:
+2b86d4fa5359915f37f5d478ddf595bc1d2bbb04
+HEAD~1:
+0d80cc17a7f6f717676c2d99006fce14f8388bae
+CHANGED:
+matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json
+DIFFSTAT:
+ matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+COMMITTED_BLOB:
+0a859d38a8acae57557beb027bea8197ffb9220d
+WORKTREE_BLOB:
+0a859d38a8acae57557beb027bea8197ffb9220d
+CANDIDATE_BLOB:
+0a859d38a8acae57557beb027bea8197ffb9220d
+COMMITTED_SHA256:
+SHA256 hash of <temp>\s11_go_committed.json:
+6f14f47b4cad946856f973c4f87b9c0bdb3c359324a306dcbafd5dc24a2cbee1
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of <scratch>\lp2b1s11run\pre\GO_candidate.json:
+6f14f47b4cad946856f973c4f87b9c0bdb3c359324a306dcbafd5dc24a2cbee1
+CertUtil: -hashfile command completed successfully.
+STATUS:
+END

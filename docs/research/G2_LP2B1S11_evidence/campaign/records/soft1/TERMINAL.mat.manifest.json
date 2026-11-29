@@ -1,0 +1,9 @@
+{
+  "schema": "NewMetacomp.G2.TrajectoryRecordManifest.v1",
+  "file": "TERMINAL.mat",
+  "SHA256": "5F8EE80E44BE22AF5B327AC1DF51BBB3D2691BD5C1905AAFC39D96268CFAD635",
+  "bytes": 28656,
+  "recordSchema": "NewMetacomp.G2.LP2B1S11.Terminal.v1",
+  "stateIndex": -1,
+  "physicalFractureGrowthProven": false
+}

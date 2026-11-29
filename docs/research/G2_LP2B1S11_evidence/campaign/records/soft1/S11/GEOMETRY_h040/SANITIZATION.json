@@ -1,0 +1,12 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "ATTEMPT.json",
+   "sourceSHA256": "5551b0c3c733390dc1f5880e0d1bf5a18db8aaf9a06beccb332bd1922f768265",
+   "publishedSHA256": "5551b0c3c733390dc1f5880e0d1bf5a18db8aaf9a06beccb332bd1922f768265",
+   "replacements": {}
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "sourceCommit": "a9386daf72150e37cac58d03bc17cb6ca973fa2e",
+  "preflight": {
+    "pass": true,
+    "status": "PREFLIGHT_READY_NOT_LP0_QUALIFIED",
+    "cause": "",
+    "physicalSolves": 0,
+    "meshBuilds": 0,
+    "policySHA256": "1cf5a76ded840b0758343a1b935b299041e779ec6332c3b7cb0b6dfba1e2af43",
+    "release": "R2023a",
+    "pdeAvailable": true,
+    "freePhysicalRAM_GiB": 7.9769363403320312,
+    "matlabProcesses": 1,
+    "currentPID": 15716,
+    "sourceCommit": "a9386daf72150e37cac58d03bc17cb6ca973fa2e",
+    "dirtySource": "",
+    "token": "G2LP0|policy=1cf5a76ded840b0758343a1b935b299041e779ec6332c3b7cb0b6dfba1e2af43|source=a9386daf72150e37cac58d03bc17cb6ca973fa2e|geometry=179b777f4a26caf1482ad470d78f5f802bc24456b9a1b6fc6b641eccf2b66008|cases=H,stiff13,soft2,soft1|maxState=4"
+  },
+  "tokenEqualsAuthorization": true,
+  "goAbsent": true,
+  "probe": {
+    "identifier": "G2LP2B1S11:HOLD_UNAUTHORIZED",
+    "message": "No GO_LP2B1_S11 record (matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json): the campaign is prepared, not authorized."
+  },
+  "runFilesUnchanged": true,
+  "receiptUnchanged": true,
+  "summaryUnchanged": true,
+  "outputsListingUnchanged": true,
+  "runFiles": 11,
+  "receiptFiles": 4,
+  "gitClean": true,
+  "physicalSolves": 0,
+  "externalEntryInvoked": false,
+  "pass": true
+}

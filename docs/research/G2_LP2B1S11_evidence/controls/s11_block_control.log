@@ -1,0 +1,57 @@
+﻿[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+  Columns 1 through 11
+
+    {'T3'}    {'T6'}    {'X3'}    {'X6'}    {'approvedForLEFM'}    {'block'}    {'collarOuterIDs'}    {'crackPolyline'}    {'elementRows'}    {'exterior'}    {'extraVertexNodes'}
+
+  Columns 12 through 21
+
+    {'extraVertexXY'}    {'failedGates'}    {'gates'}    {'geometryOnly'}    {'includeHoles'}    {'kinkNodeIDs'}    {'lowerBankT6'}    {'message'}    {'nodalQ'}    {'pass'}
+
+  Columns 22 through 30
+
+    {'physicalTipNode'}    {'plateXRange'}    {'qActiveT6Rows'}    {'seedSpacing_mm'}    {'stage'}    {'summary'}    {'tipNormal'}    {'tipTangent'}    {'upperBankT6'}
+
+  Columns 1 through 11
+
+    {'T3'}    {'T6'}    {'X3'}    {'X6'}    {'approvedForLEFM'}    {'block'}    {'collarOuterIDs'}    {'crackPolyline'}    {'elementRows'}    {'exterior'}    {'extraVertexNodes'}
+
+  Columns 12 through 21
+
+    {'extraVertexXY'}    {'failedGates'}    {'gates'}    {'geometryOnly'}    {'includeHoles'}    {'kinkNodeIDs'}    {'lowerBankT6'}    {'message'}    {'nodalQ'}    {'pass'}
+
+  Columns 22 through 30
+
+    {'physicalTipNode'}    {'plateXRange'}    {'qActiveT6Rows'}    {'seedRung'}    {'seedSpacing_mm'}    {'stage'}    {'summary'}    {'tipNormal'}    {'tipTangent'}
+
+  Column 31
+
+    {'upperBankT6'}
+
+pos_S10_vs_S9                pass=1 16/16 failed=
+pos_S9_vs_S10                pass=1 16/16 failed=
+pos_rotatedS10_vs_S10        pass=1 16/16 failed=
+neg_kernelNodeMoved          pass=0 12/16 failed=A7_blockT6,A8_nodalQ,X2_blockLocal,X3_blockT6Local
+neg_blockRowsSwapped         pass=0 11/16 failed=X1_blockTopology,X2_blockLocal,X3_blockT6Local,X5_qLocal,X6_nearTipBanks
+neg_nodalQ                   pass=0 15/16 failed=A8_nodalQ
+neg_qRows                    pass=0 14/16 failed=A9_qActive,X4_qRows
+neg_bankPairMerged           pass=0 15/16 failed=A10_banks
+neg_collarOuter              pass=0 14/16 failed=A3_collarOuter,A7_blockT6
+                    collarOuterMaxError_mm: 0
+                      innerRingMaxError_mm: 2.0097e-14
+                               kernelNodes: 1454
+                                blockNodes: 1519
+                               collarEdges: [1x1 struct]
+                        midsideMaxError_mm: 0
+                                    nodalQ: [1x1 struct]
+                      qSupportMaxRadius_mm: 2.7692
+                                     banks: [1x1 struct]
+                           nearTipStations: 57
+                      blockLocalMaxDiff_mm: 2.5514e-14
+          blockGlobalIdentical_informative: 0
+                    blockT6LocalMaxDiff_mm: 3.0472e-14
+                             qLocalMaxDiff: 1.3101e-14
+                    nearTipLocalMaxDiff_mm: 1.7450e-14
+                        nearTipStationsRef: 57
+    ringPolygonsIdenticalToRef_informative: 1
+

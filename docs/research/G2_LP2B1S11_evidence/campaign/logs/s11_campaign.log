@@ -1,0 +1,11 @@
+﻿[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+S11_ENTRY_CALL g2_lp2b1s11_external_run start 2026-11-29 08:10:32 which=<repo>\matlab\g2\lp2b1s11\campaign\g2_lp2b1s11_external_run.m
+B1S11 head=2b86d4fa5359915f37f5d478ddf595bc1d2bbb04 parent=0d80cc17a7f6f717676c2d99006fce14f8388bae statuses=[0 0 0] changed=[matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json] pass=1
+G2_LP2B1S11_GEOMETRY GEOMETRY_h040 hs=0.40 stage=KINKED_PROTECTED_MESH_JOIN_PASS join=13/13 T3=30561 minAng=23.247399 ratio=1.764117 checks=40/40 pass=1
+G2_M4B_SIF bits=100 pass=1 KI=0.367870613 KII=+0.00611485231 MPa sqrt(m)/kN, COD 0.364667762 / +0.00602659917, C=0.000245039119 mm/N
+G2_LP2B1S11_ACCEPTED soft1 S11 s=69.4000 KI=0.0116330902 KII=+0.000193368608 MTS=-1.90355 tip=(116.1689,66.7197)
+B1S11_RESULT outcome=STATE_ACCEPTED admissions=1 solveCalls=1 reason= wall=35.7s
+S11_ENTRY_RETURN outcome=STATE_ACCEPTED admissions=1 solveCalls=1
+S11_VERIFY outcome=VERIFIED_ACCEPTED
+S11_ENTRY_END 2026-11-29 08:11:08

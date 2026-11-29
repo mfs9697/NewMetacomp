@@ -1,0 +1,9 @@
+{
+  "schema": "NewMetacomp.G2.TrajectoryRecordManifest.v1",
+  "file": "ADMIT_soft1_S11.mat",
+  "SHA256": "D6789758C9846D5A2974D79776E62A3E9B114EB10FE0F122C0FC833B325AE3CF",
+  "bytes": 13544,
+  "recordSchema": "NewMetacomp.G2.LP1.CampaignLedger.ADMIT.v1",
+  "stateIndex": 11,
+  "physicalFractureGrowthProven": false
+}

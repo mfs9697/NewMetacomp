@@ -1,0 +1,33 @@
+﻿[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+  Columns 1 through 10
+
+    {'schema'}    {'stateIndex'}    {'caseId'}    {'mask'}    {'meshSHA256'}    {'canonicalSHA256'}    {'owner'}    {'labels'}    {'chordsPerCircle'}    {'audit'}
+
+  Columns 11 through 12
+
+    {'pairingAudit'}    {'token'}
+
+S10 pass=1 failed= total=102845.678282132401 exp=102845.678282132518 active=1012.152528598161 labelsMatch=1
+   1.0e-12 *
+
+   -0.5684    0.3411    0.3411
+
+      matrix: 18109
+        ring: [4076 4084 4088]
+      active: 4076
+    elements: 30357
+
+    {'schema'}    {'stateIndex'}    {'caseId'}    {'mask'}    {'meshSHA256'}    {'owner'}    {'labels'}    {'audit'}    {'pairingAudit'}
+
+S9 pass=1 failed= total=102845.678282132518 exp=102845.678282132518 active=1012.152528598162 labelsMatch=1
+   1.0e-12 *
+
+    0.2274    0.3411   -0.3411
+
+      matrix: 17927
+        ring: [4076 4084 4100]
+      active: 4076
+    elements: 30187
+
+neg_ownerFlip pass=0 failed=ringAnnuliTiled

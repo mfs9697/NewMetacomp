@@ -1,0 +1,42 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "LP2B1S11_F_G_ua.pdf",
+   "sourceSHA256": "bc37eae795abaff761e90aa8eda2489e85b3946d0aee6401519f174b4726596a",
+   "publishedSHA256": "bc37eae795abaff761e90aa8eda2489e85b3946d0aee6401519f174b4726596a",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_F_G_ua.png",
+   "sourceSHA256": "aaa86e188c2d462fd8f4e499a4d93d6e90bdd6d57afeb88f596208db56e5b66d",
+   "publishedSHA256": "aaa86e188c2d462fd8f4e499a4d93d6e90bdd6d57afeb88f596208db56e5b66d",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_offset_mixity_mts_ua.pdf",
+   "sourceSHA256": "06fe4a9f6cd3b8f0b263391ae3ac12354a710ca0998d106326020a0ee30dccc2",
+   "publishedSHA256": "06fe4a9f6cd3b8f0b263391ae3ac12354a710ca0998d106326020a0ee30dccc2",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_offset_mixity_mts_ua.png",
+   "sourceSHA256": "4879c57fe38996ff0a1564123b861f1907f92aac4017e4c5b05f9f435b55389a",
+   "publishedSHA256": "4879c57fe38996ff0a1564123b861f1907f92aac4017e4c5b05f9f435b55389a",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_trajectories_S12_ua.pdf",
+   "sourceSHA256": "1788773edda73b229d0e56b8871eeda9742f61c3a8a7acefafd0cd6ae603dde5",
+   "publishedSHA256": "1788773edda73b229d0e56b8871eeda9742f61c3a8a7acefafd0cd6ae603dde5",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_trajectories_S12_ua.png",
+   "sourceSHA256": "1ee094af95464e3d21a4449f071ad0fbc0618fdcdacc626435afb76daed6ae6d",
+   "publishedSHA256": "1ee094af95464e3d21a4449f071ad0fbc0618fdcdacc626435afb76daed6ae6d",
+   "replacements": {}
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+  "pos_S10_vs_S9": {
+    "pass": true,
+    "passed": 16,
+    "total": 16,
+    "failed": [],
+    "info": {
+      "collarOuterMaxError_mm": 0,
+      "innerRingMaxError_mm": 2.0097183471152322E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 0,
+      "nodalQ": {
+        "maxAbsDiff": 0,
+        "bitwiseEqual": true,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746725,
+      "banks": {
+        "problems": [],
+        "stations": 369,
+        "tipNode": 1114,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 2.5514123229668458E-14,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 3.0471931170369022E-14,
+      "qLocalMaxDiff": 1.3100631690576847E-14,
+      "nearTipLocalMaxDiff_mm": 1.74499372324175E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "pos_S9_vs_S10": {
+    "pass": true,
+    "passed": 16,
+    "total": 16,
+    "failed": [],
+    "info": {
+      "collarOuterMaxError_mm": 0,
+      "innerRingMaxError_mm": 1.5888218580782548E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 0,
+      "nodalQ": {
+        "maxAbsDiff": 0,
+        "bitwiseEqual": true,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.769187409874668,
+      "banks": {
+        "problems": [],
+        "stations": 319,
+        "tipNode": 1114,
+        "coincidentPairs": 318
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 2.5514123229668458E-14,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 3.0471931170369022E-14,
+      "qLocalMaxDiff": 1.3100631690576847E-14,
+      "nearTipLocalMaxDiff_mm": 1.74499372324175E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "pos_rotatedS10_vs_S10": {
+    "pass": true,
+    "passed": 16,
+    "total": 16,
+    "failed": [],
+    "info": {
+      "collarOuterMaxError_mm": 2.8421709430404007E-14,
+      "innerRingMaxError_mm": 4.2632564145606011E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 3.1776437161565096E-14,
+      "nodalQ": {
+        "maxAbsDiff": 9.8809849191638932E-15,
+        "bitwiseEqual": false,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746783,
+      "banks": {
+        "problems": [],
+        "stations": 369,
+        "tipNode": 1114,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 2.5596841320612718E-14,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 2.7492538638083717E-14,
+      "qLocalMaxDiff": 0,
+      "nearTipLocalMaxDiff_mm": 2.1628206165780356E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": false
+    }
+  },
+  "neg_kernelNodeMoved": {
+    "pass": false,
+    "passed": 12,
+    "total": 16,
+    "failed": [
+      "A7_blockT6",
+      "A8_nodalQ",
+      "X2_blockLocal",
+      "X3_blockT6Local"
+    ],
+    "info": {
+      "collarOuterMaxError_mm": 0,
+      "innerRingMaxError_mm": 2.0097183471152322E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 7.0710683969283219E-8,
+      "nodalQ": {
+        "maxAbsDiff": 3.1090618191065289E-8,
+        "bitwiseEqual": false,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746725,
+      "banks": {
+        "problems": [],
+        "stations": 369,
+        "tipNode": 1114,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 1.4142135033523704E-7,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 1.4142135033523704E-7,
+      "qLocalMaxDiff": 1.3100631690576847E-14,
+      "nearTipLocalMaxDiff_mm": 1.74499372324175E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "neg_blockRowsSwapped": {
+    "pass": false,
+    "passed": 11,
+    "total": 16,
+    "failed": [
+      "X1_blockTopology",
+      "X2_blockLocal",
+      "X3_blockT6Local",
+      "X5_qLocal",
+      "X6_nearTipBanks"
+    ],
+    "info": {
+      "collarOuterMaxError_mm": 0,
+      "innerRingMaxError_mm": 2.0097183471152322E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 0,
+      "nodalQ": {
+        "maxAbsDiff": 0,
+        "bitwiseEqual": true,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746725,
+      "banks": {
+        "problems": [],
+        "stations": 369,
+        "tipNode": 1114,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": null,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": null,
+      "qLocalMaxDiff": null,
+      "nearTipLocalMaxDiff_mm": null,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "neg_nodalQ": {
+    "pass": false,
+    "passed": 15,
+    "total": 16,
+    "failed": [
+      "A8_nodalQ"
+    ],
+    "info": {
+      "collarOuterMaxError_mm": 0,
+      "innerRingMaxError_mm": 2.0097183471152322E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 0,
+      "nodalQ": {
+        "maxAbsDiff": 9.999778782798785E-13,
+        "bitwiseEqual": false,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746725,
+      "banks": {
+        "problems": [],
+        "stations": 369,
+        "tipNode": 1114,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 2.5514123229668458E-14,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 3.0471931170369022E-14,
+      "qLocalMaxDiff": 9.9753538762570315E-13,
+      "nearTipLocalMaxDiff_mm": 1.74499372324175E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "neg_qRows": {
+    "pass": false,
+    "passed": 14,
+    "total": 16,
+    "failed": [
+      "A9_qActive",
+      "X4_qRows"
+    ],
+    "info": {
+      "collarOuterMaxError_mm": 0,
+      "innerRingMaxError_mm": 2.0097183471152322E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 0,
+      "nodalQ": {
+        "maxAbsDiff": 0,
+        "bitwiseEqual": true,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746725,
+      "banks": {
+        "problems": [],
+        "stations": 369,
+        "tipNode": 1114,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 2.5514123229668458E-14,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 3.0471931170369022E-14,
+      "qLocalMaxDiff": 1.3100631690576847E-14,
+      "nearTipLocalMaxDiff_mm": 1.74499372324175E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "neg_bankPairMerged": {
+    "pass": false,
+    "passed": 15,
+    "total": 16,
+    "failed": [
+      "A10_banks"
+    ],
+    "info": {
+      "collarOuterMaxError_mm": 0,
+      "innerRingMaxError_mm": 2.0097183471152322E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 0,
+      "nodalQ": {
+        "maxAbsDiff": 0,
+        "bitwiseEqual": true,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746725,
+      "banks": {
+        "problems": [
+          "BANK_SHARED_ID"
+        ],
+        "stations": 369,
+        "tipNode": null,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 2.5514123229668458E-14,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 3.0471931170369022E-14,
+      "qLocalMaxDiff": 1.3100631690576847E-14,
+      "nearTipLocalMaxDiff_mm": 1.74499372324175E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "neg_collarOuter": {
+    "pass": false,
+    "passed": 14,
+    "total": 16,
+    "failed": [
+      "A3_collarOuter",
+      "A7_blockT6"
+    ],
+    "info": {
+      "collarOuterMaxError_mm": 1.000017846308765E-10,
+      "innerRingMaxError_mm": 2.0097183471152322E-14,
+      "kernelNodes": 1454,
+      "blockNodes": 1519,
+      "collarEdges": {
+        "seam": 64,
+        "rim": 64,
+        "oneOwner": 2
+      },
+      "midsideMaxError_mm": 5.0007997742795851E-11,
+      "nodalQ": {
+        "maxAbsDiff": 0,
+        "bitwiseEqual": true,
+        "nonzero": 5175
+      },
+      "qSupportMaxRadius_mm": 2.7691874098746725,
+      "banks": {
+        "problems": [],
+        "stations": 369,
+        "tipNode": 1114,
+        "coincidentPairs": 368
+      },
+      "nearTipStations": 57,
+      "blockLocalMaxDiff_mm": 1.0000421708567152E-10,
+      "blockGlobalIdentical_informative": false,
+      "blockT6LocalMaxDiff_mm": 1.0000421708567152E-10,
+      "qLocalMaxDiff": 1.3100631690576847E-14,
+      "nearTipLocalMaxDiff_mm": 1.74499372324175E-14,
+      "nearTipStationsRef": 57,
+      "ringPolygonsIdenticalToRef_informative": true
+    }
+  },
+  "inputs": {
+    "S10MESH": "25de8c89aa60f0e6845540abfccf9e5e537accf0c7d7022404d401564264e481",
+    "S9MESH": "5afd6e8199ca797ced1a73ba7584c29334abdad7d2413d1bc39a2e0385d1eae0",
+    "tol": {
+      "rigid_mm": 1E-9,
+      "analytic_mm": 1E-12,
+      "innerRing_mm": 1E-8,
+      "q_abs": 1E-14,
+      "node_mm": 1E-9,
+      "nearTip_mm": 3.3
+    }
+  }
+}

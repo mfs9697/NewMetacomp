@@ -1,0 +1,93 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "ACTIVATION_COMMIT_CHECK.txt",
+   "sourceSHA256": "60cf8202fc24865723b0c9630e5ddd5c525c1767045ad5b033a63633eba856ee",
+   "publishedSHA256": "d1134a7fca80a90b74b1ba9f40be17891229a5656d9d8002912b194cb04ef20f",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1
+   }
+  },
+  {
+   "file": "AUTH_ACTIVATION_RECORD.json",
+   "sourceSHA256": "c746b6f921765d6afb4b518e8f95997e627a1b8318962b39909800eae1cbf323",
+   "publishedSHA256": "c746b6f921765d6afb4b518e8f95997e627a1b8318962b39909800eae1cbf323",
+   "replacements": {}
+  },
+  {
+   "file": "GO_candidate.json",
+   "sourceSHA256": "6f14f47b4cad946856f973c4f87b9c0bdb3c359324a306dcbafd5dc24a2cbee1",
+   "publishedSHA256": "6f14f47b4cad946856f973c4f87b9c0bdb3c359324a306dcbafd5dc24a2cbee1",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_ACTIVATION_CHECKS.json",
+   "sourceSHA256": "5f1a52d5b1b7f10b8e0a2945a5343f4aa1b0653e6e35d7411c984e63e4fdd4b8",
+   "publishedSHA256": "5f1a52d5b1b7f10b8e0a2945a5343f4aa1b0653e6e35d7411c984e63e4fdd4b8",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_ARCHIVES_PREACT.json",
+   "sourceSHA256": "4a711172e49277b140eff6d2a4833275415b0f4d860cd52f69c36dbba0700a82",
+   "publishedSHA256": "4a711172e49277b140eff6d2a4833275415b0f4d860cd52f69c36dbba0700a82",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_HASHCHECK_PREACT.json",
+   "sourceSHA256": "45306351304d7f28a8b6f690d356b9c78d9aa42d54b084fcf235fbafe1a48e78",
+   "publishedSHA256": "45306351304d7f28a8b6f690d356b9c78d9aa42d54b084fcf235fbafe1a48e78",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B1S11_PROTECTED_PREACT.json",
+   "sourceSHA256": "f2440ff00d5a1b8e950149659d901d9d1d441394c618afe167338bad5fc8bb40",
+   "publishedSHA256": "f2440ff00d5a1b8e950149659d901d9d1d441394c618afe167338bad5fc8bb40",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_01_preact_REFUSED_ram6p25.json",
+   "sourceSHA256": "2b630645e265fa8ada832707c539c239ad9468142b621b4e3d464faa26389626",
+   "publishedSHA256": "72582d1e7c335eed97c234ee033ed7fb1a04a65036c82ade3e5edca229fec003",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_02_preact.json",
+   "sourceSHA256": "a26e2e418fdee562ace97e6e5aeb3527f922322caeab6dee848a1918fc36de6b",
+   "publishedSHA256": "ffc4740d973ba267b3f0add9cfc81960355637a25305f75776a600f96c059cc2",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_03_campaign.json",
+   "sourceSHA256": "292b6c58974ddda873a03214634f89841ba624a2c00ad293b1ac83d46e9da138",
+   "publishedSHA256": "826ce2b25194bd288357aed088b7f3e0239c7e128e583ac0cf2cb07e676fcb09",
+   "replacements": {}
+  },
+  {
+   "file": "msgGO.txt",
+   "sourceSHA256": "71c92d9a86aef7bda326440019ac54bad6a1ae3d2d16c5e3c820e331268fe6f3",
+   "publishedSHA256": "71c92d9a86aef7bda326440019ac54bad6a1ae3d2d16c5e3c820e331268fe6f3",
+   "replacements": {}
+  },
+  {
+   "file": "s10_go_msg.txt",
+   "sourceSHA256": "a077f12aad88cbdf3bd30e60fd00610238df613dc551d181c2fdef5e08038881",
+   "publishedSHA256": "a077f12aad88cbdf3bd30e60fd00610238df613dc551d181c2fdef5e08038881",
+   "replacements": {}
+  },
+  {
+   "file": "AUTH_COMMENT_7251379465.reduced.json",
+   "sourceSHA256": "6b81ad7fc7b867095c8706599d75257af04e87446e88f60f53085dd0e483d6eb",
+   "publishedSHA256": "06107f60c39fbe0a3dd9293cdeebe072861575265719994f9f25736e3ee15041",
+   "replacements": {}
+  },
+  {
+   "file": "READINESS_REVIEW_6101590973.reduced.json",
+   "sourceSHA256": "40eb56c89ee108f232b4bc944730d88081892a3a57fbbac7e4bc6dba2758bdfa",
+   "publishedSHA256": "a5a485f0c109e888015c0f4c23f7ff0831b77d6ae7d2684f9c4bddb3a15271f2",
+   "replacements": {}
+  }
+ ]
+}

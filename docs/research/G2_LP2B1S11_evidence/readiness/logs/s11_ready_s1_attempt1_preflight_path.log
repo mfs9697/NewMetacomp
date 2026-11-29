@@ -1,0 +1,69 @@
+﻿[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=ad7b3525c98d83b701e92205634bba09998fbb6a
+SOURCE_STATUS=[]
+LINT g2_lp2b1s11_block.m 0
+LINT g2_lp2b1s11_checks.m 2
+  1 INUSD Input argument might be unused. Consider replacing the argument with ~ instead.
+  51 NASGU Value assigned to variable might be unused.
+LINT g2_lp2b1s11_geometry.m 3
+  17 NASGU Value assigned to variable might be unused.
+  39 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+  40 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+LINT g2_lp2b1s11_loops.m 0
+LINT g2_lp2b1s11_phase.m 0
+LINT g2_lp2b1s11_target.m 1
+  22 NASGU Value assigned to variable might be unused.
+LINT g2_lp2b1s11_wp1.m 0
+LINT g2_lp2b1s11_admit.m 1
+  24 NASGU Value assigned to variable might be unused.
+LINT g2_lp2b1s11_context.m 0
+LINT g2_lp2b1s11_external_run.m 0
+LINT g2_lp2b1s11_go_validate.m 0
+LINT g2_lp2b1s11_run.m 4
+  81 ISCLSTR To support string in addition to cellstr, include a call to 'isstring'.
+  85 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+  166 NOCOMMA Extra comma is unnecessary.
+  184 ALIGN This keyword might not be aligned with its matching END on line 186.
+LINT g2_lp2b1s11_tests.m 21
+  53 DATST 'datestr' is not recommended. With appropriate code changes, use 'datetime' instead.
+  53 TNOW1 'now' is not recommended. With appropriate code changes, use 'datetime("now")' instead.
+  142 NOCOMMA Extra comma is unnecessary.
+  167 NOCOMMA Extra comma is unnecessary.
+  206 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+  207 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+  208 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+  209 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+  217 NOCOMMA Extra comma is unnecessary.
+  242 NOCOMMA Extra comma is unnecessary.
+  249 NASGU Value assigned to variable might be unused.
+  255 NASGU Value assigned to variable might be unused.
+  255 MSNU A Code Analyzer message was once suppressed here, but the message is no longer generated.
+  256 STOUT Function return value might be unset.
+  256 NASGU Value assigned to variable might be unused.
+  261 NASGU Value assigned to variable might be unused.
+  270 NASGU Value assigned to variable might be unused.
+  295 DATST 'datestr' is not recommended. With appropriate code changes, use 'datetime' instead.
+  295 TNOW1 'now' is not recommended. With appropriate code changes, use 'datetime("now")' instead.
+  324 NOCOMMA Extra comma is unnecessary.
+  329 NOCOMMA Extra comma is unnecessary.
+LINT g2_lp2b1s11_verify.m 1
+  38 NOCOMMA Extra comma is unnecessary.
+matlab.exe : S1_ERROR MATLAB:UndefinedFunction: Unrecognized function or variable 'g2_lp0_preflight'.
+At <scratch>\sr1\too
+ls\runml.ps1:12 char:3
++   & $exe -batch ("run('" + $Script.Replace("'", "''") + "')") *> $log
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (S1_ERROR MATLAB...lp0_preflight'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Unrecognized function or variable 'g2_lp0_preflight'.
+
+Error in g2_lp2b1s11_context (line 20)
+ Pf=g2_lp0_preflight();assert(Pf.pass,'G2LP2B1S11:Preflight','%s: %s (RAM %.6f GiB)',Pf.status,Pf.cause,Pf.freePhysicalRAM_GiB);
+
+Error in s1_wp0 (line 12)
+ C=g2_lp2b1s11_context();pf=C.preflight;if isfield(pf,'matlabProcessInfo'),pf=rmfield(pf,'matlabProcessInfo');end
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));

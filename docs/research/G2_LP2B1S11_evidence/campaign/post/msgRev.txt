@@ -1,0 +1,6 @@
+LP2-B1-S11: revoke GO_LP2B1_S11 after the single authorized attempt
+
+Campaign G2-LP2B1-S11-001 executed once (outcome STATE_ACCEPTED, 1 admission, 1 solve).
+Removes matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json; the tree equals the reviewed head 0d80cc17a7f6f717676c2d99006fce14f8388bae again.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
