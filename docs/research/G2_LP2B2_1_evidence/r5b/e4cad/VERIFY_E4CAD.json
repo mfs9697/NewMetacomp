@@ -1,0 +1,127 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E4CADVerify.r5b",
+ "checks": {
+  "c_partition": true,
+  "c_holeArcs": true,
+  "c_endpoints": true,
+  "c_ringEndpoints": true,
+  "c_faceAreas": true,
+  "c_physicalPoints": true,
+  "c_edgeIDs": true,
+  "c_subdivision": true
+ },
+ "failed": [],
+ "pass": true,
+ "info": {
+  "columns": {
+   "v2d": 1096,
+   "v2c": 652,
+   "other": [
+    412,
+    412
+   ],
+   "ring": [
+    228,
+    228
+   ],
+   "holeV2d": [
+    152,
+    152,
+    152
+   ],
+   "holeV2c": [
+    4,
+    4,
+    4
+   ]
+  },
+  "holeLabels": [
+   [
+    0.0,
+    2.0
+   ],
+   [
+    0.0,
+    3.0
+   ],
+   [
+    0.0,
+    4.0
+   ]
+  ],
+  "holeEndpointMismatch_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ringEndpointMismatch_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "faceAreas_mm2": {
+   "v2d": {
+    "1": 98671.40818111508,
+    "5": 1097.1153022639885,
+    "2": 1013.4149581949961,
+    "3": 1013.4149581949961,
+    "4": 1013.4149581949957
+   },
+   "v2c": {
+    "1": 98671.40818111508,
+    "5": 1097.1153022639885,
+    "2": 1013.4149581949976,
+    "3": 1013.4149581949955,
+    "4": 1013.4149581949948
+   },
+   "ringFaceLabels": [
+    2,
+    3,
+    4
+   ],
+   "annulusAnalytic_mm2": 1013.4149581949956
+  },
+  "physicalPointEndpointCounts": {
+   "(25.4, 0.0)": [
+    2,
+    2
+   ],
+   "(482.6, 0.0)": [
+    2,
+    2
+   ],
+   "(254.0, 203.2)": [
+    2,
+    2
+   ],
+   "(0.0, 0.0)": [
+    2,
+    2
+   ],
+   "(508.0, 0.0)": [
+    2,
+    2
+   ],
+   "(508.0, 203.2)": [
+    2,
+    2
+   ],
+   "(0.0, 203.2)": [
+    2,
+    2
+   ]
+  },
+  "edgeIDs": {
+   "hole": 456,
+   "ring": 228,
+   "cadEdges": [
+    1096,
+    652
+   ],
+   "cadVertices": [
+    1095,
+    651
+   ]
+  }
+ }
+}
