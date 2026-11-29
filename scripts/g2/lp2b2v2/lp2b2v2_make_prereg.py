@@ -70,6 +70,7 @@ pre = {
  'sourcePins': {'lp2b2v2Digest': dig('matlab/g2/lp2b2v2'), 'lp2b2v2Files': {n: pin('matlab/g2/lp2b2v2/' + n) for n in sorted(os.listdir(P('matlab/g2/lp2b2v2'))) if n.endswith('.m')},
                 'lp2b2v1Digest': dig('matlab/g2/lp2b2'), 'lp2b2v1Files': {n: pin('matlab/g2/lp2b2/' + n) for n in sorted(os.listdir(P('matlab/g2/lp2b2'))) if n.endswith('.m')},
                 'derivation': pin('scripts/g2/lp2b2v2/lp2b2v2_derive_sources.py'), 'inherited': v1['sourcePins']['inherited'],
+                'independentCheck': pin('scripts/g2/lp2b2v2/lp2b2v2_design_check.py'), 'analysisDriver': pin('matlab/g2/lp2b2v2/g2_lp2b2v2_analysis.m'),
                 'controlsRecord': {'path': os.path.relpath(TJ, R).replace('\\', '/'), 'sha256': fsha(TJ)}}}
 assert not os.path.exists(OUT), OUT
 json.dump(pre, open(OUT, 'w', encoding='utf-8', newline='\n'), indent=1)
