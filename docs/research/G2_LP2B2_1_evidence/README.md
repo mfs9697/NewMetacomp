@@ -57,3 +57,15 @@ Reading order: `docs/research/G2_LP2B2_1_V2B_RECOVERY_UA.md`, `matlab/g2/lp2b2v2
 | `r2/logs/` | pre-start checks |
 
 Reading order: `docs/research/G2_LP2B2_1_V2B_PILOT_MEMO_UA.md`, `r2/post/PILOT_HOLD_RECORD.json`, `r2/post/ACCEPT_H.json`, `r2/PILOT_MANIFEST.json`.
+
+## r3a (LP2-B2.1-WP2-R3A interface-discretization design; REVIEW_STOP_LP2B2_1_INTERFACE_DESIGN_REVIEW; zero new meshes)
+
+| Path | Content |
+|---|---|
+| `r3a/DESIGN_ASSIGNMENT.md` | the investigator assignment, verbatim |
+| `r3a/INTERFACE_AUDIT.json`, `r3a/export/` | audit of the four accepted S11 parent interfaces and the failed H S12 mesh (canonical 76-gon, per-quadrant segment counts, sector attribution, centroid, ownership, dependency classification); export index (binary arrays only in the archive) |
+| `r3a/V2C_SOFTWARE_CONTROLS.json`, `r3a/V2C_INTERFACE_VERIFY_CONTROLS.json` | MATLAB and independent Python software controls of the prospective v2c modules (no decsg, no geometryFromEdges, no generateMesh) |
+| `r3a/*.m`, `r3a/*.log`, `r3a/logs/` | MATLAB scripts, logs, pre-start checks |
+| `r3a/post/`, `r3a/final/` | archive record, protection and archive checks |
+
+Reading order: `docs/research/G2_LP2B2_1_V2C_INTERFACE_MEMO_UA.md`, `matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_DESIGN.json`, `r3a/INTERFACE_AUDIT.json`, `r3a/V2C_SOFTWARE_CONTROLS.json`.

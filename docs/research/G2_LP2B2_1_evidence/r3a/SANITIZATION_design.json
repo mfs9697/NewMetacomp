@@ -1,0 +1,96 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r3a",
+ "phase": "design",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "DESIGN_ASSIGNMENT.md",
+   "sourceSHA256": "da631f28dd44c7fb76656565c099f79cce632cae7b12aa7029c132744dec764b",
+   "publishedSHA256": "da631f28dd44c7fb76656565c099f79cce632cae7b12aa7029c132744dec764b",
+   "replacements": {}
+  },
+  {
+   "file": "INTERFACE_AUDIT.json",
+   "sourceSHA256": "614376d3fb99d600270fec9a6cfe39163ea47d5bef4a0457341269e4e5c03df1",
+   "publishedSHA256": "614376d3fb99d600270fec9a6cfe39163ea47d5bef4a0457341269e4e5c03df1",
+   "replacements": {}
+  },
+  {
+   "file": "V2C_INTERFACE_VERIFY_CONTROLS.json",
+   "sourceSHA256": "55caf656c94f17309ade5796343f5331481665ad51b0c470fb304dceb00cbc13",
+   "publishedSHA256": "55caf656c94f17309ade5796343f5331481665ad51b0c470fb304dceb00cbc13",
+   "replacements": {}
+  },
+  {
+   "file": "s_interface_export.m",
+   "sourceSHA256": "5129f623d327c561ee03f0d791c24eb36a3b595ecace358542e07f34a8c02271",
+   "publishedSHA256": "b9aeada7aef5ce2eb46b61fad329f844a1f77bb4136e7e1637ef7395c90acbd9",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_interface_export.log",
+   "sourceSHA256": "90d317b4bcf13cdf4e9ab3ce34740bbf51ae7b24ec648707ff111af00ccccbd0",
+   "publishedSHA256": "fc2daa34b407ff0c80edf1fd92cdcbd36761c3f9ce08bf7cf0f5c9c367d0a239",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_v2c_software_controls.m",
+   "sourceSHA256": "a6d1654f6f1044be1ad881b5a78ae155988e399028effe5dec35a35d302c4680",
+   "publishedSHA256": "6a7cba8424e3a622099e870660235dd42535e4e5f2b7bb815d0d19d7ab2fd459",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_v2c_software_controls.log",
+   "sourceSHA256": "cb1ee2bdd295373fe42f888db6ad2ece0b0b0be4bf50252732cc36e7f4f5cbb0",
+   "publishedSHA256": "6ca1f6b86119c68a7c703e93c01f9e3c787ba231df68374f61fded857b056e08",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "logs/PRESTART_01_interface_export.json",
+   "sourceSHA256": "3be587c7a801b54621bd86783f9c6c60f4dbd237c8cebd016cbd8ce2415c7af8",
+   "publishedSHA256": "986a9dcb72e4b82667bbc041d8f846a5126fca4be077510b8ee98ab09863eab5",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_02_software_controls.json",
+   "sourceSHA256": "b18ba3b5e8ecd53f0974e9ddc677131513b066d185c81011b3a8fa65dae84a12",
+   "publishedSHA256": "90a5be4627e5fe6c690cf1623ebb98021d311cb4d48ac2741e66bae801036749",
+   "replacements": {}
+  },
+  {
+   "file": "export/INTERFACE_EXPORT_INDEX.json",
+   "sourceSHA256": "c72f790799e5f63ff0f9eafa15982230135be6febfa33ee345721cc6ec0b570d",
+   "publishedSHA256": "c72f790799e5f63ff0f9eafa15982230135be6febfa33ee345721cc6ec0b570d",
+   "replacements": {}
+  },
+  {
+   "file": "V2C_SOFTWARE_CONTROLS.json",
+   "sourceSHA256": "aaa1428bed87990da4e0251e33e9e262270cc467419a4f8f4e89f8ad55afb2e3",
+   "publishedSHA256": "aaa1428bed87990da4e0251e33e9e262270cc467419a4f8f4e89f8ad55afb2e3",
+   "replacements": {}
+  },
+  {
+   "file": "publish_r3a.py",
+   "sourceSHA256": "5602366d6a3b70cddfb2742751b0ec3ee7dc1425b54e6997955f95f46e37ea43",
+   "publishedSHA256": "9e5bfeaa281dec6a47d3d849cdec82cc2089d8f3ff2e0509f3b3d8f5bdc03db2",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1,
+    "<repo>": 1,
+    "<worktree>": 1,
+    "<backup>": 1,
+    "<matlabroot>": 2,
+    "<drive>": 1,
+    "<home>": 1
+   }
+  }
+ ]
+}

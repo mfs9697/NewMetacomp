@@ -1,0 +1,400 @@
+{
+  "head": "8f65d0d214ba777256a4fff47dfd7df58cce62fb",
+  "subdivide": {
+    "T1_parentPolygon": {
+      "ran": true,
+      "pass": true,
+      "subArcs": 76,
+      "mismatch_mm": 2.8421709430404007E-14,
+      "checks": {
+        "count": true,
+        "onCircle": true,
+        "loop": true,
+        "parentEqual": true,
+        "labels": true,
+        "nonRingUnchanged": true,
+        "faceAreasUnchanged": true
+      },
+      "faceAreas": [
+        [
+          1,
+          5259.9081720306294
+        ],
+        [
+          2,
+          1013.4149581949962
+        ]
+      ],
+      "columns": 84,
+      "expectedPass": true,
+      "asExpected": true,
+      "ringFaceVsAnalyticRel": 5.6090960964354072E-16
+    },
+    "T2_H78": {
+      "ran": true,
+      "pass": false,
+      "subArcs": 78,
+      "mismatch_mm": 2.8421709430404007E-14,
+      "checks": {
+        "count": false,
+        "onCircle": true,
+        "loop": true,
+        "parentEqual": true,
+        "labels": true,
+        "nonRingUnchanged": true,
+        "faceAreasUnchanged": true
+      },
+      "faceAreas": [
+        [
+          1,
+          5259.9081720306276
+        ],
+        [
+          2,
+          1013.4149581949962
+        ]
+      ],
+      "columns": 86,
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "T3_missingQuadrantVertex75": {
+      "ran": true,
+      "pass": false,
+      "subArcs": 76,
+      "mismatch_mm": 1.5503352366576675,
+      "checks": {
+        "count": false,
+        "onCircle": true,
+        "loop": true,
+        "parentEqual": false,
+        "labels": true,
+        "nonRingUnchanged": true,
+        "faceAreasUnchanged": false
+      },
+      "faceAreas": [
+        [
+          1,
+          4119.816344061258
+        ],
+        [
+          2,
+          2153.5067861643656
+        ]
+      ],
+      "columns": 84,
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "T4_rotated76": {
+      "ran": true,
+      "pass": false,
+      "subArcs": 80,
+      "mismatch_mm": 0.166242083748854,
+      "checks": {
+        "count": false,
+        "onCircle": true,
+        "loop": true,
+        "parentEqual": false,
+        "labels": true,
+        "nonRingUnchanged": true,
+        "faceAreasUnchanged": false
+      },
+      "faceAreas": [
+        [
+          1,
+          699.54086015315033
+        ],
+        [
+          2,
+          5573.7822700724746
+        ]
+      ],
+      "columns": 88,
+      "expectedPass": false,
+      "asExpected": true
+    }
+  },
+  "interfaceCheck": {
+    "P_S11_H": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "circleNodes": [
+          76,
+          76,
+          76
+        ],
+        "maxParentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ],
+        "extraCircleNodes": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "P_S11_stiff13": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "circleNodes": [
+          76,
+          76,
+          76
+        ],
+        "maxParentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ],
+        "extraCircleNodes": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "P_S11_soft2": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "circleNodes": [
+          76,
+          76,
+          76
+        ],
+        "maxParentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ],
+        "extraCircleNodes": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "P_S11_soft1": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "circleNodes": [
+          76,
+          76,
+          76
+        ],
+        "maxParentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ],
+        "extraCircleNodes": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "N1_H_S12_78": {
+      "pass": false,
+      "failed": [
+        "I1_count76",
+        "I2_parentCoordinates",
+        "I4_ownershipCentroid",
+        "I5_equalCountsAllRings"
+      ],
+      "info": {
+        "chords": [
+          78,
+          76,
+          76
+        ],
+        "circleNodes": [
+          78,
+          76,
+          76
+        ],
+        "maxParentDiff_mm": [
+          null,
+          5.6843418860808015E-14,
+          0
+        ],
+        "centroidOffset_mm": [
+          0.31515930480569804,
+          1.4210854715202004E-14,
+          0
+        ],
+        "extraCircleNodes": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "N2_rotated76_0p5deg": {
+      "pass": false,
+      "failed": [
+        "I2_parentCoordinates"
+      ],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "circleNodes": [
+          76,
+          76,
+          76
+        ],
+        "maxParentDiff_mm": [
+          0.16624050124403311,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ],
+        "extraCircleNodes": [
+          0,
+          0,
+          0
+        ]
+      },
+      "inheritedCriteria": {
+        "phaseMapPass": true,
+        "chordsPerRing": [
+          76,
+          76,
+          76
+        ],
+        "ring1CentroidOffset_mm": 0,
+        "minSignedArea_mm2": 0.00075175816300712846,
+        "A06_wouldPass": true,
+        "centroidCriterionWouldPass": true
+      },
+      "expectedPass": false,
+      "expectedFailedExactly": [
+        "I2_parentCoordinates"
+      ],
+      "asExpected": true
+    },
+    "N3_oneVertex1em9mm": {
+      "pass": false,
+      "failed": [
+        "I2_parentCoordinates"
+      ],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "circleNodes": [
+          76,
+          76,
+          76
+        ],
+        "maxParentDiff_mm": [
+          9.9669250630540773E-10,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          1.3161008522693939E-11,
+          1.4210854715202004E-14,
+          0
+        ],
+        "extraCircleNodes": [
+          0,
+          0,
+          0
+        ]
+      },
+      "inheritedCriteria": {
+        "phaseMapPass": true,
+        "chordsPerRing": [
+          76,
+          76,
+          76
+        ],
+        "ring1CentroidOffset_mm": 1.3161008522693939E-11,
+        "minSignedArea_mm2": 0.00075175816300712846,
+        "A06_wouldPass": true,
+        "centroidCriterionWouldPass": true
+      },
+      "expectedPass": false,
+      "expectedFailedExactly": [
+        "I2_parentCoordinates"
+      ],
+      "asExpected": true
+    }
+  },
+  "calls": {
+    "generateMesh": 0,
+    "decsg": 0,
+    "geometryFromEdges": 0
+  },
+  "allAsExpected": true,
+  "meshesGenerated": 0,
+  "physicalSolves": 0,
+  "s12CAD": false,
+  "pass": true
+}

@@ -1,0 +1,16 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=8f65d0d214ba777256a4fff47dfd7df58cce62fb
+SOURCE_STATUS=[]
+SC_SUBDIVIDE T1_parentPolygon pass=1 expected=1
+SC_SUBDIVIDE T2_H78 pass=0 expected=0
+SC_SUBDIVIDE T3_missingQuadrantVertex75 pass=0 expected=0
+SC_SUBDIVIDE T4_rotated76 pass=0 expected=0
+SC_CHECK P_S11_H pass=1 []
+SC_CHECK P_S11_stiff13 pass=1 []
+SC_CHECK P_S11_soft2 pass=1 []
+SC_CHECK P_S11_soft1 pass=1 []
+SC_CHECK N1_H_S12_78 pass=0 [I1_count76,I2_parentCoordinates,I4_ownershipCentroid,I5_equalCountsAllRings]
+SC_CHECK N2_rotated76_0p5deg pass=0 [I2_parentCoordinates] A06=1 centroid=1
+SC_CHECK N3_oneVertex1em9mm pass=0 [I2_parentCoordinates] A06=1 centroid=1
+SC_RESULT pass=1 allAsExpected=1 generateMesh=0 decsg=0 geometryFromEdges=0

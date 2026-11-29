@@ -1,0 +1,1145 @@
+{
+  "S11_H": {
+    "tag": "S11_H",
+    "mesh": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/H/S11/MESH.mat",
+    "meshSHA256": "17d94c5a5c37cb0701f04f382b895b7ca324104e1de8a28fc05eb92d210a7954",
+    "phaseMapPass": true,
+    "phaseMapStage": "PHASE_MAP_TOPOLOGICAL_OK",
+    "phaseMapMessage": "18297 matrix + 12262 reinforcement elements; chords per circle [76 76 76].",
+    "state": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/H/S11/STATE.mat",
+    "stateSHA256": "591C894B68E29751DBD8B06B5AF50A6CE832E5B2BCF82C3C1052784D61781E7F",
+    "files": [
+      {
+        "file": "X3.f64",
+        "shape": [
+          15819,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T3.f64",
+        "shape": [
+          30559,
+          3
+        ],
+        "class": "double"
+      },
+      {
+        "file": "X6.f64",
+        "shape": [
+          62199,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T6.f64",
+        "shape": [
+          30559,
+          6
+        ],
+        "class": "double"
+      },
+      {
+        "file": "crackPolyline.f64",
+        "shape": [
+          13,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "annulusOf.f64",
+        "shape": [
+          30559,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "phase.f64",
+        "shape": [
+          30559,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing1.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole1.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing2.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole2.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing3.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole3.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      }
+    ]
+  },
+  "S11_stiff13": {
+    "tag": "S11_stiff13",
+    "mesh": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/stiff13/S11/MESH.mat",
+    "meshSHA256": "3d511a0368357c28d937fd0e8e6f54d5fbc82a9bd90305751db772fdd2aae7af",
+    "phaseMapPass": true,
+    "phaseMapStage": "PHASE_MAP_TOPOLOGICAL_OK",
+    "phaseMapMessage": "18257 matrix + 12252 reinforcement elements; chords per circle [76 76 76].",
+    "state": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/stiff13/S11/STATE.mat",
+    "stateSHA256": "DFE386D5A48F0421489715A2B050B8DDA960C5535C8B6C53151441107160599F",
+    "files": [
+      {
+        "file": "X3.f64",
+        "shape": [
+          15794,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T3.f64",
+        "shape": [
+          30509,
+          3
+        ],
+        "class": "double"
+      },
+      {
+        "file": "X6.f64",
+        "shape": [
+          62099,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T6.f64",
+        "shape": [
+          30509,
+          6
+        ],
+        "class": "double"
+      },
+      {
+        "file": "crackPolyline.f64",
+        "shape": [
+          13,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "annulusOf.f64",
+        "shape": [
+          30509,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "phase.f64",
+        "shape": [
+          30509,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing1.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole1.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing2.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole2.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing3.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole3.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      }
+    ]
+  },
+  "S11_soft2": {
+    "tag": "S11_soft2",
+    "mesh": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/soft2/S11/MESH.mat",
+    "meshSHA256": "e9feca6fce950adee83e97b492eb10526603fe4b8633cc980449431d748a8509",
+    "phaseMapPass": true,
+    "phaseMapStage": "PHASE_MAP_TOPOLOGICAL_OK",
+    "phaseMapMessage": "18297 matrix + 12254 reinforcement elements; chords per circle [76 76 76].",
+    "state": "outputs/g2_lp2a3_paths_v1/run_lp2a3_s9_s11_v1/soft2/S11/STATE.mat",
+    "stateSHA256": "77F0916DF6B2D8F42C007836AB163065C0BEBAECD94F333AC7FB0FB791D51C1A",
+    "files": [
+      {
+        "file": "X3.f64",
+        "shape": [
+          15815,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T3.f64",
+        "shape": [
+          30551,
+          3
+        ],
+        "class": "double"
+      },
+      {
+        "file": "X6.f64",
+        "shape": [
+          62183,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T6.f64",
+        "shape": [
+          30551,
+          6
+        ],
+        "class": "double"
+      },
+      {
+        "file": "crackPolyline.f64",
+        "shape": [
+          13,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "annulusOf.f64",
+        "shape": [
+          30551,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "phase.f64",
+        "shape": [
+          30551,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing1.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole1.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing2.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole2.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing3.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole3.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      }
+    ]
+  },
+  "S11_soft1": {
+    "tag": "S11_soft1",
+    "mesh": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+    "meshSHA256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7",
+    "phaseMapPass": true,
+    "phaseMapStage": "PHASE_MAP_TOPOLOGICAL_OK",
+    "phaseMapMessage": "18295 matrix + 12266 reinforcement elements; chords per circle [76 76 76].",
+    "state": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/STATE.mat",
+    "stateSHA256": "71DEED2B8E742B2C20E3EF0BCD04F867636E325F00602FAE480C50BF2419B5F0",
+    "files": [
+      {
+        "file": "X3.f64",
+        "shape": [
+          15837,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T3.f64",
+        "shape": [
+          30561,
+          3
+        ],
+        "class": "double"
+      },
+      {
+        "file": "X6.f64",
+        "shape": [
+          62237,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T6.f64",
+        "shape": [
+          30561,
+          6
+        ],
+        "class": "double"
+      },
+      {
+        "file": "crackPolyline.f64",
+        "shape": [
+          13,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "annulusOf.f64",
+        "shape": [
+          30561,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "phase.f64",
+        "shape": [
+          30561,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing1.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole1.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing2.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole2.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateRing3.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "stateHole3.f64",
+        "shape": [
+          152,
+          2
+        ],
+        "class": "double"
+      }
+    ]
+  },
+  "S12_H_pilot": {
+    "tag": "S12_H_pilot",
+    "mesh": "outputs/g2_lp2b2_1_v2/pilot_v2b/H/ATTEMPT_ARRAYS.mat",
+    "meshSHA256": "7aae1d4b814c026ed842e98d63096358fe8cfbbc7afde59d6e21d416522fd684",
+    "phaseMapPass": true,
+    "phaseMapStage": "PHASE_MAP_TOPOLOGICAL_OK",
+    "phaseMapMessage": "18651 matrix + 12276 reinforcement elements; chords per circle [78 76 76].",
+    "dlSource": "ATTEMPT_CAD.mat dl",
+    "files": [
+      {
+        "file": "X3.f64",
+        "shape": [
+          16030,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T3.f64",
+        "shape": [
+          30927,
+          3
+        ],
+        "class": "double"
+      },
+      {
+        "file": "X6.f64",
+        "shape": [
+          62989,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "T6.f64",
+        "shape": [
+          30927,
+          6
+        ],
+        "class": "double"
+      },
+      {
+        "file": "crackPolyline.f64",
+        "shape": [
+          14,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "annulusOf.f64",
+        "shape": [
+          30927,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "phase.f64",
+        "shape": [
+          30927,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_vertexNodes.f64",
+        "shape": [
+          78,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_chords.f64",
+        "shape": [
+          78,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_innerOwner.f64",
+        "shape": [
+          78,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_outerOwner.f64",
+        "shape": [
+          78,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring1_midside.f64",
+        "shape": [
+          78,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring2_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_vertexNodes.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_chords.f64",
+        "shape": [
+          76,
+          2
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_innerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_outerOwner.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "ring3_midside.f64",
+        "shape": [
+          76,
+          1
+        ],
+        "class": "double"
+      },
+      {
+        "file": "dl.f64",
+        "shape": [
+          10,
+          456
+        ],
+        "class": "double"
+      }
+    ]
+  },
+  "head": "0b96a51cc36a28367b59945bc2a35e4d7f485a4e",
+  "meshesGenerated": 0,
+  "physicalSolves": 0,
+  "cadBuilt": false
+}
