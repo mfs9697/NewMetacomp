@@ -1,0 +1,31 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2b",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RECOVERY_ASSIGNMENT.md = the pasted assignment text verbatim",
+ "note": "final-phase records, published after the readiness pin of SANITIZATION.json; kept separate so that pin stays valid",
+ "files": [
+  {
+   "file": "V2B_PROTECTED_READINESS.json",
+   "sourceSHA256": "72cca647461dd3c57710d14d67ee33beb62ae5c4495d38e9204562b13d0de385",
+   "publishedSHA256": "72cca647461dd3c57710d14d67ee33beb62ae5c4495d38e9204562b13d0de385",
+   "replacements": {}
+  },
+  {
+   "file": "V2B_ARCHIVE_RECORD.json",
+   "sourceSHA256": "39c80bc9675e8342bbccb29c1063da6322f72428c60c0def675ee8cd5e18b94f",
+   "publishedSHA256": "39c80bc9675e8342bbccb29c1063da6322f72428c60c0def675ee8cd5e18b94f",
+   "replacements": {}
+  },
+  {
+   "file": "V2B_PROTECTED_FINAL.json",
+   "sourceSHA256": "6910cb0079bf2eb8e726a585fa03b98d64b7d3b66ed6e1d2bf4926c5e8e3170c",
+   "publishedSHA256": "6910cb0079bf2eb8e726a585fa03b98d64b7d3b66ed6e1d2bf4926c5e8e3170c",
+   "replacements": {}
+  },
+  {
+   "file": "V2B_ARCHIVES_FINAL.json",
+   "sourceSHA256": "f7a2974f7d1b233188555089fb8a86d5e4872b04768ee3ebdf72fe5aa530d907",
+   "publishedSHA256": "f7a2974f7d1b233188555089fb8a86d5e4872b04768ee3ebdf72fe5aa530d907",
+   "replacements": {}
+  }
+ ]
+}
