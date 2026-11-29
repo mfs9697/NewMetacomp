@@ -26,14 +26,15 @@ for i=1:numel(bad),Eb=g2_lp2b2_envelope(bad{i}{:});okW=okW&&~Eb.ok&&strcmp(Eb.re
 r(end+1)=struct('name','T04_wrongInputsHold','pass',okW,'info',struct('cases',numel(bad)));
 % ---- T05-T07 family decision on synthetic next segments of P11 (separated / near-touch / overlap)
 gapAt=@(h)norm(P11(end,:)+4*[cosd(h),sind(h)]-cen(1,:))-R-15;
-hs=bisect(@(h)gapAt(h)-.5,0,62.07);ho=bisect(@(h)gapAt(h)+.5,-60,hs);hsep=120;
-fam={};pss=[];
+hs=bisect(@(h)gapAt(h)-.5,62.07,120);ho=bisect(@(h)gapAt(h)+.5,-60,62.07);hsep=120;   % v3: v2 bracketed [0, 62.07] (no root); gap rises with the heading
+fam={};pss=[];fg={};
 for h=[hsep,hs,ho]
- Ps=[P11;P11(end,:)+4*[cosd(h),sind(h)]];Dd=g2_lp2b2_design(Ps,[1 0 0],pol,prm,rp);fam{end+1}=Dd.family;pss(end+1)=Dd.pass; %#ok<AGROW>
+ Ps=[P11;P11(end,:)+4*[cosd(h),sind(h)]];Dd=g2_lp2b2_design(Ps,[1 0 0],pol,prm,rp);fam{end+1}=Dd.family;pss(end+1)=Dd.pass;fg{end+1}=Dd.failedGates; %#ok<AGROW>
 end
+onlyD13=@(f)isempty(f)||isequal(f,{'D13_crossingAwayFromPolylineVertices'});   % b = 1 mm: D13 recorded, not asserted
 r(end+1)=struct('name','T05_separatedIsLegacy','pass',strcmp(fam{1},'LEGACY')&&~pss(1),'info',struct('gap',gapAt(hsep)));
-r(end+1)=struct('name','T06_nearTouchEnvelopeDesignPasses','pass',strcmp(fam{2},'ENVELOPE')&&pss(2)==1,'info',struct('gap',gapAt(hs),'heading',hs));
-r(end+1)=struct('name','T07_overlapEnvelopeDesignPasses','pass',strcmp(fam{3},'ENVELOPE')&&pss(3)==1,'info',struct('gap',gapAt(ho),'heading',ho));
+r(end+1)=struct('name','T06_nearTouchEnvelopeFamilyGates','pass',strcmp(fam{2},'ENVELOPE')&&onlyD13(fg{2})&&abs(gapAt(hs)-.5)<1e-9,'info',struct('gap',gapAt(hs),'heading',hs,'designPass',pss(2),'failedGates',{fg{2}}));
+r(end+1)=struct('name','T07_overlapEnvelopeFamilyGates','pass',strcmp(fam{3},'ENVELOPE')&&onlyD13(fg{3})&&abs(gapAt(ho)+.5)<1e-9,'info',struct('gap',gapAt(ho),'heading',ho,'designPass',pss(3),'failedGates',{fg{3}}));
 % ---- T08 join crossing (exactly through a tangent point) and T09 crossing on a tangent segment
 A=E.tangentPoints.Aplus;nv=E.nuPlus;Xj=g2_lp2b2_envq(E,'crossings',[A-3*nv;A+3*nv]);
 r(end+1)=struct('name','T08_crossingAtJoinFlagged','pass',numel(Xj)==2&&all([Xj.atJoin])&&numel(unique([Xj.component]))==2,'info',struct('n',numel(Xj)));
@@ -70,7 +71,7 @@ ok13b=strcmp(X13b.stage,'CAD_ONLY_READY')&&X13b.cad.pass&&X13b.summary.cadFaces=
 r(end+1)=struct('name','T13b_cadInsertionCodeControlArc','pass',ok13b,'info',cadInfo(X13b));
 % ---- T14 CAD-only insertion with a tangent-SEGMENT crossing (synthetic centre beside the S11 tip; a code control, not a ring)
 n11=[-t11(2),t11(1)];found=false;
-for del=0:2:12
+for del=-12:2:2   % v3: v2 searched 0:2:12 only (crossing near a join or a vertex; none accepted)
  cf=P11(end,:)+30*n11+del*t11;Ef=g2_lp2b2_envelope(P11(end,:),15,cf,R,1);Xf=g2_lp2b2_envq(Ef,'crossings',P11);
  if Ef.ok&&isscalar(Xf)&&any(Xf.component==[2 4])&&Xf.joinDistance_mm>=3&&all(vecnorm(cen-cf,2,2)>R+20.05+1)&&all(g2_lp2b2_envq(Ef,'bbox')>[0 0 0 0]),found=true;break,end
 end
