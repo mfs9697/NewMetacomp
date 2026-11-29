@@ -1,0 +1,72 @@
+{
+  "g2_lp2b2v2c_join": {
+    "files": 9,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_kinked_regular_block",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2c_exterior_mesh",
+      "g2_lp2b2v2c_join",
+      "g2_lp2b2v2c_ring_subdivide_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2c_exterior_mesh": {
+    "files": 7,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2c_exterior_mesh",
+      "g2_lp2b2v2c_ring_subdivide_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2c_ring_subdivide_v2": {
+    "files": 1,
+    "names": [
+      "g2_lp2b2v2c_ring_subdivide_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2_join": {
+    "files": 8,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_kinked_regular_block",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_exterior_mesh",
+      "g2_lp2b2v2_join"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "v2cJoinMinusV2Join": [
+    "g2_lp2b2v2c_exterior_mesh",
+    "g2_lp2b2v2c_join",
+    "g2_lp2b2v2c_ring_subdivide_v2"
+  ],
+  "pass": true
+}

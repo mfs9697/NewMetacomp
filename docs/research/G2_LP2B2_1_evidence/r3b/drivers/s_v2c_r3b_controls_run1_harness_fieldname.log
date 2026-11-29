@@ -1,0 +1,25 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=6f4dbb4863ee314ada464052d2235ea2c93a95df
+SOURCE_STATUS=[]
+SC_SUBDIVIDE_V2 S1_parent pass=1 expected=1 []
+SC_SUBDIVIDE_V2 S2_H78 pass=0 expected=0 [parentValid,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S3_missingVertex75 pass=0 expected=0 [parentValid,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S4_rotated76 pass=0 expected=0 [uniqueMatches,coverageExactlyOnce,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S5_wrapBreakpointWithinTol pass=1 expected=1 []
+SC_SUBDIVIDE_V2 S6_perturbedBreakpointsWithinTol pass=1 expected=1 []
+matlab.exe : SC_ERROR MATLAB:AddField:InvalidFieldName: Invalid field name: 'S7_breakpointOutOfTol2e-12'.
+At <scratch>\sr1\too
+ls\runml.ps1:12 char:3
++   & $exe -batch ("run('" + $Script.Replace("'", "''") + "')") *> $log
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (SC_ERROR MATLAB...OutOfTol2e-12'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Invalid field name: 'S7_breakpointOutOfTol2e-12'.
+
+Error in s_v2c_r3b_controls (line 53)
+  res.expectedPass=T{i,4};res.asExpected=isequal(res.pass,T{i,4});S1.(T{i,1})=res;fprintf('SC_SUBDIVIDE_V2 %s pass=%d expected=%d [%s]\n',T{i,1},res.pass,T{i,4},strjoin(getf(res,'failed',{}),','));
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));

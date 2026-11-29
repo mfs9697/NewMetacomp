@@ -1,0 +1,92 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentAcceptSelftest.v1",
+ "cases": {
+  "E0_pass": {
+   "verdict": "E0_PASS",
+   "expected": "E0_PASS",
+   "asExpected": true
+  },
+  "E0_oneGeneration": {
+   "verdict": "E0_HOLD",
+   "expected": "E0_HOLD",
+   "asExpected": true
+  },
+  "E1_reproduced": {
+   "verdict": "REPRODUCED",
+   "expected": "REPRODUCED",
+   "asExpected": true
+  },
+  "E1_notReproduced": {
+   "verdict": "NOT_REPRODUCED",
+   "expected": "NOT_REPRODUCED",
+   "asExpected": true
+  },
+  "E1_tipSideChange": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_ring2Change": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_exception": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_twoGenerations": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_pythonDisagrees": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_joinHold": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E1_noE0": {
+   "verdict": "UNRELATED",
+   "expected": "UNRELATED",
+   "asExpected": true
+  },
+  "E2_pass": {
+   "verdict": "E2_PASS",
+   "expected": "E2_PASS",
+   "asExpected": true
+  },
+  "E2_applicableFailed": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_pythonFailed": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_auditFailed": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_afterNotReproduced": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  },
+  "E2_protectedChanged": {
+   "verdict": "E2_HOLD",
+   "expected": "E2_HOLD",
+   "asExpected": true
+  }
+ },
+ "allAsExpected": true,
+ "synthetic": true
+}

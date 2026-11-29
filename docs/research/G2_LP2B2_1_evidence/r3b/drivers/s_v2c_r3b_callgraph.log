@@ -1,0 +1,10 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=6f4dbb4863ee314ada464052d2235ea2c93a95df
+SOURCE_STATUS=[]
+CG g2_lp2b2v2c_join files=9 solver=[]
+CG g2_lp2b2v2c_exterior_mesh files=7 solver=[]
+CG g2_lp2b2v2c_ring_subdivide_v2 files=1 solver=[]
+CG g2_lp2b2v2_join files=8 solver=[]
+CG v2c-join minus v2-join: g2_lp2b2v2c_exterior_mesh, g2_lp2b2v2c_join, g2_lp2b2v2c_ring_subdivide_v2
+CG_RESULT pass=1
