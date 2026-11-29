@@ -1,0 +1,61 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r5a.v2",
+ "preExistingArchivedOutsideLedger": {
+  "outputs/g2_lp2b2_1_v2/recovery_v2b/readiness_replay/analysis/V2_ANALYSIS.json": "d3e45e5beb02b4449752ab34d1e2b11bcd0e2982edfead7d1937f9e302d22d64",
+  "outputs/g2_lp2b2_1_v2/recovery_v2b/readiness_replay/controls/LP2B2V2_TESTS.json": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3"
+ },
+ "preExistingEqualV2bArchiveRecord": true,
+ "criteria": {
+  "r4bCheckerPass": true,
+  "r4bUnion1693": true,
+  "union1693Rebuilt": true,
+  "noE4Folder": true,
+  "onlyR5AOutputsNew": true,
+  "r5aOutputsEqualArchiveRecord": true,
+  "archiveCopiesR5A": true,
+  "noGO": true,
+  "r5aEvidenceEqualCommit": true,
+  "noOverlap": true
+ },
+ "r4bChecker": {
+  "pass": true,
+  "unionFiles": 1693,
+  "unionManifestSHA256": "aeac21a642cc033676e00de57d8d4c49d58ad67820df69d6e7d0c84e2be640bc",
+  "r4aCriteria": {
+   "r3cCheckerPassUnion1572": true,
+   "union1572Rebuilt": true,
+   "r4aOutputsEqualArchiveRecord": true,
+   "r4aEvidenceEqualCommit": true,
+   "offDeviceRemovable": true,
+   "archiveCopies": true,
+   "noOverlap": true,
+   "noGO": true,
+   "noNewMeshExceptE3": true,
+   "union1617Full": true
+  }
+ },
+ "r5aOutputs": 1,
+ "newOutputFolders": [
+  "recovery_v2b",
+  "v2d_r5a_software_controls"
+ ],
+ "archiveCopiesR5A": {
+  "local": {
+   "present": true,
+   "sha256": "3154c9efdc78eba57c9fbc0ca85b2a2f878c7c30061c0af0db3be533d06f0051",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "3154c9efdc78eba57c9fbc0ca85b2a2f878c7c30061c0af0db3be533d06f0051",
+   "pass": true
+  }
+ },
+ "r5aEvidenceCommit": "d832ece23fe9df40ad4a96637605caa92d52c393",
+ "r5aEvidenceFiles": 66,
+ "evidenceRootFilesAlreadyProtected": 0,
+ "unionFiles": 1762,
+ "unionManifestSHA256": "662f82bc48341735fff7b5d2d3807b50e2cdd5751cb70ae562401e5a363f9fc8",
+ "unionFormula": "1693 (R4B) + pre-existing archived recovery_v2b files outside the ledger + R5A outputs + new R5A evidence",
+ "pass": true
+}
