@@ -1,0 +1,19 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.PilotHold.v1",
+ "status": "HOLD_LP2B2_1_V2_PILOT_H_EXCEPTION",
+ "authorizedHead": "db70da238df32287614f6ce8ce64c6f2899bb9ca",
+ "manifest": "docs/research/G2_LP2B2_1_evidence/v2pilot/PILOT_MANIFEST.json (+ PILOT_MANIFEST_AMENDMENT_1.json)",
+ "candidate": "H",
+ "sequenceStoppedBefore": ["stiff13", "soft2", "soft1"],
+ "exception": "G2KB:Vendor: The pinned vendor builder must be first on the path.",
+ "raisedIn": "g2_kinked_regular_block (called by g2_lp2b2v2_join, before the exterior engine)",
+ "profilerCalls": {"g2_lp2b2v2_join": 1, "g2_lp2b2v2_exterior_mesh": 0, "decsg": 0, "geometryFromEdges": 0, "generateMesh": 0, "solverFunctions": 0},
+ "pilotStepsCompletedBeforeTheException": ["frozen record and polyline pins", "parent STATE pin", "S12 polyline re-derived with the unchanged g2_lp2_forecast (bitwise)", "v2 design equal to the readiness record and passing (the pilot proceeded to the join)", "attempt folder created (outputs/g2_lp2b2_1_v2/pilot_v1/H, empty)"],
+ "meshGenerations": {"attempted": 0, "successful": 0, "budgetRemaining": 4},
+ "s12CadBuilt": false,
+ "physicalSolves": 0,
+ "diagnosis": "Every accepted driver that calls the protected-block builder first adds the pinned vendor folder: addpath(fullfile(C.here,'vendor_p010_a14d8872'),'-begin') (g2_lp2b1s11_admit line 19, g2_lp2b1s11_wp1 line 18, g2_lp2a3_run lines 59 and 167, g2_lp2b1eq_geometry line 22). The LP2-B2.1 pilot (v1 g2_lp2b2_pilot, derived unchanged into g2_lp2b2v2_pilot) omits this line, so the vendor builder main_m1i_increment_ring_geometry_only is not first on the path and g2_kinked_regular_block refuses (assert G2KB:Vendor). Not a design, CAD, seeding, mesh or quality failure.",
+ "whyPreflightMissedIt": "the software dry run evaluated the 64 checks on an EXISTING mesh and the CAD-only controls return before the join's block builder; no control exercised g2_kinked_regular_block through the pilot path",
+ "notDone": "no repair, no relaunch, no second attempt (the pilot's one-attempt guard now refuses H: its folder exists), no other candidate",
+ "proposedRemedyForDecision": "one line in g2_lp2b2v2_pilot before the join, identical to the accepted drivers: addpath(fullfile(C.here,'vendor_p010_a14d8872'),'-begin'); plus a non-meshing control that builds the protected block (g2_kinked_regular_block) through the pilot path on the accepted S11 polyline; new source pin and readiness record v2b; a fresh H attempt folder (e.g. pilot_v2) because the H attempt generated no geometry and no mesh. Requires independent review and explicit investigator release; the four-generation budget is unused."
+}

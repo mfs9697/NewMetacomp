@@ -104,6 +104,106 @@
     "<scratch>": 1,
     "<drive>": 2
    }
+  },
+  {
+   "file": "PILOT_HOLD_RECORD.json",
+   "sourceSHA256": "b0e11a7744c1c2d933c5749d6f68c36096afd8372177587493564b4bd167f8e7",
+   "publishedSHA256": "b0e11a7744c1c2d933c5749d6f68c36096afd8372177587493564b4bd167f8e7",
+   "replacements": {}
+  },
+  {
+   "file": "H_PILOT_CALLS.json",
+   "sourceSHA256": "bfb93af8035e00f343965d282ad79bc937df42108c819d0ce9d5e47fba76b96b",
+   "publishedSHA256": "bfb93af8035e00f343965d282ad79bc937df42108c819d0ce9d5e47fba76b96b",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_PREFLIGHT.json",
+   "sourceSHA256": "412face2e4dc7de965995cdaf841c5b041d2381b04949661bb3a8be8780d2cf8",
+   "publishedSHA256": "412face2e4dc7de965995cdaf841c5b041d2381b04949661bb3a8be8780d2cf8",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_PROTECTED_PRE.json",
+   "sourceSHA256": "b5a56b803b588df35488014fefc41c9eac76d60a6f9c8cba687962849e999e82",
+   "publishedSHA256": "b5a56b803b588df35488014fefc41c9eac76d60a6f9c8cba687962849e999e82",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_ARCHIVES_PRE.json",
+   "sourceSHA256": "432b74b3cf604dc4bfbe4f2dd97b27fae89ba8bc648ed0dcb6205af4328c82b3",
+   "publishedSHA256": "432b74b3cf604dc4bfbe4f2dd97b27fae89ba8bc648ed0dcb6205af4328c82b3",
+   "replacements": {}
+  },
+  {
+   "file": "AUDIT_CONTROL_S11.json",
+   "sourceSHA256": "114aec05024e6b0fce9d45b08aaee7567f25acbb85ae687674c81fada7c662a5",
+   "publishedSHA256": "114aec05024e6b0fce9d45b08aaee7567f25acbb85ae687674c81fada7c662a5",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_PROTECTED_POSTHOLD_PREARCHIVE.json",
+   "sourceSHA256": "140828eec90ad0f47d8762a56fbbc023fa0e2a8ca50504a14e77084aa7bfeb2d",
+   "publishedSHA256": "140828eec90ad0f47d8762a56fbbc023fa0e2a8ca50504a14e77084aa7bfeb2d",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_HOLD_ARCHIVE_RECORD.json",
+   "sourceSHA256": "6a5470ff844dedcd24fdc64019469403d2b891234a5a667d62839c0ea2fc0e0d",
+   "publishedSHA256": "6a5470ff844dedcd24fdc64019469403d2b891234a5a667d62839c0ea2fc0e0d",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_PROTECTED_FINAL.json",
+   "sourceSHA256": "140828eec90ad0f47d8762a56fbbc023fa0e2a8ca50504a14e77084aa7bfeb2d",
+   "publishedSHA256": "140828eec90ad0f47d8762a56fbbc023fa0e2a8ca50504a14e77084aa7bfeb2d",
+   "replacements": {}
+  },
+  {
+   "file": "PILOT_ARCHIVES_FINAL.json",
+   "sourceSHA256": "e718ff7f24ee690c8fc8981a8201a6bfdeaf8b33e7ac300fbed22ac818887731",
+   "publishedSHA256": "e718ff7f24ee690c8fc8981a8201a6bfdeaf8b33e7ac300fbed22ac818887731",
+   "replacements": {}
+  },
+  {
+   "file": "s_preflight.log",
+   "sourceSHA256": "ee9e8d72231b9ce5a9b722b007ee724ba0c68d008151d7b93e916af8ff36de0f",
+   "publishedSHA256": "c56fe5cd2e9c8d4a4cd4fa7860f878e9270ec205f2bb90ae9569c28bb867c14d",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_pilot_H.log",
+   "sourceSHA256": "90dcc3341b4e3319ca9e4d4392c4fd9135faf5b93ae1d7db53aea6b9ea69c38a",
+   "publishedSHA256": "b07e43128fc01fee4835766a1133a53763663329a97e67289b0dd7f8c2e61ebd",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "logs/PRESTART_01_preflight_REFUSED_ram7p09_D_absent.json",
+   "sourceSHA256": "054cb38ce72bf72372b3c96431fad0e78fbb206dd7f421b8e56aae59b3c16df5",
+   "publishedSHA256": "f736c8237226d429dfa00a17070d4cf80389313830cf393d9a8d8ddcc7bc9ddb",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_02_preflight.json",
+   "sourceSHA256": "eda6db1e81b53e8fa5e735ff00f6251d05acf73fc0c31ec9823385f64d5649b9",
+   "publishedSHA256": "3cc22861c53aefa03274f8d71b133ae4b11169cbacc8cfe8b85d58147bbd5765",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_03_pilot_H.json",
+   "sourceSHA256": "880de730a58efb938adfdc67d5ca4fcea7b1924bf94c896b07e127fa37e27eec",
+   "publishedSHA256": "156cb2e8955b4089a415fcc2bc774e7165037175eb99c80d46b3f404d10ef861",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_04_pilot_H.json",
+   "sourceSHA256": "8a4cfe242c1959d71dfb20e80e4733a350a5546f5ad8cebbaa103059ba126d28",
+   "publishedSHA256": "434a927a52e879012d69fbc351cd3643d03c5fb92756c0656a67dc0616a7a859",
+   "replacements": {}
   }
  ]
 }
