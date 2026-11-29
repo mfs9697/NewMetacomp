@@ -1,0 +1,39 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r3c",
+ "r3bCheckerPassUnion1446": true,
+ "union1446Rebuilt": true,
+ "r3cOutputs": 51,
+ "r3cOutputsEqualArchiveRecord": true,
+ "experimentFolders": [
+  "E0",
+  "E0_driver",
+  "E1",
+  "E1_driver",
+  "E2",
+  "E2_driver"
+ ],
+ "oneAttemptPerArm": true,
+ "archiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "b4e2d57fd048c2d060115d4dc5eb9d6abbdb8ad5bcd9e6998fd0f89dd46cc6c8",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "b4e2d57fd048c2d060115d4dc5eb9d6abbdb8ad5bcd9e6998fd0f89dd46cc6c8",
+   "pass": true
+  }
+ },
+ "r3cEvidenceCommit": "eea421f7403e08f5522f782086a81de510a1cc15",
+ "r3cEvidenceFiles": 75,
+ "evidenceRootFilesAlreadyProtected": 11,
+ "r3cEvidenceEqualCommit": true,
+ "outputOverlapWithPreviouslyProtected": [],
+ "unionFiles": 1572,
+ "unionManifestSHA256": "c92d357ca00e62beb485ace0a9a83aa539655b069986fe00fd17c225d000b6d7",
+ "unionFormula": "1446 (R3B) + R3C outputs + new R3C evidence",
+ "goFiles": [],
+ "offDeviceRemovable": true,
+ "pass": true
+}
