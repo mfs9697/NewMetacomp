@@ -1,0 +1,137 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.PilotManifest.v1",
+ "release": {
+  "source": "investigator release in the research conversation (assignment pasted verbatim, RELEASE_ASSIGNMENT.md)",
+  "sha256": "bb102343c4bf2d2517162d7d07ff069f3640b1dfbdc233cd8c56cc22ae8c42bf",
+  "scope": "geometry pilot only; max four pilot mesh generations; zero FEM; no GO, STATE, S13, crack extension, historical change or merge"
+ },
+ "authorizedHead": "db70da238df32287614f6ce8ce64c6f2899bb9ca",
+ "readiness": {
+  "path": "matlab/g2/lp2b2v2/G2_LP2B2_1_V2_READINESS.json",
+  "sha256": "a9a39b15b2eac2050320a90699d9e536a7bf6f3e8e0a2cb63bc23ed0a6a963d8"
+ },
+ "readinessStatus": "V2_DESIGN_READY_PILOT_NOT_RELEASED",
+ "readinessPilotReleasedField": false,
+ "readinessNote": "the readiness record stays byte-identical (pilot.released = false inside it); the release is this manifest and the investigator assignment",
+ "preregistration": {
+  "path": "matlab/g2/lp2b2v2/G2_LP2B2_1_PREREG_v2a.json",
+  "sha256": "4030c82abbc9e8e8c66f8243d99f73e3c60d84582136c508dfd286966ada9c37"
+ },
+ "sourceDigests": {
+  "lp2b2v2": "a5358d0eca23976584efcab47724652efc3cfba135be50a4f67875e0228119d3",
+  "lp2b2v1": "e1d380d1a0898f65c21fb1cbfbd0303ada220991cf6a30941bf955748c45df7b"
+ },
+ "frozen": {
+  "record": {
+   "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+   "sha256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b"
+  },
+  "polylines": {
+   "H": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/H_S12_poly.f64",
+    "sha256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b"
+   },
+   "stiff13": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/stiff13_S12_poly.f64",
+    "sha256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b"
+   },
+   "soft2": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft2_S12_poly.f64",
+    "sha256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c"
+   },
+   "soft1": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft1_S12_poly.f64",
+    "sha256": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe"
+   }
+  }
+ },
+ "reference": {
+  "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+  "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"
+ },
+ "preflight": {
+  "record": {
+   "path": "outputs/g2_lp2b2_1_v2/pilot_preflight_v1/PILOT_PREFLIGHT.json",
+   "sha256": "412face2e4dc7de965995cdaf841c5b041d2381b04949661bb3a8be8780d2cf8"
+  },
+  "pass": true,
+  "analysisReplay": {
+   "designGatesPassed": 76,
+   "seedChecksPassed": 36,
+   "equalToCommitted": true,
+   "outcome": "V2_DESIGN_READY"
+  },
+  "controlsReplay": {
+   "passed": 19,
+   "total": 19,
+   "sameVerdicts": true
+  },
+  "callGraph": {
+   "files": 26,
+   "solverReachable": []
+  },
+  "dryRun": {
+   "ran": true,
+   "checks": 64,
+   "namesEqualReadiness": true,
+   "falseChecks": [
+    "L05_legacyClassificationAsFrozen",
+    "E01_designGatesPass"
+   ],
+   "auditError": false,
+   "contractError": false
+  }
+ },
+ "protected": {
+  "pass": true,
+  "unionFiles": 1053,
+  "unionManifestSHA256": "d6a32dc81444140e07daca86803048cc557d90268a43e2fad8af54c6f0f07097",
+  "v1CheckerPassUnion1001Unchanged": true
+ },
+ "archives": {
+  "pass": true,
+  "count": 18,
+  "offDeviceRemovable": true,
+  "offDeviceFreeBytes": 3311357952
+ },
+ "v1Unchanged": "git diff 476a380..db70da2 on v1 code, records and evidence (README excepted): 0 files",
+ "auditControl": {
+  "case": "accepted soft1 S11 mesh export",
+  "failedAsExpected": [
+   "E_envelopeRealizedConforming"
+  ],
+  "pass": true
+ },
+ "tools": {
+  "driverTemplate": "c9c699304b64c2f4f9099a0a9972177e60e9247fb8e3f3afcadf81c382bb14f4",
+  "drivers": {
+   "H": "3ff014ebcb7fdcca95b1fb9872320f7a7f94619aa50efcb2ffa4428a3f7d9ec0",
+   "stiff13": "3de159334abb314d913629bc7209aad560e3e2aa7c9fc96f4e7236ac8902f062",
+   "soft2": "59b85c65f969f016a75bfa21df1d7b80911d5a2e01122edd6e94aff1c303a1fe",
+   "soft1": "4e90bd4c1729d4877d1a1958522f7894a41392fd03691d77a8d6379a89619c82"
+  },
+  "independentAudit": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py",
+   "sha256": "698b5ff75e715c4643477880123aa0aabeab83a6dbf7a58a76ae0b3911895c3a",
+   "note": "committed on the branch with this manifest; post-processing only (not in the exec-clone head)"
+  },
+  "preflightScript": "2edaff8665ca386cd0e3f5b54ae2f3acc02eb16d0ad9e22a0d0ea860f490429d"
+ },
+ "execution": {
+  "order": [
+   "H",
+   "stiff13",
+   "soft2",
+   "soft1"
+  ],
+  "outputRoot": "outputs/g2_lp2b2_1_v2/pilot_v1",
+  "oneGenerationPerCandidate": true,
+  "globalStopOnFirstFailure": true,
+  "perLaunch": "pre-start check (>= 8.2 GiB, no MATLAB, removable D:), one R2023a/PDE 3.10 process, exec clone exactly at the authorized head",
+  "callAccounting": "MATLAB profiler counts of generateMesh, decsg, geometryFromEdges and solver functions per candidate",
+  "verification": "the 64 preregistered MATLAB checks (g2_lp2b2v2_checks) + the independent Python audit; a candidate passes only if both pass",
+  "maxPilotMeshGenerations": 4,
+  "physicalSolves": 0
+ },
+ "pass": true
+}

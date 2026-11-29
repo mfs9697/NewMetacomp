@@ -1,0 +1,60 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2pilot",
+ "rule": "as publish.py; the manifest pins the sourceSHA256 of the executed originals",
+ "files": [
+  {
+   "file": "RELEASE_ASSIGNMENT.md",
+   "sourceSHA256": "bb102343c4bf2d2517162d7d07ff069f3640b1dfbdc233cd8c56cc22ae8c42bf",
+   "publishedSHA256": "bb102343c4bf2d2517162d7d07ff069f3640b1dfbdc233cd8c56cc22ae8c42bf",
+   "replacements": {}
+  },
+  {
+   "file": "s_preflight.m",
+   "sourceSHA256": "2edaff8665ca386cd0e3f5b54ae2f3acc02eb16d0ad9e22a0d0ea860f490429d",
+   "publishedSHA256": "5fc98839db6fc35e00c11d1e843a71e0b13a55a969a0951dc02eb97af23b02da",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_template.m",
+   "sourceSHA256": "c9c699304b64c2f4f9099a0a9972177e60e9247fb8e3f3afcadf81c382bb14f4",
+   "publishedSHA256": "e439ba22dbf62ede5c30d6db4c367e7a733ac83598cf4068c5e65c1929ac0853",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_H.m",
+   "sourceSHA256": "3ff014ebcb7fdcca95b1fb9872320f7a7f94619aa50efcb2ffa4428a3f7d9ec0",
+   "publishedSHA256": "5b9ec6c99015f7a61bb4a8233435eb26c14147e1a1813acd1e550d29ea1fda5d",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_stiff13.m",
+   "sourceSHA256": "3de159334abb314d913629bc7209aad560e3e2aa7c9fc96f4e7236ac8902f062",
+   "publishedSHA256": "f5aec852cae862d06b32d28e5febb44ff26e49b4c39f78607905970432b4762e",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_soft2.m",
+   "sourceSHA256": "59b85c65f969f016a75bfa21df1d7b80911d5a2e01122edd6e94aff1c303a1fe",
+   "publishedSHA256": "8c1d72532cbe9e46260574bbd2c56549b985a75bf7a57d2b2d65d9a63f5ea682",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_pilot_soft1.m",
+   "sourceSHA256": "4e90bd4c1729d4877d1a1958522f7894a41392fd03691d77a8d6379a89619c82",
+   "publishedSHA256": "4a5cdfbecf61fff6316452fb907deacd48c9a95fb00fac916448d64b57d2bbac",
+   "replacements": {
+    "<repo>": 1
+   }
+  }
+ ]
+}
