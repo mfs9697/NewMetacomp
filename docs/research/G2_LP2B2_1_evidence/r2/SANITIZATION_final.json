@@ -1,0 +1,19 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r2",
+ "phase": "final",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "final/R2_PROTECTED_FINAL.json",
+   "sourceSHA256": "470b0da90f3d22f5d1034cb5900a5864791c626c50a65da55743b32af36a66f7",
+   "publishedSHA256": "470b0da90f3d22f5d1034cb5900a5864791c626c50a65da55743b32af36a66f7",
+   "replacements": {}
+  },
+  {
+   "file": "final/R2_ARCHIVES_FINAL.json",
+   "sourceSHA256": "bd6c4f988482526f58220f417a695abcd8b155daae67128de1b20495caa14066",
+   "publishedSHA256": "bd6c4f988482526f58220f417a695abcd8b155daae67128de1b20495caa14066",
+   "replacements": {}
+  }
+ ]
+}
