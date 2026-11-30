@@ -1,0 +1,35 @@
+% Figure 15: signed lateral tip offset relative to H (S0-S11) and local MTS growth angle (S1-S11).
+% The S0 angles (about -11.5 to -13.3 deg) are reported in the text and deliberately not plotted.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\begin{document}
+\makebox[157.70mm][c]{%
+\begin{tikzpicture}
+\begin{groupplot}[fa,
+  group style={group size=1 by 2,vertical sep=10mm,xlabels at=edge bottom,xticklabels at=edge bottom},
+  scale only axis,width=128mm,height=40mm,
+  xmin=23.4,xmax=71.4,xtick={25.4,29.4,33.4,37.4,41.4,45.4,49.4,53.4,57.4,61.4,65.4,69.4},
+  xticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed,/pgf/number format/fixed zerofill},
+  xlabel={Довжина тріщини $s$, мм},
+  yticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed},
+  table/col sep=comma]
+\nextgroupplot[ylabel={Бічне зміщення\\відносно H, мм},ylabel style={align=center},
+  ymin=-0.4,ymax=0.6,ytick={-0.4,-0.2,0,0.2,0.4,0.6},
+  legend columns=4,legend style={at={(0.5,1.03)},anchor=south}]
+\draw[black!55,line width=.4pt] (axis cs:23.4,0)--(axis cs:71.4,0);
+\addplot[archH] table[x=s,y expr=0] {../data/path_H.csv};\addlegendentry{H}% reference path: offset 0 by definition
+\addplot[archStiffThirteen] table[x=s,y=offset] {../data/path_stiff13.csv};\addlegendentry{stiff13}
+\addplot[archSoftTwo] table[x=s,y=offset] {../data/path_soft2.csv};\addlegendentry{soft2}
+\addplot[archSoftOne] table[x=s,y=offset] {../data/path_soft1.csv};\addlegendentry{soft1}
+\panel{(а)}
+\nextgroupplot[ylabel={Локальний кут\\приросту $\theta$, град},ylabel style={align=center},
+  ymin=-2.1,ymax=-0.3,ytick={-2,-1.5,-1,-0.5},
+  yticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed}]
+\addplot[archH] table[x=s,y=theta,skip coords between index={0}{1}] {../data/path_H.csv};
+\addplot[archStiffThirteen] table[x=s,y=theta,skip coords between index={0}{1}] {../data/path_stiff13.csv};
+\addplot[archSoftTwo] table[x=s,y=theta,skip coords between index={0}{1}] {../data/path_soft2.csv};
+\addplot[archSoftOne] table[x=s,y=theta,skip coords between index={0}{1}] {../data/path_soft1.csv};
+\panel{(б)}
+\end{groupplot}
+\end{tikzpicture}}
+\end{document}

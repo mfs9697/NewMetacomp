@@ -3,16 +3,25 @@
 \usepackage{polyglossia}
 \setmainlanguage{ukrainian}
 \setotherlanguage{english}
-\setmainfont{Libertinus Serif}
-\setsansfont{Libertinus Sans}
-\setmonofont{Libertinus Mono}
+% Typography of the Ukrainian CrackFromHole article, exact font files.
+\setmainfont{STIXTwoText-Regular.otf}[
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\newfontfamily\cyrillicfont{STIXTwoText-Regular.otf}[
+  Script=Cyrillic,
+  Ligatures=TeX,
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
 \usepackage{amsmath}
 \usepackage{unicode-math}
-\setmathfont{Libertinus Math}
-\usepackage[a4paper,left=25mm,right=20mm,top=23mm,bottom=23mm]{geometry}
+\setmathfont{STIXTwoMath-Regular.otf}[Scale=1.0]
+\AtBeginDocument{\let\mathsf\symsf}
+\usepackage[a4paper,margin=22mm]{geometry}
 \usepackage[protrusion=true,expansion=false]{microtype}
 \usepackage{setspace}
-\setstretch{1.12}
+\setstretch{1.232}
 \usepackage{graphicx}
 \graphicspath{{figures/}}
 \usepackage{tikz}
@@ -20,15 +29,14 @@
 \usepackage{caption}
 \captionsetup{font=small,labelfont=bf,labelsep=period}
 \renewcommand{\figurename}{Рисунок}
-\usepackage{titlesec}
-\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.7em}{}
-\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.7em}{}
+% Standard article section styling, as in the Ukrainian CrackFromHole article.
 \usepackage[section]{placeins}
 \usepackage{enumitem}
 \setlist{itemsep=0.25\baselineskip,topsep=0.4\baselineskip}
-\setlength{\parindent}{1.25cm}
+\setlength{\parindent}{1.4em}
 \setlength{\parskip}{0pt}
-\setlength{\emergencystretch}{1.2em}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\textfloatsep}{14pt}
 \renewcommand{\arraystretch}{1.12}
 \renewcommand{\topfraction}{.88}
 \renewcommand{\bottomfraction}{.82}
@@ -46,3 +54,4 @@
 \addbibresource{references.bib}
 \AtBeginBibliography{\raggedright}
 \usepackage[unicode,hidelinks]{hyperref}
+\newfontfamily\cyrillicfonttt{Libertinus Mono}[Script=Cyrillic]

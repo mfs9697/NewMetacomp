@@ -1,0 +1,82 @@
+% FA02B shared figure style: the fonts, colours and pgfplots conventions of the
+% compact Ukrainian report (XeLaTeX; STIX Two Text and STIX Two Math, as in preamble.tex).
+% Every figure is a standalone document compiled at its final printed width, so the
+% font sizes below are the effective sizes in the report (\normalsize = 12 pt).
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{ukrainian}
+\setotherlanguage{english}
+\setmainfont{STIXTwoText-Regular.otf}[
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\newfontfamily\cyrillicfont{STIXTwoText-Regular.otf}[
+  Script=Cyrillic,
+  Ligatures=TeX,
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}[Scale=1.0]
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{arrows.meta,calc,patterns}
+% ---------------------------------------------------------------- colours
+% Material palette of the report (figures 2, 7, 8): stiff rings red, compliant rings blue.
+\definecolor{matSoft}{rgb}{0.62,0.78,0.93}
+\definecolor{matStiff}{rgb}{0.93,0.68,0.60}
+\definecolor{matPassive}{rgb}{0.93,0.93,0.93}
+\definecolor{matSoftLine}{rgb}{0.10,0.30,0.60}
+\definecolor{matStiffLine}{rgb}{0.55,0.15,0.10}
+% Architecture palette (one colour, line style and marker per architecture in every figure).
+\definecolor{colH}{rgb}{0,0,0}
+\definecolor{colStiffThirteen}{rgb}{0.75,0.20,0.10}
+\definecolor{colSoftTwo}{rgb}{0.10,0.35,0.75}
+\definecolor{colSoftOne}{rgb}{0.15,0.55,0.20}
+\definecolor{geomGrey}{rgb}{0.45,0.48,0.52}
+% ---------------------------------------------------------------- pgfplots conventions
+\pgfplotsset{
+  fa/.style={
+    /pgf/number format/use comma,
+    /pgf/number format/1000 sep={\,},
+    /pgf/number format/min exponent for 1000 sep=4,
+    tick label style={font=\small},
+    label style={font=\normalsize},
+    title style={font=\normalsize,align=center},
+    legend style={font=\small,draw=none,fill=none,inner sep=1pt,
+      /tikz/every even column/.append style={column sep=7pt}},
+    legend cell align=left,
+    grid=major,
+    major grid style={black!13,line width=.35pt},
+    axis line style={line width=.55pt},
+    every tick/.append style={line width=.5pt,black},
+    tick align=inside,
+    scaled ticks=false,
+    clip marker paths=true,
+    clip mode=individual,
+  },
+  archH/.style={colH,solid,line width=1.0pt,mark=*,mark size=1.9pt,
+    mark options={solid,fill=white,line width=.8pt}},
+  archStiffThirteen/.style={colStiffThirteen,dashed,line width=1.0pt,mark=triangle*,mark size=2.5pt,
+    mark options={solid,fill=white,line width=.8pt}},
+  archSoftTwo/.style={colSoftTwo,dash dot,line width=1.0pt,mark=square*,mark size=1.8pt,
+    mark options={solid,fill=white,line width=.8pt}},
+  archSoftOne/.style={colSoftOne,densely dotted,line width=1.15pt,mark=diamond*,mark size=2.4pt,
+    mark options={solid,fill=white,line width=.8pt}},
+  % the same styles without markers (overall geometric views)
+  archHnm/.style={archH,mark=none},
+  archStiffThirteennm/.style={archStiffThirteen,mark=none},
+  archSoftTwonm/.style={archSoftTwo,mark=none},
+  archSoftOnenm/.style={archSoftOne,mark=none},
+}
+% panel identifier: above the upper-left corner of an axis (never over data);
+% \panelin places it inside the upper-left corner when that corner is known to be empty.
+\newcommand{\panel}[1]{\node[anchor=south west,font=\normalsize,align=left,inner sep=0pt,yshift=1.2mm]
+  at (rel axis cs:0,1) {#1};}
+\newcommand{\panelin}[1]{\node[anchor=north west,font=\normalsize,fill=white,inner sep=1.5pt]
+  at (rel axis cs:0.012,0.985) {#1};}
+\newcommand{\mm}{\,\text{мм}}
+% a single plot mark for hand-made legends: \lmark{<pgfplots plot options>}
+\newcommand{\lmark}[1]{\tikz[baseline=-0.6ex]\path[#1] plot coordinates {(0,0)};}

@@ -1,0 +1,35 @@
+% Figure 5: crack-tip discretizations of path H in state S4 for the four local refinement levels m = 0, 3, 6, 9,
+% one fixed window +-0.6 mm in the local tip frame (x_t along the tip tangent, x_n along the normal), equal scales.
+% Data: data/a1_mesh_m{0,3,6,9}.csv = edges of the SAVED T3 meshes (triangles whose centroid lies within
+% 1.05 x 0.6 mm), exported by fa02b_matlab_data.m exactly as g2_a1_report_figures.m (F1) of PR #72 selected them;
+% h_1 (shortest tip-fan edge) and the T3 counts from data/MATLAB_DATA_INFO.json, rounded as in the original
+% (5 decimals): 0.041666666666657 / 0.025773614030008 / 0.015942700324032 / 0.009861624113947 mm;
+% T3 = 29063 / 29837 / 30611 / 31385. No mesh is generated.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\pgfplotsset{meshax/.style={fa,grid=none,scale only axis,width=56mm,height=56mm,
+  xmin=-0.6,xmax=0.6,ymin=-0.6,ymax=0.6,
+  xtick={-0.6,-0.4,...,0.6},ytick={-0.6,-0.4,...,0.6},
+  /pgf/number format/fixed,/pgf/number format/precision=1,
+  xlabel={$x_t$, мм},ylabel={$x_n$, мм},
+  title style={font=\normalsize,align=center,yshift=-0.5mm},
+  table/col sep=comma,unbounded coords=jump}}
+\newcommand{\meshlevel}[1]{%
+  \addplot[black!78,line width=.3pt,no marks] table[x=x,y=y] {../data/a1_mesh_m#1.csv};
+  \draw[black,line width=1.6pt] (axis cs:-0.6,0)--(axis cs:0,0);
+  \filldraw[fill=white,draw=black,line width=.7pt] (axis cs:0,0) circle[radius=0.012];}
+\begin{document}
+\makebox[156.04mm][c]{%
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 2,horizontal sep=21mm,vertical sep=27mm},meshax]
+\nextgroupplot[title={(а) $m=0$: $h_1=0{,}04167$~мм\\ трикутників T3: 29\,063}]
+\meshlevel{0}
+\nextgroupplot[title={(б) $m=3$: $h_1=0{,}02577$~мм\\ трикутників T3: 29\,837}]
+\meshlevel{3}
+\nextgroupplot[title={(в) $m=6$: $h_1=0{,}01594$~мм\\ трикутників T3: 30\,611}]
+\meshlevel{6}
+\nextgroupplot[title={(г) $m=9$: $h_1=0{,}00986$~мм\\ трикутників T3: 31\,385}]
+\meshlevel{9}
+\end{groupplot}
+\end{tikzpicture}}
+\end{document}

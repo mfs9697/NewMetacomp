@@ -1,0 +1,42 @@
+{
+ "schema": "NewMetacomp.G2.FA02B.PathDataCheck.v1",
+ "sourceCommits": {
+  "BASE": "00feb4c8307baca8d2806c22b5ad7509a388887c",
+  "S11": "94b0f554c88bc7a61e1dc828dadbf0b5efb84c80",
+  "S10": "a1c04b1db4d176c024f479de8668915ba26a27b3",
+  "A3": "5d794e12b8ac475a51f1cb90d0ba7bee70244996"
+ },
+ "committedCsvSHA256_LF": "3078bf28a0b41f8335b21a73534d038174fb5ba518c72974f3cb2aeb4b08136a",
+ "regeneratedCsvSHA256": "fdb3bc0b3dd076f4b920e466d309463888b4a25c71b1b1021a4abc8e5368743e",
+ "regeneratedCsvByteIdentical": false,
+ "fieldsDifferingInLastDigits": 2,
+ "maxRelativeFieldDifference": 1.9376747256271533e-16,
+ "states": 48,
+ "auditEvolutionMaxAbsDiff": {
+  "FG_pct": 0.0,
+  "dFG_pp": 0.0,
+  "s_mm": 0.0,
+  "offset_mm": 1.587618925213974e-14,
+  "MTS_deg": 1.7763568394002505e-15
+ },
+ "contrastTransitionsChecked": 33,
+ "stiff13NearestActiveIsRing1": true,
+ "S11": {
+  "H": {
+   "FG_pct": 0.0,
+   "offset_mm": 0.0
+  },
+  "stiff13": {
+   "FG_pct": -12.236307806846947,
+   "offset_mm": -0.07766798421730273
+  },
+  "soft2": {
+   "FG_pct": -0.14193182513222435,
+   "offset_mm": -0.31782919224164674
+  },
+  "soft1": {
+   "FG_pct": 12.543449630524716,
+   "offset_mm": 0.36703516026489996
+  }
+ }
+}

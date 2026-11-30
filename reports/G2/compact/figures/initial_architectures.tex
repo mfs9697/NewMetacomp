@@ -15,18 +15,18 @@
       \foreach \yy/\idx/\fc in {69.85/1/\rOne,120.65/2/\rTwo,171.45/3/\rThree}{
         \filldraw[fill=\fc,draw=black!55] (92.4,\yy) circle[radius=19.05];
         \filldraw[fill=white,draw=black] (92.4,\yy) circle[radius=6.35];
-        \node[anchor=west] at (115,\yy) {\scriptsize\idx};
+        \node[anchor=west] at (115,\yy) {\small\idx};
       }
       \draw[very thick,black] (41.6,0)--(41.6,25.4);
-      \node[anchor=south] at (75,209) {\texttt{\casename}};
+      \node[anchor=south] at (75,209) {\casename};
     \end{scope}
   }
   \begin{scope}[xshift=2mm,yshift=-6mm]
     \filldraw[fill=gTwoStiff,draw=black!55] (0,0) rectangle (14,9);
-    \node[anchor=west] at (18,4.5) {\scriptsize $\lambda_i=2$};
+    \node[anchor=west] at (18,4.5) {\small $\lambda_i=2$};
     \filldraw[fill=gTwoSoft,draw=black!55] (183,0) rectangle (197,9);
-    \node[anchor=west] at (201,4.5) {\scriptsize $\lambda_i=0{,}5$};
+    \node[anchor=west] at (201,4.5) {\small $\lambda_i=0{,}5$};
     \filldraw[fill=gTwoPassive,draw=black!55] (365,0) rectangle (379,9);
-    \node[anchor=west] at (383,4.5) {\scriptsize $\lambda_i=1$};
+    \node[anchor=west] at (383,4.5) {\small $\lambda_i=1$};
   \end{scope}
 \end{tikzpicture}

@@ -2,6 +2,10 @@
 
 Run from a clone with the four source commits available. Only this edition's
 derived CSV and PDF artwork are written. Requires matplotlib and numpy.
+
+FA02B: the report figures 12-16 are now drawn by scripts/figures (Build-Figures.ps1).
+This script still writes data/paths_S0_S11.csv, but its matplotlib drawings go to
+build/legacy_figures/ (ignored) so that they cannot overwrite the published figures.
 """
 import csv
 import json
@@ -136,7 +140,9 @@ def figures(rows):
         ax.yaxis.set_major_formatter(FuncFormatter(lambda x, _pos: f"{x:g}".replace(".", ",").replace("-", "−")))
 
     def save(fig, name):
-        fig.savefig(ROOT / "figures" / f"{name}.pdf", bbox_inches="tight", pad_inches=.08,
+        legacy = ROOT / "build" / "legacy_figures"
+        legacy.mkdir(parents=True, exist_ok=True)
+        fig.savefig(legacy / f"{name}.pdf", bbox_inches="tight", pad_inches=.08,
                     metadata={"CreationDate": None, "ModDate": None})
         plt.close(fig)
 
