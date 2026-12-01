@@ -21,6 +21,7 @@ try
  T={'P01_preflightCadH','S_H','G_CAD_H','CAD','CAD','H','pre','PREFLIGHT_PASS','';
     'P02_preflightCadStiff13AfterH','S_ST','G_CAD_ST','CAD','CAD','stiff13','pre','PREFLIGHT_PASS','';
     'P03_preflightMeshH','S_M','G_MESH_H','MESH','MESH','H','pre','PREFLIGHT_PASS','';
+    'P04_preflightCadSoft2AfterHStiff13','S_SO','G_CAD_SO','CAD','CAD','soft2','pre','PREFLIGHT_PASS','';
     'N01_staleGatePrecedingChanged','S_ST','G_CAD_ST','CAD','CAD','stiff13','pre','HOLD_GATE','staleH';
     'N02_gateOtherCase','S_ST','G_CAD_H','CAD','CAD','stiff13','pre','HOLD_GATE','';
     'N03_gatePassFalse','S_H','G_CAD_H','CAD','CAD','H','pre','HOLD_GATE','gatePassFalse';

@@ -174,7 +174,8 @@ ok=isstruct(G)&&~isempty(G)&&g(G,'schema')&&strcmp(G.schema,'NewMetacomp.G2.LP2B
  strcmpi(G.contractSHA256,wr.contract.sha256)&&ischar(gsha)&&numel(gsha)==64;
 assert(ok,'G2LP2B2W3:HOLD_GATE','No valid launch gate for %s %s.',armKind,caseId);
 pre={};if ~isempty(G.preceding),pre=cellstr(G.preceding);end   % prep3 run 1: cellstr([]) raised MATLAB:invalidConversion for the first case
-assert(numel(pre)==i-1&&all(strcmp(pre(:)',ord(1:i-1))),'G2LP2B2W3:HOLD_GATE','Gate preceding cases differ from the order prefix.');   % prep3 run 2: isequal({} 0x0, 1x0 cell) is false
+assert(numel(pre)==i-1&&(i==1||all(strcmp(reshape(pre,1,[]),reshape(ord(1:i-1),1,[])))),'G2LP2B2W3:HOLD_GATE','Gate preceding cases differ from the order prefix.');
+% prep3 runs 2-3: isequal({} 0x0, 1x0) is false and strcmp of differently shaped cells errors; ord is a column, pre a row -> both reshaped to rows
 F=G.precedingFiles;if isempty(F),F=struct('path',{},'sha256',{});end
 assert(i==1&&~strcmp(armKind,'MESH')||numel(F)>0,'G2LP2B2W3:HOLD_GATE','Gate lists no preceding record.');
 for q=1:numel(F)

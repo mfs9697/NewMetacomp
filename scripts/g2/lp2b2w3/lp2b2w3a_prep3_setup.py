@@ -40,6 +40,7 @@ def gate(root, relp, kind, cs, name):
 sc = {}
 SH = os.path.join(S, 'roots', 'S_H'); os.makedirs(SH); sc['G_CAD_H'] = gate(SH, relCAD, 'CAD', 'H', 'G_CAD_H')
 SST = os.path.join(S, 'roots', 'S_ST'); arm(SST, 'CAD', 'H'); sc['G_CAD_ST'] = gate(SST, relCAD, 'CAD', 'stiff13', 'G_CAD_ST')
+SSO = os.path.join(S, 'roots', 'S_SO'); arm(SSO, 'CAD', 'H'); arm(SSO, 'CAD', 'stiff13'); sc['G_CAD_SO'] = gate(SSO, relCAD, 'CAD', 'soft2', 'G_CAD_SO')
 SM = os.path.join(S, 'roots', 'S_M')
 for cs in ORDER:
     arm(SM, 'CAD', cs)
@@ -52,6 +53,6 @@ W(acc, {'schema': 'NewMetacomp.G2.LP2B2_1.W3ACadAcceptance.v1', 'verdict': 'W3A_
 relMESH = put('MESH', release('MESH', cadAcceptanceSHA256=fsha(acc), cadReleaseSHA256=relCADs)); sc['G_MESH_H'] = gate(SM, relMESH, 'MESH', 'H', 'G_MESH_H')
 man = {'schema': 'NewMetacomp.G2.LP2B2_1.W3APrep3Setup.v1', 'head': HEAD, 'readinessSHA256': RSHA, 'control': True,
        'releases': {n[:-5]: rel(R, os.path.join(S, 'releases', n)) for n in sorted(os.listdir(os.path.join(S, 'releases')))},
-       'roots': {'S_H': rel(R, SH), 'S_ST': rel(R, SST), 'S_M': rel(R, SM)}, 'gates': {k: rel(R, v) for k, v in sc.items()},
+       'roots': {'S_H': rel(R, SH), 'S_ST': rel(R, SST), 'S_SO': rel(R, SSO), 'S_M': rel(R, SM)}, 'gates': {k: rel(R, v) for k, v in sc.items()},
        'files': {rel(R, os.path.join(d, n)): fsha(os.path.join(d, n)) for d, _, fs in os.walk(S) for n in fs}}
 W(os.path.join(S, 'SETUP_MANIFEST.json'), man); print('PREP3 SETUP', HEAD, len(man['files']), 'files; gates', list(sc))
