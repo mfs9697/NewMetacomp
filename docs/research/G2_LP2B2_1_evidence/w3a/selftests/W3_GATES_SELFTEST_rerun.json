@@ -1,0 +1,250 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3GatesSelftest.v1",
+ "zeroMesh": true,
+ "matlab": 0,
+ "tests": 30,
+ "passed": 30,
+ "failedTests": [],
+ "results": [
+  {
+   "name": "A00_cadVerifyFixturePass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "A01_holeEndpointMoved",
+   "ok": true,
+   "detail": [
+    "v03_holeChain"
+   ]
+  },
+  {
+   "name": "A02_voidLabelWrong",
+   "ok": true,
+   "detail": [
+    "v02_holeArcs",
+    "v07_faceAreas"
+   ]
+  },
+  {
+   "name": "A03_faceAreaWrong",
+   "ok": true,
+   "detail": [
+    "v07_faceAreas"
+   ]
+  },
+  {
+   "name": "A04_parentExportMissing",
+   "ok": true,
+   "detail": [
+    "v01_parents"
+   ]
+  },
+  {
+   "name": "A05_envelopeRadiusChanged",
+   "ok": true,
+   "detail": [
+    "v06_envelope"
+   ]
+  },
+  {
+   "name": "B00_acceptCadFixturePass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "B01_wrongHead",
+   "ok": true,
+   "detail": [
+    "identity"
+   ]
+  },
+  {
+   "name": "B02_protectionFailed",
+   "ok": true,
+   "detail": [
+    "protected"
+   ]
+  },
+  {
+   "name": "B03_wrongReleaseSHA",
+   "ok": true,
+   "detail": [
+    "identity"
+   ]
+  },
+  {
+   "name": "B04_cadVerifyHold",
+   "ok": true,
+   "detail": [
+    "verify"
+   ]
+  },
+  {
+   "name": "C00_acceptMeshE4FixtureHoldsOnlyOnChecks64",
+   "ok": true,
+   "detail": {
+    "failed": [
+     "checks64"
+    ],
+    "checksFalse": [
+     "E01_designGatesPass",
+     "L05_legacyClassificationAsFrozen"
+    ],
+    "bcNodes": {
+     "pin": 1,
+     "roller": 1,
+     "load": 1
+    }
+   }
+  },
+  {
+   "name": "C01_bcNodesAndPhaseAreasTrueOnE4",
+   "ok": true,
+   "detail": {
+    "identity": true,
+    "protected": true,
+    "binding": true,
+    "interface": true,
+    "holes": true,
+    "checks64": false,
+    "audit": true,
+    "records": true,
+    "bcNodes": true,
+    "phaseAreas": true
+   }
+  },
+  {
+   "name": "D00_cadAcceptanceAllPass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "D01_cadAcceptanceOneHold",
+   "ok": true,
+   "detail": [
+    "soft2"
+   ]
+  },
+  {
+   "name": "D02_cadAcceptanceVerifyMissing",
+   "ok": true,
+   "detail": [
+    "H"
+   ]
+  },
+  {
+   "name": "D03_cadAcceptanceMeshFolderExists",
+   "ok": true,
+   "detail": [
+    "meshFolderExists"
+   ]
+  },
+  {
+   "name": "D10_releaseCadPass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "D11_releaseNotReleased",
+   "ok": true,
+   "detail": [
+    "released"
+   ]
+  },
+  {
+   "name": "D12_releaseNoBudgetExtension",
+   "ok": true,
+   "detail": [
+    "budget"
+   ]
+  },
+  {
+   "name": "D13_releaseOtherReadiness",
+   "ok": true,
+   "detail": [
+    "readiness"
+   ]
+  },
+  {
+   "name": "D14_releaseMeshNotAuthorized",
+   "ok": true,
+   "detail": [
+    "arm"
+   ]
+  },
+  {
+   "name": "D20_meshGateHPass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "D21_meshGateStiff13WithoutH",
+   "ok": true,
+   "detail": [
+    "previousPassed",
+    "budget"
+   ]
+  },
+  {
+   "name": "D22_meshGateSecondH",
+   "ok": true,
+   "detail": [
+    "ownAbsent",
+    "budget"
+   ]
+  },
+  {
+   "name": "D23_meshGateStiff13AfterHPass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "D24_meshGateGlobalStopAfterHHold",
+   "ok": true,
+   "detail": [
+    "previousPassed"
+   ]
+  },
+  {
+   "name": "D25_meshGateCadAcceptanceNotPinned",
+   "ok": true,
+   "detail": [
+    "cadAcceptance",
+    "ownAbsent",
+    "budget"
+   ]
+  },
+  {
+   "name": "D26_meshGateLaterFolderExists",
+   "ok": true,
+   "detail": [
+    "laterAbsent",
+    "previousPassed",
+    "budget"
+   ]
+  },
+  {
+   "name": "D27_readinessStatusTampered",
+   "ok": true,
+   "detail": [
+    "readinessStatus"
+   ]
+  }
+ ],
+ "sourcesSHA256": {
+  "lp2b2w3_accept.py": "c49b5c79d9d73d10bc73d6a573bcb8157d5bbdcf11a54328b90b2533ee27398e",
+  "lp2b2w3_cad_verify.py": "bcf97074337369d97d55d2204cad2f32b66c07dba51665f170ebf00effae035e",
+  "lp2b2w3_gates.py": "3fb0d195ad92efacad3ac77d1efe480935cb167f398a7f691822a7cd42b12cdd",
+  "lp2b2w3_binding.py": "816278f02c1e9966ac42174e02d4798c3c801dda10dddd7d7cc2aaa7fe9dbf1f",
+  "lp2b2w3_binding_selftest_fixture.py": "6c81daa2ec35deaffc82efaa39ed24839cde5138af1be5e376cc2a8fa300c64a"
+ },
+ "syntheticDeclared": [
+  "W3 identity fields on copies of E4CAD / E4",
+  "W3 CAD boolean set on the E4CAD copy",
+  "protection records",
+  "release records",
+  "campaign folder states"
+ ],
+ "pass": true
+}

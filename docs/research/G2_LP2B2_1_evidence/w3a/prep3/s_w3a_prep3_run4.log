@@ -1,0 +1,29 @@
+SOURCE_COMMIT=a5370f95e2daa2061635f93e864afcefa138d84c
+SOURCE_STATUS=[]
+CTL P01_preflightCadH                        expected=PREFLIGHT_PASS     got=PREFLIGHT_PASS     newFolders=0 ok=1
+CTL P02_preflightCadStiff13AfterH            expected=PREFLIGHT_PASS     got=PREFLIGHT_PASS     newFolders=0 ok=1
+CTL P03_preflightMeshH                       expected=PREFLIGHT_PASS     got=PREFLIGHT_PASS     newFolders=0 ok=1
+CTL P04_preflightCadSoft2AfterHStiff13       expected=PREFLIGHT_PASS     got=PREFLIGHT_PASS     newFolders=0 ok=1
+CTL N01_staleGatePrecedingChanged            expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N02_gateOtherCase                        expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N03_gatePassFalse                        expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N04_gateHeadAltered                      expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N05_releaseKindMeshForCad                expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N06_releaseReviewedHeadWrong             expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N07_authorizationTextHashWrong           expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N08_contractShaWrong                     expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N09_priorIndependentHoldRehashedGate     expected=HOLD_STOPPED       got=HOLD_STOPPED       newFolders=0 ok=1
+CTL N10_ownDriverOnlyFolder                  expected=HOLD_ONE_ATTEMPT   got=HOLD_ONE_ATTEMPT   newFolders=0 ok=1
+CTL N11_laterFolderExists                    expected=HOLD_ORDER         got=HOLD_ORDER         newFolders=0 ok=1
+CTL N12_meshLaterDriverExists                expected=HOLD_ORDER         got=HOLD_ORDER         newFolders=0 ok=1
+CTL N13_meshAcceptanceChanged                expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL F01_fullNoAttemptFolder                  expected=HOLD_ATTEMPT       got=HOLD_ATTEMPT       newFolders=0 ok=1
+CTL F02_fullAttemptOtherGate                 expected=HOLD_ATTEMPT       got=HOLD_ATTEMPT       newFolders=0 ok=1
+CTL F03_fullAttemptExtraFile                 expected=HOLD_ATTEMPT       got=HOLD_ATTEMPT       newFolders=0 ok=1
+CTL L01_launchHeadWrong                      expected=HOLD_HEAD          got=HOLD_HEAD          newFolders=0 ok=1
+CTL L02_launchReadinessShaWrong              expected=HOLD_READINESS     got=HOLD_READINESS     newFolders=0 ok=1
+CTL L03_launchReleaseShaWrong                expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL L04_launchGateShaWrong                   expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL L05_launchStaleGate                      expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL L06_launchOwnDriverOnly                  expected=HOLD_ONE_ATTEMPT   got=HOLD_ONE_ATTEMPT   newFolders=0 ok=1
+W3AQ_RESULT pass=1 controls=26/26 generateMesh=0 decsg=0 geometryFromEdges=0 createpde=0 exterior=0 join=0 solver=0

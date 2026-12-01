@@ -1,0 +1,30 @@
+SOURCE_COMMIT=93f4eab0e84b350d54707f89b465bf6c36855b57
+SOURCE_STATUS=[]
+CTL P01_preflightCadH                        expected=PREFLIGHT_PASS     got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL P02_preflightCadStiff13AfterH            expected=PREFLIGHT_PASS     got=PREFLIGHT_PASS     newFolders=0 ok=1
+CTL P03_preflightMeshH                       expected=PREFLIGHT_PASS     got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL N01_staleGatePrecedingChanged            expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N02_gateOtherCase                        expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N03_gatePassFalse                        expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N04_gateHeadAltered                      expected=HOLD_GATE          got=HOLD_GATE          newFolders=0 ok=1
+CTL N05_releaseKindMeshForCad                expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N06_releaseReviewedHeadWrong             expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N07_authorizationTextHashWrong           expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N08_contractShaWrong                     expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL N09_priorIndependentHoldRehashedGate     expected=HOLD_STOPPED       got=HOLD_STOPPED       newFolders=0 ok=1
+CTL N10_ownDriverOnlyFolder                  expected=HOLD_ONE_ATTEMPT   got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL N11_laterFolderExists                    expected=HOLD_ORDER         got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL N12_meshLaterDriverExists                expected=HOLD_ORDER         got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL N13_meshAcceptanceChanged                expected=HOLD_RELEASE       got=HOLD_RELEASE       newFolders=0 ok=1
+CTL F01_fullNoAttemptFolder                  expected=HOLD_ATTEMPT       got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL F02_fullAttemptOtherGate                 expected=HOLD_ATTEMPT       got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL F03_fullAttemptExtraFile                 expected=HOLD_ATTEMPT       got=MATLAB:invalidConversion newFolders=0 ok=0
+CTL L01_launchHeadWrong                      expected=HOLD_HEAD          got=HOLD_HEAD          newFolders=0 ok=1
+W3AQ_ERROR MATLAB:UndefinedFunction: Undefined function 'g2_sha256_file' for input arguments of type 'char'.
+Undefined function 'g2_sha256_file' for input arguments of type 'char'.
+
+Error in s_w3a_prep3_run (line 52)
+  relp=rl(rn);rel=jsondecode(fileread(relp));relsha=lower(g2_sha256_file(relp));
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));
