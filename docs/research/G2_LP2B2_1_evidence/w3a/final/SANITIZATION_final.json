@@ -1,0 +1,18 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.w3",
+ "rule": "LP2-B2.1-WP2-R6 / WP3-PREP: copy evidence files into docs/research/G2_LP2B2_1_evidence/<dst> with the inherited publication rule: absolute",
+ "files": [
+  {
+   "file": "w3a/final/W3A_PROTECTED_FINAL.json",
+   "sourceSHA256": "99165641d0018d735e97587dd1a042b45c971a4ad49109a41d788d34c9d67bcf",
+   "publishedSHA256": "99165641d0018d735e97587dd1a042b45c971a4ad49109a41d788d34c9d67bcf",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/final/w3a_protected_final.log",
+   "sourceSHA256": "f4cb30cb121980456105bcb6dc7dc2ef7a9b695b979b32220ce11e5a6ad5810f",
+   "publishedSHA256": "f4cb30cb121980456105bcb6dc7dc2ef7a9b695b979b32220ce11e5a6ad5810f",
+   "replacements": {}
+  }
+ ]
+}
