@@ -1,0 +1,73 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ACadVerify.v1",
+ "case": "soft2",
+ "checks": {
+  "v01_parents": true,
+  "v02_holeArcs": true,
+  "v03_holeChain": true,
+  "v04_ringArcs": true,
+  "v05_ringChain": true,
+  "v06a_envelopeArcs": true,
+  "v06b_tangentSegments": true,
+  "v06c_arcSpans": true,
+  "v07_faceAreas": true,
+  "v08_physical": true,
+  "v09_edgeIDs": true,
+  "v10_subdivision": true,
+  "v11_dlExport": true
+ },
+ "failed": [],
+ "verdict": "W3A_CAD_VERIFY_PASS",
+ "info": {
+  "envelopeArcs": 6,
+  "envelopeLabelledLines": 126,
+  "maxArcEndpointHullDistance_mm": 7.105427357601002e-15,
+  "tangentSegments": [
+   {
+    "pieces": 1,
+    "length_mm": 33.27284433585984,
+    "startGap_mm": 0.0,
+    "endGap_mm": -7.105427357601002e-15,
+    "maxInteriorGap_mm": 0.0,
+    "labels": true,
+    "connectivity": true
+   },
+   {
+    "pieces": 1,
+    "length_mm": 33.27284433585985,
+    "startGap_mm": -2.2087081848277387e-15,
+    "endGap_mm": 0.0,
+    "maxInteriorGap_mm": 0.0,
+    "labels": true,
+    "connectivity": true
+   }
+  ],
+  "tangentLinesOutsideSegment": [],
+  "otherEnvelopeLabelledLines": 124,
+  "arcSpanR1_rad": 2.8376726675477393,
+  "arcSpanR2_rad": 3.4428443497228045,
+  "expectedR1_rad": 2.8376726675477397,
+  "expectedR2_rad": 3.442844349722805,
+  "droppedLength_mm": 0.04002434863562332,
+  "faceAreas_mm2": {
+   "1": 98765.3129395117,
+   "5": 1003.0505438673683,
+   "2": 1013.4149581949961,
+   "3": 1013.4149581949961,
+   "4": 1013.4149581949957
+  }
+ },
+ "contractSHA256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+ "inputsSHA256": {
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/ARM.json": "dc369c01edfaf84305124d7ce9ac2d8696189bb05f90091b6ee44e81f8923b9a",
+  "matlab/g2/lp2b2w3/W3_INPUT_CONTRACT.json": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/dl.f64": "91587a56aeaa794482e6ed6846cc9252519f2c7c1e062e99e8bc42299eb62169",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentRing1.f64": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentRing2.f64": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentRing3.f64": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentHole1.f64": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentHole2.f64": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentHole3.f64": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+ },
+ "matlabFunctionsReused": 0
+}

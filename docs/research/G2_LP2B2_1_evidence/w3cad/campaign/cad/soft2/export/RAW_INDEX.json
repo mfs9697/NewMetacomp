@@ -1,0 +1,66 @@
+[
+  {
+    "file": "dl.f64",
+    "shape": [
+      10,
+      1116
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentRing1.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentHole1.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentRing2.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentHole2.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentRing3.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentHole3.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "polyline.f64",
+    "shape": [
+      14,
+      2
+    ],
+    "class": "double"
+  }
+]

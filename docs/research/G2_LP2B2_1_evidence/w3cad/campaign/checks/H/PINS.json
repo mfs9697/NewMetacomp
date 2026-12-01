@@ -1,0 +1,10 @@
+{
+ "schema": "W3ACadPinsCheck.v1",
+ "pins": 41,
+ "changed": [],
+ "head": "b1ba7377019c10049b7b44e5f54d851b97ca43dd",
+ "headIsReviewed": true,
+ "clean": true,
+ "manifestSHA256": "ae0169c339182bdb6893390075c4aee1a27f700a36ae8bee8ecfceedce838cf0",
+ "pass": true
+}

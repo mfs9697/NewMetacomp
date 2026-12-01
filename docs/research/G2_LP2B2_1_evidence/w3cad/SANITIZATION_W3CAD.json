@@ -1,0 +1,726 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.w3",
+ "rule": "LP2-B2.1-WP2-R6 / WP3-PREP: copy evidence files into docs/research/G2_LP2B2_1_evidence/<dst> with the inherited publication rule: absolute",
+ "files": [
+  {
+   "file": "w3cad/campaign/cad/CAD_ACCEPTANCE.json",
+   "sourceSHA256": "0592dc91b9d59ac1a70fdbf912076cb88d60cec1ba1262f1dd2142053ede1bf3",
+   "publishedSHA256": "0592dc91b9d59ac1a70fdbf912076cb88d60cec1ba1262f1dd2142053ede1bf3",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/ARM.json",
+   "sourceSHA256": "2baa2260d3da9a765612a7cbb78333e4c58e484c5c58f8334149f05a4d1a50c4",
+   "publishedSHA256": "919b13119bcf7484569b2a7eca68b4f0f0b51968c85fa3f1406b90e9824212c1",
+   "replacements": {
+    "<repo>": 3
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/RAW_INDEX.json",
+   "sourceSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "publishedSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/dl.f64",
+   "sourceSHA256": "d5d1865f5d0c939f17600e9af64c088d88b2f46b66b59fc44da92c590b2706fd",
+   "publishedSHA256": "d5d1865f5d0c939f17600e9af64c088d88b2f46b66b59fc44da92c590b2706fd",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/parentHole1.f64",
+   "sourceSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "publishedSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/parentHole2.f64",
+   "sourceSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "publishedSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/parentHole3.f64",
+   "sourceSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "publishedSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/parentRing1.f64",
+   "sourceSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "publishedSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/parentRing2.f64",
+   "sourceSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "publishedSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/parentRing3.f64",
+   "sourceSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "publishedSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H/export/polyline.f64",
+   "sourceSHA256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b",
+   "publishedSHA256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/H_driver/ARM_CALLS.json",
+   "sourceSHA256": "07ad6c3be2d72231a0fc9776fdb6a48ae1ef095ec7c5e6fe5ce7342707f25dec",
+   "publishedSHA256": "6342478196fb2ad553ee5122be6fcf2ff5965af5f18897b16ccb39994204e3a5",
+   "replacements": {
+    "<repo>": 3,
+    "<matlabroot>": 2
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/H_driver/ATTEMPT_STARTED.json",
+   "sourceSHA256": "548531ff2dc8b148adc267d6fcf4753288ed727011e5763e9b139d3fcde3c128",
+   "publishedSHA256": "548531ff2dc8b148adc267d6fcf4753288ed727011e5763e9b139d3fcde3c128",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/ARM.json",
+   "sourceSHA256": "4efed6329fce2cbf828e8ea75f9b5ed7a64161131e1cf51079451daf6c3ec688",
+   "publishedSHA256": "7ee1691d1824563d2394b91dcd2c3dc46c1d4deafa01d0c54e7956b59ae019ad",
+   "replacements": {
+    "<repo>": 3
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/RAW_INDEX.json",
+   "sourceSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "publishedSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/dl.f64",
+   "sourceSHA256": "8a3a677616509301501e21f069aa4289fe2b3c7ab1722b8ea21d1cab07c8ebad",
+   "publishedSHA256": "8a3a677616509301501e21f069aa4289fe2b3c7ab1722b8ea21d1cab07c8ebad",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/parentHole1.f64",
+   "sourceSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "publishedSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/parentHole2.f64",
+   "sourceSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "publishedSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/parentHole3.f64",
+   "sourceSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "publishedSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/parentRing1.f64",
+   "sourceSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "publishedSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/parentRing2.f64",
+   "sourceSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "publishedSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/parentRing3.f64",
+   "sourceSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "publishedSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1/export/polyline.f64",
+   "sourceSHA256": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe",
+   "publishedSHA256": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1_driver/ARM_CALLS.json",
+   "sourceSHA256": "5fed9484e0c01fa541d862c49008916a78377bc8710ff59bbe69d458e145b55f",
+   "publishedSHA256": "49a53a2be4ecf1747ca114cbea379c786b9a93d5b2cbce2474fa1be85c6285a6",
+   "replacements": {
+    "<repo>": 3,
+    "<matlabroot>": 2
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/soft1_driver/ATTEMPT_STARTED.json",
+   "sourceSHA256": "9481ea04eb7a92011661a7cda785d678e190b0494fdf4e8af15581a2684281a8",
+   "publishedSHA256": "9481ea04eb7a92011661a7cda785d678e190b0494fdf4e8af15581a2684281a8",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/ARM.json",
+   "sourceSHA256": "dc369c01edfaf84305124d7ce9ac2d8696189bb05f90091b6ee44e81f8923b9a",
+   "publishedSHA256": "2d82533b7eeef43988dc4029ce6fbf80f107f3fd740511f742f75d01635e5c20",
+   "replacements": {
+    "<repo>": 3
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/RAW_INDEX.json",
+   "sourceSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "publishedSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/dl.f64",
+   "sourceSHA256": "91587a56aeaa794482e6ed6846cc9252519f2c7c1e062e99e8bc42299eb62169",
+   "publishedSHA256": "91587a56aeaa794482e6ed6846cc9252519f2c7c1e062e99e8bc42299eb62169",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/parentHole1.f64",
+   "sourceSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "publishedSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/parentHole2.f64",
+   "sourceSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "publishedSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/parentHole3.f64",
+   "sourceSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "publishedSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/parentRing1.f64",
+   "sourceSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "publishedSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/parentRing2.f64",
+   "sourceSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "publishedSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/parentRing3.f64",
+   "sourceSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "publishedSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2/export/polyline.f64",
+   "sourceSHA256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c",
+   "publishedSHA256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2_driver/ARM_CALLS.json",
+   "sourceSHA256": "b6915c2b1499db2c1e4f17aa3ddb163b0e6b2c701affafe3637d6d8846e7ab97",
+   "publishedSHA256": "f02a7e6b57845bb6771e23fe317e3ab01dd0284905654b55f6f456220e8b459f",
+   "replacements": {
+    "<repo>": 3,
+    "<matlabroot>": 2
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/soft2_driver/ATTEMPT_STARTED.json",
+   "sourceSHA256": "c7422421c706c6a50899306434a1ac57f4cbafc7973aa66d4a91ef6717fdf501",
+   "publishedSHA256": "c7422421c706c6a50899306434a1ac57f4cbafc7973aa66d4a91ef6717fdf501",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/ARM.json",
+   "sourceSHA256": "c70bfa866dc9d149f319c5bde12df179b30cac2f1a8866006ee2c9cac86837d2",
+   "publishedSHA256": "278d3cc714888ad12e6b512e21cf266f44a04896f3e1908919d6d013423662bb",
+   "replacements": {
+    "<repo>": 3
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/RAW_INDEX.json",
+   "sourceSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "publishedSHA256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/dl.f64",
+   "sourceSHA256": "75522cd30e045716142a626d15ab3c363a610c861877e049499c2048f73e2e1e",
+   "publishedSHA256": "75522cd30e045716142a626d15ab3c363a610c861877e049499c2048f73e2e1e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/parentHole1.f64",
+   "sourceSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "publishedSHA256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/parentHole2.f64",
+   "sourceSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "publishedSHA256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/parentHole3.f64",
+   "sourceSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "publishedSHA256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/parentRing1.f64",
+   "sourceSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "publishedSHA256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/parentRing2.f64",
+   "sourceSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "publishedSHA256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/parentRing3.f64",
+   "sourceSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "publishedSHA256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13/export/polyline.f64",
+   "sourceSHA256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b",
+   "publishedSHA256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13_driver/ARM_CALLS.json",
+   "sourceSHA256": "d888e226ec950d39868e4d2bc3e1c2725e82fdf1c1920b7e3a511038f50b4f3e",
+   "publishedSHA256": "3d12ded379722e2cd83e06c2c50243857503c353521ed0dfd1bbde2649264de7",
+   "replacements": {
+    "<repo>": 3,
+    "<matlabroot>": 2
+   }
+  },
+  {
+   "file": "w3cad/campaign/cad/stiff13_driver/ATTEMPT_STARTED.json",
+   "sourceSHA256": "1956220a36797fb55b52fbcdddacc9708725d7ca5dd46408779d2de0697089b3",
+   "publishedSHA256": "1956220a36797fb55b52fbcdddacc9708725d7ca5dd46408779d2de0697089b3",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H/ARCHIVES.json",
+   "sourceSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "publishedSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H/PINS.json",
+   "sourceSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "publishedSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H/PRESTART.json",
+   "sourceSHA256": "857f274146199d5c4eed1246f0ad019f2082e00c7254d7b0feda86e81d84ec89",
+   "publishedSHA256": "857f274146199d5c4eed1246f0ad019f2082e00c7254d7b0feda86e81d84ec89",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H/PRESTART_REFUSED_ram5p78.json",
+   "sourceSHA256": "29cb33d238f08232da3351e2f92dd73c02fcf4a38a503728ece980b3cf558a6f",
+   "publishedSHA256": "29cb33d238f08232da3351e2f92dd73c02fcf4a38a503728ece980b3cf558a6f",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H/PROFILE_DETAIL.json",
+   "sourceSHA256": "6620d94a571c5a090a14e06df888a729bf8d8fff66bc6fe4197c3e6a01d600fd",
+   "publishedSHA256": "6620d94a571c5a090a14e06df888a729bf8d8fff66bc6fe4197c3e6a01d600fd",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H/PROTECTED_GUARD.json",
+   "sourceSHA256": "8b4df05a49e6b34b60fa85e5c55ce0bbd85466b04561cd643f9e35e0d4eed38c",
+   "publishedSHA256": "8b4df05a49e6b34b60fa85e5c55ce0bbd85466b04561cd643f9e35e0d4eed38c",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H_resume1/ARCHIVES.json",
+   "sourceSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "publishedSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H_resume1/PINS.json",
+   "sourceSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "publishedSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/H_resume1/PROTECTED_GUARD.json",
+   "sourceSHA256": "8a7800b20ec2afc658ef572dbfe293f7a68d0bffd725f012dcd727d1ac577449",
+   "publishedSHA256": "8a7800b20ec2afc658ef572dbfe293f7a68d0bffd725f012dcd727d1ac577449",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft1/ARCHIVES.json",
+   "sourceSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "publishedSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft1/PINS.json",
+   "sourceSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "publishedSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft1/PRESTART.json",
+   "sourceSHA256": "f451fb1077e35b40a70fe4c64fbaf1fd2d83861f835fb03a31e18f1f230035c2",
+   "publishedSHA256": "f451fb1077e35b40a70fe4c64fbaf1fd2d83861f835fb03a31e18f1f230035c2",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft1/PROFILE_DETAIL.json",
+   "sourceSHA256": "00758848eae3296862b313f281b133fe552bbeef4130dbe06b03dd2565196a0e",
+   "publishedSHA256": "00758848eae3296862b313f281b133fe552bbeef4130dbe06b03dd2565196a0e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft1/PROTECTED_GUARD.json",
+   "sourceSHA256": "9a88f52bd4f326f6e46632ca6ec0aec06bc532e22569610fdd09473cafd1e63f",
+   "publishedSHA256": "9a88f52bd4f326f6e46632ca6ec0aec06bc532e22569610fdd09473cafd1e63f",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft2/ARCHIVES.json",
+   "sourceSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "publishedSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft2/PINS.json",
+   "sourceSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "publishedSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft2/PRESTART.json",
+   "sourceSHA256": "047c246dab5508ad9cd4b9e3736cc87628c1ad3937c3f633c136be55d97dcdfb",
+   "publishedSHA256": "047c246dab5508ad9cd4b9e3736cc87628c1ad3937c3f633c136be55d97dcdfb",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft2/PROFILE_DETAIL.json",
+   "sourceSHA256": "00758848eae3296862b313f281b133fe552bbeef4130dbe06b03dd2565196a0e",
+   "publishedSHA256": "00758848eae3296862b313f281b133fe552bbeef4130dbe06b03dd2565196a0e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/soft2/PROTECTED_GUARD.json",
+   "sourceSHA256": "f5595bb0bda83be28295342d96ab3142b07d71b4a02278a8680721664023920f",
+   "publishedSHA256": "f5595bb0bda83be28295342d96ab3142b07d71b4a02278a8680721664023920f",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/stiff13/ARCHIVES.json",
+   "sourceSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "publishedSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/stiff13/PINS.json",
+   "sourceSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "publishedSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/stiff13/PRESTART.json",
+   "sourceSHA256": "ecf8162869c925322b50ad799fd08f0773a46b60e63d4a41dce80612d2106fcd",
+   "publishedSHA256": "ecf8162869c925322b50ad799fd08f0773a46b60e63d4a41dce80612d2106fcd",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/stiff13/PROFILE_DETAIL.json",
+   "sourceSHA256": "00758848eae3296862b313f281b133fe552bbeef4130dbe06b03dd2565196a0e",
+   "publishedSHA256": "00758848eae3296862b313f281b133fe552bbeef4130dbe06b03dd2565196a0e",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/checks/stiff13/PROTECTED_GUARD.json",
+   "sourceSHA256": "589938a9a508e4e061119166f7a9e9defaeac5841af8bf571d135cd24551e6c2",
+   "publishedSHA256": "589938a9a508e4e061119166f7a9e9defaeac5841af8bf571d135cd24551e6c2",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/FIGURES.json",
+   "sourceSHA256": "8a02664968301d1dae0b3fde20f9c745b1824172fba5babaa520c6635b69a3ed",
+   "publishedSHA256": "8a02664968301d1dae0b3fde20f9c745b1824172fba5babaa520c6635b69a3ed",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_H_crossing.png",
+   "sourceSHA256": "02a5af058c9c01d2236a37afe5aad2faba8b237f4bced1aa40d62d722f0fecc9",
+   "publishedSHA256": "02a5af058c9c01d2236a37afe5aad2faba8b237f4bced1aa40d62d722f0fecc9",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_H_envelope.png",
+   "sourceSHA256": "a0b153c83234162445bec857a698f6e25c94708328ab0581c1dda2f875141b54",
+   "publishedSHA256": "a0b153c83234162445bec857a698f6e25c94708328ab0581c1dda2f875141b54",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_H_full.png",
+   "sourceSHA256": "d5499dc6844d1c011f56a6e73980458f312adece9d7ddd57d896523008262800",
+   "publishedSHA256": "d5499dc6844d1c011f56a6e73980458f312adece9d7ddd57d896523008262800",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_soft1_crossing.png",
+   "sourceSHA256": "b71310f36663383d4e5fc7199ede9fa17fb856d6d449cf2e86b850f81a9df9a8",
+   "publishedSHA256": "b71310f36663383d4e5fc7199ede9fa17fb856d6d449cf2e86b850f81a9df9a8",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_soft1_envelope.png",
+   "sourceSHA256": "94300e3268577259fb85dcd56bdde3ef7dc9284423b6118aa6d14a2b96792901",
+   "publishedSHA256": "94300e3268577259fb85dcd56bdde3ef7dc9284423b6118aa6d14a2b96792901",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_soft1_full.png",
+   "sourceSHA256": "adccaf297a173823390a3871d8b5d1635dbe9c3e22cd8d37f09ac3ff225a558c",
+   "publishedSHA256": "adccaf297a173823390a3871d8b5d1635dbe9c3e22cd8d37f09ac3ff225a558c",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_soft2_crossing.png",
+   "sourceSHA256": "39a84088ac84c7537d012f2a41ca09c0d40136e6c6b6a43165f928ad359dd1e2",
+   "publishedSHA256": "39a84088ac84c7537d012f2a41ca09c0d40136e6c6b6a43165f928ad359dd1e2",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_soft2_envelope.png",
+   "sourceSHA256": "e992eefaa30c415a5f8b4f2809f372dcefbd0748114bed66f4bf4a6a04189562",
+   "publishedSHA256": "e992eefaa30c415a5f8b4f2809f372dcefbd0748114bed66f4bf4a6a04189562",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_soft2_full.png",
+   "sourceSHA256": "82c2b364eb1db3ecb6dde636b20621bf1e5dac354759f246d7c3f55044cb6df7",
+   "publishedSHA256": "82c2b364eb1db3ecb6dde636b20621bf1e5dac354759f246d7c3f55044cb6df7",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_stiff13_crossing.png",
+   "sourceSHA256": "f4616fa6cfb47dbd459251a2469e871c65663cff4e751439e2ae6d72e5f22b37",
+   "publishedSHA256": "f4616fa6cfb47dbd459251a2469e871c65663cff4e751439e2ae6d72e5f22b37",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_stiff13_envelope.png",
+   "sourceSHA256": "1ac7f129bbd016362754395ff6f65a7f7dba010dadb219c43fa37227c8020d98",
+   "publishedSHA256": "1ac7f129bbd016362754395ff6f65a7f7dba010dadb219c43fa37227c8020d98",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/figures/W3CAD_stiff13_full.png",
+   "sourceSHA256": "1c592ba05a0a2fca2e6ff462782315135ca2ac073075a7c5215e2103bbef8b89",
+   "publishedSHA256": "1c592ba05a0a2fca2e6ff462782315135ca2ac073075a7c5215e2103bbef8b89",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/final/ARCHIVES.json",
+   "sourceSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "publishedSHA256": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/final/PINS.json",
+   "sourceSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "publishedSHA256": "8be9c9950d4449fcb2e87d26d51f3abacf44e543f04a82e9fcb691da013a7675",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/final/PROTECTED_GUARD.json",
+   "sourceSHA256": "c7650ecc9c5b1ab30f3ccbb9db98ac0f50f28beeab56457171ef99be88b29e62",
+   "publishedSHA256": "c7650ecc9c5b1ab30f3ccbb9db98ac0f50f28beeab56457171ef99be88b29e62",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/gates/CAD_H.json",
+   "sourceSHA256": "27c32a90700d473daecf0b35d57244c81675ff22cc195d477c9b582908a301d1",
+   "publishedSHA256": "27c32a90700d473daecf0b35d57244c81675ff22cc195d477c9b582908a301d1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/gates/CAD_soft1.json",
+   "sourceSHA256": "aa4d75139fc38b489fef0e8a6a5c7fde161680d7fd938e6e77fcb1ce742acb70",
+   "publishedSHA256": "aa4d75139fc38b489fef0e8a6a5c7fde161680d7fd938e6e77fcb1ce742acb70",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/gates/CAD_soft2.json",
+   "sourceSHA256": "8256992e3a84004c3b15468a216e305c234123d7a96450a5a39767180fdeced6",
+   "publishedSHA256": "8256992e3a84004c3b15468a216e305c234123d7a96450a5a39767180fdeced6",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/gates/CAD_stiff13.json",
+   "sourceSHA256": "637a12cb67605e4bfa8c820f20d4735586ed62be04e5126bf23624b631c6f282",
+   "publishedSHA256": "637a12cb67605e4bfa8c820f20d4735586ed62be04e5126bf23624b631c6f282",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/logs/s_cad_H.log",
+   "sourceSHA256": "1ffe8ef5bb23421546b56575c35900fa95d3f3222bc86ff58d51ea373716e278",
+   "publishedSHA256": "2c60866b2b6ade324dff727c05615706f1eb4876f57a0ccef49a758c5e32fa51",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/logs/s_cad_soft1.log",
+   "sourceSHA256": "264573e82c25218e0ba0c7fab1dee0c161e8132cec1f7456b802a6b7ed4b84c2",
+   "publishedSHA256": "e57bc531523369e35c866491b632c0b89797e28bb9938d64d840b2cf17b133c5",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/logs/s_cad_soft2.log",
+   "sourceSHA256": "5bc6a12eb69ddc4c461efaf838e9fdccd443efabbdfb8c412bc426c6b77e39a1",
+   "publishedSHA256": "26ee3de3ec38aa37461b82ce3920522232dbdbd620f0b51295cd57e5dc26a699",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/logs/s_cad_stiff13.log",
+   "sourceSHA256": "560b628d080657eb35748aaeb10519ab535311bdbe36e943d4cec6601b0762f7",
+   "publishedSHA256": "3336fd527287bac7c9ad398dcf2392fad709379bbd17c48c64b968e596f6fcc6",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/logs/s_w3cad_figures.log",
+   "sourceSHA256": "b020243296fcc3935ee1246699d7cb89f2aab1edc1a3e8b9d8f997f625644156",
+   "publishedSHA256": "a84e8a6a562a94691c65a8af3928613edaaa92435ce62fa9081f7e2de04f7bf1",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_cad_H.m",
+   "sourceSHA256": "7c168c9fe26623a7a29d0d3f8272b3274950e7f0e0370a67fbb0b68a22e2ff83",
+   "publishedSHA256": "4d708d5c361f568790650202a6f3f2950dc7f06039b69ca93c8ada3f99081eb8",
+   "replacements": {
+    "<repo>": 5
+   }
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_cad_soft1.m",
+   "sourceSHA256": "ff0686d0ac8fdb393cf814523fb1226cd9ab85eab93d11fe8f8f3c9daa6769d6",
+   "publishedSHA256": "6fae406f9c5dfe868c387afa77db92ab16bc39842fab0cd84786dc7e74a1600b",
+   "replacements": {
+    "<repo>": 5
+   }
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_cad_soft2.m",
+   "sourceSHA256": "faa38466a886f00264a15aa9ce76143516f241fd4747fd8b9df9b6c24bbb542f",
+   "publishedSHA256": "ed2516b5a2550b968eab5c01bc24c18a9031efb0f890726d0c4b705c7e31f7c7",
+   "replacements": {
+    "<repo>": 5
+   }
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_cad_stiff13.m",
+   "sourceSHA256": "e4f7a1c1ab1b00b1417d7286e63fb7e588b4547239967d345d636d026cef509b",
+   "publishedSHA256": "56a901492c491a5e5f6d55ff47d7515a8b842809c2021392662f8c637e486092",
+   "replacements": {
+    "<repo>": 5
+   }
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_wrap_cad_H.m",
+   "sourceSHA256": "e9440197d8180035648dd607d1cc959af79f960cad4d44214c50fca7d98463fa",
+   "publishedSHA256": "9bafab765e517979b2b18c4da619541f92f850936d5c95f97fb4403f56617000",
+   "replacements": {
+    "<repo>": 4
+   }
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_wrap_cad_soft1.m",
+   "sourceSHA256": "d734d16d3312ddf3ba9d8d0d375028bd55aba60e482a333bac475a0fbb4d4a87",
+   "publishedSHA256": "8e76286202e926a820cd11b4ca4e8f67175804815e154957d67cd4e7831287e8",
+   "replacements": {
+    "<repo>": 4
+   }
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_wrap_cad_soft2.m",
+   "sourceSHA256": "1be60c47763eb810e600dc54e7d9e4a6c882c42824534e790ef3e2b60d1f20a3",
+   "publishedSHA256": "060897beafabf9b1721ffe9d6676f28cb7206351c9382bbd0d2b1a6f2b807bd4",
+   "replacements": {
+    "<repo>": 4
+   }
+  },
+  {
+   "file": "w3cad/campaign/release/drivers/s_wrap_cad_stiff13.m",
+   "sourceSHA256": "851ec4edf1d441fb8d14bd8349d227fc237a53151b100a1b9549f4af793a08c8",
+   "publishedSHA256": "0bd6b48a07683229feca3bc9dd103e6fe01c23c23be8e1c9a7c674562a7287e0",
+   "replacements": {
+    "<repo>": 4
+   }
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_H.json",
+   "sourceSHA256": "ad4b61c2881622f11769f452312eb52d4c2f30f5d792bd76d2b50fd5370084fc",
+   "publishedSHA256": "ad4b61c2881622f11769f452312eb52d4c2f30f5d792bd76d2b50fd5370084fc",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_VERIFY_H.json",
+   "sourceSHA256": "13049efa6514b3241577f99479fe7991373495de7a1330e904a05fd66d342ae3",
+   "publishedSHA256": "13049efa6514b3241577f99479fe7991373495de7a1330e904a05fd66d342ae3",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_VERIFY_soft1.json",
+   "sourceSHA256": "31de78433115e0ce7528b93c8b6c3e2982c5ee6e7cd3659cc6efffd3d0c8a4fe",
+   "publishedSHA256": "31de78433115e0ce7528b93c8b6c3e2982c5ee6e7cd3659cc6efffd3d0c8a4fe",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_VERIFY_soft2.json",
+   "sourceSHA256": "490bd27203d680219b60504b859fff6b9d00ee4da7fee24f55d6768453ffdf0c",
+   "publishedSHA256": "490bd27203d680219b60504b859fff6b9d00ee4da7fee24f55d6768453ffdf0c",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_VERIFY_stiff13.json",
+   "sourceSHA256": "8a0bd55a1f27a5c43921fdbc61c27f58d0795f54ba7c169fbe0c0389bb70ca28",
+   "publishedSHA256": "8a0bd55a1f27a5c43921fdbc61c27f58d0795f54ba7c169fbe0c0389bb70ca28",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_soft1.json",
+   "sourceSHA256": "b1d539c498bd53e8aaa9ae826cfb4067dc4c140c79e9357575cc58443bc5b608",
+   "publishedSHA256": "b1d539c498bd53e8aaa9ae826cfb4067dc4c140c79e9357575cc58443bc5b608",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_soft2.json",
+   "sourceSHA256": "c4e53cb86a179b3aad7c7264cc66395ce50f952f065535bde9ad6afe7138db43",
+   "publishedSHA256": "c4e53cb86a179b3aad7c7264cc66395ce50f952f065535bde9ad6afe7138db43",
+   "replacements": {}
+  },
+  {
+   "file": "w3cad/campaign/verdicts/CAD_stiff13.json",
+   "sourceSHA256": "26ddd309cba3a230bca9e2a6355028b4384e94d718724595fe56fa783bd6ca65",
+   "publishedSHA256": "26ddd309cba3a230bca9e2a6355028b4384e94d718724595fe56fa783bd6ca65",
+   "replacements": {}
+  }
+ ]
+}

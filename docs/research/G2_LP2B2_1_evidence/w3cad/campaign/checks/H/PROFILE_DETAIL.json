@@ -1,0 +1,20 @@
+{
+  "createpdeRows": [
+    "createpde"
+  ],
+  "createpdeCalls": 12,
+  "createpdeParents": [
+    "AnalyticGeometry>AnalyticGeometry.nearestEdge",
+    "AnalyticGeometry>AnalyticGeometry.nearestFace",
+    "g2_lp2b2v2d_exterior_mesh",
+    "g2_pde_toolbox_preflight"
+  ],
+  "preflightProbeCalls": 1,
+  "decsg": 1,
+  "geometryFromEdges": 1,
+  "generateMesh": 0,
+  "exteriorV2d": 1,
+  "circleSubdivide": 6,
+  "join": 0,
+  "profiledFunctions": 215
+}
