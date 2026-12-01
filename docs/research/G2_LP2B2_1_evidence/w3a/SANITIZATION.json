@@ -1,0 +1,152 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.w3",
+ "rule": "LP2-B2.1-WP2-R6 / WP3-PREP: copy evidence files into docs/research/G2_LP2B2_1_evidence/<dst> with the inherited publication rule: absolute",
+ "files": [
+  {
+   "file": "w3a/prep3/W3A_PREP3_CONTROLS.json",
+   "sourceSHA256": "9fd21588c7de2b773982ad490077ee31ff99d963b284cf54f8fed91fa7cfc70b",
+   "publishedSHA256": "9fd21588c7de2b773982ad490077ee31ff99d963b284cf54f8fed91fa7cfc70b",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/prep3/s_w3a_prep3_run4.log",
+   "sourceSHA256": "916f046264ce7f4727f59fa1a9fba07b9a8a73dab71185fbf4eab373559156a9",
+   "publishedSHA256": "693c45c95b65390df548213b1cc3f1a348b8fc49a195d1b611d42500af2f68c0",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/prep3/s_w3a_prep3_run4.m",
+   "sourceSHA256": "caaf51a7fe3f3bb6da459e1f6c5366ddfb3214f00d319cca9fcd7b1b3e58b5fc",
+   "publishedSHA256": "053d3ffc3990b117b89ea331df482058b1c98f2ccb77aa1af74151f2eb102260",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "w3a/prep3/SETUP_MANIFEST_run4.json",
+   "sourceSHA256": "9f0f0a4bb13bd36c83db4a054fd485880a09bfc555df7e4d56662196400ce758",
+   "publishedSHA256": "9f0f0a4bb13bd36c83db4a054fd485880a09bfc555df7e4d56662196400ce758",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/prep3/failed_runs/s_w3a_prep3_run1.m",
+   "sourceSHA256": "b04ae28d3678e01e50b88d20df99895a74d85fe8fc1d78e65d4f365879341143",
+   "publishedSHA256": "1a1bbc734aab2446e2917c14d637b6ff20b3cdc656d9e68e71aa968281cd6225",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "w3a/prep3/failed_runs/s_w3a_prep3_run2.m",
+   "sourceSHA256": "1a45b5cd2fe36899bcbd9d439b8b83c91904ef541170fbd4dec87b5da93e54c7",
+   "publishedSHA256": "22ec0dd705d5716a6e84f10299a4695270c47f75b4b423aad001647dee17d38f",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "w3a/prep3/failed_runs/s_w3a_prep3_run3.m",
+   "sourceSHA256": "3c0f99478bf31e595655d976d5aa41cb952c9a532b7bb3e99631a5b4ab9a3889",
+   "publishedSHA256": "a1f569100468c9eea70d8b9a4477a7fda16e6c01cbb7653e94a8dae5cb0d1ade",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "w3a/prep3/failed_runs/s_w3a_prep3_run1_defects.log",
+   "sourceSHA256": "5f6895b6f07cec18e2f2bd2319fc01943ac500778b3b309ab2af752fb2b2a2a6",
+   "publishedSHA256": "bd16a3bef6cbee42bc97a924e2ed895af0a25f026718fe6f9188581012c95b7d",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/prep3/failed_runs/s_w3a_prep3_run2_defect.log",
+   "sourceSHA256": "8a5c5f2ce44e45e2e04d4df59481086af1d0b09a4ba6595f6a4457ef2c0ea0ff",
+   "publishedSHA256": "952a9dc281a4667ca8f7a153fe6df48cae978b6325cb88206898c0e72a52d594",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/prep3/failed_runs/s_w3a_prep3_run3_defect.log",
+   "sourceSHA256": "c40b75de77d93423d39fb332d022545d8c4ccc77bda18a9a2ac13fd4d8f895f0",
+   "publishedSHA256": "245cce77ebcbfbd8c28d70f7f6433bf3f9211675a3041b2812dccbc96b1eb09b",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/prep3/failed_runs/W3A_PREP3_CONTROLS_run2.json",
+   "sourceSHA256": "45ec70d5088d9053e211322c260a8be3bcf239213d3b64a2e44bc6f593484b98",
+   "publishedSHA256": "45ec70d5088d9053e211322c260a8be3bcf239213d3b64a2e44bc6f593484b98",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/prep3/failed_runs/W3A_PREP3_CONTROLS_run3.json",
+   "sourceSHA256": "6bb1ff87adeec0d6426767fc0db0edac69750e366b3658fe7ec693299c15d78b",
+   "publishedSHA256": "6bb1ff87adeec0d6426767fc0db0edac69750e366b3658fe7ec693299c15d78b",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/logs/PRESTART_01_prep3_REFUSED_ram6p91.json",
+   "sourceSHA256": "a1fc1dfb5fba0e728f9609369b0ca1f34d228a83f084fd95085a30c508d7ad0e",
+   "publishedSHA256": "a1fc1dfb5fba0e728f9609369b0ca1f34d228a83f084fd95085a30c508d7ad0e",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/logs/PRESTART_02_prep3.json",
+   "sourceSHA256": "d04a8126ad74da975a7c9a16a2e5ae455383042f37ee72ae8d62a230c0dcdd14",
+   "publishedSHA256": "d04a8126ad74da975a7c9a16a2e5ae455383042f37ee72ae8d62a230c0dcdd14",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/logs/PRESTART_03_prep3_run2.json",
+   "sourceSHA256": "b26ad9c9b4e79b9453b068c8d4a5c6e170c747d9844153e2b89e6a2d8f4dd761",
+   "publishedSHA256": "b26ad9c9b4e79b9453b068c8d4a5c6e170c747d9844153e2b89e6a2d8f4dd761",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/logs/PRESTART_04_prep3_run3.json",
+   "sourceSHA256": "f580edd5afb8887eb1dca136cfa1b659a94ca302b40ab367a9d37d5921e94707",
+   "publishedSHA256": "f580edd5afb8887eb1dca136cfa1b659a94ca302b40ab367a9d37d5921e94707",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/logs/PRESTART_05_prep3_run4.json",
+   "sourceSHA256": "ff645169c846c3e56b7659732b10f36621d985562f34b3c3a3feed5ca809cf21",
+   "publishedSHA256": "ff645169c846c3e56b7659732b10f36621d985562f34b3c3a3feed5ca809cf21",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/selftests/W3A_SELFTEST.json",
+   "sourceSHA256": "e4cb07e6a400a4ccb7094a4b45faaa487036691aabb9e5ae6a1048db73a291ba",
+   "publishedSHA256": "e4cb07e6a400a4ccb7094a4b45faaa487036691aabb9e5ae6a1048db73a291ba",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/selftests/W3A_SELFTEST_at_93f4eab.json",
+   "sourceSHA256": "be481040ace29cebcdeb8377f803d039e467753c611b7b7511cd8e48ac47f0e3",
+   "publishedSHA256": "be481040ace29cebcdeb8377f803d039e467753c611b7b7511cd8e48ac47f0e3",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/selftests/W3_BINDING_SELFTEST_rerun.json",
+   "sourceSHA256": "d7e398e56e0b6eba21746770b6aa9b4201668c0f45dcbd9eb55261845063eea2",
+   "publishedSHA256": "d7e398e56e0b6eba21746770b6aa9b4201668c0f45dcbd9eb55261845063eea2",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/selftests/W3_BINDING_SELFTEST_rerun_at_93f4eab.json",
+   "sourceSHA256": "d7e398e56e0b6eba21746770b6aa9b4201668c0f45dcbd9eb55261845063eea2",
+   "publishedSHA256": "d7e398e56e0b6eba21746770b6aa9b4201668c0f45dcbd9eb55261845063eea2",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/selftests/W3_GATES_SELFTEST_rerun.json",
+   "sourceSHA256": "0a2948302e585c1b79d0158c290e0af7e9c6e30d6edddb1565f789a77041fed3",
+   "publishedSHA256": "0a2948302e585c1b79d0158c290e0af7e9c6e30d6edddb1565f789a77041fed3",
+   "replacements": {}
+  },
+  {
+   "file": "w3a/selftests/W3_GATES_SELFTEST_rerun_at_93f4eab.json",
+   "sourceSHA256": "0a2948302e585c1b79d0158c290e0af7e9c6e30d6edddb1565f789a77041fed3",
+   "publishedSHA256": "0a2948302e585c1b79d0158c290e0af7e9c6e30d6edddb1565f789a77041fed3",
+   "replacements": {}
+  }
+ ]
+}

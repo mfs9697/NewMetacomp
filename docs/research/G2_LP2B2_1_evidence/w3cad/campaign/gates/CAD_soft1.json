@@ -1,0 +1,243 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ALaunchGate.v1",
+ "mode": "launch",
+ "pass": true,
+ "armKind": "CAD",
+ "case": "soft1",
+ "orderIndex": 4,
+ "head": "b1ba7377019c10049b7b44e5f54d851b97ca43dd",
+ "cleanClone": true,
+ "readinessSHA256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+ "contractSHA256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+ "releaseSHA256": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4",
+ "protectionSHA256": "9a88f52bd4f326f6e46632ca6ec0aec06bc532e22569610fdd09473cafd1e63f",
+ "baseUnionManifestSHA256": "1ed92cf5dacf1c6d1ad084c984bc07d8c477999067a159a033e1891d2d1f7097",
+ "cadAcceptanceSHA256": null,
+ "preceding": [
+  "H",
+  "stiff13",
+  "soft2"
+ ],
+ "precedingFiles": [
+  {
+   "path": "matlab/g2/lp2b2w3/G2_LP2B2_1_W3A_READINESS.json",
+   "sha256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88"
+  },
+  {
+   "path": "matlab/g2/lp2b2w3/W3_INPUT_CONTRACT.json",
+   "sha256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/ARM.json",
+   "sha256": "2baa2260d3da9a765612a7cbb78333e4c58e484c5c58f8334149f05a4d1a50c4"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/RAW_INDEX.json",
+   "sha256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/dl.f64",
+   "sha256": "d5d1865f5d0c939f17600e9af64c088d88b2f46b66b59fc44da92c590b2706fd"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentHole1.f64",
+   "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentHole2.f64",
+   "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentHole3.f64",
+   "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentRing1.f64",
+   "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentRing2.f64",
+   "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentRing3.f64",
+   "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/polyline.f64",
+   "sha256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/H_driver/ARM_CALLS.json",
+   "sha256": "07ad6c3be2d72231a0fc9776fdb6a48ae1ef095ec7c5e6fe5ce7342707f25dec"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/ARM.json",
+   "sha256": "dc369c01edfaf84305124d7ce9ac2d8696189bb05f90091b6ee44e81f8923b9a"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/RAW_INDEX.json",
+   "sha256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/dl.f64",
+   "sha256": "91587a56aeaa794482e6ed6846cc9252519f2c7c1e062e99e8bc42299eb62169"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentHole1.f64",
+   "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentHole2.f64",
+   "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentHole3.f64",
+   "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentRing1.f64",
+   "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentRing2.f64",
+   "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/parentRing3.f64",
+   "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2/export/polyline.f64",
+   "sha256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/soft2_driver/ARM_CALLS.json",
+   "sha256": "b6915c2b1499db2c1e4f17aa3ddb163b0e6b2c701affafe3637d6d8846e7ab97"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/ARM.json",
+   "sha256": "c70bfa866dc9d149f319c5bde12df179b30cac2f1a8866006ee2c9cac86837d2"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/RAW_INDEX.json",
+   "sha256": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/dl.f64",
+   "sha256": "75522cd30e045716142a626d15ab3c363a610c861877e049499c2048f73e2e1e"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/parentHole1.f64",
+   "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/parentHole2.f64",
+   "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/parentHole3.f64",
+   "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/parentRing1.f64",
+   "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/parentRing2.f64",
+   "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/parentRing3.f64",
+   "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13/export/polyline.f64",
+   "sha256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/cad/stiff13_driver/ARM_CALLS.json",
+   "sha256": "d888e226ec950d39868e4d2bc3e1c2725e82fdf1c1920b7e3a511038f50b4f3e"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/checks/H/PROTECTED_GUARD.json",
+   "sha256": "8b4df05a49e6b34b60fa85e5c55ce0bbd85466b04561cd643f9e35e0d4eed38c"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/checks/soft2/PROTECTED_GUARD.json",
+   "sha256": "f5595bb0bda83be28295342d96ab3142b07d71b4a02278a8680721664023920f"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/checks/stiff13/PROTECTED_GUARD.json",
+   "sha256": "589938a9a508e4e061119166f7a9e9defaeac5841af8bf571d135cd24551e6c2"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/logs/s_cad_H.log",
+   "sha256": "1ffe8ef5bb23421546b56575c35900fa95d3f3222bc86ff58d51ea373716e278"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/logs/s_cad_soft2.log",
+   "sha256": "5bc6a12eb69ddc4c461efaf838e9fdccd443efabbdfb8c412bc426c6b77e39a1"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/logs/s_cad_stiff13.log",
+   "sha256": "560b628d080657eb35748aaeb10519ab535311bdbe36e943d4cec6601b0762f7"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/release/W3A_RELEASE_CAD.json",
+   "sha256": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_H.json",
+   "sha256": "ad4b61c2881622f11769f452312eb52d4c2f30f5d792bd76d2b50fd5370084fc"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_VERIFY_H.json",
+   "sha256": "13049efa6514b3241577f99479fe7991373495de7a1330e904a05fd66d342ae3"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_VERIFY_soft2.json",
+   "sha256": "490bd27203d680219b60504b859fff6b9d00ee4da7fee24f55d6768453ffdf0c"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_VERIFY_stiff13.json",
+   "sha256": "8a0bd55a1f27a5c43921fdbc61c27f58d0795f54ba7c169fbe0c0389bb70ca28"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_soft2.json",
+   "sha256": "c4e53cb86a179b3aad7c7264cc66395ce50f952f065535bde9ad6afe7138db43"
+  },
+  {
+   "path": "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_stiff13.json",
+   "sha256": "26ddd309cba3a230bca9e2a6355028b4384e94d718724595fe56fa783bd6ca65"
+  }
+ ],
+ "startedMeshAttemptsBefore": 0,
+ "meshesAfterIfRun": null,
+ "checks": {
+  "release": true,
+  "protection": true,
+  "knownCase": true,
+  "previousIndependentPass": true,
+  "ownAndLaterAbsent": true,
+  "noUnexpectedEntries": true,
+  "budget": true,
+  "precedingHashesValid": true
+ },
+ "releaseChecks": {
+  "schema": true,
+  "released": true,
+  "releaseSHA": true,
+  "kind": true,
+  "readiness": true,
+  "contract": true,
+  "reviewedHead": true,
+  "order": true,
+  "budget": true,
+  "review": true,
+  "authorization": true,
+  "protectionDigest": true
+ },
+ "staleInputs": [],
+ "failed": []
+}

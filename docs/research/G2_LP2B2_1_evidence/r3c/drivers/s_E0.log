@@ -1,0 +1,6 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=e3569259efc0a8836b94a1ff61e1ced41b360ba8
+SOURCE_STATUS=[]
+G2_LP2B2V2C_EXPERIMENT E0 stage=CAD_ONLY_READY pass=1
+ARM_CALLS E0 generateMeshMethod=0 regex=0 decsg=2 geometryFromEdges=2 solver=0 wall=7.8s pass=1 stage=CAD_ONLY_READY 

@@ -1,0 +1,211 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DE4Manifest.v1",
+ "experiment": "LP2B2-V2D-E4 (E4CAD, E4)",
+ "release": {
+  "title": "LP2-B2.1-WP2-R5B Complete Boundary-Contract Qualification",
+  "source": "investigator release with cumulative budget extension 4 -> 5 (pasted verbatim, r5b/RELEASE_ASSIGNMENT.md)",
+  "sha256": "f2e6749bf3dce35e11a2c5f4c1e6ed876d7146e8e24e9b186e1307255ac70f2e"
+ },
+ "independentReview": {
+  "url": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6104196364",
+  "commit": "c87ee3dbeb8869aa3c6849c92658f051a82e7a45"
+ },
+ "reviewedHead": "c87ee3dbeb8869aa3c6849c92658f051a82e7a45",
+ "readiness": {
+  "path": "matlab/g2/lp2b2v2d/G2_LP2B2_1_V2D_E4_READINESS.json",
+  "sha256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c",
+  "status": "E4_PREREGISTERED_NOT_RELEASED",
+  "pinsRehashed": 55,
+  "pinsChanged": [],
+  "pinsNotFiles": []
+ },
+ "historicalComparatorE3": {
+  "path": "outputs/g2_lp2b2_1_v2/experiment_v2c_e3/E3/ARM.json",
+  "sha256": "3f84d985c09d14c9002ebbc7e92d2dbd63a8fbc169392fb8efc626af5bb2be05"
+ },
+ "parentByteExports": {
+  "stateRing1": {
+   "path": "outputs/g2_lp2b2_1_v2/interface_audit_v2c/S11_soft1/stateRing1.f64",
+   "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+  },
+  "stateRing2": {
+   "path": "outputs/g2_lp2b2_1_v2/interface_audit_v2c/S11_soft1/stateRing2.f64",
+   "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+  },
+  "stateRing3": {
+   "path": "outputs/g2_lp2b2_1_v2/interface_audit_v2c/S11_soft1/stateRing3.f64",
+   "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+  },
+  "stateHole1": {
+   "path": "outputs/g2_lp2b2_1_v2/interface_audit_v2c/S11_soft1/stateHole1.f64",
+   "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+  },
+  "stateHole2": {
+   "path": "outputs/g2_lp2b2_1_v2/interface_audit_v2c/S11_soft1/stateHole2.f64",
+   "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+  },
+  "stateHole3": {
+   "path": "outputs/g2_lp2b2_1_v2/interface_audit_v2c/S11_soft1/stateHole3.f64",
+   "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+  }
+ },
+ "fixedParameters": {
+  "Hgrad": 1.1,
+  "Hedge_ring_mm": 1.75,
+  "Hedge_hole_mm": 0.31,
+  "ringSubArcsPerCircle": 76,
+  "holeSubArcsPerCircle": 152
+ },
+ "drivers": {
+  "template": {
+   "path": "matlab/g2/lp2b2v2d/s_lp2b2v2d_e4_template.m",
+   "sha256": "5085122ff10005ce4a885067314921f4a6613dfbdebdb6b94f054dc289bee70f"
+  },
+  "sha256": {
+   "E4CAD": "d2396b4c37e59199dc7e9ba6632affe03a1cae0df8791843e65664cebbe513de",
+   "E4": "0de54cee6188ee3465eed57b8becbaeec415574c9d359e5f1f8f3f0d9b6f57fc"
+  },
+  "instantiation": "__HEAD__, __RSHA__, __ARM__ only",
+  "outputRoot": "outputs/g2_lp2b2_1_v2/experiment_v2d_e4",
+  "sessions": "one clean MATLAB session per arm; E4CAD first; E4 only after the launch gate"
+ },
+ "acceptance": {
+  "pinned": {
+   "path": "scripts/g2/lp2b2v2d/lp2b2v2d_e4_accept.py",
+   "sha256": "b194287716c95e067d4f56de92d22b577d2033f2f8219eb93687056e2c60494f"
+  },
+  "safeguards": {
+   "e4cadVerify": {
+    "path": "scripts/g2/lp2b2v2d/lp2b2v2d_e4cad_verify.py",
+    "sha256": "dad949c8d8ec59ba6ab164514e1b6386658ed0892e42ab7902eff1e026acf587"
+   },
+   "launchGate": {
+    "path": "scripts/g2/lp2b2v2d/lp2b2v2d_e4cad_gate.py",
+    "sha256": "5a0e496c296510cdd59d1d0d85ef64c554e6cc4d28538e3378735ea28f7e0a97"
+   },
+   "e4Supplement": {
+    "path": "scripts/g2/lp2b2v2d/lp2b2v2d_e4_supplement.py",
+    "sha256": "e8e501dbb02500b341800854f8504e11d04711485d357ae2bb55af2ce960024c"
+   },
+   "protectionGuard": {
+    "path": "scripts/g2/lp2b2v2d/lp2b2v2d_r5b_protected.py",
+    "sha256": "95baeb3686ca65afc967a4b70be6494084398ec3b45762ca1558e88d7bc60f25"
+   },
+   "selftest": {
+    "path": "scripts/g2/lp2b2v2d/lp2b2v2d_r5b_selftest.py",
+    "sha256": "c309a2ef03f35183cdf55ace51036803f90734f677792c40f96ff149a9b0e16e",
+    "record": "r5b/R5B_SELFTEST.json",
+    "recordSHA256": "9f0203b3e3ac9a5e2fba3ae23ad1e55a9c8a2e5e0749b033df29dad9db188ec9",
+    "cases": 36,
+    "allAsExpected": true
+   }
+  },
+  "verdictE4CAD": "E4CAD_PASS only if the pinned --cad verdict AND the independent dl verification pass; the launch gate (also binding the full hashes) must pass before E4",
+  "verdictE4": "E4_PASS only if the pinned --mesh verdict AND the supplement give E4_PASS"
+ },
+ "preflight": {
+  "callGraphs": {
+   "g2_lp2b2v2d_experiment_e4": {
+    "files": 28,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2d_join": {
+    "files": 9,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2d_exterior_mesh": {
+    "files": 7,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_exterior_mesh": {
+    "files": 7,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2d_circle_subdivide": {
+    "files": 1,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2d_checks": {
+    "files": 19,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2d_hole_check": {
+    "files": 1,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_join": {
+    "files": 9,
+    "solverReachable": []
+   }
+  },
+  "callGraphPass": true,
+  "calls": {
+   "generateMesh": 0,
+   "decsg": 0,
+   "geometryFromEdges": 0
+  },
+  "initialization": {
+   "pass": true,
+   "checks": {
+    "resolvedIsPinnedFile": true,
+    "fileSHA256": true,
+    "vendorDigest": true,
+    "noShadow": true
+   }
+  },
+  "jsonPrecision": {
+   "values": [
+    158.70166949006656,
+    0.3333333333333333,
+    314.1592653589793,
+    74.98395216425439
+   ],
+   "roundTripMaxAbsDiff": 0,
+   "roundTripBitwise": true,
+   "encoded": "[158.70166949006656,0.33333333333333331,314.15926535897933,74.98395216425439]"
+  },
+  "protected": {
+   "pass": true,
+   "unionFiles": 1762,
+   "unionManifestSHA256": "662f82bc48341735fff7b5d2d3807b50e2cdd5751cb70ae562401e5a363f9fc8",
+   "criteria": {
+    "r4bCheckerPass": true,
+    "r4bUnion1693": true,
+    "union1693Rebuilt": true,
+    "r5aOutputsEqualArchiveRecord": true,
+    "archiveCopiesR5A": true,
+    "noGO": true,
+    "r5aEvidenceEqualCommit": true,
+    "noOverlap": true,
+    "union1762RebuiltFullDigest": true,
+    "preExistingExactlyTwoOriginal": true,
+    "all1762FilesUnchangedOnDisk": true,
+    "onlyR5BOutputsNew": true,
+    "historicalAttemptsPresent": true
+   }
+  },
+  "archives": {
+   "pass": true,
+   "count": 27
+  }
+ },
+ "protection": {
+  "unionFiles": 1762,
+  "unionManifestSHA256": "662f82bc48341735fff7b5d2d3807b50e2cdd5751cb70ae562401e5a363f9fc8",
+  "preExistingWP2R1": "exactly the two recovery_v2b paths and hashes of the original v2b archive record at d22b0ec"
+ },
+ "budget": {
+  "consumedBefore": 4,
+  "capBefore": 4,
+  "capAfterRelease": 5,
+  "e4cad": 0,
+  "e4": 1,
+  "rule": "E4 is charged whenever generateMesh is invoked, regardless of the outcome; maximum one additional generation"
+ },
+ "stop": {
+  "E4CAD_HOLD": "documented HOLD; E4 not launched",
+  "E4_PASS": "REVIEW_STOP_LP2B2_1_V2D_E4_PASS (independent review before any S12 campaign preparation)",
+  "E4_HOLD": "specific documented HOLD",
+  "never": "retry, tuning, fallback, repair, S12 CAD or mesh, FEM, SIF, G, GO, STATE, S13, crack extension, merge"
+ }
+}

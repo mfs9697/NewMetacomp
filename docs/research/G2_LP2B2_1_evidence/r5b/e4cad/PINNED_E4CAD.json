@@ -1,0 +1,32 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DE4CADVerdict.v1",
+ "checks": {
+  "identity": true,
+  "protected": true,
+  "accounting": true,
+  "cad": true
+ },
+ "failed": [],
+ "verdict": "E4CAD_PASS",
+ "readinessSHA256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c",
+ "e4cad": {
+  "stageReady": true,
+  "ringSubdivision": true,
+  "holeSubdivision": true,
+  "holeParentsExact": true,
+  "cadExact": true,
+  "fiveFaces": true,
+  "ringEdges76": true,
+  "holeEdges152": true,
+  "otherEdgesAsV2c": true,
+  "edgeVertexIncrease444": true,
+  "faceIDsAsV2c": true,
+  "ringHedge175": true,
+  "holeHedge031": true,
+  "holeHedgeAboveLongestSubArc": true
+ },
+ "holeSubArc_mm_informative": [
+  0.23948946811129646,
+  0.2822593518535045
+ ]
+}

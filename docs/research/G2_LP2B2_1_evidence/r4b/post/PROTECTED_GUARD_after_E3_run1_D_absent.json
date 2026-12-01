@@ -1,0 +1,24 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r4b",
+ "mode": "guard",
+ "r4aCriteria": {
+  "r3cCheckerPassUnion1572": false,
+  "union1572Rebuilt": true,
+  "r4aOutputsEqualArchiveRecord": true,
+  "r4aEvidenceEqualCommit": true,
+  "offDeviceRemovable": true,
+  "archiveCopies": false,
+  "noOverlap": true,
+  "noGO": true,
+  "noNewMeshExceptE3": true,
+  "union1617Full": true
+ },
+ "experimentE3Folders": [
+  "E3",
+  "E3_driver"
+ ],
+ "experimentV2cFolders": true,
+ "unionFiles": 1617,
+ "unionManifestSHA256": "271861c230bcb41f138b0bd2ff211ea1db1869da5c4556033c4d28b083eb9126",
+ "pass": false
+}

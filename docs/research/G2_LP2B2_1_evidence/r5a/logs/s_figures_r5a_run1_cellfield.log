@@ -1,0 +1,10 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+FIG_ERROR MATLAB:structRefFromNonStruct: Dot indexing is not supported for variables of this type.
+Dot indexing is not supported for variables of this type.
+
+Error in s_figures_r5a (line 51)
+ subplot(2,2,3);hold on;box on;grid on;nq=CT.remainingHoldRisks(5).nearHole;ks={'S11_soft1','E2','E3'};
+
+Error in run (line 91)
+evalin('caller', strcat(script, ';'));

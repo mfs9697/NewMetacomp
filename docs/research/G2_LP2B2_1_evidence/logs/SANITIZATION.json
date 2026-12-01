@@ -1,0 +1,157 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "derive_exterior.py",
+   "sourceSHA256": "51b552da3ebc43dc7215031390d83503bac8c2aeadadd6adb02b2e778e0fa1f5",
+   "publishedSHA256": "51b552da3ebc43dc7215031390d83503bac8c2aeadadd6adb02b2e778e0fa1f5",
+   "replacements": {}
+  },
+  {
+   "file": "probe_dl.log",
+   "sourceSHA256": "3a03d54fdb889826c26637bbb9f663a87e48b7e2007c3aae27854d86e5a5928f",
+   "publishedSHA256": "e8ad7839fe04b713624a0504ccbf296f4e9c5b046ba576b4d317c1987c05be3e",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "probe_dl.m",
+   "sourceSHA256": "4984fe332acf26242242d28f04f877be2b585649e951a61cbfd2b29a0583a020",
+   "publishedSHA256": "114cc586c04c750980fbd31a17984eff292809b879932368b62d29ef9f691024",
+   "replacements": {
+    "<scratch>": 1
+   }
+  },
+  {
+   "file": "s_wp1_design_tests.log",
+   "sourceSHA256": "f5f6ff183c378849fc0f11c1b91e2dfa54d290d75e8dc83f72fb6acad5b494c9",
+   "publishedSHA256": "973d7fd32def919a938f842dc4478e0484f62dcb05879a6e07568b9ac2520ab3",
+   "replacements": {
+    "<scratch>": 1,
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_wp1_design_tests.m",
+   "sourceSHA256": "290e2df67445c41d83b2f399e874fc07da0b05fc6edcb3b16aded1c22f2d64b0",
+   "publishedSHA256": "665af2994f6811f87154d11d349f8c388c5a5960ecad3f4a8c7054ed4a8f8fce",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_wp1_tests_v2.log",
+   "sourceSHA256": "7974d01579f68730322796d4009eb0323f1e9fc73f6533dac920050d3c745c6b",
+   "publishedSHA256": "0b050bb614b17135bf9be6198712660303f68aeeaa382073a10e65dd4e130e0a",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_wp1_tests_v2.m",
+   "sourceSHA256": "0c3fc8701349d660536ae31003d3b4f54017b8ff7f7ce6b5b953420bc81185cf",
+   "publishedSHA256": "468876f4c85475c07f1748e6c74de451ee487613fd77589bcd2d02e7cf141e0d",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_wp1_tests_v3.log",
+   "sourceSHA256": "e95021e269b619db9eb8c37a98ad3295638ae00ddf52ef9081e67b090c468bb6",
+   "publishedSHA256": "5224c65144562147dee55387faeabaf29b63b51685e1b465094d3ee807f4d985",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_wp1_tests_v3.m",
+   "sourceSHA256": "7be826e4f06f72180cfbc795ad4187d1d41955c877c175e2d9de5d2727fdece4",
+   "publishedSHA256": "5a5d0345390516fb7dc0788dab536effa91cdb7cb013a8e253377f48445d01eb",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "PRESTART_01_probe.json",
+   "sourceSHA256": "ac3b3d0cf00323dec645eb6aa5ce251e151616df5e95bce11a8594f7f4888e77",
+   "publishedSHA256": "fe3452a423e37ad7d223917019429a87b15aa9743b09a01d0746a759cf531d80",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_02_wp0_freeze.json",
+   "sourceSHA256": "c6a7bea237ee8bb1015cc98e649f2c1be184aa3baf951e05cfd28a8de7921d52",
+   "publishedSHA256": "63ae680aa7ddf9cce35eabe7595b1a63e87e264b5816b478b29d8647736554aa",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_03_wp1.json",
+   "sourceSHA256": "1bcaca4fb0322e279224fd3c295df7634013dc40b052c8fd342e93545c80d13a",
+   "publishedSHA256": "42a4d5cd73df244669cd1a2a5bddc1463fed610d8c25d6f00c74c25195f9f663",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_04_wp1_tests_v2_REFUSED_D_absent.json",
+   "sourceSHA256": "e39cf850d18b025ba35bfd8954b520360567b325ba5e95456f9df92165a9829d",
+   "publishedSHA256": "7093fc421f86904291418c174aa3585f5325b98124231ad8bbfc0e5df2dff510",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_05_wp1_tests_v2.json",
+   "sourceSHA256": "1834137c7c5e45d1aed8a07608645d70073af4c54dd5c93f21162d4a224e040d",
+   "publishedSHA256": "86cd695fbdc7ff07019696af81f21118688155b0c2b464e37ffdcfb64be37174",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_06_wp1_tests_v3.json",
+   "sourceSHA256": "e41ecb3e798417d3471f0b2c2c3e7efc302cf695483af9acc75b8e543bfcff27",
+   "publishedSHA256": "42f9b784eea184e39c696ada0d729adeaffb0feb9af8c37d22fa536702734b63",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_07_figures.json",
+   "sourceSHA256": "a1fd75e5183ddec640b8b8655dce37c6b28970bdb796e6e629aafbfb981578b5",
+   "publishedSHA256": "eba408abbe78e9c1b800ebc2f1155af4764dc2b1314ed825309ea00b9843509f",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_08_figures2.json",
+   "sourceSHA256": "e667745463772da04136dc629571215b3a028cb05ba390ea8324590d87edf894",
+   "publishedSHA256": "234e1c26b9aa61d2cc049a7ad5966ddc10b29359ed435f2afe94e5e6e0060de1",
+   "replacements": {}
+  },
+  {
+   "file": "s_figures.m",
+   "sourceSHA256": "5721ce407510677c25d63b655c986dc2eb64e5de4b0e1d9c3bed09c8fe3564c5",
+   "publishedSHA256": "a9f76dabc2157e9efa8cd4660c476310ed5d0b7b483fa2e9553ec446a0266a7e",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_figures.log",
+   "sourceSHA256": "9f5fc7d8a1454f7a92b2cc59f1ba1c9e890da3560b22735bf59a6fc144e84733",
+   "publishedSHA256": "8806dc05cd41f60dc01e7e308af52b94d71ad91d4aa72a3e5398206da8d10a24",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "publish.py",
+   "sourceSHA256": "f1f96eb8ffe1ce70ef1aa3c084b0e6991621d83ac20a98a2bf1e6ab975c1d46b",
+   "publishedSHA256": "46542e81ea693bbb18048d512a7d32ddf1dea514a9bb0c163b9c4da6177b5592",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1,
+    "<repo>": 1,
+    "<worktree>": 1,
+    "<backup>": 1,
+    "<matlabroot>": 2,
+    "<drive>": 1,
+    "<home>": 1
+   }
+  }
+ ]
+}

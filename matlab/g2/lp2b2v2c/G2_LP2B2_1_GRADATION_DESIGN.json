@@ -1,0 +1,227 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.GradationDesign.v1",
+ "status": "GRADATION_DESIGN_READY_E3_NOT_RELEASED",
+ "authority": {
+  "assignment": "LP2-B2.1-WP2-R4A Global Mesh-Gradation Investigation (pasted verbatim, r4a/DESIGN_ASSIGNMENT.md)",
+  "sha256": "33d85afdddd80ba0fee59635fe90eb0f7d767b950314cc347b8aeaf88d9117bd",
+  "startHead": "f6be128365b7663cebbc9bc4af84a3905c7c2740",
+  "review": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6103066882"
+ },
+ "preserved": {
+  "hold": "HOLD_LP2B2_1_V2C_E2_GLOBAL_NEIGHBOR_RATIO",
+  "accepted": "E0 CAD feasibility, E1 defect reproduction, E2 interface preservation (soft1 S11 only)",
+  "protectedFiles": 1572,
+  "archives": 24,
+  "consumed": 3,
+  "criteriaUnchanged": "the 1.8 edge-neighbour criterion, the 64 S12 checks, I1-I5, exact circular interface subdivision"
+ },
+ "audit": {
+  "record": "r4a/GRADATION_AUDIT.json",
+  "sha256": "155427f30b67c834e042e259d9c8b5c063bbddda366b0ac536998f6d7f0c7b26",
+  "script": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_gradation_audit.py",
+   "sha256": "99e8d9853cb364cb36f9bd65d1cb39d47b732db14ea17f2e2ec4937649cc9b60"
+  },
+  "metric": "edge-sharing longest-edge ratio (acceptance); vertex-sharing informative",
+  "meshes": [
+   "S11_H",
+   "S11_stiff13",
+   "S11_soft2",
+   "S11_soft1",
+   "H_S12_pilot",
+   "E1",
+   "E2"
+  ],
+  "E1E2criticalSeparation_mm": 1.1163437978951236
+ },
+ "demonstrated": [
+  "in all seven meshes (four accepted S11 parents, H S12, E1, E2) the largest EXTERIOR edge-neighbour ratio lies in the crack-wake band 6-10 mm from the crack polyline: S11_H 1.587, S11_stiff13 1.733, S11_soft2 1.554, S11_soft1 1.764, H_S12_pilot 1.655, E1 1.697, E2 1.870",
+  "pairs above 1.5 per 1000 pairs: band 6-8 mm S11_H 2.9, S11_stiff13 15.2, S11_soft2 3.0, S11_soft1 18.7, H_S12_pilot 2.9, E1 9.5, E2 12.6; band 8-10 mm S11_H 21.9, S11_stiff13 18.0, S11_soft2 17.5, S11_soft1 9.4, H_S12_pilot 12.3, E1 8.8, E2 13.5; far exterior <= 0.18; near tip and ring zones 0",
+  "the E1 and E2 maxima are 1.116 mm apart (6.77 and 6.50 mm from the polyline); E2 has one pair above 1.7 (1.8703), the next 1.66; the tails above 1.5 are equal (14 / 14)",
+  "the wake size profile (median longest edge) grows about 0.2 mm per mm up to 6 mm and steepens to about 0.3 mm per mm between 6.5 and 7.5 mm in every mesh, where the elevated ratios cluster",
+  "the critical ratios are dominated by element size (0.5 ln of the area ratio: 57-78 percent of ln ratio) with a 22-43 percent shape contribution; the large partner is a coarse exterior triangle (h 2.56-3.33 mm) next to the graded wake (h 1.37-1.92 mm)",
+  "the protected block pairs (max 1.592) are identical in all meshes and below 1.8; the ring-zone maxima (<= 1.494) are unaffected by the v2c subdivision"
+ ],
+ "hypotheses": [
+  "the wake band is where the mesher grading front from the crack lips (seeded at 0.4 mm) meets the coarse exterior; the internal mechanism of the PDE Toolbox mesher is not observed",
+  "a smaller growth rate reduces the size term of the critical ratios roughly in proportion to (Hgrad - 1): an E2-like pair would move from 1.870 to about 1.761; the shape term and the triangulation itself may change, so the outcome is not guaranteed"
+ ],
+ "sizeFieldModel": {
+  "form": "h(x;g) = kappa * min(Hmax, min_f(h_f + (g - 1) d_f / c)), features: crack lips 0.4, holes 0.2327, collar rim 0.3238, Hface 1.5 regions",
+  "fitted": {
+   "S11_H": {
+    "c": 0.9400000000000006,
+    "kappa": 1.0439210054814685,
+    "rmsLogError": 0.09783870944588821,
+    "logCorrelation": 0.9956081020715913
+   },
+   "S11_stiff13": {
+    "c": 0.9300000000000006,
+    "kappa": 1.0403830517835844,
+    "rmsLogError": 0.09725883691594979,
+    "logCorrelation": 0.9956648339372288
+   },
+   "S11_soft2": {
+    "c": 0.9400000000000006,
+    "kappa": 1.043737451730762,
+    "rmsLogError": 0.0978060987849912,
+    "logCorrelation": 0.9956143886076322
+   },
+   "S11_soft1": {
+    "c": 0.9400000000000006,
+    "kappa": 1.0453443341631412,
+    "rmsLogError": 0.10079081231307561,
+    "logCorrelation": 0.9953474049949919
+   },
+   "H_S12_pilot": {
+    "c": 0.9300000000000006,
+    "kappa": 1.044545383434298,
+    "rmsLogError": 0.10149189939009598,
+    "logCorrelation": 0.995223762742812
+   },
+   "E1": {
+    "c": 0.9400000000000006,
+    "kappa": 1.0462237709699063,
+    "rmsLogError": 0.10013789818969258,
+    "logCorrelation": 0.9953697340641064
+   },
+   "E2": {
+    "c": 0.9100000000000006,
+    "kappa": 1.0535911579161492,
+    "rmsLogError": 0.09664363800225305,
+    "logCorrelation": 0.9957706473770718
+   }
+  },
+  "predictedT3": {
+   "S11_H": {
+    "1.12": 30559,
+    "1.1": 34531,
+    "1.08": 41732
+   },
+   "S11_stiff13": {
+    "1.12": 30509,
+    "1.1": 34466,
+    "1.08": 41582
+   },
+   "S11_soft2": {
+    "1.12": 30551,
+    "1.1": 34520,
+    "1.08": 41712
+   },
+   "S11_soft1": {
+    "1.12": 30561,
+    "1.1": 34526,
+    "1.08": 41725
+   },
+   "H_S12_pilot": {
+    "1.12": 30927,
+    "1.1": 34893,
+    "1.08": 41838
+   },
+   "E1": {
+    "1.12": 30825,
+    "1.1": 34765,
+    "1.08": 41749
+   },
+   "E2": {
+    "1.12": 29806,
+    "1.1": 33529,
+    "1.08": 39927
+   }
+  },
+  "note": "counts scale as the squared ratio of model sizes (calibration-independent); block rows fixed"
+ },
+ "strategies": {
+  "A_Hgrad_1p10": {
+   "globalRatioEffect": "size term of graded pairs reduced by about 1/6; tail outcome to be tested (not guaranteed)",
+   "interfaceRisk": "low: ring faces keep Hface 1.5 and the sub-arcs Hedge 1.75; I1-I5 detect any change",
+   "protectedBlock": "unaffected (built separately by the vendor block; join and B_* checks verify)",
+   "expectedT3": {
+    "S11_H": 34531,
+    "S11_stiff13": 34466,
+    "S11_soft2": 34520,
+    "S11_soft1": 34526,
+    "H_S12_pilot": 34893,
+    "E1": 34765,
+    "E2": 33529
+   },
+   "expectedDOF_approx": {
+    "S11_H": 140541,
+    "S11_stiff13": 140276,
+    "S11_soft2": 140496,
+    "S11_soft1": 140520,
+    "H_S12_pilot": 142014,
+    "E1": 141493,
+    "E2": 136463
+   },
+   "budget40000": "compatible (about 33.5k-34.9k, margin about 13 percent)",
+   "reproducibility": "one global parameter, independent of coordinates; applies identically to every candidate and later trajectory",
+   "verdict": "RECOMMENDED"
+  },
+  "A_Hgrad_1p08": {
+   "globalRatioEffect": "size term reduced by about 1/3",
+   "expectedT3": {
+    "S11_H": 41732,
+    "S11_stiff13": 41582,
+    "S11_soft2": 41712,
+    "S11_soft1": 41725,
+    "H_S12_pilot": 41838,
+    "E1": 41749,
+    "E2": 39927
+   },
+   "budget40000": "NOT compatible: about 39.9k (E2) to 41.8k (H S12, S11 parents), i.e. at or above the 40,000 limit with no margin",
+   "verdict": "REJECTED (element budget)"
+  },
+  "B_localConstrainedQuality": {
+   "description": "deterministic post-mesh improvement restricted to exterior elements (e.g. longest-edge bisection of the larger element of every violating pair, local flips / smoothing), with ring, hole, lip, rim and protected-block nodes fixed",
+   "globalRatioEffect": "could enforce <= 1.8 by construction if the algorithm is proven",
+   "interfaceRisk": "controlled only if every interface and block node is fixed and re-verified",
+   "costs": "a new algorithm that changes mesher output: T6 midsides, bank pairing, nodal q, phase map and all 64 checks must be re-qualified; cascading refinement and min-angle effects; separate authorization required",
+   "budget40000": "small increase",
+   "reproducibility": "deterministic, but must be qualified for every trajectory",
+   "verdict": "NOT RECOMMENDED now (higher risk and qualification cost than A)"
+  },
+  "rejectedPatch": "no refinement patch tied to the observed coordinates of the failed pair (it would not transfer to other trajectories)"
+ },
+ "recommendation": {
+  "strategy": "A",
+  "Hgrad": 1.1,
+  "justification": [
+   "the vulnerable region is a systematic graded crack-wake band, so a global gradation parameter addresses it everywhere without coordinates",
+   "Hgrad 1.08 exceeds the 40,000-element budget by the fitted model, 1.10 leaves about 13 percent margin",
+   "one parameter, no new algorithm, interface and block untouched; the 1.8 criterion is not relaxed",
+   "success is NOT assumed: E3 is a single positive control"
+  ],
+  "e3Readiness": {
+   "path": "matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_E3_READINESS.json",
+   "sha256": "1323d2deac76c9c64f4e0732141cf5ddc95a5b341ca64d5d32d56c2f221ec62a"
+  }
+ },
+ "e3Qualification": {
+  "acceptSelftest": {
+   "record": "r4a/E3_ACCEPT_SELFTEST.json",
+   "sha256": "97908db055caa19a8c7414873fcc993abd556c10695d24aa03a8b97842139647",
+   "cases": 18,
+   "allAsExpected": true
+  },
+  "static": {
+   "path": "outputs/g2_lp2b2_1_v2/gradation_r4a_static/E3_STATIC.json",
+   "sha256": "aa66777224a3348b0a81ae08160bc989f5f6aadfb062226297c236286cb4ab1c"
+  },
+  "derivation": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_derive_e3.py",
+   "sha256": "fcbc8055296e95e2290fa22f15ba08ada7a6361990f2e55d3bec2f85486b69fd"
+  },
+  "sourceDiffs": "docs/research/G2_LP2B2_1_evidence/r4a/E3_SOURCE_DIFFS.md"
+ },
+ "budget": {
+  "consumed": 3,
+  "cap": 4,
+  "e3": 1,
+  "campaignAfterE3": "a full four-candidate S12 campaign would need a cumulative cap of at least 8 (separate investigator decision)"
+ },
+ "stop": "REVIEW_STOP_LP2B2_1_GRADATION_DESIGN_READY",
+ "meshesGenerated": 0,
+ "cadBuilds": 0,
+ "physicalSolves": 0
+}

@@ -1,0 +1,28 @@
+SOURCE_COMMIT=76bd657b718f5cd008a47f9fd27c86e1b4447851
+SOURCE_STATUS=[]
+V2_READINESS_SHA256=a9a39b15b2eac2050320a90699d9e536a7bf6f3e8e0a2cb63bc23ed0a6a963d8
+W3_SPEC_SHA256=3ef571463250b80d241b219f7d9fdfdfc5b65b3843f7ae5161e9b9df305f76c5
+W3_ANALYSIS H ids=1/1 bitwise=1 design=1 [] same=1 seed=1 v2d=1 minU=0.203178 minL=0.204731 pass=1
+W3_ANALYSIS stiff13 ids=1/1 bitwise=1 design=1 [] same=1 seed=1 v2d=1 minU=0.200536 minL=0.201409 pass=1
+W3_ANALYSIS soft2 ids=1/1 bitwise=1 design=1 [] same=1 seed=1 v2d=1 minU=0.203325 minL=0.204907 pass=1
+W3_ANALYSIS soft1 ids=1/1 bitwise=1 design=1 [] same=1 seed=1 v2d=1 minU=0.207781 minL=0.210007 pass=1
+W3_ANALYSIS_RESULT W3_ANALYTIC_READY
+CG g2_lp2b2w3_pilot files=30 solver=[]
+CG g2_lp2b2w3_reproduce files=12 solver=[]
+CG s_lp2b2w3_template files=38 solver=[]
+CG g2_lp2b2v2d_join files=9 solver=[]
+CG g2_lp2b2v2d_exterior_mesh files=7 solver=[]
+CG g2_lp2b2v2_exterior_mesh files=6 solver=[]
+CG g2_lp2b2v2d_checks files=19 solver=[]
+CG g2_lp2b2v2d_hole_check files=1 solver=[]
+CG g2_lp2b2v2d_circle_subdivide files=1 solver=[]
+CG g2_lp2b2v2c_interface_check_v2 files=1 solver=[]
+CG g2_material_phase_map files=1 solver=[]
+CG g2_lp2b2v2_seedcheck files=2 solver=[]
+CG g2_lp2b2v2_design files=6 solver=[]
+CG g2_lp2_forecast files=2 solver=[]
+CG g2_mts_direction files=1 solver=[]
+CG g2_trajectory_record files=2 solver=[]
+CG g2_lp2b1eq_canon files=1 solver=[]
+CG g2_lp2b2v2b_init files=2 solver=[]
+W3P_RESULT analysis=W3_ANALYTIC_READY callgraph=0 generateMesh=0 decsg=0 geometryFromEdges=0 createpde=12 solver=0 seedOnly v2d=4 v2=8 wall=17.7s

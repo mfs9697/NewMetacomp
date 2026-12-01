@@ -1,0 +1,53 @@
+{
+  "arm": "CAD:soft1",
+  "head": "b1ba7377019c10049b7b44e5f54d851b97ca43dd",
+  "readinessSHA256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+  "releaseSHA256": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4",
+  "gateSHA256": "aa4d75139fc38b489fef0e8a6a5c7fde161680d7fd938e6e77fcb1ce742acb70",
+  "exception": "",
+  "armPass": true,
+  "armStage": "CAD_ONLY_READY",
+  "wall_s": 5.9349675,
+  "memoryBefore_GiB": 8.2327461242675781,
+  "memoryAfter_GiB": 8.06982421875,
+  "peakWorkingSet_GiB": 0.93914794921875,
+  "generateMeshMethodCalls": 0,
+  "generateMeshMethodRows": [],
+  "generateMeshRegexTotal": 0,
+  "decsg": 1,
+  "geometryFromEdges": 1,
+  "solverFunctions": 0,
+  "physicalSolves": 0,
+  "rows": [
+    {
+      "FunctionName": "g2_lp2b2v2d_circle_subdivide",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2d\\g2_lp2b2v2d_circle_subdivide.m",
+      "Type": "M-function",
+      "NumCalls": 2
+    },
+    {
+      "FunctionName": "g2_lp2b2v2d_circle_subdivide>faceAreas",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2d\\g2_lp2b2v2d_circle_subdivide.m",
+      "Type": "M-subfunction",
+      "NumCalls": 4
+    },
+    {
+      "FunctionName": "g2_lp2b2v2d_exterior_mesh",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2d\\g2_lp2b2v2d_exterior_mesh.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "decsg",
+      "FileName": "<matlabroot>\\toolbox\\shared\\pdelib\\decsg.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "EquationModel.geometryFromEdges",
+      "FileName": "<matlabroot>\\toolbox\\pde\\+pde\\@EquationModel\\geometryFromEdges.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    }
+  ]
+}

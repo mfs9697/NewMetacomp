@@ -1,0 +1,63 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DE4Verdict.v1",
+ "checks": {
+  "identity": true,
+  "protected": true,
+  "controls": true,
+  "accounting": true,
+  "parents": true,
+  "interface": true,
+  "holes": true,
+  "checks64": true,
+  "audit11": true,
+  "records": true
+ },
+ "failed": [],
+ "verdict": "E4_PASS",
+ "readinessSHA256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c",
+ "controlsDifferingFromE3": [],
+ "informativeS12Specific": {
+  "L01_legacyAuditorK9AsPredicted": true,
+  "L04_legacyClearanceTipGuideAsPredicted": true,
+  "L05_legacyClassificationAsFrozen": false,
+  "E01_designGatesPass": false
+ },
+ "applicableFalse": [],
+ "quality": {
+  "T3": 29182,
+  "minAngle_deg": 23.982472277629892,
+  "maxNeighborRatio": 1.5918285508614969,
+  "estimatedDOF": 118972
+ },
+ "bitwise_informative": {
+  "interfaceMatlab": [
+   false,
+   false,
+   false
+  ],
+  "interfacePython": [
+   false,
+   false,
+   false
+  ],
+  "holesMatlab": [
+   false,
+   false,
+   false
+  ],
+  "holesPython": [
+   false,
+   false,
+   false
+  ]
+ },
+ "comparatorE3_informative": {
+  "T3": 31060,
+  "maxNeighborRatio": 1.677775269221632,
+  "holeNodes": [
+   156,
+   156,
+   156
+  ]
+ }
+}

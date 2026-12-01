@@ -1,0 +1,142 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CE3SupplementSelftest.v1",
+ "cases": {
+  "positive": {
+   "verdict": "E3_PASS",
+   "expected": "E3_PASS",
+   "asExpected": true
+  },
+  "pinned_hold": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "extra_name": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "missing_name": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "names_flag_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "applicable_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "matlab_overall_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "python_overall_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "phasemap_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "interface_error_2e12": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "audit_overall_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "audit_failed_nonempty": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "ratio_1p85": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "minangle_19p9": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "T3_40001": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "block_diff": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "integration_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "digest_changed": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "extra_e3_folder": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "hmax_differs": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "hgrad_1p12": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "hface_differs": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "cad_edges_differ": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "two_method_rows": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "method_row_subfunction": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "regex_inconsistent": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "solver_call": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  }
+ },
+ "allAsExpected": true,
+ "meshes": 0
+}

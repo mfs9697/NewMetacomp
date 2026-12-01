@@ -1,0 +1,134 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.S12AcceptanceMatrixAddendum.w3a",
+ "base": {
+  "path": "docs/research/G2_LP2B2_1_evidence/w3/S12_ACCEPTANCE_MATRIX.json",
+  "sha256": "52d754722bf1180d3e137967149471c0167107bcae316613fc209093b18e0cb4",
+  "rows": 162
+ },
+ "addedRows": [
+  {
+   "gate": "LAUNCH.release",
+   "stage": "every launch",
+   "verifier": "lp2b2w3a_gates launch + g2_lp2b2w3a_pilot releaseGate",
+   "expected": "true for every candidate",
+   "category": "Release identity"
+  },
+  {
+   "gate": "LAUNCH.protection",
+   "stage": "every launch",
+   "verifier": "lp2b2w3a_gates launch (W3A guard, full base digest)",
+   "expected": "true for every candidate",
+   "category": "Protection"
+  },
+  {
+   "gate": "LAUNCH.cadAcceptance",
+   "stage": "MESH launches",
+   "verifier": "lp2b2w3a_gates launch (re-hash of every accepted CAD input)",
+   "expected": "true for every candidate",
+   "category": "Release identity"
+  },
+  {
+   "gate": "LAUNCH.previousIndependentPass",
+   "stage": "every launch",
+   "verifier": "lp2b2w3a_gates launch + pilot verdict check",
+   "expected": "true for every candidate",
+   "category": "Global stop"
+  },
+  {
+   "gate": "LAUNCH.ownAndLaterAbsent",
+   "stage": "every launch",
+   "verifier": "lp2b2w3a_gates launch + pilot (arm and driver folders)",
+   "expected": "true for every candidate",
+   "category": "One attempt"
+  },
+  {
+   "gate": "LAUNCH.noUnexpectedEntries",
+   "stage": "every launch",
+   "verifier": "lp2b2w3a_gates launch",
+   "expected": "true for every candidate",
+   "category": "One attempt"
+  },
+  {
+   "gate": "LAUNCH.budget",
+   "stage": "MESH launches",
+   "verifier": "lp2b2w3a_gates launch + pilot (started attempts)",
+   "expected": "true for every candidate",
+   "category": "Budget"
+  },
+  {
+   "gate": "LAUNCH.gateRehash",
+   "stage": "every launch",
+   "verifier": "g2_lp2b2w3a_pilot gateCheck (stale gate -> HOLD_GATE)",
+   "expected": "true for every candidate",
+   "category": "Global stop"
+  },
+  {
+   "gate": "LAUNCH.preflightBeforeAttempt",
+   "stage": "every launch",
+   "verifier": "g2_lp2b2w3a_launch",
+   "expected": "true for every candidate",
+   "category": "One attempt"
+  },
+  {
+   "gate": "CADVERIFY.v06b_tangentSegments",
+   "stage": "CAD arm",
+   "verifier": "lp2b2w3a_cad_verify",
+   "expected": "true for every candidate",
+   "category": "Exact CAD partition and face identification"
+  },
+  {
+   "gate": "CADVERIFY.v06c_arcSpans",
+   "stage": "CAD arm",
+   "verifier": "lp2b2w3a_cad_verify",
+   "expected": "true for every candidate",
+   "category": "Exact CAD partition and face identification"
+  },
+  {
+   "gate": "CADVERIFY.v11_dlExport",
+   "stage": "CAD arm",
+   "verifier": "lp2b2w3a_cad_verify",
+   "expected": "true for every candidate",
+   "category": "Exact CAD partition and face identification"
+  },
+  {
+   "gate": "BIND.c12_dlCad",
+   "stage": "CAD arm",
+   "verifier": "lp2b2w3a_binding.cad_only2",
+   "expected": "true for every candidate",
+   "category": "Corrected CAD-binding safeguard"
+  },
+  {
+   "gate": "BIND.b13_dlExact",
+   "stage": "MESH arm",
+   "verifier": "lp2b2w3a_binding.bind2",
+   "expected": "true for every candidate",
+   "category": "Corrected CAD-binding safeguard"
+  },
+  {
+   "gate": "BIND.b14_arraysHash",
+   "stage": "MESH arm",
+   "verifier": "lp2b2w3a_binding.bind2",
+   "expected": "true for every candidate",
+   "category": "Records"
+  },
+  {
+   "gate": "ACCEPT.verifyNotStale",
+   "stage": "CAD arm",
+   "verifier": "lp2b2w3a_accept --cad",
+   "expected": "true for every candidate",
+   "category": "Release identity"
+  },
+  {
+   "gate": "ACCEPT.inputsSHA256",
+   "stage": "every arm",
+   "verifier": "lp2b2w3a_accept",
+   "expected": "true for every candidate",
+   "category": "Release identity"
+  }
+ ],
+ "rowCount": 17,
+ "replacedRows": {
+  "CADVERIFY.v06_envelope": "CADVERIFY.v06a_envelopeArcs (same content)"
+ },
+ "unchangedScientificRows": 162
+}

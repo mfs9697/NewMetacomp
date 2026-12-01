@@ -1,0 +1,36 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=4f50307eee1216cdb63f217d56041ffe0509e57f
+SOURCE_STATUS=[]
+SC_SUBDIVIDE S1_ringThenHole pass=1 expected=1 [] asExpected=1
+SC_SUBDIVIDE S3_holeVoidSwapped pass=0 expected=0 [sideLabels] asExpected=1
+SC_SUBDIVIDE S4_hole156E3 pass=0 expected=0 [parentValid,countExpected,faceAreasUnchanged] asExpected=1
+SC_SUBDIVIDE S5_holeRotated0p5deg pass=0 expected=0 [uniqueMatches,coverageExactlyOnce,countExpected,faceAreasUnchanged] asExpected=1
+SC_SUBDIVIDE S6_holeMissingVertex151 pass=0 expected=0 [parentValid,countExpected,faceAreasUnchanged] asExpected=1
+SC_SUBDIVIDE S7_holeDuplicateVertex pass=0 expected=0 [parentValid,countExpected,faceAreasUnchanged] asExpected=1
+SC_SUBDIVIDE S8_holeBreakpointWithinTol5em13 pass=1 expected=1 [] asExpected=1
+SC_SUBDIVIDE S9_holeBreakpointOutOfTol2em12 pass=0 expected=0 [uniqueMatches,coverageExactlyOnce,countExpected,faceAreasUnchanged] asExpected=1
+SC_SUBDIVIDE S10_wrongExpectedCount76 pass=0 expected=0 [parentValid,countExpected,faceAreasUnchanged] asExpected=1
+SC_SUBDIVIDE S11_holeColumnsAsRingKind pass=0 expected=0 [sideLabels] asExpected=1
+SC_SUBDIVIDE S2_ringEquivalenceWithV2c identical=1
+SC_RESULT pass=1 allAsExpected=1 checkcodeMessages=8 noSolver=1 generateMesh=0 decsg=0 geometryFromEdges=0 exterior=0 join=0
+SC_V2D_JOIN_MINUS_V2C_JOIN g2_lp2b2v2d_circle_subdivide, g2_lp2b2v2d_exterior_mesh, g2_lp2b2v2d_join
+SC_HOLECHECK P_S11_H pass=1 [] asExpected=1
+SC_HOLECHECK P_S11_stiff13 pass=1 [] asExpected=1
+SC_HOLECHECK P_S11_soft2 pass=1 [] asExpected=1
+SC_HOLECHECK P_S11_soft1 pass=1 [] asExpected=1
+SC_HOLECHECK P_H_S12_pilot_holes pass=1 [] asExpected=1
+SC_HOLECHECK P_E1 pass=1 [] asExpected=1
+SC_HOLECHECK P_E2 pass=1 [] asExpected=1
+SC_HOLECHECK N_E3_156 pass=0 [H1_count152,H2_parentCoordinates] asExpected=1
+SC_HOLECHECK P_parentCyclicShiftAndReversed pass=1 [] asExpected=1
+SC_HOLECHECK P_wrapAroundWithinTolerance_5e13 pass=1 [] asExpected=1
+SC_HOLECHECK N_displaced_2e12 pass=0 [H2_parentCoordinates] asExpected=1
+SC_HOLECHECK N_rotated152_0p5deg pass=0 [H2_parentCoordinates] asExpected=1
+SC_HOLECHECK N_translated_5e10 pass=0 [H2_parentCoordinates] asExpected=1
+SC_HOLECHECK N_wrongOwner pass=0 [H4_voidSideOwnership] asExpected=1
+SC_HOLECHECK N_wrongOrientationAdjacent pass=0 [H4_voidSideOwnership] asExpected=1
+SC_HOLECHECK N_missingChord pass=0 [H1_count152,H2_parentCoordinates,H3_noUncontrolledNodes,H4_voidSideOwnership,H5_equalCountsAllHoles] asExpected=1
+SC_HOLECHECK N_deletedAdjacentElement pass=0 [H1_count152,H2_parentCoordinates,H3_noUncontrolledNodes,H4_voidSideOwnership,H5_equalCountsAllHoles] asExpected=1
+SC_HOLECHECK N_extraOnCircleNode pass=0 [H3_noUncontrolledNodes] asExpected=1
+SC_HOLECHECK N_elementInsideHole pass=0 [H1_count152,H2_parentCoordinates,H3_noUncontrolledNodes,H4_voidSideOwnership,H5_equalCountsAllHoles] asExpected=1

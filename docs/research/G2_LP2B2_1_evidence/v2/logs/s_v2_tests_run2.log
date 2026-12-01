@@ -1,0 +1,24 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=fd1e472298d1bca09838603875ddf737367fbfb3
+SOURCE_STATUS=[]
+LP2B2V2_TEST A01_asymmetricGeometry                     1
+LP2B2V2_TEST A02_bufferAndInputValidation               1
+LP2B2V2_TEST A03_symmetricB1FailsActualSeeding          1
+LP2B2V2_TEST A04_asymmetricActualSeedingS11             1
+LP2B2V2_TEST A05_asymmetricCadOnlyS11                   1
+LP2B2V2_TEST A06_joinCrossingFlagged                    1
+LP2B2V2_TEST A07_separatedIsLegacyFamily                1
+LP2B2V2_TEST A08_multiRingUnsupported                   1
+LP2B2V2_TEST A09_deterministic                          1
+LP2B2V2_TEST A10_D13IndividualBanks                     1
+LP2B2V2_TEST A11_wrapperEqualsDirectHull                1
+LP2B2V2_TEST B01_soft1S11MeshPasses                     1
+LP2B2V2_TEST B02_HS11MeshPasses                         1
+LP2B2V2_TEST B03_expectedLegacyFailureFixture12mm       1
+LP2B2V2_TEST B04_wrongBlockOwnerRejected                1
+LP2B2V2_TEST B05_wrongQSupportLabelRejected             1
+LP2B2V2_TEST B06_qIntrusionFixtureRejected              1
+LP2B2V2_TEST B07_collarMarginFixtureRejected            1
+LP2B2V2_TEST B08_straddlingNodeRejected                 1
+LP2B2V2_TESTS 19/19

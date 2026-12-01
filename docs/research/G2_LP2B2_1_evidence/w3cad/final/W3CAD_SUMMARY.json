@@ -1,0 +1,393 @@
+{
+ "schema": "W3CadSummary.v1",
+ "arms": {
+  "H": {
+   "verdict": "W3A_CAD_PASS",
+   "verify": "W3A_CAD_VERIFY_PASS",
+   "gate": true,
+   "w3CadBooleans": "16/16",
+   "independentChecks": "13/13",
+   "bindingChecks": "8/8",
+   "cadInternalChecks": "8/8",
+   "admissibility": true,
+   "stateSHA256": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+   "tip_mm": [
+    118.41326101517032,
+    70.16742796998204
+   ],
+   "centre_mm": [
+    152.4,
+    69.85
+   ],
+   "cadFaces": 5,
+   "cadEdges": 1116,
+   "cadVertices": 1115,
+   "seedCount": 177,
+   "seedSpacing_mm": 0.4,
+   "minSeedSpacing_mm": 0.20317810841321426,
+   "forcedSeedMismatch_mm": 0.0015979244188457642,
+   "envelopeCrossingPairs": 1,
+   "ringHedge_mm": 1.75,
+   "holeHedge_mm": 0.31,
+   "ringBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "holeBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "crossingVertexDeviation_mm": [
+    0,
+    0
+   ],
+   "droppedLength_mm": 0.04002344853553552,
+   "faceAreas_mm2": {
+    "1": 98753.72617500475,
+    "5": 1014.6373083743631,
+    "2": 1013.4149581949961,
+    "3": 1013.4149581949961,
+    "4": 1013.4149581949957
+   },
+   "tangentLengths_mm": [
+    33.61096082142059,
+    33.61096082142057
+   ],
+   "arcSpanR1_rad": 2.840658275873896,
+   "arcSpanR2_rad": 3.4398588014033207,
+   "maxArcEndpointHullDistance_mm": 1.0658141036401503e-14,
+   "accounting": {
+    "generateMeshMethodCalls": 0,
+    "generateMeshRegexTotal": 0,
+    "decsg": 1,
+    "geometryFromEdges": 1,
+    "solverFunctions": 0,
+    "physicalSolves": 0
+   },
+   "createpde": {
+    "calls": 12,
+    "parents": [
+     "AnalyticGeometry>AnalyticGeometry.nearestEdge",
+     "AnalyticGeometry>AnalyticGeometry.nearestFace",
+     "g2_lp2b2v2d_exterior_mesh",
+     "g2_pde_toolbox_preflight"
+    ],
+    "preflightProbeCalls": 1,
+    "manifestExpected": 2
+   },
+   "time": {
+    "startedUTC": "2026-12-01T14:02:45.492Z",
+    "endedUTC": "2026-12-01T14:02:54.412Z",
+    "armSeconds": 8.7984026,
+    "wallSecondsArmCalls": 9.6103421
+   },
+   "memory_GiB": {
+    "prestartFree": 9.043,
+    "inMatlabBefore": 8.231651306152344,
+    "inMatlabAfter": 8.132442474365234,
+    "peakWorkingSet": 0.9127883911132812
+   },
+   "sha256": {
+    "ARM.json": "2baa2260d3da9a765612a7cbb78333e4c58e484c5c58f8334149f05a4d1a50c4",
+    "dl.f64": "d5d1865f5d0c939f17600e9af64c088d88b2f46b66b59fc44da92c590b2706fd",
+    "ARM_CALLS.json": "07ad6c3be2d72231a0fc9776fdb6a48ae1ef095ec7c5e6fe5ce7342707f25dec",
+    "gate": "27c32a90700d473daecf0b35d57244c81675ff22cc195d477c9b582908a301d1",
+    "verdict": "ad4b61c2881622f11769f452312eb52d4c2f30f5d792bd76d2b50fd5370084fc",
+    "verify": "13049efa6514b3241577f99479fe7991373495de7a1330e904a05fd66d342ae3",
+    "driver": "7c168c9fe26623a7a29d0d3f8272b3274950e7f0e0370a67fbb0b68a22e2ff83",
+    "wrapper": "e9440197d8180035648dd607d1cc959af79f960cad4d44214c50fca7d98463fa",
+    "log": "1ffe8ef5bb23421546b56575c35900fa95d3f3222bc86ff58d51ea373716e278"
+   }
+  },
+  "stiff13": {
+   "verdict": "W3A_CAD_PASS",
+   "verify": "W3A_CAD_VERIFY_PASS",
+   "gate": true,
+   "w3CadBooleans": "16/16",
+   "independentChecks": "13/13",
+   "bindingChecks": "8/8",
+   "cadInternalChecks": "8/8",
+   "admissibility": true,
+   "stateSHA256": "dfe386d5a48f0421489715a2b050b8dda960c5535c8b6c53151441107160599f",
+   "tip_mm": [
+    118.36404023088942,
+    70.24276852840778
+   ],
+   "centre_mm": [
+    152.4,
+    69.85
+   ],
+   "cadFaces": 5,
+   "cadEdges": 1116,
+   "cadVertices": 1115,
+   "seedCount": 177,
+   "seedSpacing_mm": 0.4,
+   "minSeedSpacing_mm": 0.20053611837827012,
+   "forcedSeedMismatch_mm": 0.0009012951229152577,
+   "envelopeCrossingPairs": 1,
+   "ringHedge_mm": 1.75,
+   "holeHedge_mm": 0.31,
+   "ringBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "holeBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "crossingVertexDeviation_mm": [
+    0,
+    0
+   ],
+   "droppedLength_mm": 0.04000667934608515,
+   "faceAreas_mm2": {
+    "1": 98751.99281886425,
+    "5": 1016.3706645148261,
+    "2": 1013.4149581949961,
+    "3": 1013.4149581949961,
+    "4": 1013.4149581949957
+   },
+   "tangentLengths_mm": [
+    33.661525879279786,
+    33.661525879279786
+   ],
+   "arcSpanR1_rad": 2.841100838748389,
+   "arcSpanR2_rad": 3.4394173564747916,
+   "maxArcEndpointHullDistance_mm": 1.0658141036401503e-14,
+   "accounting": {
+    "generateMeshMethodCalls": 0,
+    "generateMeshRegexTotal": 0,
+    "decsg": 1,
+    "geometryFromEdges": 1,
+    "solverFunctions": 0,
+    "physicalSolves": 0
+   },
+   "createpde": {
+    "calls": 12,
+    "parents": [
+     "AnalyticGeometry>AnalyticGeometry.nearestEdge",
+     "AnalyticGeometry>AnalyticGeometry.nearestFace",
+     "g2_lp2b2v2d_exterior_mesh",
+     "g2_pde_toolbox_preflight"
+    ],
+    "preflightProbeCalls": 1,
+    "manifestExpected": 2
+   },
+   "time": {
+    "startedUTC": "2026-12-01T14:29:53.140Z",
+    "endedUTC": "2026-12-01T14:29:58.470Z",
+    "armSeconds": 5.2205472,
+    "wallSecondsArmCalls": 5.7991973
+   },
+   "memory_GiB": {
+    "prestartFree": 8.839,
+    "inMatlabBefore": 8.173419952392578,
+    "inMatlabAfter": 8.099571228027344,
+    "peakWorkingSet": 0.9279899597167969
+   },
+   "sha256": {
+    "ARM.json": "c70bfa866dc9d149f319c5bde12df179b30cac2f1a8866006ee2c9cac86837d2",
+    "dl.f64": "75522cd30e045716142a626d15ab3c363a610c861877e049499c2048f73e2e1e",
+    "ARM_CALLS.json": "d888e226ec950d39868e4d2bc3e1c2725e82fdf1c1920b7e3a511038f50b4f3e",
+    "gate": "637a12cb67605e4bfa8c820f20d4735586ed62be04e5126bf23624b631c6f282",
+    "verdict": "26ddd309cba3a230bca9e2a6355028b4384e94d718724595fe56fa783bd6ca65",
+    "verify": "8a0bd55a1f27a5c43921fdbc61c27f58d0795f54ba7c169fbe0c0389bb70ca28",
+    "driver": "e4f7a1c1ab1b00b1417d7286e63fb7e588b4547239967d345d636d026cef509b",
+    "wrapper": "851ec4edf1d441fb8d14bd8349d227fc237a53151b100a1b9549f4af793a08c8",
+    "log": "560b628d080657eb35748aaeb10519ab535311bdbe36e943d4cec6601b0762f7"
+   }
+  },
+  "soft2": {
+   "verdict": "W3A_CAD_PASS",
+   "verify": "W3A_CAD_VERIFY_PASS",
+   "gate": true,
+   "w3CadBooleans": "16/16",
+   "independentChecks": "13/13",
+   "bindingChecks": "8/8",
+   "cadInternalChecks": "8/8",
+   "admissibility": true,
+   "stateSHA256": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+   "tip_mm": [
+    118.74660097116804,
+    70.03276762451665
+   ],
+   "centre_mm": [
+    152.4,
+    69.85
+   ],
+   "cadFaces": 5,
+   "cadEdges": 1116,
+   "cadVertices": 1115,
+   "seedCount": 177,
+   "seedSpacing_mm": 0.4,
+   "minSeedSpacing_mm": 0.20332471247595235,
+   "forcedSeedMismatch_mm": 0.00162783588164217,
+   "envelopeCrossingPairs": 1,
+   "ringHedge_mm": 1.75,
+   "holeHedge_mm": 0.31,
+   "ringBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "holeBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "crossingVertexDeviation_mm": [
+    0,
+    0
+   ],
+   "droppedLength_mm": 0.04002434863562332,
+   "faceAreas_mm2": {
+    "1": 98765.3129395117,
+    "5": 1003.0505438673683,
+    "2": 1013.4149581949961,
+    "3": 1013.4149581949961,
+    "4": 1013.4149581949957
+   },
+   "tangentLengths_mm": [
+    33.27284433585984,
+    33.27284433585985
+   ],
+   "arcSpanR1_rad": 2.8376726675477393,
+   "arcSpanR2_rad": 3.4428443497228045,
+   "maxArcEndpointHullDistance_mm": 7.105427357601002e-15,
+   "accounting": {
+    "generateMeshMethodCalls": 0,
+    "generateMeshRegexTotal": 0,
+    "decsg": 1,
+    "geometryFromEdges": 1,
+    "solverFunctions": 0,
+    "physicalSolves": 0
+   },
+   "createpde": {
+    "calls": 12,
+    "parents": [
+     "AnalyticGeometry>AnalyticGeometry.nearestEdge",
+     "AnalyticGeometry>AnalyticGeometry.nearestFace",
+     "g2_lp2b2v2d_exterior_mesh",
+     "g2_pde_toolbox_preflight"
+    ],
+    "preflightProbeCalls": 1,
+    "manifestExpected": 2
+   },
+   "time": {
+    "startedUTC": "2026-12-01T14:55:15.792Z",
+    "endedUTC": "2026-12-01T14:55:21.036Z",
+    "armSeconds": 5.1316828,
+    "wallSecondsArmCalls": 5.7230077
+   },
+   "memory_GiB": {
+    "prestartFree": 8.628,
+    "inMatlabBefore": 7.937744140625,
+    "inMatlabAfter": 7.854763031005859,
+    "peakWorkingSet": 0.9399909973144531
+   },
+   "sha256": {
+    "ARM.json": "dc369c01edfaf84305124d7ce9ac2d8696189bb05f90091b6ee44e81f8923b9a",
+    "dl.f64": "91587a56aeaa794482e6ed6846cc9252519f2c7c1e062e99e8bc42299eb62169",
+    "ARM_CALLS.json": "b6915c2b1499db2c1e4f17aa3ddb163b0e6b2c701affafe3637d6d8846e7ab97",
+    "gate": "8256992e3a84004c3b15468a216e305c234123d7a96450a5a39767180fdeced6",
+    "verdict": "c4e53cb86a179b3aad7c7264cc66395ce50f952f065535bde9ad6afe7138db43",
+    "verify": "490bd27203d680219b60504b859fff6b9d00ee4da7fee24f55d6768453ffdf0c",
+    "driver": "faa38466a886f00264a15aa9ce76143516f241fd4747fd8b9df9b6c24bbb542f",
+    "wrapper": "1be60c47763eb810e600dc54e7d9e4a6c882c42824534e790ef3e2b60d1f20a3",
+    "log": "5bc6a12eb69ddc4c461efaf838e9fdccd443efabbdfb8c412bc426c6b77e39a1"
+   }
+  },
+  "soft1": {
+   "verdict": "W3A_CAD_PASS",
+   "verify": "W3A_CAD_VERIFY_PASS",
+   "gate": true,
+   "w3CadBooleans": "16/16",
+   "independentChecks": "13/13",
+   "bindingChecks": "8/8",
+   "cadInternalChecks": "8/8",
+   "admissibility": true,
+   "stateSHA256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+   "tip_mm": [
+    118.15878234437274,
+    70.18966482659393
+   ],
+   "centre_mm": [
+    152.4,
+    69.85
+   ],
+   "cadFaces": 5,
+   "cadEdges": 1116,
+   "cadVertices": 1115,
+   "seedCount": 177,
+   "seedSpacing_mm": 0.4,
+   "minSeedSpacing_mm": 0.20778084651209508,
+   "forcedSeedMismatch_mm": 0.00228785056675207,
+   "envelopeCrossingPairs": 1,
+   "ringHedge_mm": 1.75,
+   "holeHedge_mm": 0.31,
+   "ringBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "holeBreakpointMismatchMax_mm": 2.842170943040401e-14,
+   "crossingVertexDeviation_mm": [
+    0,
+    0
+   ],
+   "droppedLength_mm": 0.04004993431054871,
+   "faceAreas_mm2": {
+    "1": 98744.89814480822,
+    "5": 1023.4653385708255,
+    "2": 1013.4149581949961,
+    "3": 1013.4149581949961,
+    "4": 1013.4149581949957
+   },
+   "tangentLengths_mm": [
+    33.86847883703174,
+    33.86847883703172
+   ],
+   "arcSpanR1_rad": 2.8428912659756542,
+   "arcSpanR2_rad": 3.437624045583229,
+   "maxArcEndpointHullDistance_mm": 1.0658141036401503e-14,
+   "accounting": {
+    "generateMeshMethodCalls": 0,
+    "generateMeshRegexTotal": 0,
+    "decsg": 1,
+    "geometryFromEdges": 1,
+    "solverFunctions": 0,
+    "physicalSolves": 0
+   },
+   "createpde": {
+    "calls": 12,
+    "parents": [
+     "AnalyticGeometry>AnalyticGeometry.nearestEdge",
+     "AnalyticGeometry>AnalyticGeometry.nearestFace",
+     "g2_lp2b2v2d_exterior_mesh",
+     "g2_pde_toolbox_preflight"
+    ],
+    "preflightProbeCalls": 1,
+    "manifestExpected": 2
+   },
+   "time": {
+    "startedUTC": "2026-12-01T15:21:18.144Z",
+    "endedUTC": "2026-12-01T15:21:23.577Z",
+    "armSeconds": 5.3203949,
+    "wallSecondsArmCalls": 5.9349675
+   },
+   "memory_GiB": {
+    "prestartFree": 8.977,
+    "inMatlabBefore": 8.183029174804688,
+    "inMatlabAfter": 8.070671081542969,
+    "peakWorkingSet": 0.93914794921875
+   },
+   "sha256": {
+    "ARM.json": "4efed6329fce2cbf828e8ea75f9b5ed7a64161131e1cf51079451daf6c3ec688",
+    "dl.f64": "8a3a677616509301501e21f069aa4289fe2b3c7ab1722b8ea21d1cab07c8ebad",
+    "ARM_CALLS.json": "5fed9484e0c01fa541d862c49008916a78377bc8710ff59bbe69d458e145b55f",
+    "gate": "aa4d75139fc38b489fef0e8a6a5c7fde161680d7fd938e6e77fcb1ce742acb70",
+    "verdict": "b1d539c498bd53e8aaa9ae826cfb4067dc4c140c79e9357575cc58443bc5b608",
+    "verify": "31de78433115e0ce7528b93c8b6c3e2982c5ee6e7cd3659cc6efffd3d0c8a4fe",
+    "driver": "ff0686d0ac8fdb393cf814523fb1226cd9ab85eab93d11fe8f8f3c9daa6769d6",
+    "wrapper": "d734d16d3312ddf3ba9d8d0d375028bd55aba60e482a333bac475a0fbb4d4a87",
+    "log": "264573e82c25218e0ba0c7fab1dee0c161e8132cec1f7456b802a6b7ed4b84c2"
+   }
+  }
+ },
+ "acceptance": {
+  "verdict": "W3A_CAD_ALL_PASS",
+  "failed": [],
+  "noMeshFolder": true,
+  "sha256": "0592dc91b9d59ac1a70fdbf912076cb88d60cec1ba1262f1dd2142053ede1bf3"
+ },
+ "release": {
+  "sha256": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4",
+  "manifestSHA256": "ae0169c339182bdb6893390075c4aee1a27f700a36ae8bee8ecfceedce838cf0",
+  "authorizationTextSHA256": "11cdc5ef3045e3e389567eae99bfc580ca5207ff55f35eccfa6f2920d6bed6f2"
+ },
+ "meshBudget": {
+  "consumed": 5,
+  "cap": 9,
+  "newGenerations": 0
+ },
+ "preservedRefusal": {
+  "path": "outputs/g2_lp2b2_1_w3/campaign/checks/H/PRESTART_REFUSED_ram5p78.json",
+  "sha256": "29cb33d238f08232da3351e2f92dd73c02fcf4a38a503728ece980b3cf558a6f"
+ }
+}

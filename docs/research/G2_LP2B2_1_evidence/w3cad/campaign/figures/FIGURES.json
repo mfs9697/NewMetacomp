@@ -1,0 +1,83 @@
+{
+  "figures": [
+    {
+      "file": "W3CAD_H_full.png",
+      "case": "H",
+      "view": "full",
+      "sha256": "d5499dc6844d1c011f56a6e73980458f312adece9d7ddd57d896523008262800"
+    },
+    {
+      "file": "W3CAD_H_envelope.png",
+      "case": "H",
+      "view": "envelope",
+      "sha256": "a0b153c83234162445bec857a698f6e25c94708328ab0581c1dda2f875141b54"
+    },
+    {
+      "file": "W3CAD_H_crossing.png",
+      "case": "H",
+      "view": "crossing",
+      "sha256": "02a5af058c9c01d2236a37afe5aad2faba8b237f4bced1aa40d62d722f0fecc9"
+    },
+    {
+      "file": "W3CAD_stiff13_full.png",
+      "case": "stiff13",
+      "view": "full",
+      "sha256": "1c592ba05a0a2fca2e6ff462782315135ca2ac073075a7c5215e2103bbef8b89"
+    },
+    {
+      "file": "W3CAD_stiff13_envelope.png",
+      "case": "stiff13",
+      "view": "envelope",
+      "sha256": "1ac7f129bbd016362754395ff6f65a7f7dba010dadb219c43fa37227c8020d98"
+    },
+    {
+      "file": "W3CAD_stiff13_crossing.png",
+      "case": "stiff13",
+      "view": "crossing",
+      "sha256": "f4616fa6cfb47dbd459251a2469e871c65663cff4e751439e2ae6d72e5f22b37"
+    },
+    {
+      "file": "W3CAD_soft2_full.png",
+      "case": "soft2",
+      "view": "full",
+      "sha256": "82c2b364eb1db3ecb6dde636b20621bf1e5dac354759f246d7c3f55044cb6df7"
+    },
+    {
+      "file": "W3CAD_soft2_envelope.png",
+      "case": "soft2",
+      "view": "envelope",
+      "sha256": "e992eefaa30c415a5f8b4f2809f372dcefbd0748114bed66f4bf4a6a04189562"
+    },
+    {
+      "file": "W3CAD_soft2_crossing.png",
+      "case": "soft2",
+      "view": "crossing",
+      "sha256": "39a84088ac84c7537d012f2a41ca09c0d40136e6c6b6a43165f928ad359dd1e2"
+    },
+    {
+      "file": "W3CAD_soft1_full.png",
+      "case": "soft1",
+      "view": "full",
+      "sha256": "adccaf297a173823390a3871d8b5d1635dbe9c3e22cd8d37f09ac3ff225a558c"
+    },
+    {
+      "file": "W3CAD_soft1_envelope.png",
+      "case": "soft1",
+      "view": "envelope",
+      "sha256": "94300e3268577259fb85dcd56bdde3ef7dc9284423b6118aa6d14a2b96792901"
+    },
+    {
+      "file": "W3CAD_soft1_crossing.png",
+      "case": "soft1",
+      "view": "crossing",
+      "sha256": "b71310f36663383d4e5fc7199ede9fa17fb856d6d449cf2e86b850f81a9df9a8"
+    }
+  ],
+  "calls": {
+    "decsg": 0,
+    "geometryFromEdges": 0,
+    "generateMesh": 0,
+    "createpde": 0,
+    "exterior": 0
+  }
+}

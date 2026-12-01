@@ -1,0 +1,31 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r4a",
+ "r3cCheckerPassUnion1572": true,
+ "union1572Rebuilt": true,
+ "r4aOutputs": 1,
+ "r4aOutputsEqualArchiveRecord": true,
+ "noNewMeshFolders": true,
+ "archiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "2a70da48a5e583e8bd51e73385bf184af933c3b29f5afe9daf8b566573f09495",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "2a70da48a5e583e8bd51e73385bf184af933c3b29f5afe9daf8b566573f09495",
+   "pass": true
+  }
+ },
+ "r4aEvidenceCommit": "7925be6213336497caeb4de4e6e4f878a0326b9d",
+ "r4aEvidenceFiles": 44,
+ "evidenceRootFilesAlreadyProtected": 28,
+ "r4aEvidenceEqualCommit": true,
+ "outputOverlapWithPreviouslyProtected": [],
+ "unionFiles": 1617,
+ "unionManifestSHA256": "271861c230bcb41f138b0bd2ff211ea1db1869da5c4556033c4d28b083eb9126",
+ "unionFormula": "1572 (R3C) + R4A outputs + new R4A evidence",
+ "goFiles": [],
+ "offDeviceRemovable": true,
+ "pass": true
+}

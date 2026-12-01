@@ -1,0 +1,43 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.v2b",
+ "v2CheckerStdout": "v1 checker True | 1001 rebuilt True | v1 outputs 42 True {'local': True, 'offDevice': True} | v2 pins 42 True | union 1053 d6a32dc81444 new 52 | overlap 0 | GO [] | removable True PASS",
+ "v2CheckerPassUnion1053": true,
+ "union1053Rebuilt": true,
+ "holdOutputs": 20,
+ "holdOutputsEqualArchiveRecord": true,
+ "holdArchiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "6dc2383300c30881f1d169479337bbe5126fc1437a647bbac62742be7f0cb6ca",
+   "members": 45,
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "6dc2383300c30881f1d169479337bbe5126fc1437a647bbac62742be7f0cb6ca",
+   "members": 45,
+   "pass": true
+  }
+ },
+ "hAttemptGuardFolderPresentAndEmpty": true,
+ "wp2EvidenceFiles": 33,
+ "wp2EvidenceEqualHoldCommit": true,
+ "v2bPinnedFiles": 65,
+ "v2bPinnedUnchanged": true,
+ "v2bPinnedChanged": [],
+ "unionFiles": 1127,
+ "unionManifestSHA256": "2c039bb3a33c1abe8062d038a25af8aa48a7ec30d6eb66fc231bc57a6ff02eb8",
+ "newToUnion": 74,
+ "unionFormula": "set union of the 1053, the WP2 HOLD outputs, the committed WP2 evidence and the v2b readiness pins",
+ "v2bRoots": [
+  "pilot_v2b_preflight",
+  "recovery_v2b"
+ ],
+ "overlapOfV2bRootsWithPreviouslyProtected": [],
+ "goFiles": [],
+ "offDeviceRemovable": true,
+ "backupLocal": true,
+ "pass": true,
+ "previousUnionManifestSHA256": "2c039bb3a33c1abe8062d038a25af8aa48a7ec30d6eb66fc231bc57a6ff02eb8",
+ "unchangedSincePrevious": true
+}

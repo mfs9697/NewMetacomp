@@ -1,0 +1,81 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ACadVerdict.v1",
+ "case": "H",
+ "armKind": "CAD",
+ "checks": {
+  "identity": true,
+  "protected": true,
+  "binding": true,
+  "cad": true,
+  "verify": true
+ },
+ "failed": [],
+ "verdict": "W3A_CAD_PASS",
+ "readinessSHA256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+ "contractSHA256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+ "releaseSHA256": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4",
+ "reviewedHead": "b1ba7377019c10049b7b44e5f54d851b97ca43dd",
+ "stateSHA256": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+ "inputsSHA256": {
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/ARM.json": "2baa2260d3da9a765612a7cbb78333e4c58e484c5c58f8334149f05a4d1a50c4",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H_driver/ARM_CALLS.json": "07ad6c3be2d72231a0fc9776fdb6a48ae1ef095ec7c5e6fe5ce7342707f25dec",
+  "outputs/g2_lp2b2_1_w3/campaign/logs/s_cad_H.log": "1ffe8ef5bb23421546b56575c35900fa95d3f3222bc86ff58d51ea373716e278",
+  "outputs/g2_lp2b2_1_w3/campaign/checks/H/PROTECTED_GUARD.json": "8b4df05a49e6b34b60fa85e5c55ce0bbd85466b04561cd643f9e35e0d4eed38c",
+  "matlab/g2/lp2b2w3/G2_LP2B2_1_W3A_READINESS.json": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+  "matlab/g2/lp2b2w3/W3_INPUT_CONTRACT.json": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+  "outputs/g2_lp2b2_1_w3/campaign/release/W3A_RELEASE_CAD.json": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/RAW_INDEX.json": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/dl.f64": "d5d1865f5d0c939f17600e9af64c088d88b2f46b66b59fc44da92c590b2706fd",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentHole1.f64": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentHole2.f64": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentHole3.f64": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentRing1.f64": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentRing2.f64": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/parentRing3.f64": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/H/export/polyline.f64": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b",
+  "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_VERIFY_H.json": "13049efa6514b3241577f99479fe7991373495de7a1330e904a05fd66d342ae3"
+ },
+ "releaseChecks": {
+  "schema": true,
+  "released": true,
+  "releaseSHA": true,
+  "kind": true,
+  "readiness": true,
+  "contract": true,
+  "reviewedHead": true,
+  "order": true,
+  "budget": true,
+  "review": true,
+  "authorization": true,
+  "protectionDigest": true
+ },
+ "staleVerifyInputs": [],
+ "binding": {
+  "pass": true,
+  "checks": {
+   "b01_schemaCad": true,
+   "b07_plannedSummaryCad": true,
+   "b05_subdivisionCad": true,
+   "b08_parentsCad": true,
+   "b09_envelopeCad": true,
+   "b10_identityCad": true,
+   "b11_accountingCad": true,
+   "c12_dlCad": true
+  },
+  "failed": [],
+  "info": {
+   "accountingCad": {
+    "got": {
+     "generateMeshMethodCalls": 0,
+     "generateMeshRegexTotal": 0,
+     "decsg": 1,
+     "geometryFromEdges": 1,
+     "solverFunctions": 0,
+     "physicalSolves": 0
+    },
+    "regexReconciled": true,
+    "solverRow": false
+   }
+  }
+ }
+}

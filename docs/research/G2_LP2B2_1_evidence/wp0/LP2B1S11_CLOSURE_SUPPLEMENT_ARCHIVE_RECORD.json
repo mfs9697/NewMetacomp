@@ -1,0 +1,30 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1EQ.ArchiveRecord.v1",
+ "archive": "NewMetacomp_G2_LP2B1S11_ClosureSupplement_20261129.zip",
+ "sha256": "245a48e7291b22e373f984e5e01ac8ca7c8108cc849866b1a4bda167a19af698",
+ "bytes": 38007,
+ "members": 16,
+ "outputFiles": 13,
+ "logFiles": 2,
+ "manifestSHA256": "41231e61ad55057630beb385fcbfac4d16f7516fcbbdc37762c3d1cc2a7ea6ba",
+ "memberSHA256": {
+  "docs/research/G2_LP2B1S11_DEMONSTRATION_MEMO_UA.md": "fea19ab5b3437ecfd1572a1450d3db3195158efbababf5ee6f083ef6b4896d48",
+  "docs/research/G2_LP2B1S11_evidence/README.md": "b7a09fe2a1bb7201347bf2864aa0931a60d60b47f41601a9c5793ef77d0bb184",
+  "docs/research/G2_LP2B1S11_evidence/campaign/README.md": "efb884b580edde796995977376d1fee4a6015bb3f567f8d9254d1ca10dd8e3e6",
+  "docs/research/G2_LP2B1S11_evidence/campaign/logs/adjudicate_postcampaign.py": "00ba69c92434813cfdc73cfc021dcdeb6775ceab17be5acf748af159f108b0f9",
+  "docs/research/G2_LP2B1S11_evidence/campaign/logs/publish_append.py": "b9a4cc44dc5ec0914814ed42d861429c0301eca0879b11dc6052ea834d5e1619",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_ARCHIVES_POSTCAMPAIGN.json": "07f1b48a19088a6d18ecbe441deea07d35632bead8d337c6a37592eb7ea0c042",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_CAMPAIGN_ARCHIVE_RECORD.json": "c475ee160fb7f2415d7d2063788b15847ce338763706e7d883ede0ff25581b45",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_FINAL_ADJUDICATION_bfcf31f.json": "eb12df30069f332796cc941a91440d7d75c22c58a22125b5a7d18c0b8206827d",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_FINAL_bfcf31f.json": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_POSTCAMPAIGN.json": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_POSTCAMPAIGN_ADJUDICATION.json": "cce499c813d16d706d17c2f6f42f3c67f9209a323567b83a508a0146e75f7374",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_POSTCAMPAIGN_ADJUDICATION_attempt1_s11PinsNew_is_list.json": "584e2744889023ca070b7f6c9e8db3d9d9f5a16e100757942d02d175f92bb27a",
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/SANITIZATION.json": "d4035a99a720a65739e48eac3c113addc65af20a896b4d102be33f38426765f7",
+  "logs/REVIEW_6101782170.reduced.json": "672f2868980a4b345e1bc2bcd8f01752397b1979063dfbb633301f245aa774ba",
+  "logs/S11_CLOSURE_SUPPLEMENT_RECORD.json": "6f4033e23d8b7587e6dd5c41deff5edc0ec538d3e01c58d1a56c13bff8a81417"
+ },
+ "localCopyVerified": true,
+ "offDeviceCopyVerified": true,
+ "pass": true
+}

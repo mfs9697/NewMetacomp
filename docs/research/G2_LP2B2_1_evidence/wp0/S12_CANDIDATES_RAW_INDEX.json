@@ -1,0 +1,290 @@
+[
+  {
+    "file": "H_S12_poly.f64",
+    "shape": [
+      14,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_S12_tangent.f64",
+    "shape": [
+      1,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_S11_poly.f64",
+    "shape": [
+      13,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_ring1.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_hole1.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_ring2.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_hole2.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_ring3.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "H_hole3.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_S12_poly.f64",
+    "shape": [
+      14,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_S12_tangent.f64",
+    "shape": [
+      1,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_S11_poly.f64",
+    "shape": [
+      13,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_ring1.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_hole1.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_ring2.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_hole2.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_ring3.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "stiff13_hole3.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_S12_poly.f64",
+    "shape": [
+      14,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_S12_tangent.f64",
+    "shape": [
+      1,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_S11_poly.f64",
+    "shape": [
+      13,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_ring1.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_hole1.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_ring2.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_hole2.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_ring3.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft2_hole3.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_S12_poly.f64",
+    "shape": [
+      14,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_S12_tangent.f64",
+    "shape": [
+      1,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_S11_poly.f64",
+    "shape": [
+      13,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_ring1.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_hole1.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_ring2.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_hole2.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_ring3.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "soft1_hole3.f64",
+    "shape": [
+      152,
+      2
+    ],
+    "class": "double"
+  }
+]

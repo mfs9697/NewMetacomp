@@ -1,0 +1,66 @@
+{
+ "checks": {
+  "I1_count76": true,
+  "I2_parentCoordinates": true,
+  "I3_noUncontrolledNodes": true,
+  "I4_ownershipSides": true,
+  "I5_equalCountsAllRings": true
+ },
+ "info": {
+  "cornerOnCircle": [
+   76,
+   76,
+   76
+  ],
+  "chords": [
+   76,
+   76,
+   76
+  ],
+  "singleCycle": [
+   true,
+   true,
+   true
+  ],
+  "anchorDistance_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "maxComponentDiff_mm": [
+   1.4210854715202004e-14,
+   2.842170943040401e-14,
+   2.842170943040401e-14
+  ],
+  "bitwise": [
+   false,
+   false,
+   false
+  ],
+  "unassociatedOnCircle": [
+   0,
+   0,
+   0
+  ],
+  "wrongSideOwners": [
+   0,
+   0,
+   0
+  ],
+  "centroidOffset_mm": [
+   9.532931148469529e-14,
+   8.644125458514252e-14,
+   1.0247593068766006e-13
+  ]
+ },
+ "pass": true,
+ "failed": [],
+ "tolerances": {
+  "I2_hard_mm": 1e-12,
+  "onCircle_mm": 1e-09,
+  "centroid_mm": 1e-06
+ },
+ "bitwiseIsCriterion": false,
+ "schema": "NewMetacomp.G2.LP2B2_1.InterfaceVerify.v2c.r1",
+ "parentStatePinVerified": true
+}

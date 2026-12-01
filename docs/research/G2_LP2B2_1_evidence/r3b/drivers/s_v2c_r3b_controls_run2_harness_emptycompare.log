@@ -1,0 +1,26 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=6f4dbb4863ee314ada464052d2235ea2c93a95df
+SOURCE_STATUS=[]
+SC_SUBDIVIDE_V2 S1_parent pass=1 expected=1 []
+SC_SUBDIVIDE_V2 S2_H78 pass=0 expected=0 [parentValid,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S3_missingVertex75 pass=0 expected=0 [parentValid,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S4_rotated76 pass=0 expected=0 [uniqueMatches,coverageExactlyOnce,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S5_wrapBreakpointWithinTol pass=1 expected=1 []
+SC_SUBDIVIDE_V2 S6_perturbedBreakpointsWithinTol pass=1 expected=1 []
+SC_SUBDIVIDE_V2 S7_breakpointOutOfTol2em12 pass=0 expected=0 [uniqueMatches,coverageExactlyOnce,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S8_duplicateParentVertex pass=0 expected=0 [parentValid,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S9_nonuniqueCorrespondence pass=0 expected=0 [parentValid,count76,faceAreasUnchanged]
+SC_SUBDIVIDE_V2 S10_parentWrapBelowCut pass=1 expected=1 []
+SC_RESULT pass=0 allAsExpected=0 checkcodeMessages=14 noSolver=1 generateMesh=0 decsg=0 geometryFromEdges=0 exterior=0 join=0
+SC_CHECK_V2 P_S11_H pass=1 [] asExpected=0
+SC_CHECK_V2 P_S11_stiff13 pass=1 [] asExpected=0
+SC_CHECK_V2 P_S11_soft2 pass=1 [] asExpected=0
+SC_CHECK_V2 P_S11_soft1 pass=1 [] asExpected=0
+SC_CHECK_V2 N1_H_S12_78 pass=0 [I1_count76,I2_parentCoordinates,I4_ownershipSides,I5_equalCountsAllRings] asExpected=1
+SC_CHECK_V2 P_wrapAroundWithinTolerance_5e13 pass=1 [] asExpected=0
+SC_CHECK_V2 N_displaced_2e12 pass=0 [I2_parentCoordinates] asExpected=1
+SC_CHECK_V2 N_rotated76 pass=0 [I2_parentCoordinates] asExpected=1
+SC_CHECK_V2 N_wrongOwner pass=0 [I4_ownershipSides] asExpected=1
+SC_CHECK_V2 N_missingChord pass=0 [I1_count76,I2_parentCoordinates,I3_noUncontrolledNodes,I4_ownershipSides,I5_equalCountsAllRings] asExpected=1
+SC_CHECK_V2 N_extraOnCircleNode pass=0 [I3_noUncontrolledNodes] asExpected=1

@@ -1,0 +1,30 @@
+mesh_E4_pass E4_PASS [] expected E4_PASS True
+mesh_E3_arrays_as_E4_156 E4_HOLD ['holes', 'audit11'] expected E4_HOLD True
+mesh_hole_parent_byte_mismatch E4_HOLD ['parents', 'holes'] expected E4_HOLD True
+mesh_matlab_H2_false E4_HOLD ['holes'] expected E4_HOLD True
+mesh_python_H3_false E4_HOLD ['holes'] expected E4_HOLD True
+mesh_matlab_hole_error_2e-12 E4_HOLD ['holes'] expected E4_HOLD True
+mesh_hole_quadrant_unequal E4_HOLD ['holes'] expected E4_HOLD True
+mesh_audit_R_false E4_HOLD ['audit11'] expected E4_HOLD True
+mesh_holeHedge_0p2327 E4_HOLD ['controls'] expected E4_HOLD True
+mesh_exterior_Hgrad_1p12 E4_HOLD ['controls'] expected E4_HOLD True
+mesh_hole_hedge_edges_4 E4_HOLD ['controls'] expected E4_HOLD True
+mesh_cad_edges_plus440 E4_HOLD ['controls'] expected E4_HOLD True
+mesh_missing_named_check E4_HOLD ['checks64'] expected E4_HOLD True
+mesh_extra_65th_name E4_HOLD ['checks64'] expected E4_HOLD True
+mesh_noninformative_failure E4_HOLD ['checks64'] expected E4_HOLD True
+mesh_two_generations E4_HOLD ['accounting'] expected E4_HOLD True
+mesh_no_profiler_method_row E4_HOLD ['accounting'] expected E4_HOLD True
+mesh_solver_call E4_HOLD ['accounting'] expected E4_HOLD True
+mesh_wrong_head E4_HOLD ['identity'] expected E4_HOLD True
+mesh_wrong_readiness_sha E4_HOLD ['identity'] expected E4_HOLD True
+mesh_protected_changed E4_HOLD ['protected'] expected E4_HOLD True
+mesh_exception E4_HOLD ['identity'] expected E4_HOLD True
+cad_E4CAD_pass E4CAD_PASS [] expected E4CAD_PASS True
+cad_boolean_false E4CAD_HOLD ['cad'] expected E4CAD_HOLD True
+cad_boolean_missing E4CAD_HOLD ['cad'] expected E4CAD_HOLD True
+cad_decsg_1 E4CAD_HOLD ['accounting'] expected E4CAD_HOLD True
+cad_one_generation E4CAD_HOLD ['accounting'] expected E4CAD_HOLD True
+cad_stage_not_cad_only E4CAD_HOLD ['cad'] expected E4CAD_HOLD True
+cad_arm_E4 E4CAD_HOLD ['identity'] expected E4CAD_HOLD True
+ALL_AS_EXPECTED True cases 29

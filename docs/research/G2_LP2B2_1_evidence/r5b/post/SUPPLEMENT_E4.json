@@ -1,0 +1,89 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DE4Supplement.r5b",
+ "checks": {
+  "s_pinned": true,
+  "s_gate": true,
+  "s_cadBinding": false,
+  "s_settingsVsE3": true,
+  "s_profiler": true,
+  "s_bcNodes": true,
+  "s_interfaceHoles": true,
+  "s_checks64": true,
+  "s_audit": true,
+  "s_quality": true,
+  "s_blockIntegration": true,
+  "s_phaseAreas": true,
+  "s_protectedDigest": true
+ },
+ "failed": [
+  "s_cadBinding"
+ ],
+ "verdict": "E4_HOLD",
+ "summaryKeysDifferingFromE3": [
+  "cadEdges",
+  "cadVertices",
+  "hedgeEdges",
+  "holeEdgeIDs",
+  "holeHedge_mm",
+  "nativeMeshingSeconds",
+  "nativeNodes",
+  "nativeT3",
+  "ringEdgeIDs"
+ ],
+ "bcNodes": {
+  "pin": 1,
+  "roller": 1,
+  "load": 1
+ },
+ "phaseAreas": {
+  "ring1": {
+   "ownedArea_mm2": 1012.1525285981617,
+   "polygonAnnulus_mm2": 1012.1525285981616,
+   "diff_mm2": 1.1368683772161603e-13,
+   "centroidsInsideHole": 0
+  },
+  "ring2": {
+   "ownedArea_mm2": 1012.1525285981617,
+   "polygonAnnulus_mm2": 1012.1525285981679,
+   "diff_mm2": -6.252776074688882e-12,
+   "centroidsInsideHole": 0
+  },
+  "ring3": {
+   "ownedArea_mm2": 1012.1525285981618,
+   "polygonAnnulus_mm2": 1012.1525285981588,
+   "diff_mm2": 2.9558577807620168e-12,
+   "centroidsInsideHole": 0
+  },
+  "matrixArea_mm2": 99809.22069633803,
+  "totalMeshArea_mm2": 102845.67828213252
+ },
+ "pinnedVerdict": "E4_PASS",
+ "informativeS12Specific": {
+  "L01_legacyAuditorK9AsPredicted": true,
+  "L04_legacyClearanceTipGuideAsPredicted": true,
+  "L05_legacyClassificationAsFrozen": false,
+  "E01_designGatesPass": false
+ },
+ "bitwise_informative": {
+  "interfaceMatlab": [
+   false,
+   false,
+   false
+  ],
+  "interfacePython": [
+   false,
+   false,
+   false
+  ],
+  "holesMatlab": [
+   false,
+   false,
+   false
+  ],
+  "holesPython": [
+   false,
+   false,
+   false
+  ]
+ }
+}

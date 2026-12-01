@@ -1,0 +1,38 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r5b",
+ "mode": "guard",
+ "criteria": {
+  "r4bCheckerPass": true,
+  "r4bUnion1693": true,
+  "union1693Rebuilt": true,
+  "r5aOutputsEqualArchiveRecord": true,
+  "archiveCopiesR5A": true,
+  "noGO": true,
+  "r5aEvidenceEqualCommit": true,
+  "noOverlap": true,
+  "union1762RebuiltFullDigest": true,
+  "preExistingExactlyTwoOriginal": true,
+  "all1762FilesUnchangedOnDisk": true,
+  "onlyR5BOutputsNew": true,
+  "historicalAttemptsPresent": true
+ },
+ "r5aV2Criteria": {
+  "r4bCheckerPass": true,
+  "r4bUnion1693": true,
+  "union1693Rebuilt": true,
+  "noE4Folder": true,
+  "onlyR5AOutputsNew": true,
+  "r5aOutputsEqualArchiveRecord": true,
+  "archiveCopiesR5A": true,
+  "noGO": true,
+  "r5aEvidenceEqualCommit": true,
+  "noOverlap": true
+ },
+ "changedOrMissing1762": [],
+ "r5bNewOutputFolders": [],
+ "experimentV2dE4Folders": [],
+ "r5bOutputs": 0,
+ "unionFiles": 1762,
+ "unionManifestSHA256": "662f82bc48341735fff7b5d2d3807b50e2cdd5751cb70ae562401e5a363f9fc8",
+ "pass": true
+}

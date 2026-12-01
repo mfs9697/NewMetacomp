@@ -1,0 +1,672 @@
+{
+  "schema": "NewMetacomp.G2.LP2B2_1.TestsV2.v1",
+  "physicalSolves": 0,
+  "meshesGenerated": 0,
+  "s12Geometry": false,
+  "tests": [
+    {
+      "name": "A01_asymmetricGeometry",
+      "pass": true,
+      "info": {
+        "r": [
+          15,
+          20.05
+        ],
+        "area": 2203.6402366682014,
+        "tipBuffer": 0,
+        "ringBuffer": 1
+      }
+    },
+    {
+      "name": "A02_bufferAndInputValidation",
+      "pass": true,
+      "info": {
+        "cases": 7
+      }
+    },
+    {
+      "name": "A03_symmetricB1FailsActualSeeding",
+      "pass": true,
+      "info": {
+        "stage": "HOLD_GUIDE_CROSSING_UNPAIRED",
+        "message": "Forced-pair mismatch 0.00237 mm (limit 2w), min seed spacing 0.00804 mm (limit Hmin).",
+        "pass": false,
+        "meshesGenerated": 0,
+        "cadBuilt": false,
+        "minSpacingUpper_mm": 0.0080430392639459156,
+        "minSpacingLower_mm": 0.010415139595553007,
+        "minSpacingUpperAt": {
+          "index": 135,
+          "station_mm": 53.391958110808659,
+          "xy": [
+            109.31821319247979,
+            52.260550817667664
+          ]
+        },
+        "minSpacingLowerAt": {
+          "index": 135,
+          "station_mm": 53.389583370719656,
+          "xy": [
+            109.3544803926209,
+            52.243423126652488
+          ]
+        },
+        "seedsPerSegment": [
+          64,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2
+        ],
+        "seedCount": 168,
+        "forcedMismatch_mm": 0.002374740089003069,
+        "regularMismatch_mm": 0,
+        "envelopeCrossingPairs": 1,
+        "guideCrossingPairs": 1,
+        "forcedToVertexSeed_mm": [
+          0.0080430392639459156,
+          0.010415139595553007
+        ],
+        "checks": {
+          "inheritedSeedingPassed": false,
+          "minSpacingBothBanksAtLeastHmin": false,
+          "forcedMismatchAtMost2w": true,
+          "oneEnvelopeCrossingPair": true,
+          "noGuideCrossing": true,
+          "forcedAreExactCrossings": true,
+          "forcedNotAtVertex": false,
+          "stationsStrictlyOrdered": true,
+          "pairedSegments": true
+        }
+      }
+    },
+    {
+      "name": "A04_asymmetricActualSeedingS11",
+      "pass": true,
+      "info": {
+        "stage": "SEED_ONLY_READY",
+        "message": "Actual inherited paired seeding verified; returned before decsg, CAD or mesh.",
+        "pass": true,
+        "meshesGenerated": 0,
+        "cadBuilt": false,
+        "minSpacingUpper_mm": 0.20706584578150186,
+        "minSpacingLower_mm": 0.20920810325830005,
+        "minSpacingUpperAt": {
+          "index": 137,
+          "station_mm": 54.392964048508944,
+          "xy": [
+            109.70448957966724,
+            53.184177512702995
+          ]
+        },
+        "minSpacingLowerAt": {
+          "index": 137,
+          "station_mm": 54.390761684447973,
+          "xy": [
+            109.74064878697142,
+            53.166967459836236
+          ]
+        },
+        "seedsPerSegment": [
+          64,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          2
+        ],
+        "seedCount": 167,
+        "forcedMismatch_mm": 0.0022023640609702966,
+        "regularMismatch_mm": 0,
+        "envelopeCrossingPairs": 1,
+        "guideCrossingPairs": 1,
+        "forcedSeeds": {
+          "index": 137,
+          "upper": [
+            109.70448957966724,
+            53.184177512702995
+          ],
+          "lower": [
+            109.74064878697142,
+            53.166967459836236
+          ],
+          "stationsUL": [
+            54.392964048508944,
+            54.390761684447973
+          ],
+          "segment": 9,
+          "deviationFromAnalytic_mm": [
+            0,
+            0
+          ]
+        },
+        "forcedToVertexSeed_mm": [
+          0.99310742435963839,
+          0.99061862660056277
+        ],
+        "checks": {
+          "inheritedSeedingPassed": true,
+          "minSpacingBothBanksAtLeastHmin": true,
+          "forcedMismatchAtMost2w": true,
+          "oneEnvelopeCrossingPair": true,
+          "noGuideCrossing": true,
+          "forcedAreExactCrossings": true,
+          "forcedNotAtVertex": true,
+          "stationsStrictlyOrdered": true,
+          "pairedSegments": true
+        }
+      }
+    },
+    {
+      "name": "A05_asymmetricCadOnlyS11",
+      "pass": true,
+      "info": {
+        "stage": "CAD_ONLY_READY",
+        "cadChecks": {
+          "crossingSeedsAreVertices": true,
+          "exactlyOneDroppedPiece": true,
+          "noEdgeWithEqualLabels": true,
+          "labelsExactly0to5": true,
+          "allFaceAreasPositive": true,
+          "partitionAreaIdentity": true,
+          "ringFaceAreasExact": true,
+          "envelopeFaceBelowEnvelopeMinusRing": true
+        },
+        "faceArea_mm2": [
+          98671.408181115126,
+          1013.4149581949955,
+          1013.4149581949955,
+          1013.4149581949955,
+          1097.1153022639878
+        ],
+        "minNewEdge_mm": 5.8463647390069795
+      }
+    },
+    {
+      "name": "A06_joinCrossingFlagged",
+      "pass": true,
+      "info": {
+        "n": 2
+      }
+    },
+    {
+      "name": "A07_separatedIsLegacyFamily",
+      "pass": true,
+      "info": {
+        "gap": [
+          4.182521512257626,
+          29.262315835913881,
+          74.192565434434243
+        ]
+      }
+    },
+    {
+      "name": "A08_multiRingUnsupported",
+      "pass": true,
+      "info": {
+        "gaps": [
+          -1.7210655913313424,
+          -1.7210655913313424,
+          44.730962167264735
+        ]
+      }
+    },
+    {
+      "name": "A09_deterministic",
+      "pass": true,
+      "info": {
+        "family": "ENVELOPE",
+        "designPass": true,
+        "failed": []
+      }
+    },
+    {
+      "name": "A10_D13IndividualBanks",
+      "pass": true,
+      "info": {
+        "mean": 0.004525950006417645,
+        "upper": 0.0037258970292910476,
+        "lower": 0.0053260029835513478
+      }
+    },
+    {
+      "name": "A11_wrapperEqualsDirectHull",
+      "pass": true,
+      "info": {}
+    },
+    {
+      "name": "B01_soft1S11MeshPasses",
+      "pass": true,
+      "info": {
+        "pass": true,
+        "checks": {
+          "P0_copy3p3": true,
+          "P1_blockMatrix": true,
+          "P2_qSupportMatrix": true,
+          "P3_ringClearance": true,
+          "P4_wholeElements": true,
+          "P5_ownerMap": true,
+          "P6_singleRing": true,
+          "P7_physical": true
+        },
+        "legacy": {
+          "inheritedPass": true,
+          "copy15Pass": true,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": true,
+          "stageVerifierFailed": [],
+          "inheritedCases": {
+            "H": {
+              "pass": true,
+              "failed": []
+            },
+            "stiff13": {
+              "pass": true,
+              "failed": []
+            },
+            "soft2": {
+              "pass": true,
+              "failed": []
+            },
+            "soft1": {
+              "pass": true,
+              "failed": []
+            }
+          },
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          17.316493911489047,
+          45.923033984204636,
+          91.770250852841386
+        ],
+        "collarMargin_mm": [
+          14.016493911489047,
+          42.623033984204639,
+          88.470250852841389
+        ],
+        "qMargin_mm": [
+          14.716493911489048,
+          43.323033984204635,
+          89.170250852841392
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 3.3000000000000078,
+        "fixture": false
+      }
+    },
+    {
+      "name": "B02_HS11MeshPasses",
+      "pass": true,
+      "info": {
+        "pass": true,
+        "checks": {
+          "P0_copy3p3": true,
+          "P1_blockMatrix": true,
+          "P2_qSupportMatrix": true,
+          "P3_ringClearance": true,
+          "P4_wholeElements": true,
+          "P5_ownerMap": true,
+          "P6_singleRing": true,
+          "P7_physical": true
+        },
+        "legacy": {
+          "inheritedPass": true,
+          "copy15Pass": true,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": true,
+          "stageVerifierFailed": [],
+          "inheritedCases": {
+            "H": {
+              "pass": true,
+              "failed": []
+            },
+            "stiff13": {
+              "pass": true,
+              "failed": []
+            },
+            "soft2": {
+              "pass": true,
+              "failed": []
+            },
+            "soft1": {
+              "pass": true,
+              "failed": []
+            }
+          },
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          16.957992840056843,
+          45.787622507622665,
+          91.730866957896865
+        ],
+        "collarMargin_mm": [
+          13.657992840056842,
+          42.487622507622667,
+          88.430866957896868
+        ],
+        "qMargin_mm": [
+          14.357992840056843,
+          43.187622507622663,
+          89.13086695789687
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 3.300000000000006,
+        "fixture": false
+      }
+    },
+    {
+      "name": "B03_expectedLegacyFailureFixture12mm",
+      "pass": true,
+      "info": {
+        "pass": false,
+        "checks": {
+          "P0_copy3p3": true,
+          "P1_blockMatrix": true,
+          "P2_qSupportMatrix": true,
+          "P3_ringClearance": true,
+          "P4_wholeElements": false,
+          "P5_ownerMap": true,
+          "P6_singleRing": true
+        },
+        "legacy": {
+          "inheritedPass": false,
+          "copy15Pass": false,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": false,
+          "stageVerifierFailed": [
+            "tipGuideMatrixOnly"
+          ],
+          "inheritedCases": {},
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          12.000562809393259,
+          42.736917468249331,
+          89.731230691687131
+        ],
+        "collarMargin_mm": [
+          8.7005628093932579,
+          39.436917468249334,
+          86.431230691687134
+        ],
+        "qMargin_mm": [
+          9.4005628093932589,
+          40.136917468249329,
+          87.131230691687136
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 8.6157951035134488,
+        "fixture": true
+      }
+    },
+    {
+      "name": "B04_wrongBlockOwnerRejected",
+      "pass": true,
+      "info": {
+        "pass": false,
+        "checks": {
+          "P0_copy3p3": true,
+          "P1_blockMatrix": false,
+          "P2_qSupportMatrix": false,
+          "P3_ringClearance": true,
+          "P4_wholeElements": true,
+          "P5_ownerMap": true,
+          "P6_singleRing": true,
+          "P7_physical": true
+        },
+        "legacy": {
+          "inheritedPass": true,
+          "copy15Pass": true,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": true,
+          "stageVerifierFailed": [],
+          "inheritedCases": {
+            "H": {
+              "pass": true,
+              "failed": []
+            },
+            "stiff13": {
+              "pass": true,
+              "failed": []
+            },
+            "soft2": {
+              "pass": true,
+              "failed": []
+            },
+            "soft1": {
+              "pass": true,
+              "failed": []
+            }
+          },
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          17.316493911489047,
+          45.923033984204636,
+          91.770250852841386
+        ],
+        "collarMargin_mm": [
+          14.016493911489047,
+          42.623033984204639,
+          88.470250852841389
+        ],
+        "qMargin_mm": [
+          14.716493911489048,
+          43.323033984204635,
+          89.170250852841392
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 3.3000000000000078,
+        "fixture": false
+      }
+    },
+    {
+      "name": "B05_wrongQSupportLabelRejected",
+      "pass": true,
+      "info": {
+        "pass": false,
+        "checks": {
+          "P0_copy3p3": true,
+          "P1_blockMatrix": false,
+          "P2_qSupportMatrix": false,
+          "P3_ringClearance": true,
+          "P4_wholeElements": true,
+          "P5_ownerMap": true,
+          "P6_singleRing": true,
+          "P7_physical": true
+        },
+        "legacy": {
+          "inheritedPass": true,
+          "copy15Pass": true,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": true,
+          "stageVerifierFailed": [],
+          "inheritedCases": {
+            "H": {
+              "pass": true,
+              "failed": []
+            },
+            "stiff13": {
+              "pass": true,
+              "failed": []
+            },
+            "soft2": {
+              "pass": true,
+              "failed": []
+            },
+            "soft1": {
+              "pass": true,
+              "failed": []
+            }
+          },
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          17.316493911489047,
+          45.923033984204636,
+          91.770250852841386
+        ],
+        "collarMargin_mm": [
+          14.016493911489047,
+          42.623033984204639,
+          88.470250852841389
+        ],
+        "qMargin_mm": [
+          14.716493911489048,
+          43.323033984204635,
+          89.170250852841392
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 3.3000000000000078,
+        "fixture": false
+      }
+    },
+    {
+      "name": "B06_qIntrusionFixtureRejected",
+      "pass": true,
+      "info": {
+        "pass": false,
+        "checks": {
+          "P0_copy3p3": false,
+          "P1_blockMatrix": true,
+          "P2_qSupportMatrix": true,
+          "P3_ringClearance": false,
+          "P4_wholeElements": false,
+          "P5_ownerMap": true,
+          "P6_singleRing": true
+        },
+        "legacy": {
+          "inheritedPass": false,
+          "copy15Pass": false,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": false,
+          "stageVerifierFailed": [
+            "tipGuideMatrixOnly",
+            "qSupportMatrixOnly"
+          ],
+          "inheritedCases": {},
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          3.2015120585422907,
+          38.140347381011914,
+          86.827511864199693
+        ],
+        "collarMargin_mm": [
+          -0.098487941457709116,
+          34.840347381011917,
+          83.5275118641997
+        ],
+        "qMargin_mm": [
+          0.60151205854229062,
+          35.540347381011912,
+          84.2275118641997
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 17.415719199078772,
+        "fixture": true
+      }
+    },
+    {
+      "name": "B07_collarMarginFixtureRejected",
+      "pass": true,
+      "info": {
+        "pass": false,
+        "checks": {
+          "P0_copy3p3": true,
+          "P1_blockMatrix": true,
+          "P2_qSupportMatrix": true,
+          "P3_ringClearance": false,
+          "P4_wholeElements": false,
+          "P5_ownerMap": true,
+          "P6_singleRing": true
+        },
+        "legacy": {
+          "inheritedPass": false,
+          "copy15Pass": false,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": false,
+          "stageVerifierFailed": [
+            "tipGuideMatrixOnly"
+          ],
+          "inheritedCases": {},
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          4.0012532394932636,
+          38.513479368020114,
+          87.059349539073992
+        ],
+        "collarMargin_mm": [
+          0.70125323949326379,
+          35.213479368020117,
+          83.759349539074
+        ],
+        "qMargin_mm": [
+          1.4012532394932635,
+          35.913479368020113,
+          84.459349539074
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 16.615722777147884,
+        "fixture": true
+      }
+    },
+    {
+      "name": "B08_straddlingNodeRejected",
+      "pass": true,
+      "info": {
+        "pass": false,
+        "checks": {
+          "P0_copy3p3": false,
+          "P1_blockMatrix": true,
+          "P2_qSupportMatrix": true,
+          "P3_ringClearance": true,
+          "P4_wholeElements": false,
+          "P5_ownerMap": true,
+          "P6_singleRing": true,
+          "P7_physical": true
+        },
+        "legacy": {
+          "inheritedPass": false,
+          "copy15Pass": false,
+          "copy15EqualsInherited": true,
+          "stageVerifierPass": false,
+          "stageVerifierFailed": [
+            "noStraddle"
+          ],
+          "inheritedCases": {},
+          "tipGuideRadius_mm": 15
+        },
+        "ringPolygonDistance_mm": [
+          17.316493911489047,
+          45.923033984204636,
+          91.770250852841386
+        ],
+        "collarMargin_mm": [
+          14.016493911489047,
+          42.623033984204639,
+          88.470250852841389
+        ],
+        "qMargin_mm": [
+          14.716493911489048,
+          43.323033984204635,
+          89.170250852841392
+        ],
+        "maxNodeRadiusBlockAndQ_mm": 38.125847935869217,
+        "fixture": false
+      }
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "pass": true
+}

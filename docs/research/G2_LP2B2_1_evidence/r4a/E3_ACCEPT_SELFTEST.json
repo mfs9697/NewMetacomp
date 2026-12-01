@@ -1,0 +1,101 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CE3AcceptSelftest.v1",
+ "cases": {
+  "E3_pass": {
+   "verdict": "E3_PASS",
+   "expected": "E3_PASS",
+   "asExpected": true
+  },
+  "hgrad_recorded_1p12": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "exterior_control_1p12": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "ratio_1p85": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "minAngle_19p9": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "T3_40001": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "missing_named_check": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "block_check_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "python_I3_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "matlab_I2_false": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "parent_byte_mismatch": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "two_generations": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "solver_call": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "wrong_head": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "wrong_readiness_sha": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "protected_changed": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "noninformative_failure": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  },
+  "exception": {
+   "verdict": "E3_HOLD",
+   "expected": "E3_HOLD",
+   "asExpected": true
+  }
+ },
+ "allAsExpected": true,
+ "verifierOnSyntheticE3": {
+  "pass": true,
+  "failed": []
+ },
+ "meshes": 0
+}

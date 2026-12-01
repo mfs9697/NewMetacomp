@@ -1,0 +1,65 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r5b",
+ "mode": "final",
+ "criteria": {
+  "r4bCheckerPass": true,
+  "r4bUnion1693": true,
+  "union1693Rebuilt": true,
+  "r5aOutputsEqualArchiveRecord": true,
+  "archiveCopiesR5A": true,
+  "noGO": true,
+  "r5aEvidenceEqualCommit": true,
+  "noOverlap": true,
+  "union1762RebuiltFullDigest": true,
+  "preExistingExactlyTwoOriginal": true,
+  "all1762FilesUnchangedOnDisk": true,
+  "onlyR5BOutputsNew": true,
+  "historicalAttemptsPresent": true
+ },
+ "r5aV2Criteria": {
+  "r4bCheckerPass": true,
+  "r4bUnion1693": true,
+  "union1693Rebuilt": true,
+  "noE4Folder": false,
+  "onlyR5AOutputsNew": false,
+  "r5aOutputsEqualArchiveRecord": true,
+  "archiveCopiesR5A": true,
+  "noGO": true,
+  "r5aEvidenceEqualCommit": true,
+  "noOverlap": true
+ },
+ "changedOrMissing1762": [],
+ "r5bNewOutputFolders": [
+  "experiment_v2d_e4",
+  "v2d_r5b_preflight"
+ ],
+ "experimentV2dE4Folders": [
+  "E4",
+  "E4CAD",
+  "E4CAD_driver",
+  "E4_driver"
+ ],
+ "r5bOutputs": 29,
+ "unionFiles": 1865,
+ "unionManifestSHA256": "a5a4eab7c51ad55e66525eb727952a07004933d64ac30bafdada2670d0ab8ad3",
+ "r5bOutputsEqualArchiveRecord": true,
+ "archiveCopiesR5B": {
+  "local": {
+   "present": true,
+   "sha256": "63b482439e11495097cad8ff9fc5213b91b73ce1566063774e4cbd343949ede7",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "63b482439e11495097cad8ff9fc5213b91b73ce1566063774e4cbd343949ede7",
+   "pass": true
+  }
+ },
+ "r5bEvidenceCommit": "d42f98579862df48e6b57a29912c405285b78130",
+ "r5bEvidenceFiles": 74,
+ "evidenceRootFilesAlreadyProtected": 9,
+ "r5bEvidenceEqualCommit": true,
+ "outputOverlap": [],
+ "unionFormula": "1762 (R5A) + R5B outputs + new R5B evidence",
+ "pass": true
+}

@@ -1,0 +1,35 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r2",
+ "v2bCheckerStdout": "v2 checker True | 1053 rebuilt True | HOLD outputs 20 True {'local': True, 'offDevice': True} | H guard True | WP2 evidence 33 True | v2b pins 65 True | union 1127 2c039bb3a33c | overlap 0 | GO [] | removable True PASS",
+ "v2bCheckerPassUnion1127": true,
+ "union1127Rebuilt": true,
+ "r2Outputs": 46,
+ "r2OutputsEqualArchiveRecord": true,
+ "archiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "2b239bbf49b68a4bad6742278d0cdd64a9d0f6be401eb4971c75888cae86731e",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "2b239bbf49b68a4bad6742278d0cdd64a9d0f6be401eb4971c75888cae86731e",
+   "pass": true
+  }
+ },
+ "pilotV2bContents": [
+  "H",
+  "H_driver",
+  "H_export"
+ ],
+ "onlyHAttempted": true,
+ "r2EvidenceCommit": "41f7d1bb0c529e29824adf2a584d599605dda3c5",
+ "r2EvidenceFiles": 65,
+ "r2EvidenceEqualCommit": true,
+ "unionFiles": 1238,
+ "unionManifestSHA256": "1440a9d963ac3d3cb8ccfbed37861b46bb3de31f888a09360522c076d3752d5f",
+ "unionFormula": "1127 (v2b) + R2 outputs (pilot_v2b, pilot_v2b_preflight) + committed R2 evidence",
+ "goFiles": [],
+ "offDeviceRemovable": true,
+ "pass": true
+}

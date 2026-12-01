@@ -1,0 +1,117 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3PrepSpec.v1",
+ "scope": "WP3 preparation only: analytic reproduction, static gates and synthetic non-meshing controls; NO S12 CAD, NO mesh, NO FEM",
+ "authority": {
+  "authorization": "https://github.com/mfs9697/NewMetacomp/pull/86#issuecomment-7302904926",
+  "review": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6126198385",
+  "startHead": "ab1bba443f4426d38f9eced3f86c3e4df96c8209",
+  "issues": [
+   "https://github.com/mfs9697/NewMetacomp/issues/85",
+   "https://github.com/mfs9697/NewMetacomp/issues/87"
+  ]
+ },
+ "order": [
+  "H",
+  "stiff13",
+  "soft2",
+  "soft1"
+ ],
+ "parentPins": {
+  "H": {
+   "state": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+   "terminal": "5dfc398f5ecf4881c9177d0f0be775331f7a475ea124e2f7acc255ceb038d197"
+  },
+  "stiff13": {
+   "state": "dfe386d5a48f0421489715a2b050b8dda960c5535c8b6c53151441107160599f",
+   "terminal": "26dd99bdca58f8096fbc462ca84b78b612c4401387be72542bb13c413c36ac07"
+  },
+  "soft2": {
+   "state": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+   "terminal": "1866fee8fdd3fd576d72fd28b082f73d16e76b837103a5846b5520e982d55dc1"
+  },
+  "soft1": {
+   "state": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+   "terminal": "5f8ee80e44be22af5b327ac1df51bbb3d2691bd5c1905aafc39d96268cfad635"
+  }
+ },
+ "soft2PinDisclosure": {
+  "issue85Transcription63hex": "77f0916df6b2d8f42c007836ab163065c0bebecd94f333ac7fb0fb791d51c1a",
+  "correctedIssue87": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a"
+ },
+ "controls": {
+  "Hmin_mm": 0.12,
+  "Hmax_mm": 6,
+  "Hgrad": 1.1,
+  "Hedge_mm": 0.45,
+  "GuideHface_mm": 1.5,
+  "TipGuideHface_mm": 1.5,
+  "EnvelopeHface_mm": 1.5,
+  "SeedSpacing_mm": 0.4,
+  "MaxT3Elements": 40000,
+  "BottomVertices_mm": [
+   25.4,
+   482.6
+  ],
+  "TopVertices_mm": 254,
+  "MaxArcSpan_rad": 1.5707963267948966,
+  "ChannelHalfWidth_mm": 0.02,
+  "RingHedge_mm": 1.75,
+  "HoleHedge_mm": 0.31
+ },
+ "controlsProvenance": {
+  "base": {
+   "path": "matlab/g2/lp2b2v2b/G2_LP2B2_1_V2B_READINESS.json",
+   "sha256": "8187614a69a35eab6dcdcc4ebd9d982ca5addf82720e5da517ae40525d079ef1",
+   "field": "pilot.controls"
+  },
+  "amendments": {
+   "Hgrad": {
+    "from": 1.12,
+    "to": 1.1,
+    "record": {
+     "path": "matlab/g2/lp2b2v2c/G2_LP2B2_1_GRADATION_DESIGN.json",
+     "sha256": "6541b2a6a29c43aef9449906b8c36a4f8534087963765bf21ceb21fbf13c5f55"
+    }
+   },
+   "RingHedge_mm": {
+    "value": 1.75,
+    "record": {
+     "path": "matlab/g2/lp2b2v2d/G2_LP2B2_1_V2D_E4_READINESS.json",
+     "sha256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c"
+    }
+   },
+   "HoleHedge_mm": {
+    "value": 0.31,
+    "record": {
+     "path": "matlab/g2/lp2b2v2d/G2_LP2B2_1_BOUNDARY_CONTRACT.json",
+     "sha256": "755578e46b84e1ba3c4a704044ac21bac9aeaa36955b3ffa63c3311f7cd8493e"
+    }
+   }
+  },
+  "equalToE4ArmRecord": true
+ },
+ "seedSpacing": {
+  "nominal_mm": 0.4,
+  "rule": "m_k = ceil(L_k/0.40 - 1e-9) common parametric stations on both banks, analytic envelope / guide crossings, common-index forced replacement (inherited LP2-A2 / LP2-B1 paired seeding)",
+  "qualified": "LP2-B1 geometry (0.40 mm selected 19/19) and every later accepted state; E4 summary.seedSpacing_mm = 0.4",
+  "notLipHedge": "Hedge_mm (lip) = 0.45 mm is a mesher edge target; the exterior uses Hedge_mm as seed spacing ONLY if SeedSpacing_mm is omitted, so 0.40 is passed explicitly and bound in both records"
+ },
+ "sources": {
+  "v2Readiness": {
+   "path": "matlab/g2/lp2b2v2/G2_LP2B2_1_V2_READINESS.json",
+   "sha256": "a9a39b15b2eac2050320a90699d9e536a7bf6f3e8e0a2cb63bc23ed0a6a963d8"
+  },
+  "v2bReadiness": {
+   "path": "matlab/g2/lp2b2v2b/G2_LP2B2_1_V2B_READINESS.json",
+   "sha256": "8187614a69a35eab6dcdcc4ebd9d982ca5addf82720e5da517ae40525d079ef1"
+  },
+  "e4Readiness": {
+   "path": "matlab/g2/lp2b2v2d/G2_LP2B2_1_V2D_E4_READINESS.json",
+   "sha256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c"
+  },
+  "freeze": {
+   "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+   "sha256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b"
+  }
+ }
+}

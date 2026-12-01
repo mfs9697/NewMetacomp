@@ -1,0 +1,18 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DE4CADVerdict.v1",
+ "checks": {
+  "identity": false,
+  "protected": true,
+  "accounting": false,
+  "cad": false
+ },
+ "failed": [
+  "identity",
+  "accounting",
+  "cad"
+ ],
+ "verdict": "E4CAD_HOLD",
+ "readinessSHA256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c",
+ "e4cad": {},
+ "holeSubArc_mm_informative": null
+}

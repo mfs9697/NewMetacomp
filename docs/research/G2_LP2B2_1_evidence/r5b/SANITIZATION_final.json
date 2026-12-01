@@ -1,0 +1,25 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r5b",
+ "phase": "final",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "final/R5B_PROTECTED_FINAL.json",
+   "sourceSHA256": "c2bff789f1115d4dd2045de5f255dcb3dac382d5e8493672c822afc547e652ba",
+   "publishedSHA256": "c2bff789f1115d4dd2045de5f255dcb3dac382d5e8493672c822afc547e652ba",
+   "replacements": {}
+  },
+  {
+   "file": "final/r5b_protected_final.log",
+   "sourceSHA256": "c87576e3d4aafe9045b40169765f5730a0c9c45d6f0c5c8a2824552267c8445f",
+   "publishedSHA256": "e67036ffc9f1117629134c317825acc70b5b7c28cd4597b72b0e8c6341ea1c64",
+   "replacements": {}
+  },
+  {
+   "file": "final/R5B_ARCHIVES_FINAL.json",
+   "sourceSHA256": "ef9aa5425cd31b4a9801ebf4ab08e986a226bbd09b0b10d1d42ae64fe65fffb3",
+   "publishedSHA256": "ef9aa5425cd31b4a9801ebf4ab08e986a226bbd09b0b10d1d42ae64fe65fffb3",
+   "replacements": {}
+  }
+ ]
+}

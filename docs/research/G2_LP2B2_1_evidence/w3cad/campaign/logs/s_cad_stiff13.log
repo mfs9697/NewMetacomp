@@ -1,0 +1,3 @@
+G2_LP2B2W3A_PILOT CAD stiff13 stage=CAD_ONLY_READY pass=1
+ARM_CALLS CAD stiff13 generateMeshMethod=0 regex=0 decsg=1 geometryFromEdges=1 solver=0 wall=5.8s pass=1 stage=CAD_ONLY_READY 
+PROFILE_DETAIL createpde=12 parents=[AnalyticGeometry>AnalyticGeometry.nearestEdge,AnalyticGeometry>AnalyticGeometry.nearestFace,g2_lp2b2v2d_exterior_mesh,g2_pde_toolbox_preflight] preflightProbe=1 decsg=1 geometryFromEdges=1 generateMesh=0

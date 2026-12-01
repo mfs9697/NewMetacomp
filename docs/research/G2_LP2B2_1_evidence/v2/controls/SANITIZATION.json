@@ -1,0 +1,12 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2",
+ "rule": "as publish.py",
+ "files": [
+  {
+   "file": "LP2B2V2_TESTS.json",
+   "sourceSHA256": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3",
+   "publishedSHA256": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3",
+   "replacements": {}
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+  "solverList": [
+    "g2_m4b_sif_partial",
+    "g2_t6_elasticity",
+    "g2_t6_elasticity_phase",
+    "g2_sif_interaction",
+    "g2_sif_cod",
+    "g2_sif_cod_banks",
+    "g2_lp1_admit_state",
+    "g2_material_sif_on_mesh",
+    "g2_trajectory_sif_on_mesh",
+    "g2_wp3_sif_on_mesh",
+    "g2_trajectory_run",
+    "g2_wp3_one_step",
+    "g2_lp1_run",
+    "g2_lp2b1s11_run"
+  ],
+  "g2_lp2b2w3_pilot": {
+    "files": 30,
+    "names": [
+      "g2_lp0_clearance",
+      "g2_m4b_ring_activation",
+      "g2_mts_direction",
+      "g2_polyline_frame",
+      "g2_sha256_file",
+      "g2_trajectory_record",
+      "g2_lp2_classify",
+      "g2_lp2_forecast",
+      "g2_lp2a2_pairing_audit",
+      "g2_lp2a3_classify",
+      "g2_lp2a3_guard",
+      "g2_lp2b1_locate",
+      "g2_lp2b1_metrics",
+      "g2_lp2b1eq_banks",
+      "g2_lp2b1eq_canon",
+      "g2_lp2b1s11_block",
+      "g2_lp2b1s11_loops",
+      "g2_lp2b1s11_phase",
+      "g2_lp2b2_checks",
+      "g2_lp2b2_envelope",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_checks",
+      "g2_lp2b2v2_design",
+      "g2_lp2b2v2_envelope",
+      "g2_lp2b2v2_phase_contract",
+      "g2_lp2b2v2b_init",
+      "g2_lp2b2v2c_interface_check_v2",
+      "g2_lp2b2v2d_checks",
+      "g2_lp2b2v2d_hole_check",
+      "g2_lp2b2w3_pilot"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2w3_reproduce": {
+    "files": 12,
+    "names": [
+      "g2_mts_direction",
+      "g2_polyline_frame",
+      "g2_sha256_file",
+      "g2_trajectory_record",
+      "g2_lp2_forecast",
+      "g2_lp2a3_guard",
+      "g2_lp2b2_envelope",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_design",
+      "g2_lp2b2v2_envelope",
+      "g2_lp2b2v2_seedcheck",
+      "g2_lp2b2w3_reproduce"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "s_lp2b2w3_template": {
+    "files": 38,
+    "names": [
+      "restoredefaultpath",
+      "userpath",
+      "g2_lp0_clearance",
+      "g2_lp0_preflight",
+      "g2_lp1_digest",
+      "g2_m4b_ring_activation",
+      "g2_mts_direction",
+      "g2_polyline_frame",
+      "g2_sha256_file",
+      "g2_trajectory_record",
+      "g2_lp2_classify",
+      "g2_lp2_forecast",
+      "g2_lp2a2_pairing_audit",
+      "g2_lp2a3_classify",
+      "g2_lp2a3_context",
+      "g2_lp2a3_guard",
+      "g2_lp2b1_locate",
+      "g2_lp2b1_metrics",
+      "g2_lp2b1eq_banks",
+      "g2_lp2b1eq_canon",
+      "g2_lp2b1s10_context",
+      "g2_lp2b1s11_context",
+      "g2_lp2b1s11_block",
+      "g2_lp2b1s11_loops",
+      "g2_lp2b1s11_phase",
+      "g2_lp2b2_checks",
+      "g2_lp2b2_envelope",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_checks",
+      "g2_lp2b2v2_design",
+      "g2_lp2b2v2_envelope",
+      "g2_lp2b2v2_phase_contract",
+      "g2_lp2b2v2b_init",
+      "g2_lp2b2v2c_interface_check_v2",
+      "g2_lp2b2v2d_checks",
+      "g2_lp2b2v2d_hole_check",
+      "g2_lp2b2w3_pilot",
+      "s_lp2b2w3_template"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2d_join": {
+    "files": 9,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_kinked_regular_block",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2d_circle_subdivide",
+      "g2_lp2b2v2d_exterior_mesh",
+      "g2_lp2b2v2d_join"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2d_exterior_mesh": {
+    "files": 7,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2d_circle_subdivide",
+      "g2_lp2b2v2d_exterior_mesh"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2_exterior_mesh": {
+    "files": 6,
+    "names": [
+      "g2_kink_admissibility",
+      "g2_pde_toolbox_preflight",
+      "g2_polyline_frame",
+      "g2_lp2b2_cad",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_exterior_mesh"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB",
+      "Partial Differential Equation Toolbox"
+    ]
+  },
+  "g2_lp2b2v2d_checks": {
+    "files": 19,
+    "names": [
+      "g2_lp0_clearance",
+      "g2_m4b_ring_activation",
+      "g2_lp2_classify",
+      "g2_lp2a2_pairing_audit",
+      "g2_lp2a3_classify",
+      "g2_lp2a3_guard",
+      "g2_lp2b1_locate",
+      "g2_lp2b1_metrics",
+      "g2_lp2b1eq_banks",
+      "g2_lp2b1s11_block",
+      "g2_lp2b1s11_loops",
+      "g2_lp2b1s11_phase",
+      "g2_lp2b2_checks",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_checks",
+      "g2_lp2b2v2_phase_contract",
+      "g2_lp2b2v2c_interface_check_v2",
+      "g2_lp2b2v2d_checks",
+      "g2_lp2b2v2d_hole_check"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2d_hole_check": {
+    "files": 1,
+    "names": [
+      "g2_lp2b2v2d_hole_check"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2d_circle_subdivide": {
+    "files": 1,
+    "names": [
+      "g2_lp2b2v2d_circle_subdivide"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2c_interface_check_v2": {
+    "files": 1,
+    "names": [
+      "g2_lp2b2v2c_interface_check_v2"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_material_phase_map": {
+    "files": 1,
+    "names": [
+      "g2_material_phase_map"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2_seedcheck": {
+    "files": 2,
+    "names": [
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_seedcheck"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2_design": {
+    "files": 6,
+    "names": [
+      "g2_polyline_frame",
+      "g2_lp2a3_guard",
+      "g2_lp2b2_envelope",
+      "g2_lp2b2_envq",
+      "g2_lp2b2v2_design",
+      "g2_lp2b2v2_envelope"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2_forecast": {
+    "files": 2,
+    "names": [
+      "g2_mts_direction",
+      "g2_lp2_forecast"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_mts_direction": {
+    "files": 1,
+    "names": [
+      "g2_mts_direction"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_trajectory_record": {
+    "files": 2,
+    "names": [
+      "g2_sha256_file",
+      "g2_trajectory_record"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b1eq_canon": {
+    "files": 1,
+    "names": [
+      "g2_lp2b1eq_canon"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "g2_lp2b2v2b_init": {
+    "files": 2,
+    "names": [
+      "g2_sha256_file",
+      "g2_lp2b2v2b_init"
+    ],
+    "solverReachable": [],
+    "products": [
+      "MATLAB"
+    ]
+  },
+  "evalcTargets": [
+    "g2_lp2b2v2_exterior_mesh",
+    "g2_lp2b2v2d_exterior_mesh",
+    "g2_lp2b2v2d_join",
+    "g2_material_phase_map"
+  ],
+  "evalcTargetsGraphed": true,
+  "wall_s": 17.7361496,
+  "calls": {
+    "generateMesh": 0,
+    "generateMeshFileRows": 0,
+    "decsg": 0,
+    "geometryFromEdges": 0,
+    "createpde": 12,
+    "solver": 0,
+    "exteriorMeshV2d": 4,
+    "exteriorMeshV2": 8,
+    "pilot": 0,
+    "join": 0
+  },
+  "memory": {
+    "before_GiB": 8.098876953125,
+    "after_GiB": 7.8967056274414062
+  },
+  "pass": false
+}

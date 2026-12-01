@@ -1,0 +1,38 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r3b",
+ "r3aCheckerStdout": "3a33c | overlap 0 | GO [] | removable True PASS\nv2b checker True | 1127 rebuilt True | R2 outputs 46 True {'local': True, 'offDevice': True} | only H True | R2 evidence 65 True | union 1238 1440a9d963ac | GO [] | removable True PASS\nR2 checker True | 1238 rebuilt True | R3A outputs 137 True {'local': True, 'offDevice': True} | R3A evidence 23 True | overlap 0 | union 1398 2c559e564942 | GO [] PASS",
+ "r3aCheckerPassUnion1398": true,
+ "union1398Rebuilt": true,
+ "r3bOutputRoots": [
+  "v2c_r3b_callgraph",
+  "v2c_r3b_software_controls",
+  "v2c_r3b_software_controls_run2",
+  "v2c_r3b_software_controls_run3"
+ ],
+ "r3bOutputs": 3,
+ "r3bOutputsEqualArchiveRecord": true,
+ "run1FolderPresentEmpty": true,
+ "archiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "3665a0d6b8dbfd9c7db211c712d85304aded6e02b3b2f6b7aed02f921a907b6c",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "3665a0d6b8dbfd9c7db211c712d85304aded6e02b3b2f6b7aed02f921a907b6c",
+   "pass": true
+  }
+ },
+ "r3bEvidenceCommit": "f04b3ca49cd7473c824ab2c5fef7826ac03b5eeb",
+ "r3bEvidenceFiles": 45,
+ "evidenceRootFilesAlreadyProtected": 7,
+ "r3bEvidenceEqualCommit": true,
+ "outputOverlapWithPreviouslyProtected": [],
+ "unionFiles": 1446,
+ "unionManifestSHA256": "664a2d30083a5218ab9ed171893d6d2cac2d7850e768f4b388010be94b328aec",
+ "unionFormula": "1398 (R3A) + R3B outputs + new R3B evidence",
+ "goFiles": [],
+ "offDeviceRemovable": true,
+ "pass": true
+}

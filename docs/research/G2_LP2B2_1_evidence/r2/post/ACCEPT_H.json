@@ -1,0 +1,52 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.PilotAcceptance.v2b",
+ "caseId": "H",
+ "checks": {
+  "1_initialization": true,
+  "2_geometry": true,
+  "3_exactlyOneMeshGeneration": true,
+  "4_matlab64": false,
+  "5_independentAudit": false,
+  "6_records": true,
+  "7_zeroSolver": true,
+  "8_protectedUnchanged": true
+ },
+ "records": {
+  "ATTEMPT.json": true,
+  "ATTEMPT_ARRAYS.mat": true,
+  "ATTEMPT_CAD.mat": true,
+  "PILOT_CALLS.json": true,
+  "PROFILE_DETAIL.json": true,
+  "RAW_INDEX.json": true,
+  "exportArrays": true,
+  "driverLog": true,
+  "noDriverException": true
+ },
+ "previousAccepted": null,
+ "meshGenerationsThisCandidate": 1,
+ "auditFailed": [
+  "R_ringHoleConforming"
+ ],
+ "matlabFailedChecks": [
+  "A04_phaseAuditProtectedCollar",
+  "A06_chords76",
+  "L04_legacyClearanceTipGuideAsPredicted",
+  "L05_legacyClassificationAsFrozen",
+  "C_P0_copy3p3",
+  "C_P5_ownerMap"
+ ],
+ "stage": "KINKED_PROTECTED_MESH_JOIN_PASS",
+ "exception": "",
+ "inputs": {
+  "ATTEMPT.json": "4766349a71c508bab6535948381819cda72e3d7ad40e375c9fba75fd09f3b764",
+  "PILOT_CALLS.json": "efb04beb83d9a6dee91527e1a69c9b3706e90f373c9645dc415ea4004f1f692f",
+  "PROFILE_DETAIL.json": "49cf710ebb05ebfea38ffd58900992f79be1bc1cc158d3f3ecd4829217064c3d",
+  "audit": "61086361dd72ae92bcd134d69a222467393667885866cf6982744b5f48dabb85",
+  "protected": "93313aca2bb0472345ce3aee4e327c6fe0966285af263deaefc9b18786390c6f"
+ },
+ "pass": false,
+ "failed": [
+  "4_matlab64",
+  "5_independentAudit"
+ ]
+}

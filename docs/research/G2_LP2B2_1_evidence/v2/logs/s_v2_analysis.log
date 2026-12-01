@@ -1,0 +1,10 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=dd4c5892fa6f126037d039a363a18f5447a3fc3c
+SOURCE_STATUS=[]
+PREREG_V2A_SHA256=4030c82abbc9e8e8c66f8243d99f73e3c60d84582136c508dfd286966ada9c37
+V2_ANALYSIS H family=ENVELOPE design=1 [] seed=1 stage=SEED_ONLY_READY minU=0.203178 minL=0.204731 vtx U/L/mean=0.996844/0.995246/0.996045 mis=0.001598 join=4.4829 piece=4.4829 area=2189.354328
+V2_ANALYSIS stiff13 family=ENVELOPE design=1 [] seed=1 stage=SEED_ONLY_READY minU=0.200536 minL=0.201409 vtx U/L/mean=0.999478/0.998577/0.999028 mis=0.000901 join=4.1073 piece=4.1073 area=2191.087564
+V2_ANALYSIS soft2 family=ENVELOPE design=1 [] seed=1 stage=SEED_ONLY_READY minU=0.203325 minL=0.204907 vtx U/L/mean=0.996698/0.995070/0.995884 mis=0.001628 join=4.6614 piece=4.6614 area=2177.767570
+V2_ANALYSIS soft1 family=ENVELOPE design=1 [] seed=1 stage=SEED_ONLY_READY minU=0.207781 minL=0.210007 vtx U/L/mean=0.992250/0.989962/0.991106 mis=0.002288 join=4.7424 piece=4.7424 area=2198.182555
+V2_ANALYSIS_RESULT V2_DESIGN_READY

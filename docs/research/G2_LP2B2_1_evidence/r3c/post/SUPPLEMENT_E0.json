@@ -1,0 +1,38 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentSupplement.v1",
+ "arm": "E0",
+ "readinessSHA256": "66c6bca01e56ed7aff65c843877bb497faf0b3f131d86d4d7b36a2d8546ecde5",
+ "pinnedVerdict": "E0_PASS",
+ "verdict": "E0_PASS",
+ "checks": {
+  "a_armIdentity": true,
+  "a_reviewedHead": true,
+  "a_fullReadinessSHA": true,
+  "a_initialization": true,
+  "a_noException": true,
+  "a_fixtureState": true,
+  "a_profiler": true,
+  "E0_pinnedPass": true,
+  "E0_allE0Flags": true,
+  "E0_subdivisionChecks": true,
+  "E0_exactCounts": true,
+  "E0_cadPartitionExact": true,
+  "E0_subdivideCalledOnce": true
+ },
+ "failed": [],
+ "notes": {
+  "profiler": {
+   "expected(method,decsg,geometryFromEdges)": [
+    0,
+    2,
+    2
+   ],
+   "observed": [
+    0,
+    2,
+    2
+   ],
+   "solver": 0
+  }
+ }
+}

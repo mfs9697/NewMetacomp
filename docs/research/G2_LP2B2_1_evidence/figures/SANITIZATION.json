@@ -1,0 +1,42 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v1",
+ "rule": "absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; binaries (.mat, .f64) only in the archive; figures byte for byte (superseded v1 layouts only in the archive)",
+ "files": [
+  {
+   "file": "LP2B2_crossing_vertex_ua.pdf",
+   "sourceSHA256": "1311d3373502283e4161586692893ee33a5438cab8f961b76690449d16c58a75",
+   "publishedSHA256": "1311d3373502283e4161586692893ee33a5438cab8f961b76690449d16c58a75",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_crossing_vertex_ua.png",
+   "sourceSHA256": "d7498951c902d7b1297276bb7720108c60009693c42d4a43a57534d64a672c56",
+   "publishedSHA256": "d7498951c902d7b1297276bb7720108c60009693c42d4a43a57534d64a672c56",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_envelopes_ua.pdf",
+   "sourceSHA256": "c5542938b494499ad5ae0c78b1526bfdf1e10d0766ce7aa7d236dd80dfbabeb0",
+   "publishedSHA256": "c5542938b494499ad5ae0c78b1526bfdf1e10d0766ce7aa7d236dd80dfbabeb0",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_envelopes_ua.png",
+   "sourceSHA256": "e407a907b1c7acbf3efacc4c8bfa5d1db29511886a4130ccf5d8b6d6c63993fb",
+   "publishedSHA256": "e407a907b1c7acbf3efacc4c8bfa5d1db29511886a4130ccf5d8b6d6c63993fb",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_radius_sweep_ua.pdf",
+   "sourceSHA256": "a1ca909bfe93375e8c1675ee88103daf881a51b92ffe0cf4f04a151eda6c0f54",
+   "publishedSHA256": "a1ca909bfe93375e8c1675ee88103daf881a51b92ffe0cf4f04a151eda6c0f54",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2_radius_sweep_ua.png",
+   "sourceSHA256": "253708edea1fba5de4786009e296db6450c6c3abfc7e8ed83766dd86a8120caa",
+   "publishedSHA256": "253708edea1fba5de4786009e296db6450c6c3abfc7e8ed83766dd86a8120caa",
+   "replacements": {}
+  }
+ ]
+}

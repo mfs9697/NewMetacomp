@@ -1,0 +1,5 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=6ffc6bf9e61db6e05595f97deae02a9d330e6ba6
+SOURCE_STATUS=[]
+E3_STATIC pass=1 files=27 solver=[] diffToE2=[g2_lp2b2v2c_experiment,g2_lp2b2v2c_experiment_e3] checkcode=6/0 readiness=1 mesh=0

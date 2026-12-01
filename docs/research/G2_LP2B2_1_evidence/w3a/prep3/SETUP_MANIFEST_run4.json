@@ -1,0 +1,62 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3APrep3Setup.v1",
+ "head": "a5370f95e2daa2061635f93e864afcefa138d84c",
+ "readinessSHA256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+ "control": true,
+ "releases": {
+  "CAD": "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD.json",
+  "CAD_badAuth": "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_badAuth.json",
+  "CAD_badContract": "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_badContract.json",
+  "CAD_badHead": "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_badHead.json",
+  "CAD_kindMESH": "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_kindMESH.json",
+  "MESH": "outputs/g2_lp2b2_1_w3/prep3/setup/releases/MESH.json"
+ },
+ "roots": {
+  "S_H": "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_H",
+  "S_ST": "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_ST",
+  "S_SO": "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_SO",
+  "S_M": "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M"
+ },
+ "gates": {
+  "G_CAD_H": "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_CAD_H.json",
+  "G_CAD_ST": "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_CAD_ST.json",
+  "G_CAD_SO": "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_CAD_SO.json",
+  "G_MESH_H": "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_MESH_H.json"
+ },
+ "files": {
+  "outputs/g2_lp2b2_1_w3/prep3/setup/CONTROL_AUTHORIZATION.txt": "99c5b0141ed1bf402ff752fd168cd2665540d3aa2c23c2d11d6ae7b18cf43f04",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/protection_control.json": "77880bd0e3ec7c3317edd69e6334d622471e46ebf77b30fd318c6c7ed3deefb8",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_CAD_H.json": "e7b7a93e68eaef998f0e655dbf001b551d95949f4856edfc6dbbe60c129f3f40",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_CAD_SO.json": "138d457c602718062a060ec7a368919f4e2ca3fdd0bd2d93d91d9b9be8067844",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_CAD_ST.json": "b66b7c8aa4ed006036791dba92ba4b9a6cdd20547eb90ceae43d226503acc1d0",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/gates/G_MESH_H.json": "d145d36d854fd3ba9e659cdfdf1f527288fac8874cbcc8fa0926da3ccd3ed7d1",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD.json": "10f51014d106c55fc3e912b062aaf2627c19a772d84e9b087a7f04f033c20d0a",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_badAuth.json": "adaa9fc770a8f784dc1206527f946069976cd292baf23b495518470758dca24d",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_badContract.json": "d8be3b52ce2b747251155dd4a48182901b142a6c9a3e3acc0ba2c890aba20961",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_badHead.json": "981c0fe0b106a7783c37a3f6b8906c050018e1852c553b76013fa545cf97ca45",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/releases/CAD_kindMESH.json": "22f401d3ef25d86c82c455b69a30ea10226894e644f13f28ac703b454518d7ac",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/releases/MESH.json": "d51b5b4e63b87ddd6d8f16983167dd1e65dca251ef7314f4344e4fa85fe845d8",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/CAD_ACCEPTANCE.json": "38ae5e7c2ba0aa946923e10a99c2895ba395beeeeb30038e4f18206cd2b84f6d",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/H/ARM.json": "d536b1f3cc04ae76859e9af73cfa6e43937b41ed9044794af1a0d48fa90c4310",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/H_driver/ARM_CALLS.json": "53b031cee23e1872078dab9f4db1616f939d3ef110368e51fb3a4c43a243565d",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/soft1/ARM.json": "fa2fcb55b9a2a5b62fb2adf697c7b1ec5e60ccf08414fa964272cc96d103adca",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/soft1_driver/ARM_CALLS.json": "415450c7abb181004cb06a7a53e3fbf54cf420cd5fc53ee58fce99080c6b9bb8",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/soft2/ARM.json": "7eb33bc745b7b29dcca2aa9138ae734914f8e99eb1481832e0ff4dfd17b31c70",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/soft2_driver/ARM_CALLS.json": "74cdf5bf0be0b83f2a0a4f5ece084b791ff7d754beb6fb387a1a32570677800c",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/stiff13/ARM.json": "d2d17cb3ed5804f68dccdb1def6d2869346ea196b1297a245676bbee57cc058e",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/cad/stiff13_driver/ARM_CALLS.json": "613199722e3fd5cd4253503edaa62fae243f9c54a3e71e45b7f2d9ae3a154528",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/verdicts/CAD_H.json": "65fa279546723ece9b50106fb50a2f728c7ceebf61c72cb59f1c43aa6e7fdea2",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/verdicts/CAD_soft1.json": "b9c33e72132dcadc1e6e1a74b0c339e01370936604de6113f31775652533c3e3",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/verdicts/CAD_soft2.json": "29a3e4f4f4b4010b2a5637b773cb2f8438a0b28e9d46de554370a04514aa0da8",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_M/verdicts/CAD_stiff13.json": "d0ddc25d4615d7fdde2d70bf258dcd972b34bdd4a8e0745c885ec3231d7a04f9",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_SO/cad/H/ARM.json": "d536b1f3cc04ae76859e9af73cfa6e43937b41ed9044794af1a0d48fa90c4310",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_SO/cad/H_driver/ARM_CALLS.json": "53b031cee23e1872078dab9f4db1616f939d3ef110368e51fb3a4c43a243565d",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_SO/cad/stiff13/ARM.json": "d2d17cb3ed5804f68dccdb1def6d2869346ea196b1297a245676bbee57cc058e",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_SO/cad/stiff13_driver/ARM_CALLS.json": "613199722e3fd5cd4253503edaa62fae243f9c54a3e71e45b7f2d9ae3a154528",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_SO/verdicts/CAD_H.json": "6ad3601ac99f30041c19ec3ae3344521f8ba8578928c2d4faa95882f64bb0e21",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_SO/verdicts/CAD_stiff13.json": "da6ae5fd4e85282d71891389d146894495a90feed30fb820b4e1e15cd793c918",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_ST/cad/H/ARM.json": "d536b1f3cc04ae76859e9af73cfa6e43937b41ed9044794af1a0d48fa90c4310",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_ST/cad/H_driver/ARM_CALLS.json": "53b031cee23e1872078dab9f4db1616f939d3ef110368e51fb3a4c43a243565d",
+  "outputs/g2_lp2b2_1_w3/prep3/setup/roots/S_ST/verdicts/CAD_H.json": "631881ea45810f6cd63044a62d2bd832d90486fccba75be11f8e488ddacef718"
+ }
+}

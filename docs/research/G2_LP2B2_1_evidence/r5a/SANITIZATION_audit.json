@@ -1,0 +1,91 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r5a",
+ "phase": "audit",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; DESIGN_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "DESIGN_ASSIGNMENT.md",
+   "sourceSHA256": "f81f80e8f0373aca2fb789a6039d8db35962d4e2a56f4d943ee0e991b7eeae31",
+   "publishedSHA256": "f81f80e8f0373aca2fb789a6039d8db35962d4e2a56f4d943ee0e991b7eeae31",
+   "replacements": {}
+  },
+  {
+   "file": "BOUNDARY_AUDIT.json",
+   "sourceSHA256": "435242c2f57e2154b9acf75a1e8228617c70feaf034659803217d0f77f0f65dd",
+   "publishedSHA256": "435242c2f57e2154b9acf75a1e8228617c70feaf034659803217d0f77f0f65dd",
+   "replacements": {}
+  },
+  {
+   "file": "logs/boundary_audit_final.log",
+   "sourceSHA256": "687e1f10d9a2f05e04250515714553ed1fdd86970ec946bd169a802055b486b8",
+   "publishedSHA256": "94466e6a52ca6d87260ef34e90e9a2d73f8e5155fd03b346667df05f5cd34aca",
+   "replacements": {}
+  },
+  {
+   "file": "drafts/BOUNDARY_AUDIT_DRAFT1_novariants.json",
+   "sourceSHA256": "78864343e9aab7a56a3199643fdbf88cc7b784a666081cd9657d3614232b8917",
+   "publishedSHA256": "78864343e9aab7a56a3199643fdbf88cc7b784a666081cd9657d3614232b8917",
+   "replacements": {}
+  },
+  {
+   "file": "drafts/BOUNDARY_AUDIT_DRAFT2_indexwise_comparison.json",
+   "sourceSHA256": "4ca6fc4c4b06d961f04fc843e162eaa4b6277c344a85d1c00514bc1e8abec107",
+   "publishedSHA256": "4ca6fc4c4b06d961f04fc843e162eaa4b6277c344a85d1c00514bc1e8abec107",
+   "replacements": {}
+  },
+  {
+   "file": "drafts/BOUNDARY_AUDIT_DRAFT3.json",
+   "sourceSHA256": "e41f776e6dd9bac1acb804ceda5484eef1eb10a4191acda19777187376785c9e",
+   "publishedSHA256": "e41f776e6dd9bac1acb804ceda5484eef1eb10a4191acda19777187376785c9e",
+   "replacements": {}
+  },
+  {
+   "file": "V2D_SOURCE_DIFFS.md",
+   "sourceSHA256": "3c4aa391b2971ab70db84b358799fb270d7b00b8ec7567c2a3a1e2f94431918d",
+   "publishedSHA256": "19d3745e99d1d68b9ddba54f455709ca0438e9c3e37ddac23f663784a897a1dd",
+   "replacements": {
+    "<repo>": 2
+   }
+  },
+  {
+   "file": "controls/V2D_R5A_SOFTWARE_CONTROLS.json",
+   "sourceSHA256": "c6bf385c93ccceccb541052721b855f2eb281d5077f9226bd6ea32549892231e",
+   "publishedSHA256": "c6bf385c93ccceccb541052721b855f2eb281d5077f9226bd6ea32549892231e",
+   "replacements": {}
+  },
+  {
+   "file": "drivers/s_v2d_r5a_controls.m",
+   "sourceSHA256": "11b548f205590df559203ad072df079a0656e481ddf49a4d94e255f874cb2b19",
+   "publishedSHA256": "59a8f38e9d3883c314b3ff0b13afbc8969db8c923f2a6a24ef1c5f7e9e425c29",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "logs/s_v2d_r5a_controls.log",
+   "sourceSHA256": "10102f29ddc8a08c08447fe2f2d7199567f1676abf3543765133426067bf9a77",
+   "publishedSHA256": "ead9cbf6b95fae8eef0877966f83dca17ba30ed291fad79cb617d53ad2213f6f",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "logs/PRESTART_01_software_controls.json",
+   "sourceSHA256": "e53c31a3aa8eef130117c0271d5d569979bc0019e5e1a18ab8f76ed0f719fc5f",
+   "publishedSHA256": "5af4212131107bf9f0588698f490c420660cba03f3a715351736c3a626e1f1e6",
+   "replacements": {}
+  },
+  {
+   "file": "controls/HOLE_VERIFY_CONTROLS.json",
+   "sourceSHA256": "a2bb8acf2a7c1e43f1aec67f58eff2ee2a473ed59e44d57f94200973b85641e1",
+   "publishedSHA256": "a2bb8acf2a7c1e43f1aec67f58eff2ee2a473ed59e44d57f94200973b85641e1",
+   "replacements": {}
+  },
+  {
+   "file": "logs/hole_verify_controls.log",
+   "sourceSHA256": "2e750e1be6a6ed333569ad51517c6c2a3277ca9ead778c6cec516d9e4d808801",
+   "publishedSHA256": "3c8114f772aade116d92a11be9020640fbb0de9f292fba666ef5d72d7b4cab69",
+   "replacements": {}
+  }
+ ]
+}

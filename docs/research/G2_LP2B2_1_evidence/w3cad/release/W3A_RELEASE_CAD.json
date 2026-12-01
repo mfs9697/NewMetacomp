@@ -1,0 +1,32 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ARelease.v1",
+ "released": true,
+ "kind": "CAD",
+ "readinessSHA256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+ "contractSHA256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+ "reviewedHead": "b1ba7377019c10049b7b44e5f54d851b97ca43dd",
+ "authorizedOrder": [
+  "H",
+  "stiff13",
+  "soft2",
+  "soft1"
+ ],
+ "meshBudget": {
+  "consumedBefore": 5,
+  "cap": 9
+ },
+ "independentReview": {
+  "url": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6129726761",
+  "reviewedCommit": "b1ba7377019c10049b7b44e5f54d851b97ca43dd"
+ },
+ "investigatorAuthorization": {
+  "url": "https://github.com/mfs9697/NewMetacomp/pull/86#issuecomment-7309245713",
+  "textPath": "outputs/g2_lp2b2_1_w3/campaign/release/AUTHORIZATION_CAD.md",
+  "textSHA256": "11cdc5ef3045e3e389567eae99bfc580ca5207ff55f35eccfa6f2920d6bed6f2"
+ },
+ "protection": {
+  "unionFiles": 2474,
+  "unionManifestSHA256": "1ed92cf5dacf1c6d1ad084c984bc07d8c477999067a159a033e1891d2d1f7097"
+ },
+ "scope": "CAD ONLY: four actual S12 CAD constructions H, stiff13, soft2, soft1; zero mesh generations authorized (cumulative consumed 5, prospective cap 9); no FEM, SIF, G, GO, STATE, S13, WP4, merge"
+}

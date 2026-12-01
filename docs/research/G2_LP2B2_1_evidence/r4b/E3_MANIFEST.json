@@ -1,0 +1,153 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CE3Manifest.v1",
+ "experiment": "LP2B2-V2C-E / E3",
+ "release": {
+  "title": "LP2-B2.1-WP2-R4B E3 Global Gradation Qualification",
+  "source": "investigator release (pasted verbatim, r4b/RELEASE_ASSIGNMENT.md)",
+  "sha256": "689749927629abc711adf470507996e3478147e7f03b2f250ada51bd255ac12e"
+ },
+ "independentReview": {
+  "url": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6103176058",
+  "commit": "0983794d5fd53853221229e401a7c5a1d61788c8"
+ },
+ "reviewedHead": "0983794d5fd53853221229e401a7c5a1d61788c8",
+ "readiness": {
+  "path": "matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_E3_READINESS.json",
+  "sha256": "1323d2deac76c9c64f4e0732141cf5ddc95a5b341ca64d5d32d56c2f221ec62a",
+  "status": "E3_PREREGISTERED_NOT_RELEASED",
+  "pinsRehashed": 39,
+  "pinsChanged": [],
+  "pinsNotFiles": []
+ },
+ "historicalComparatorE2": {
+  "path": "outputs/g2_lp2b2_1_v2/experiment_v2c/E2/ARM.json",
+  "sha256": "796c7939778bc26a16c8bd63bd62ab985623f6612ad5d7280b07843420791d9e"
+ },
+ "driver": {
+  "template": {
+   "path": "matlab/g2/lp2b2v2c/s_lp2b2v2c_e3_template.m",
+   "sha256": "f65af4c1b79e409cae264c41bf91a353a32d927370e01b9632e63e61169b30e7"
+  },
+  "sha256": "0c0d86508c2ac6b5d5d194108180d68b349a9a539dd146e97530eae36517ebda",
+  "instantiation": "__HEAD__ and __RSHA__ only",
+  "outputRoot": "outputs/g2_lp2b2_1_v2/experiment_v2c_e3"
+ },
+ "acceptance": {
+  "pinned": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_e3_accept.py",
+   "sha256": "1d7abfb6ecc184d39d149aa4f932d1465686da22aefbfc7fceb17ce0324d15f9"
+  },
+  "supplement": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_e3_supplement.py",
+   "sha256": "ccdf6d5f6d6b859d65fedecee057fef81350fc7e617df83051b5e435bf5256e5"
+  },
+  "supplementSelftest": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_e3_supplement_selftest.py",
+   "sha256": "cc48b40cf374fdb84d3a9f260be51b2c786638fa91148ac1a61a1cc1a12cdf1f",
+   "record": "r4b/E3_SUPPLEMENT_SELFTEST.json",
+   "recordSHA256": "953ff8bd104a75169f0e4f64e45e3f03cdc55ea7a8f4c43c9bacd1dcada79c69",
+   "cases": 27,
+   "allAsExpected": true
+  },
+  "protectionGuard": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_r4b_protected.py",
+   "sha256": "37ddf633c39fc88a0ec3b303deeb97b8bcb2748d24f826c59fa4af90ca210add"
+  },
+  "verdict": "E3_PASS only if the pinned acceptance AND the supplement give E3_PASS"
+ },
+ "preflight": {
+  "callGraphs": {
+   "g2_lp2b2v2c_join": {
+    "files": 9,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_exterior_mesh": {
+    "files": 7,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_ring_subdivide_v2": {
+    "files": 1,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2_join": {
+    "files": 8,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_experiment": {
+    "files": 27,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2_exterior_mesh": {
+    "files": 6,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_checks": {
+    "files": 18,
+    "solverReachable": []
+   },
+   "g2_lp2b2v2c_experiment_e3": {
+    "files": 27,
+    "solverReachable": []
+   }
+  },
+  "callGraphPass": true,
+  "initialization": {
+   "pass": true,
+   "checks": {
+    "resolvedIsPinnedFile": true,
+    "fileSHA256": true,
+    "vendorDigest": true,
+    "noShadow": true
+   }
+  },
+  "protected": {
+   "pass": true,
+   "unionFiles": 1617,
+   "unionManifestSHA256": "271861c230bcb41f138b0bd2ff211ea1db1869da5c4556033c4d28b083eb9126",
+   "criteria": {
+    "r3cCheckerPassUnion1572": true,
+    "union1572Rebuilt": true,
+    "r4aOutputsEqualArchiveRecord": true,
+    "r4aEvidenceEqualCommit": true,
+    "offDeviceRemovable": true,
+    "archiveCopies": true,
+    "noOverlap": true,
+    "noGO": true,
+    "noNewMeshExceptE3": true,
+    "union1617Full": true
+   }
+  },
+  "archives": {
+   "pass": true,
+   "count": 25
+  },
+  "attemptFolders": {
+   "pilot_v1/H": "present, empty",
+   "pilot_v2b": [
+    "H",
+    "H_driver",
+    "H_export"
+   ],
+   "experiment_v2c": [
+    "E0",
+    "E0_driver",
+    "E1",
+    "E1_driver",
+    "E2",
+    "E2_driver"
+   ],
+   "experiment_v2c_e3Absent": true
+  }
+ },
+ "budget": {
+  "consumedBefore": 3,
+  "cap": 4,
+  "e3": "at most 1 generateMesh method call; charged if invoked regardless of the outcome"
+ },
+ "execution": {
+  "perLaunch": "pre-start check (>= 8.2 GiB, no MATLAB, removable D:), one clean session, exec clone exactly at the reviewed head and clean",
+  "post": "verifier --attempt -> audit (soft1) -> R4B protection guard -> pinned lp2b2v2c_e3_accept.py -> lp2b2v2c_e3_supplement.py",
+  "stop": "E3_PASS in both -> REVIEW_STOP_LP2B2_1_V2C_E3_PASS; otherwise a specific E3 HOLD; no retry, alternative Hgrad, fallback, repair"
+ },
+ "pass": true
+}

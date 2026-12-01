@@ -1,0 +1,100 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.w3",
+ "rule": "LP2-B2.1-WP2-R6 / WP3-PREP: copy evidence files into docs/research/G2_LP2B2_1_evidence/<dst> with the inherited publication rule: absolute",
+ "files": [
+  {
+   "file": "w3/prep1/W3_ANALYSIS.json",
+   "sourceSHA256": "9bd8f75d5717b683edd7c1a3ed5917d5839fabc0f6c8d514cb5b3a3fa9cb2244",
+   "publishedSHA256": "9bd8f75d5717b683edd7c1a3ed5917d5839fabc0f6c8d514cb5b3a3fa9cb2244",
+   "replacements": {}
+  },
+  {
+   "file": "w3/prep1/W3_PREP1_CALLGRAPH.json",
+   "sourceSHA256": "2405b5625792011a135f505aa6ee65ae209d0fb0508ef6871e456a5164f8681a",
+   "publishedSHA256": "2405b5625792011a135f505aa6ee65ae209d0fb0508ef6871e456a5164f8681a",
+   "replacements": {}
+  },
+  {
+   "file": "w3/prep1/s_w3_prep1_run.m",
+   "sourceSHA256": "40d718459c0ab24b6667c19650dfe4ed449cea832b59207c7f8128fb1b51b21a",
+   "publishedSHA256": "ff858314f5dc95e27f208f1798b92dd822b3d62b306385a61ceed8c69b1853d5",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "w3/logs/PRESTART_01_prep1.json",
+   "sourceSHA256": "ca549a6079d3540ccb85d8380d90d933e2a21c9b51fa0b8d24c30070634fd2e2",
+   "publishedSHA256": "ca549a6079d3540ccb85d8380d90d933e2a21c9b51fa0b8d24c30070634fd2e2",
+   "replacements": {}
+  },
+  {
+   "file": "w3/logs/PRESTART_02_prep2_REFUSED_ram5p02.json",
+   "sourceSHA256": "e5e3a9a8233f9b6a8f7cf779aebde92f1479082f319016c21e3931618a375c52",
+   "publishedSHA256": "e5e3a9a8233f9b6a8f7cf779aebde92f1479082f319016c21e3931618a375c52",
+   "replacements": {}
+  },
+  {
+   "file": "w3/logs/PRESTART_03_prep2.json",
+   "sourceSHA256": "7d73624e51b47bf2fac44c0306a7298f022c4c4200280343fbda4bf00bfd70d5",
+   "publishedSHA256": "7d73624e51b47bf2fac44c0306a7298f022c4c4200280343fbda4bf00bfd70d5",
+   "replacements": {}
+  },
+  {
+   "file": "w3/prep2/W3_PREP2_CONTROLS.json",
+   "sourceSHA256": "c5649716190753fcfa86064cc6ec8a05d987fc02c0ed5171234bc26d297515e2",
+   "publishedSHA256": "c5649716190753fcfa86064cc6ec8a05d987fc02c0ed5171234bc26d297515e2",
+   "replacements": {}
+  },
+  {
+   "file": "w3/prep2/s_w3_prep2_run.m",
+   "sourceSHA256": "92c7a75d98d53238841dee418122db1b18f4b1268b347ef8a2e98d858a03cf7f",
+   "publishedSHA256": "b56b49701d0db33f73a0121cfbaa743f241389cbe1e7f3def4baee9500aafe95",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "w3/independent/W3_REPRODUCE_INDEPENDENT.json",
+   "sourceSHA256": "5a72312341650e459a44725d37c99e0c01df58dde74074b3c3765f74f330978b",
+   "publishedSHA256": "5a72312341650e459a44725d37c99e0c01df58dde74074b3c3765f74f330978b",
+   "replacements": {}
+  },
+  {
+   "file": "w3/independent/W3_DESIGN_INDEPENDENT.json",
+   "sourceSHA256": "882bb7aab763193e6a1022102b348e93755bff0c915a8c34e390c385a58187fb",
+   "publishedSHA256": "882bb7aab763193e6a1022102b348e93755bff0c915a8c34e390c385a58187fb",
+   "replacements": {}
+  },
+  {
+   "file": "w3/independent/W3_CANDIDATES_CLEARANCE.json",
+   "sourceSHA256": "4a7311567bcf506a78a5ef24e54074b4d5351247ddd8ca557ec03565a1de30ea",
+   "publishedSHA256": "4a7311567bcf506a78a5ef24e54074b4d5351247ddd8ca557ec03565a1de30ea",
+   "replacements": {}
+  },
+  {
+   "file": "w3/selftests/W3_BINDING_SELFTEST.json",
+   "sourceSHA256": "d7e398e56e0b6eba21746770b6aa9b4201668c0f45dcbd9eb55261845063eea2",
+   "publishedSHA256": "d7e398e56e0b6eba21746770b6aa9b4201668c0f45dcbd9eb55261845063eea2",
+   "replacements": {}
+  },
+  {
+   "file": "w3/selftests/W3_GATES_SELFTEST.json",
+   "sourceSHA256": "0a2948302e585c1b79d0158c290e0af7e9c6e30d6edddb1565f789a77041fed3",
+   "publishedSHA256": "0a2948302e585c1b79d0158c290e0af7e9c6e30d6edddb1565f789a77041fed3",
+   "replacements": {}
+  },
+  {
+   "file": "w3/prep1/s_w3_prep1.log",
+   "sourceSHA256": "d00568d32c1acf9a06b67b2b3827937717894a62cc9ac050eb68867e8f2dbac8",
+   "publishedSHA256": "f8dea721bc56adc5f5bc43ebab60259780ea89542b6bcbdc928ca2fac6aeb300",
+   "replacements": {}
+  },
+  {
+   "file": "w3/prep2/s_w3_prep2.log",
+   "sourceSHA256": "9e67f4fa87e5618753c47b24411205e914ec5d2711fb7f84c8d1d2dd3e0d95ab",
+   "publishedSHA256": "a0e4b1b8c9630806728b05980d9a2b92efade4c9bcf1ba499517e69a059d0a09",
+   "replacements": {}
+  }
+ ]
+}

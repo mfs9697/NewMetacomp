@@ -1,0 +1,125 @@
+{
+  "arm": "E2",
+  "head": "e3569259efc0a8836b94a1ff61e1ced41b360ba8",
+  "readinessSHA256": "66c6bca01e56ed7aff65c843877bb497faf0b3f131d86d4d7b36a2d8546ecde5",
+  "exception": "",
+  "armPass": false,
+  "armStage": "HOLD_KINKED_PROTECTED_MESH_JOIN",
+  "wall_s": 8.8558348,
+  "memoryBefore_GiB": 8.68746566772461,
+  "memoryAfter_GiB": 8.4852142333984375,
+  "peakWorkingSet_GiB": 0.97352981567382812,
+  "generateMeshMethodCalls": 1,
+  "generateMeshMethodRows": [
+    "EquationModel.generateMesh"
+  ],
+  "generateMeshRegexTotal": 6,
+  "decsg": 1,
+  "geometryFromEdges": 1,
+  "solverFunctions": 0,
+  "physicalSolves": 0,
+  "rows": [
+    {
+      "FunctionName": "g2_lp2b2v2c_exterior_mesh",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2c\\g2_lp2b2v2c_exterior_mesh.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "g2_kinked_regular_block",
+      "FileName": "<repo>\\matlab\\g2\\g2_kinked_regular_block.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "g2_lp2b2v2c_join",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2c\\g2_lp2b2v2c_join.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "main_m1i_increment_ring_geometry_only",
+      "FileName": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "g2_lp2b2v2c_ring_subdivide_v2",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2c\\g2_lp2b2v2c_ring_subdivide_v2.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "main_m1i_increment_ring_geometry_only>@(x)isnumeric(x)&&size(x,2)==2&&size(x,1)>=2&&all(isfinite(x(:)))",
+      "FileName": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+      "Type": "M-anonymous-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "main_m1i_increment_ring_geometry_only>@(x)isnumeric(x)&&isscalar(x)&&isfinite(x)&&x>0",
+      "FileName": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+      "Type": "M-anonymous-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "main_m1i_increment_ring_geometry_only>@(x)isnumeric(x)&&isscalar(x)&&isfinite(x)&&abs(x)<=90",
+      "FileName": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+      "Type": "M-anonymous-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "main_m1i_increment_ring_geometry_only>@(x)islogical(x)&&isscalar(x)",
+      "FileName": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+      "Type": "M-anonymous-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "g2_lp2b2v2c_ring_subdivide_v2>faceAreas",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2c\\g2_lp2b2v2c_ring_subdivide_v2.m",
+      "Type": "M-subfunction",
+      "NumCalls": 2
+    },
+    {
+      "FunctionName": "main_m1i_increment_ring_geometry_only>@(v)min(1,max(-1,v))",
+      "FileName": "<repo>\\matlab\\g2\\vendor_p010_a14d8872\\main_m1i_increment_ring_geometry_only.m",
+      "Type": "M-anonymous-function",
+      "NumCalls": 3
+    },
+    {
+      "FunctionName": "decsg",
+      "FileName": "<matlabroot>\\toolbox\\shared\\pdelib\\decsg.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "FESolverUtilities.generateMeshFacettedAnalytic>projectEdgeNodesToCurves",
+      "FileName": "<matlabroot>\\toolbox\\pde\\+pde\\+internal\\@FESolverUtilities\\generateMeshFacettedAnalytic.m",
+      "Type": "M-subfunction",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "EquationModel.geometryFromEdges",
+      "FileName": "<matlabroot>\\toolbox\\pde\\+pde\\@EquationModel\\geometryFromEdges.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "FESolverUtilities.generateMeshFacettedAnalytic",
+      "FileName": "<matlabroot>\\toolbox\\pde\\+pde\\+internal\\@FESolverUtilities\\generateMeshFacettedAnalytic.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "EquationModel.generateMesh",
+      "FileName": "<matlabroot>\\toolbox\\pde\\+pde\\@EquationModel\\generateMesh.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "EquationModel.generateMesh>getValidLocalSizes",
+      "FileName": "<matlabroot>\\toolbox\\pde\\+pde\\@EquationModel\\generateMesh.m",
+      "Type": "M-nested-function",
+      "NumCalls": 3
+    }
+  ]
+}

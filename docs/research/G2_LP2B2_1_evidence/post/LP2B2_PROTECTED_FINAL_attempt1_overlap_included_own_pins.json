@@ -1,0 +1,132 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.v1",
+ "lp2b1s11CheckerExit": 0,
+ "lp2b1s11CheckerStdout": "918 True | s10 subchecks True | 16 True {'local': True, 'offDevice': True} | wp1 True | s11 pins 36 True new 11 | union 945 fdeb3831d071 | absent False | removable True FAIL",
+ "lp2b1s11Subchecks": {
+  "lp2b1s10Subchecks": true,
+  "union918": true,
+  "s10CampaignOutputs16": true,
+  "s10CampaignArchives": true,
+  "wp1Outputs7": true,
+  "s11Pins": true,
+  "union945Unchanged": true,
+  "noOverlap": true,
+  "readinessArchiveCopies": true,
+  "removable": true,
+  "absencePatternPostCampaign": true
+ },
+ "lp2b1s11OverallFlagReadinessOnly": false,
+ "lp2b1s11Absence": {
+  "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1": false,
+  "outputs/g2_lp2b1_s11_receipts/G2-LP2B1-S11-001": false,
+  "matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_GO.json": true,
+  "outputs/LP2B1S11_CAMPAIGN.json": false,
+  "outputs/g2_lp2b1_s11_v1": false,
+  "outputs/g2_lp2b1_s11_receipts": false
+ },
+ "union945Files": 945,
+ "union945ManifestSHA256": "fdeb3831d07191f9dff837bad932ec85633e10951b38269070c6d601a63e0541",
+ "union945RebuiltEqualsChecker": true,
+ "s11CampaignOutputs": 16,
+ "s11CampaignOutputsEqualRecord": true,
+ "s11CampaignOutputsChanged": [],
+ "s11CampaignOutputsDisjointFrom945": true,
+ "s11CampaignArchiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "69ea84ca4f0a0ad739938be885afce939aa172f987ec22d7034f0eee6569b07f",
+   "shaOK": true,
+   "members": 167,
+   "memberBytesEqualRecord": true,
+   "outputsEqualMemberBytes": true,
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "69ea84ca4f0a0ad739938be885afce939aa172f987ec22d7034f0eee6569b07f",
+   "shaOK": true,
+   "members": 167,
+   "memberBytesEqualRecord": true,
+   "outputsEqualMemberBytes": true,
+   "pass": true
+  }
+ },
+ "supplementDocuments": 13,
+ "supplementDocumentsEqualRecord": true,
+ "supplementArchiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "245a48e7291b22e373f984e5e01ac8ca7c8108cc849866b1a4bda167a19af698",
+   "shaOK": true,
+   "members": 16,
+   "memberBytesEqualRecord": true,
+   "outputsEqualMemberBytes": true,
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "245a48e7291b22e373f984e5e01ac8ca7c8108cc849866b1a4bda167a19af698",
+   "shaOK": true,
+   "members": 16,
+   "memberBytesEqualRecord": true,
+   "outputsEqualMemberBytes": true,
+   "pass": true
+  }
+ },
+ "supplementDocumentsNewToUnion": 13,
+ "b2PinnedFiles": 28,
+ "b2PinnedUnchanged": true,
+ "b2PinnedChanged": [],
+ "b2PinsNewToUnion": 27,
+ "b2PinsNew": [
+  "matlab/g2/G2_MATERIAL_POLICY_v1.json",
+  "matlab/g2/g2_kink_admissibility.m",
+  "matlab/g2/g2_kinked_mesh_auditor.m",
+  "matlab/g2/g2_kinked_regular_block.m",
+  "matlab/g2/g2_lp0_clearance.m",
+  "matlab/g2/g2_lp0_phase_audit.m",
+  "matlab/g2/lp2a2/g2_lp2a2_exterior_mesh.m",
+  "matlab/g2/lp2a2/g2_lp2a2_join.m",
+  "matlab/g2/lp2a3/g2_lp2a3_guard.m",
+  "matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_POLICY_v1.json",
+  "matlab/g2/lp2b2/g2_lp2b2_cad.m",
+  "matlab/g2/lp2b2/g2_lp2b2_checks.m",
+  "matlab/g2/lp2b2/g2_lp2b2_design.m",
+  "matlab/g2/lp2b2/g2_lp2b2_envelope.m",
+  "matlab/g2/lp2b2/g2_lp2b2_envq.m",
+  "matlab/g2/lp2b2/g2_lp2b2_exterior_mesh.m",
+  "matlab/g2/lp2b2/g2_lp2b2_freeze.m",
+  "matlab/g2/lp2b2/g2_lp2b2_join.m",
+  "matlab/g2/lp2b2/g2_lp2b2_phase_audit.m",
+  "matlab/g2/lp2b2/g2_lp2b2_pilot.m",
+  "matlab/g2/lp2b2/g2_lp2b2_tests.m",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/H_S12_poly.f64",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft1_S12_poly.f64",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft2_S12_poly.f64",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/stiff13_S12_poly.f64",
+  "scripts/g2/lp2b2/lp2b2_derive_sources.py"
+ ],
+ "unionFiles": 1001,
+ "unionManifestSHA256": "6833452ecc88c29b924ba1c3aa9cee86b6b5cb714e67d7da149d08a30ae0cdae",
+ "unionFormula": "set union of the accepted 945, the 16 LP2-B1-S11 campaign outputs, the 13 supplementary closure documents and the LP2-B2.1 preregistration pins",
+ "b2Roots": [
+  "g2_lp2b2_1_v1"
+ ],
+ "overlapWithProtected": [
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/H_S12_poly.f64",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft1_S12_poly.f64",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft2_S12_poly.f64",
+  "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/stiff13_S12_poly.f64"
+ ],
+ "goFiles": [],
+ "backupLocal": true,
+ "offDeviceDriveType": 2,
+ "offDeviceRemovable": true,
+ "pass": false,
+ "previousUnionManifestSHA256": "138def80855c2c331f618ea8065e95c8ce95e1008d366ffd02d06f887d0be202",
+ "previousUnionFiles": 974,
+ "unionContainsPrevious": true,
+ "unchangedSincePrevious": false
+}

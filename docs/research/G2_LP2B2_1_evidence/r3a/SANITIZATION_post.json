@@ -1,0 +1,13 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r3a",
+ "phase": "post",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "post/R3A_ARCHIVE_RECORD.json",
+   "sourceSHA256": "36c2a2d9322c749fe2ea8dca53bef5c6f5f98248c7a8c89fdd793b4ba0e0265e",
+   "publishedSHA256": "36c2a2d9322c749fe2ea8dca53bef5c6f5f98248c7a8c89fdd793b4ba0e0265e",
+   "replacements": {}
+  }
+ ]
+}

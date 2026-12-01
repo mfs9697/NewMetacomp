@@ -1,0 +1,416 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3InputContract.v1",
+ "status": "FROZEN_PROSPECTIVE",
+ "purpose": "the actual mesher options and CAD of every W3 arm are bound to THIS separately frozen contract, never to a field undefined in the CAD-only record",
+ "cadSummaryFields": [
+  "cadEdges",
+  "cadVertices",
+  "cadFaces",
+  "cadPolygonSignedArea",
+  "faceIDs",
+  "hedgeEdges",
+  "holeEdgeIDs",
+  "ringEdgeIDs",
+  "hface",
+  "envelopeProbe",
+  "seedsPerSegment",
+  "holeHedge_mm",
+  "ringHedge_mm"
+ ],
+ "subdivisionFields": [
+  "pass",
+  "checks",
+  "subArcs",
+  "breakpointMismatch_mm",
+  "matches",
+  "faceAreas_mm2",
+  "parentOrdered"
+ ],
+ "meshOnlySummaryFields": [
+  "PDEToolboxVersion",
+  "channelHalfWidth_mm",
+  "controls",
+  "lipCADEdges",
+  "lipInteriorNodesPerSegment",
+  "lipMaxStationGap_mm",
+  "lipNodesPerBank",
+  "lipOffsetMaxDistance_mm",
+  "lipPairs",
+  "lipStationMismatch_mm",
+  "nativeMeshingSeconds",
+  "nativeNodes",
+  "nativeT3",
+  "pairCollapseResidual_mm",
+  "pairStationResidual_mm",
+  "rimChord_mm",
+  "rimNodeCount",
+  "rimRadius_mm",
+  "rimVertexMaxDeviation_mm",
+  "seedMaxDeviation_mm"
+ ],
+ "cadRecordFields": [
+  "checks",
+  "crossingVertexDeviation_mm",
+  "droppedLength_mm",
+  "droppedPieces",
+  "envelopeFaceArea_mm2",
+  "envelopeMinusRingDisk_mm2",
+  "faceArea_mm2",
+  "failed",
+  "minNewEdge_mm",
+  "pass",
+  "pieces",
+  "ringAnalyticArea_mm2",
+  "ringDisksInsideEnvelope",
+  "solidArea_mm2"
+ ],
+ "controlFields": [
+  "Hmin_mm",
+  "Hmax_mm",
+  "Hgrad",
+  "lipHedge_mm",
+  "guideHface_mm",
+  "rimHedge_mm",
+  "tipGuideRadius_mm",
+  "tipGuideHface_mm",
+  "envelopeHface_mm",
+  "envelopeBuffer_mm",
+  "envelopeRadii_mm"
+ ],
+ "plannedControls": {
+  "Hmin_mm": 0.12,
+  "Hmax_mm": 6,
+  "Hgrad": 1.1,
+  "lipHedge_mm": 0.45,
+  "guideHface_mm": 1.5,
+  "rimHedge_mm": 0.3238466505609589,
+  "tipGuideRadius_mm": [],
+  "tipGuideHface_mm": 1.5,
+  "envelopeHface_mm": 1.5,
+  "envelopeBuffer_mm": [
+   0,
+   1
+  ],
+  "envelopeRadii_mm": [
+   15,
+   20.05
+  ]
+ },
+ "plannedSummary": {
+  "ringHedge_mm": 1.75,
+  "holeHedge_mm": 0.31,
+  "seedSpacing_mm": 0.4,
+  "hface": {
+   "rings": 1.5,
+   "envelope": 1.5
+  },
+  "cadFaces": 5,
+  "hedgeEdges.rings": [
+   76,
+   76,
+   76
+  ],
+  "hedgeEdges.holes": [
+   152,
+   152,
+   152
+  ],
+  "hedgeEdges.rim": 64
+ },
+ "plannedMeshSummary": {
+  "channelHalfWidth_mm": 0.02,
+  "rimRadius_mm": 3.3,
+  "rimChord_mm": 0.3238466505609589
+ },
+ "plannedSubdivision": {
+  "ring": {
+   "subArcs": [
+    76,
+    76,
+    76
+   ]
+  },
+  "hole": {
+   "subArcs": [
+    152,
+    152,
+    152
+   ]
+  },
+  "breakpointMismatchMax_mm": 1e-12
+ },
+ "protectedGeometry": {
+  "coreRadius_mm": 3.0,
+  "collarRadius_mm": 3.3,
+  "blockElements": 2916,
+  "qAnnuli_mm": [
+   [
+    0.4,
+    2.6
+   ],
+   [
+    0.2,
+    1
+   ],
+   [
+    0.4,
+    1.6
+   ],
+   [
+    0.8,
+    2.6
+   ],
+   [
+    1.2,
+    2.4
+   ]
+  ],
+  "qActiveParents": 2443,
+  "tipSideBuffer_mm": 0,
+  "ringSideBuffer_mm": 1
+ },
+ "expectedAccounting": {
+  "cad": {
+   "generateMeshMethodCalls": 0,
+   "generateMeshRegexTotal": 0,
+   "decsg": 1,
+   "geometryFromEdges": 1,
+   "solverFunctions": 0,
+   "physicalSolves": 0
+  },
+  "mesh": {
+   "generateMeshMethodCalls": 1,
+   "decsg": 1,
+   "geometryFromEdges": 1,
+   "solverFunctions": 0,
+   "physicalSolves": 0
+  }
+ },
+ "solverFunctions": [
+  "g2_m4b_sif_partial",
+  "g2_t6_elasticity",
+  "g2_t6_elasticity_phase",
+  "g2_sif_interaction",
+  "g2_sif_cod",
+  "g2_sif_cod_banks",
+  "g2_lp1_admit_state",
+  "g2_material_sif_on_mesh",
+  "g2_trajectory_sif_on_mesh"
+ ],
+ "cases": {
+  "H": {
+   "stateSHA256": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+   "terminalSHA256": "5dfc398f5ecf4881c9177d0f0be775331f7a475ea124e2f7acc255ceb038d197",
+   "envelope": {
+    "tip_mm": [
+     118.41326101517032,
+     70.16742796998204
+    ],
+    "centre_mm": [
+     152.4,
+     69.85
+    ],
+    "r1_mm": 15,
+    "r2_mm": 20.05,
+    "buffers_mm": [
+     0,
+     1
+    ]
+   },
+   "parentPolygons": {
+    "ring1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/H_ring1.f64",
+     "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+    },
+    "ring2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/H_ring2.f64",
+     "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+    },
+    "ring3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/H_ring3.f64",
+     "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+    },
+    "hole1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/H_hole1.f64",
+     "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+    },
+    "hole2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/H_hole2.f64",
+     "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+    },
+    "hole3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/H_hole3.f64",
+     "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+    }
+   },
+   "s12Polyline": {
+    "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/H_S12_poly.f64",
+    "sha256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b"
+   }
+  },
+  "stiff13": {
+   "stateSHA256": "dfe386d5a48f0421489715a2b050b8dda960c5535c8b6c53151441107160599f",
+   "terminalSHA256": "26dd99bdca58f8096fbc462ca84b78b612c4401387be72542bb13c413c36ac07",
+   "envelope": {
+    "tip_mm": [
+     118.36404023088942,
+     70.24276852840778
+    ],
+    "centre_mm": [
+     152.4,
+     69.85
+    ],
+    "r1_mm": 15,
+    "r2_mm": 20.05,
+    "buffers_mm": [
+     0,
+     1
+    ]
+   },
+   "parentPolygons": {
+    "ring1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/stiff13_ring1.f64",
+     "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+    },
+    "ring2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/stiff13_ring2.f64",
+     "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+    },
+    "ring3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/stiff13_ring3.f64",
+     "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+    },
+    "hole1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/stiff13_hole1.f64",
+     "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+    },
+    "hole2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/stiff13_hole2.f64",
+     "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+    },
+    "hole3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/stiff13_hole3.f64",
+     "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+    }
+   },
+   "s12Polyline": {
+    "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/stiff13_S12_poly.f64",
+    "sha256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b"
+   }
+  },
+  "soft2": {
+   "stateSHA256": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+   "terminalSHA256": "1866fee8fdd3fd576d72fd28b082f73d16e76b837103a5846b5520e982d55dc1",
+   "envelope": {
+    "tip_mm": [
+     118.74660097116804,
+     70.03276762451665
+    ],
+    "centre_mm": [
+     152.4,
+     69.85
+    ],
+    "r1_mm": 15,
+    "r2_mm": 20.05,
+    "buffers_mm": [
+     0,
+     1
+    ]
+   },
+   "parentPolygons": {
+    "ring1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft2_ring1.f64",
+     "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+    },
+    "ring2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft2_ring2.f64",
+     "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+    },
+    "ring3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft2_ring3.f64",
+     "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+    },
+    "hole1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft2_hole1.f64",
+     "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+    },
+    "hole2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft2_hole2.f64",
+     "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+    },
+    "hole3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft2_hole3.f64",
+     "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+    }
+   },
+   "s12Polyline": {
+    "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft2_S12_poly.f64",
+    "sha256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c"
+   }
+  },
+  "soft1": {
+   "stateSHA256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+   "terminalSHA256": "5f8ee80e44be22af5b327ac1df51bbb3d2691bd5c1905aafc39d96268cfad635",
+   "envelope": {
+    "tip_mm": [
+     118.15878234437274,
+     70.18966482659393
+    ],
+    "centre_mm": [
+     152.4,
+     69.85
+    ],
+    "r1_mm": 15,
+    "r2_mm": 20.05,
+    "buffers_mm": [
+     0,
+     1
+    ]
+   },
+   "parentPolygons": {
+    "ring1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft1_ring1.f64",
+     "sha256": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199"
+    },
+    "ring2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft1_ring2.f64",
+     "sha256": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae"
+    },
+    "ring3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft1_ring3.f64",
+     "sha256": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3"
+    },
+    "hole1": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft1_hole1.f64",
+     "sha256": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e"
+    },
+    "hole2": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft1_hole2.f64",
+     "sha256": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2"
+    },
+    "hole3": {
+     "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft1_hole3.f64",
+     "sha256": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+    }
+   },
+   "s12Polyline": {
+    "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/export/soft1_S12_poly.f64",
+    "sha256": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe"
+   }
+  }
+ },
+ "sources": {
+  "spec": {
+   "path": "matlab/g2/lp2b2w3/G2_LP2B2_1_W3_PREP_SPEC.json",
+   "sha256": "3ef571463250b80d241b219f7d9fdfdfc5b65b3843f7ae5161e9b9df305f76c5"
+  },
+  "analysis": {
+   "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/W3_ANALYSIS.json",
+   "sha256": "9bd8f75d5717b683edd7c1a3ed5917d5839fabc0f6c8d514cb5b3a3fa9cb2244"
+  },
+  "e4ArmControls": {
+   "path": "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/ARM.json",
+   "sha256": "b66be2ba31f2b75031812c64dfa6578723068efabac3af1e8a49e703949642e0"
+  }
+ }
+}

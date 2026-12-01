@@ -1,0 +1,1186 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E4Analysis.v1",
+ "E4": {
+  "T3": 29182,
+  "minAngle_deg": 23.98247227762992,
+  "maxRatioExterior": 1.5302865585479706,
+  "exteriorAbove1.4": 26,
+  "exteriorAbove1.5": 1,
+  "exteriorAbove1.6": 0,
+  "exteriorAbove1.7": 0,
+  "exteriorAbove1.8": 0,
+  "nearHole3mm": {
+   "T3": 4995,
+   "maxRatio": 1.3521069423758663,
+   "minAngle_deg": 38.5218893341267,
+   "meanLongestEdge_mm": 0.4627273026004196
+  },
+  "regions": {
+   "block": {
+    "pairs": 4314,
+    "max": 1.5918285508614969,
+    "above1.4": 94,
+    "above1.5": 6,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "farExterior": {
+    "pairs": 24531,
+    "max": 1.4995465272673478,
+    "above1.4": 10,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "nearTip": {
+    "pairs": 3813,
+    "max": 1.4423344891160648,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "ringZone": {
+    "pairs": 4851,
+    "max": 1.3868070728289463,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_0_2mm": {
+    "pairs": 2428,
+    "max": 1.391183897135791,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_10_15mm": {
+    "pairs": 500,
+    "max": 1.5302865585479706,
+    "above1.4": 3,
+    "above1.5": 1,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_2_4mm": {
+    "pairs": 1280,
+    "max": 1.3180281700481649,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_4_6mm": {
+    "pairs": 768,
+    "max": 1.457421897358583,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_6_8mm": {
+    "pairs": 455,
+    "max": 1.4902285216833895,
+    "above1.4": 5,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_8_10mm": {
+    "pairs": 271,
+    "max": 1.4922716457376384,
+    "above1.4": 4,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   }
+  },
+  "wakeQuantiles_q50_q90_q99_max": {
+   "wake_0_2mm": [
+    1.035971068079291,
+    1.202972030668151,
+    1.3135789722282738,
+    1.391183897135791
+   ],
+   "wake_2_4mm": [
+    1.0226516230206797,
+    1.1105749111220893,
+    1.2528361396915904,
+    1.3180281700481649
+   ],
+   "wake_4_6mm": [
+    1.050267277510828,
+    1.1805191365487784,
+    1.3069609684551566,
+    1.457421897358583
+   ],
+   "wake_6_8mm": [
+    1.0522348347576043,
+    1.2059768751775708,
+    1.4003880898853254,
+    1.4902285216833895
+   ],
+   "wake_8_10mm": [
+    1.0479534782872455,
+    1.2310946365339335,
+    1.4321136281508555,
+    1.4922716457376384
+   ],
+   "wake_10_15mm": [
+    1.0341599514289435,
+    1.1161461439201577,
+    1.3595410331678535,
+    1.5302865585479706
+   ]
+  },
+  "ratioHistogramExterior": {
+   "1.00-1.05": 25568,
+   "1.05-1.10": 7516,
+   "1.10-1.15": 2946,
+   "1.15-1.20": 1562,
+   "1.20-1.25": 749,
+   "1.25-1.30": 324,
+   "1.30-1.35": 157,
+   "1.35-1.40": 49,
+   "1.40-1.45": 16,
+   "1.45-1.50": 9,
+   "1.50-1.55": 1,
+   "1.55-1.60": 0,
+   "1.60-1.65": 0,
+   "1.65-1.70": 0,
+   "1.70-1.75": 0,
+   "1.75-1.80": 0,
+   "1.80-1.85": 0,
+   "1.85-1.90": 0
+  },
+  "top": [
+   {
+    "ratio": 1.5302865585479706,
+    "midpoint_mm": [
+     92.44531933115019,
+     41.573609967075285
+    ],
+    "distPolyline_mm": 12.575872755407067,
+    "region": "wake_10_15mm"
+   },
+   {
+    "ratio": 1.4995465272673478,
+    "midpoint_mm": [
+     192.44379521409974,
+     56.128045807500996
+    ],
+    "distPolyline_mm": 77.00673832253527,
+    "region": "farExterior"
+   },
+   {
+    "ratio": 1.4922716457376384,
+    "midpoint_mm": [
+     92.81959004168024,
+     32.22375261805618
+    ],
+    "distPolyline_mm": 9.979152246527129,
+    "region": "wake_8_10mm"
+   }
+  ],
+  "polygons": {
+   "ring": [
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893703,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.7931012206532,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 1.4210854715202004e-14,
+     "bitwiseParent": false
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893714,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.79310122065,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 2.842170943040401e-14,
+     "bitwiseParent": false
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893714,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.7931012206554,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 2.842170943040401e-14,
+     "bitwiseParent": false
+    }
+   ],
+   "hole": [
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248934,
+     "parentNodes": 152,
+     "maxComponentDiffToParent_mm": 1.4210854715202004e-14,
+     "bitwiseParent": false
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248389,
+     "parentNodes": 152,
+     "maxComponentDiffToParent_mm": 1.4210854715202004e-14,
+     "bitwiseParent": false
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249298,
+     "parentNodes": 152,
+     "maxComponentDiffToParent_mm": 2.842170943040401e-14,
+     "bitwiseParent": false
+    }
+   ]
+  },
+  "areas": {
+   "ring1": {
+    "ownedArea_mm2": 1012.1525285981617,
+    "polygonAnnulus_mm2": 1012.1525285981638,
+    "parentAnnulus_mm2": 1012.1525285981616,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64057262248934,
+    "parentVoid_mm2": 126.64057262249025,
+    "exactCircle_mm2": 126.67686977437442
+   },
+   "ring2": {
+    "ownedArea_mm2": 1012.1525285981617,
+    "polygonAnnulus_mm2": 1012.1525285981661,
+    "parentAnnulus_mm2": 1012.1525285981679,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64057262248389,
+    "parentVoid_mm2": 126.64057262248207,
+    "exactCircle_mm2": 126.67686977437442
+   },
+   "ring3": {
+    "ownedArea_mm2": 1012.1525285981618,
+    "polygonAnnulus_mm2": 1012.1525285981625,
+    "parentAnnulus_mm2": 1012.1525285981588,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64057262249298,
+    "parentVoid_mm2": 126.64057262249662,
+    "exactCircle_mm2": 126.67686977437442
+   }
+  },
+  "matrixArea_mm2": 99809.22069633803,
+  "meshArea_mm2": 102845.67828213252
+ },
+ "E3": {
+  "T3": 31060,
+  "minAngle_deg": 23.98247227762992,
+  "maxRatioExterior": 1.677775269221632,
+  "exteriorAbove1.4": 29,
+  "exteriorAbove1.5": 7,
+  "exteriorAbove1.6": 2,
+  "exteriorAbove1.7": 0,
+  "exteriorAbove1.8": 0,
+  "nearHole3mm": {
+   "T3": 6777,
+   "maxRatio": 1.465588208477643,
+   "minAngle_deg": 35.50732589888363,
+   "meanLongestEdge_mm": 0.3985264611554071
+  },
+  "regions": {
+   "block": {
+    "pairs": 4314,
+    "max": 1.5918285508614969,
+    "above1.4": 94,
+    "above1.5": 6,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "farExterior": {
+    "pairs": 27325,
+    "max": 1.545228299893107,
+    "above1.4": 11,
+    "above1.5": 1,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "nearTip": {
+    "pairs": 3811,
+    "max": 1.5059426578062753,
+    "above1.4": 2,
+    "above1.5": 1,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "ringZone": {
+    "pairs": 4851,
+    "max": 1.3868066578320832,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_0_2mm": {
+    "pairs": 2428,
+    "max": 1.3911832721281019,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_10_15mm": {
+    "pairs": 513,
+    "max": 1.6593376716022892,
+    "above1.4": 6,
+    "above1.5": 4,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_2_4mm": {
+    "pairs": 1280,
+    "max": 1.3216411346957113,
+    "above1.4": 0,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_4_6mm": {
+    "pairs": 769,
+    "max": 1.4573454129429677,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_6_8mm": {
+    "pairs": 456,
+    "max": 1.4817896602632759,
+    "above1.4": 5,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_8_10mm": {
+    "pairs": 275,
+    "max": 1.677775269221632,
+    "above1.4": 3,
+    "above1.5": 1,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   }
+  },
+  "wakeQuantiles_q50_q90_q99_max": {
+   "wake_0_2mm": [
+    1.0358326461318879,
+    1.2029720306682055,
+    1.3135789701307703,
+    1.3911832721281019
+   ],
+   "wake_2_4mm": [
+    1.0222422360777936,
+    1.1083336731464375,
+    1.254709071988653,
+    1.3216411346957113
+   ],
+   "wake_4_6mm": [
+    1.0478817198530386,
+    1.179239696057516,
+    1.3246837375855505,
+    1.4573454129429677
+   ],
+   "wake_6_8mm": [
+    1.058971292638843,
+    1.2067670140473081,
+    1.407525183900378,
+    1.4817896602632759
+   ],
+   "wake_8_10mm": [
+    1.0447707606753867,
+    1.2069675595968004,
+    1.408635451419266,
+    1.677775269221632
+   ],
+   "wake_10_15mm": [
+    1.0357372710645572,
+    1.122149636359211,
+    1.4441035130588977,
+    1.6593376716022892
+   ]
+  },
+  "ratioHistogramExterior": {
+   "1.00-1.05": 26591,
+   "1.05-1.10": 8202,
+   "1.10-1.15": 3802,
+   "1.15-1.20": 1699,
+   "1.20-1.25": 738,
+   "1.25-1.30": 415,
+   "1.30-1.35": 188,
+   "1.35-1.40": 44,
+   "1.40-1.45": 12,
+   "1.45-1.50": 10,
+   "1.50-1.55": 4,
+   "1.55-1.60": 1,
+   "1.60-1.65": 0,
+   "1.65-1.70": 2,
+   "1.70-1.75": 0,
+   "1.75-1.80": 0,
+   "1.80-1.85": 0,
+   "1.85-1.90": 0
+  },
+  "top": [
+   {
+    "ratio": 1.677775269221632,
+    "midpoint_mm": [
+     93.86513294050599,
+     35.47909655747978
+    ],
+    "distPolyline_mm": 9.659987148088298,
+    "region": "wake_8_10mm"
+   },
+   {
+    "ratio": 1.6593376716022892,
+    "midpoint_mm": [
+     93.13314076547177,
+     33.884990589344795
+    ],
+    "distPolyline_mm": 10.030275483559935,
+    "region": "wake_10_15mm"
+   },
+   {
+    "ratio": 1.5710799787449794,
+    "midpoint_mm": [
+     93.65853063026461,
+     37.02184151743589
+    ],
+    "distPolyline_mm": 10.239729872992461,
+    "region": "wake_10_15mm"
+   }
+  ],
+  "polygons": {
+   "ring": [
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893703,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.7931012206532,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 1.4210854715202004e-14,
+     "bitwiseParent": false
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893714,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.79310122065,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 2.842170943040401e-14,
+     "bitwiseParent": false
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893714,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.7931012206554,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 2.842170943040401e-14,
+     "bitwiseParent": false
+    }
+   ],
+   "hole": [
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115160102,
+      0.27293651120727597
+     ],
+     "polygonArea_mm2": 126.64246336524502,
+     "parentNodes": 152
+    },
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115160102,
+      0.27293651120727597
+     ],
+     "polygonArea_mm2": 126.64246336525866,
+     "parentNodes": 152
+    },
+    {
+     "nodes": 156,
+     "segmentsPerQuadrant": [
+      39,
+      39,
+      39,
+      39
+     ],
+     "chord_mm": [
+      0.23618420115161107,
+      0.27293651120727597
+     ],
+     "polygonArea_mm2": 126.64246336524229,
+     "parentNodes": 152
+    }
+   ]
+  },
+  "areas": {
+   "ring1": {
+    "ownedArea_mm2": 1012.1506378554034,
+    "polygonAnnulus_mm2": 1012.1506378554081,
+    "parentAnnulus_mm2": 1012.1525285981616,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64246336524502,
+    "parentVoid_mm2": 126.64057262249025,
+    "exactCircle_mm2": 126.67686977437442
+   },
+   "ring2": {
+    "ownedArea_mm2": 1012.1506378554034,
+    "polygonAnnulus_mm2": 1012.1506378553913,
+    "parentAnnulus_mm2": 1012.1525285981679,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64246336525866,
+    "parentVoid_mm2": 126.64057262248207,
+    "exactCircle_mm2": 126.67686977437442
+   },
+   "ring3": {
+    "ownedArea_mm2": 1012.1506378554035,
+    "polygonAnnulus_mm2": 1012.1506378554132,
+    "parentAnnulus_mm2": 1012.1525285981588,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64246336524229,
+    "parentVoid_mm2": 126.64057262249662,
+    "exactCircle_mm2": 126.67686977437442
+   }
+  },
+  "matrixArea_mm2": 99809.22069633804,
+  "meshArea_mm2": 102845.67260990423
+ },
+ "S11_soft1": {
+  "T3": 30561,
+  "minAngle_deg": 23.247398698222618,
+  "maxRatioExterior": 1.7641171511502325,
+  "exteriorAbove1.4": 50,
+  "exteriorAbove1.5": 12,
+  "exteriorAbove1.6": 4,
+  "exteriorAbove1.7": 2,
+  "exteriorAbove1.8": 0,
+  "nearHole3mm": {
+   "T3": 7175,
+   "maxRatio": 1.3748199984704015,
+   "minAngle_deg": 39.54635876988429,
+   "meanLongestEdge_mm": 0.3949333670031774
+  },
+  "regions": {
+   "block": {
+    "pairs": 4314,
+    "max": 1.5918285508614969,
+    "above1.4": 94,
+    "above1.5": 6,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "farExterior": {
+    "pairs": 27433,
+    "max": 1.5150325927391304,
+    "above1.4": 9,
+    "above1.5": 2,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "nearTip": {
+    "pairs": 3591,
+    "max": 1.443539439343828,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "ringZone": {
+    "pairs": 4988,
+    "max": 1.4100351484353169,
+    "above1.4": 1,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_0_2mm": {
+    "pairs": 2366,
+    "max": 1.4054298624068724,
+    "above1.4": 2,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_10_15mm": {
+    "pairs": 377,
+    "max": 1.5597806131103746,
+    "above1.4": 4,
+    "above1.5": 1,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_2_4mm": {
+    "pairs": 1090,
+    "max": 1.421161525593054,
+    "above1.4": 1,
+    "above1.5": 0,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_4_6mm": {
+    "pairs": 590,
+    "max": 1.5217050106110606,
+    "above1.4": 11,
+    "above1.5": 1,
+    "above1.6": 0,
+    "above1.7": 0,
+    "above1.8": 0
+   },
+   "wake_6_8mm": {
+    "pairs": 321,
+    "max": 1.7641171511502325,
+    "above1.4": 11,
+    "above1.5": 6,
+    "above1.6": 3,
+    "above1.7": 2,
+    "above1.8": 0
+   },
+   "wake_8_10mm": {
+    "pairs": 213,
+    "max": 1.6427389220192328,
+    "above1.4": 9,
+    "above1.5": 2,
+    "above1.6": 1,
+    "above1.7": 0,
+    "above1.8": 0
+   }
+  },
+  "wakeQuantiles_q50_q90_q99_max": {
+   "wake_0_2mm": [
+    1.0505756015036944,
+    1.1902448027067591,
+    1.3080617011023699,
+    1.4054298624068724
+   ],
+   "wake_2_4mm": [
+    1.0463723240033644,
+    1.1618146385701336,
+    1.2673093191880938,
+    1.421161525593054
+   ],
+   "wake_4_6mm": [
+    1.0641005289230392,
+    1.2194500896065334,
+    1.4265188848825083,
+    1.5217050106110606
+   ],
+   "wake_6_8mm": [
+    1.0883651228746898,
+    1.2951492539486995,
+    1.5177095210756448,
+    1.7641171511502325
+   ],
+   "wake_8_10mm": [
+    1.0690519963089242,
+    1.1936731545053803,
+    1.4754068394292128,
+    1.6427389220192328
+   ],
+   "wake_10_15mm": [
+    1.047896204093442,
+    1.127379122818573,
+    1.3925147360986165,
+    1.5597806131103746
+   ]
+  },
+  "ratioHistogramExterior": {
+   "1.00-1.05": 25847,
+   "1.05-1.10": 7770,
+   "1.10-1.15": 4353,
+   "1.15-1.20": 1656,
+   "1.20-1.25": 764,
+   "1.25-1.30": 360,
+   "1.30-1.35": 126,
+   "1.35-1.40": 43,
+   "1.40-1.45": 26,
+   "1.45-1.50": 12,
+   "1.50-1.55": 7,
+   "1.55-1.60": 1,
+   "1.60-1.65": 2,
+   "1.65-1.70": 0,
+   "1.70-1.75": 1,
+   "1.75-1.80": 1,
+   "1.80-1.85": 0,
+   "1.85-1.90": 0
+  },
+  "top": [
+   {
+    "ratio": 1.7641171511502325,
+    "midpoint_mm": [
+     111.20179658982852,
+     34.16885570993716
+    ],
+    "distPolyline_mm": 7.4653077967097685,
+    "region": "wake_6_8mm"
+   },
+   {
+    "ratio": 1.7435884073490726,
+    "midpoint_mm": [
+     110.70067195319228,
+     32.98375247438403
+    ],
+    "distPolyline_mm": 7.27189920886938,
+    "region": "wake_6_8mm"
+   },
+   {
+    "ratio": 1.6427389220192328,
+    "midpoint_mm": [
+     93.97963913439015,
+     31.710971154398298
+    ],
+    "distPolyline_mm": 8.735957946885962,
+    "region": "wake_8_10mm"
+   }
+  ],
+  "polygons": {
+   "ring": [
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.5496621968937068,
+      1.5955657297686825
+     ],
+     "polygonArea_mm2": 1138.7931012206518,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 0.0,
+     "bitwiseParent": true
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893714,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.79310122065,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 0.0,
+     "bitwiseParent": true
+    },
+    {
+     "nodes": 76,
+     "segmentsPerQuadrant": [
+      19,
+      19,
+      19,
+      19
+     ],
+     "chord_mm": [
+      1.549662196893714,
+      1.5955657297686774
+     ],
+     "polygonArea_mm2": 1138.7931012206554,
+     "parentNodes": 76,
+     "maxComponentDiffToParent_mm": 0.0,
+     "bitwiseParent": true
+    }
+   ],
+   "hole": [
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262249025,
+     "parentNodes": 152,
+     "maxComponentDiffToParent_mm": 0.0,
+     "bitwiseParent": true
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450206887,
+      0.2822361150919343
+     ],
+     "polygonArea_mm2": 126.64057262248207,
+     "parentNodes": 152,
+     "maxComponentDiffToParent_mm": 0.0,
+     "bitwiseParent": true
+    },
+    {
+     "nodes": 152,
+     "segmentsPerQuadrant": [
+      38,
+      38,
+      38,
+      38
+     ],
+     "chord_mm": [
+      0.23947527450210762,
+      0.28223611509195556
+     ],
+     "polygonArea_mm2": 126.64057262249662,
+     "parentNodes": 152,
+     "maxComponentDiffToParent_mm": 0.0,
+     "bitwiseParent": true
+    }
+   ]
+  },
+  "areas": {
+   "ring1": {
+    "ownedArea_mm2": 1012.1525285981617,
+    "polygonAnnulus_mm2": 1012.1525285981616,
+    "parentAnnulus_mm2": 1012.1525285981616,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64057262249025,
+    "parentVoid_mm2": 126.64057262249025,
+    "exactCircle_mm2": 126.67686977437442
+   },
+   "ring2": {
+    "ownedArea_mm2": 1012.1525285981617,
+    "polygonAnnulus_mm2": 1012.1525285981679,
+    "parentAnnulus_mm2": 1012.1525285981679,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64057262248207,
+    "parentVoid_mm2": 126.64057262248207,
+    "exactCircle_mm2": 126.67686977437442
+   },
+   "ring3": {
+    "ownedArea_mm2": 1012.1525285981616,
+    "polygonAnnulus_mm2": 1012.1525285981588,
+    "parentAnnulus_mm2": 1012.1525285981588,
+    "exactAnnulus_mm2": 1013.4149581949956,
+    "voidArea_mm2": 126.64057262249662,
+    "parentVoid_mm2": 126.64057262249662,
+    "exactCircle_mm2": 126.67686977437442
+   }
+  },
+  "matrixArea_mm2": 99809.22069633803,
+  "meshArea_mm2": 102845.67828213252
+ },
+ "cost": {
+  "E4": {
+   "T3": 29182,
+   "T6nodes": 59486,
+   "estimatedDOF": 118972,
+   "peakWorkingSet_GiB": 1.042144775390625,
+   "joinSeconds": 9.4494486,
+   "nativeMeshingSeconds": 3.8984808,
+   "driverWall_s": 32.2535198
+  },
+  "E3": {
+   "T3": 31060,
+   "T6nodes": 63254,
+   "estimatedDOF": 126508,
+   "peakWorkingSet_GiB": 1.01129150390625,
+   "joinSeconds": 7.4324098,
+   "nativeMeshingSeconds": 2.9273568,
+   "driverWall_s": 31.4661393
+  }
+ },
+ "quality": {
+  "E4": {
+   "T3": 29182,
+   "T3nodes": 15151,
+   "T6nodes": 59486,
+   "estimatedDOF": 118972,
+   "minAngle_deg": 23.982472277629892,
+   "maxNeighborRatio": 1.5918285508614969,
+   "euler": -2,
+   "boundaryLoops": 4,
+   "edges": 44335,
+   "boundaryEdges": 1124
+  },
+  "E3": {
+   "T3": 31060,
+   "T3nodes": 16096,
+   "T6nodes": 63254,
+   "estimatedDOF": 126508,
+   "minAngle_deg": 23.982472277629892,
+   "maxNeighborRatio": 1.677775269221632,
+   "euler": -2,
+   "boundaryLoops": 4,
+   "edges": 47158,
+   "boundaryEdges": 1136
+  }
+ },
+ "verifiers": {
+  "interface": {
+   "chords": [
+    76,
+    76,
+    76
+   ],
+   "maxComponentDiff_mm": [
+    1.4210854715202004e-14,
+    2.842170943040401e-14,
+    2.842170943040401e-14
+   ],
+   "bitwise": [
+    false,
+    false,
+    false
+   ]
+  },
+  "holes": {
+   "chords": [
+    152,
+    152,
+    152
+   ],
+   "maxComponentDiff_mm": [
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    2.842170943040401e-14
+   ],
+   "bitwise": [
+    false,
+    false,
+    false
+   ],
+   "midsideMax_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "preservation": {
+  "blockE4": {
+   "localMaxDiff_mm": 0.0,
+   "blockNodes": 1519
+  },
+  "integrationE4": {
+   "1.0": [
+    1111,
+    true
+   ],
+   "1.6": [
+    1885,
+    true
+   ],
+   "2.4": [
+    2530,
+    true
+   ],
+   "2.6": [
+    2659,
+    true
+   ]
+  },
+  "integrationE3": {
+   "1.0": [
+    1111,
+    true
+   ],
+   "1.6": [
+    1885,
+    true
+   ],
+   "2.4": [
+    2530,
+    true
+   ],
+   "2.6": [
+    2659,
+    true
+   ]
+  },
+  "phaseE4": {
+   "ownerCounts": [
+    19526,
+    3192,
+    3240,
+    3224
+   ],
+   "ownerAreas_mm2": [
+    1012.1525285981617,
+    1012.1525285981617,
+    1012.1525285981618
+   ],
+   "polygonAnnuli_mm2": [
+    1012.1525285981638,
+    1012.1525285981661,
+    1012.1525285981625
+   ],
+   "labelCounts": {
+    "H": [
+     29182,
+     0
+    ],
+    "stiff13": [
+     22766,
+     6416
+    ],
+    "soft2": [
+     25942,
+     3240
+    ],
+    "soft1": [
+     25990,
+     3192
+    ]
+   }
+  },
+  "ringsAuditE4": {
+   "ringNodes": [
+    76,
+    76,
+    76
+   ],
+   "holeNodes": [
+    152,
+    152,
+    152
+   ],
+   "straddlingT3": 0
+  }
+ },
+ "matlabE4": {
+  "applicable64Failed": [],
+  "failedChecks": [
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass"
+  ],
+  "joinPass": true,
+  "stage": "KINKED_PROTECTED_MESH_JOIN_PASS"
+ }
+}

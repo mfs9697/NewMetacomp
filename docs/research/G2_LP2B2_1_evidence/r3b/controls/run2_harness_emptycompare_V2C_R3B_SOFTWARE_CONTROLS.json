@@ -1,0 +1,1056 @@
+{
+  "head": "6f4dbb4863ee314ada464052d2235ea2c93a95df",
+  "static": {
+    "checkcode": {
+      "g2_lp2b2v2c_checks": {
+        "messages": 1,
+        "ids": [
+          "NASGU"
+        ],
+        "text": [
+          "Value assigned to variable might be unused."
+        ]
+      },
+      "g2_lp2b2v2c_experiment": {
+        "messages": 6,
+        "ids": [
+          "FNDSB",
+          "MSNU",
+          "NASGU"
+        ],
+        "text": [
+          "Value assigned to variable might be unused.",
+          "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "Value assigned to variable might be unused.",
+          "Value assigned to variable might be unused.",
+          "For array or cell array, performance can be improved using logical indexing instead of 'find'."
+        ]
+      },
+      "g2_lp2b2v2c_exterior_mesh": {
+        "messages": 0,
+        "ids": [],
+        "text": []
+      },
+      "g2_lp2b2v2c_interface_check": {
+        "messages": 0,
+        "ids": [],
+        "text": []
+      },
+      "g2_lp2b2v2c_interface_check_v2": {
+        "messages": 3,
+        "ids": [
+          "MSNU",
+          "NASGU"
+        ],
+        "text": [
+          "Value assigned to variable might be unused.",
+          "Value assigned to variable might be unused.",
+          "A Code Analyzer message was once suppressed here, but the message is no longer generated."
+        ]
+      },
+      "g2_lp2b2v2c_join": {
+        "messages": 0,
+        "ids": [],
+        "text": []
+      },
+      "g2_lp2b2v2c_pilot": {
+        "messages": 4,
+        "ids": [
+          "MSNU",
+          "NASGU"
+        ],
+        "text": [
+          "Value assigned to variable might be unused.",
+          "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "A Code Analyzer message was once suppressed here, but the message is no longer generated."
+        ]
+      },
+      "g2_lp2b2v2c_ring_subdivide": {
+        "messages": 0,
+        "ids": [],
+        "text": []
+      },
+      "g2_lp2b2v2c_ring_subdivide_v2": {
+        "messages": 0,
+        "ids": [],
+        "text": []
+      },
+      "s_lp2b2v2c_experiment_template": {
+        "messages": 0,
+        "ids": [],
+        "text": []
+      }
+    },
+    "callGraph": {
+      "g2_lp2b2v2c_pilot": {
+        "files": 29,
+        "solverReachable": [],
+        "includes": [
+          "g2_lp2b2v2c_checks",
+          "g2_lp2b2v2c_interface_check_v2",
+          "g2_lp2b2v2c_pilot"
+        ]
+      },
+      "g2_lp2b2v2c_experiment": {
+        "files": 27,
+        "solverReachable": [],
+        "includes": [
+          "g2_lp2b2v2c_checks",
+          "g2_lp2b2v2c_experiment",
+          "g2_lp2b2v2c_interface_check_v2"
+        ]
+      }
+    }
+  },
+  "subdivideV2": {
+    "S1_parent": {
+      "ran": true,
+      "pass": true,
+      "failed": [],
+      "subArcs": 76,
+      "mismatch_mm": 2.8421709430404007E-14,
+      "columns": 84,
+      "faceAreas": [
+        [
+          1,
+          5259.9081720306294
+        ],
+        [
+          2,
+          1013.4149581949962
+        ]
+      ],
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "S2_H78": {
+      "ran": true,
+      "pass": false,
+      "failed": [
+        "parentValid",
+        "count76",
+        "faceAreasUnchanged"
+      ],
+      "subArcs": 0,
+      "mismatch_mm": 0,
+      "columns": 8,
+      "faceAreas": [
+        [
+          1,
+          6400
+        ],
+        [
+          2,
+          -126.6768697743745
+        ]
+      ],
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "S3_missingVertex75": {
+      "ran": true,
+      "pass": false,
+      "failed": [
+        "parentValid",
+        "count76",
+        "faceAreasUnchanged"
+      ],
+      "subArcs": 0,
+      "mismatch_mm": 0,
+      "columns": 8,
+      "faceAreas": [
+        [
+          1,
+          6400
+        ],
+        [
+          2,
+          -126.6768697743745
+        ]
+      ],
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "S4_rotated76": {
+      "ran": true,
+      "pass": false,
+      "failed": [
+        "uniqueMatches",
+        "coverageExactlyOnce",
+        "count76",
+        "faceAreasUnchanged"
+      ],
+      "subArcs": 0,
+      "mismatch_mm": 0,
+      "columns": 8,
+      "faceAreas": [
+        [
+          1,
+          6400
+        ],
+        [
+          2,
+          -126.6768697743745
+        ]
+      ],
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "S5_wrapBreakpointWithinTol": {
+      "ran": true,
+      "pass": true,
+      "failed": [],
+      "subArcs": 76,
+      "mismatch_mm": 4.98191302056003E-13,
+      "columns": 84,
+      "faceAreas": [
+        [
+          1,
+          5259.9081720306294
+        ],
+        [
+          2,
+          1013.4149581949962
+        ]
+      ],
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "S6_perturbedBreakpointsWithinTol": {
+      "ran": true,
+      "pass": true,
+      "failed": [],
+      "subArcs": 76,
+      "mismatch_mm": 3.94847006346305E-13,
+      "columns": 84,
+      "faceAreas": [
+        [
+          1,
+          5259.9081720306294
+        ],
+        [
+          2,
+          1013.4149581949962
+        ]
+      ],
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "S7_breakpointOutOfTol2em12": {
+      "ran": true,
+      "pass": false,
+      "failed": [
+        "uniqueMatches",
+        "coverageExactlyOnce",
+        "count76",
+        "faceAreasUnchanged"
+      ],
+      "subArcs": 38,
+      "mismatch_mm": 2.8421709430404007E-14,
+      "columns": 46,
+      "faceAreas": [
+        [
+          1,
+          5829.9540860153156
+        ],
+        [
+          2,
+          443.36904421031153
+        ]
+      ],
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "S8_duplicateParentVertex": {
+      "ran": true,
+      "pass": false,
+      "failed": [
+        "parentValid",
+        "count76",
+        "faceAreasUnchanged"
+      ],
+      "subArcs": 0,
+      "mismatch_mm": 0,
+      "columns": 8,
+      "faceAreas": [
+        [
+          1,
+          6400
+        ],
+        [
+          2,
+          -126.6768697743745
+        ]
+      ],
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "S9_nonuniqueCorrespondence": {
+      "ran": true,
+      "pass": false,
+      "failed": [
+        "parentValid",
+        "count76",
+        "faceAreasUnchanged"
+      ],
+      "subArcs": 0,
+      "mismatch_mm": 0,
+      "columns": 8,
+      "faceAreas": [
+        [
+          1,
+          6400
+        ],
+        [
+          2,
+          -126.6768697743745
+        ]
+      ],
+      "expectedPass": false,
+      "asExpected": true
+    },
+    "S10_parentWrapBelowCut": {
+      "ran": true,
+      "pass": true,
+      "failed": [],
+      "subArcs": 76,
+      "mismatch_mm": 2.8421709430404007E-14,
+      "columns": 84,
+      "faceAreas": [
+        [
+          1,
+          5259.9081720306285
+        ],
+        [
+          2,
+          1013.4149581949964
+        ]
+      ],
+      "expectedPass": true,
+      "asExpected": true
+    },
+    "R3A_v1_onWrapBreakpoint": {
+      "pass": false,
+      "subArcs": 77,
+      "minSubArcChord_mm": 0,
+      "note": "informative: documents the corrected angular-inclusion defect"
+    }
+  },
+  "interfaceCheckV2": {
+    "P_S11_H": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          0,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "bitwise": [
+          true,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "expectedFailed": [],
+      "mode": "exact",
+      "asExpected": false
+    },
+    "P_S11_stiff13": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          0,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "bitwise": [
+          true,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "expectedFailed": [],
+      "mode": "exact",
+      "asExpected": false
+    },
+    "P_S11_soft2": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          0,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "bitwise": [
+          true,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "expectedFailed": [],
+      "mode": "exact",
+      "asExpected": false
+    },
+    "P_S11_soft1": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          0,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "bitwise": [
+          true,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "expectedFailed": [],
+      "mode": "exact",
+      "asExpected": false
+    },
+    "N1_H_S12_78": {
+      "pass": false,
+      "failed": [
+        "I1_count76",
+        "I2_parentCoordinates",
+        "I4_ownershipSides",
+        "I5_equalCountsAllRings"
+      ],
+      "info": {
+        "chords": [
+          78,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          78,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          78,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          null,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          null,
+          5.6843418860808015E-14,
+          0
+        ],
+        "bitwise": [
+          false,
+          false,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0.31515930480569804,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": false,
+      "expectedFailed": [
+        "I1_count76",
+        "I2_parentCoordinates"
+      ],
+      "mode": "contains",
+      "asExpected": true
+    },
+    "P_wrapAroundWithinTolerance_5e13": {
+      "pass": true,
+      "failed": [],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          4.9737991503207013E-13,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          4.9737991503207013E-13,
+          0,
+          0
+        ],
+        "bitwise": [
+          false,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          1.4210854715202004E-14,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": true,
+      "expectedFailed": [],
+      "mode": "exact",
+      "asExpected": false
+    },
+    "R3A_v1_onWrapAround": {
+      "pass": false,
+      "failed": [
+        "I2_parentCoordinates"
+      ],
+      "note": "informative: documents the corrected angle-sort defect"
+    },
+    "N_displaced_2e12": {
+      "pass": false,
+      "failed": [
+        "I2_parentCoordinates"
+      ],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          2.0039320771128631E-12,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          2.0037305148434825E-12,
+          0,
+          0
+        ],
+        "bitwise": [
+          false,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          2.8421709430404007E-14,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": false,
+      "expectedFailed": [
+        "I2_parentCoordinates"
+      ],
+      "mode": "exact",
+      "asExpected": true
+    },
+    "N_rotated76": {
+      "pass": false,
+      "failed": [
+        "I2_parentCoordinates"
+      ],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          0.16624208374883981,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          0.16624050124403311,
+          0,
+          0
+        ],
+        "bitwise": [
+          false,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": false,
+      "expectedFailed": [
+        "I2_parentCoordinates"
+      ],
+      "mode": "exact",
+      "asExpected": true
+    },
+    "N_wrongOwner": {
+      "pass": false,
+      "failed": [
+        "I4_ownershipSides"
+      ],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          0,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "bitwise": [
+          true,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          1,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": false,
+      "expectedFailed": [
+        "I4_ownershipSides"
+      ],
+      "mode": "exact",
+      "asExpected": true
+    },
+    "N_missingChord": {
+      "pass": false,
+      "failed": [
+        "I1_count76",
+        "I2_parentCoordinates",
+        "I3_noUncontrolledNodes",
+        "I4_ownershipSides",
+        "I5_equalCountsAllRings"
+      ],
+      "info": {
+        "chords": [
+          0,
+          0,
+          0
+        ],
+        "cornerNodesOnCircle": [
+          75,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          75,
+          76,
+          76
+        ],
+        "singleCycle": [
+          false,
+          false,
+          false
+        ],
+        "anchorDistance_mm": [
+          null,
+          null,
+          null
+        ],
+        "maxComponentDiff_mm": [
+          null,
+          null,
+          null
+        ],
+        "bitwise": [
+          false,
+          false,
+          false
+        ],
+        "unassociatedOnCircle": [
+          0,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          null,
+          null,
+          null
+        ]
+      },
+      "expectedPass": false,
+      "expectedFailed": [
+        "I1_count76"
+      ],
+      "mode": "contains",
+      "asExpected": true
+    },
+    "N_extraOnCircleNode": {
+      "pass": false,
+      "failed": [
+        "I3_noUncontrolledNodes"
+      ],
+      "info": {
+        "chords": [
+          76,
+          76,
+          76
+        ],
+        "cornerNodesOnCircle": [
+          76,
+          76,
+          76
+        ],
+        "allNodesOnCircle": [
+          77,
+          76,
+          76
+        ],
+        "singleCycle": [
+          true,
+          true,
+          true
+        ],
+        "anchorDistance_mm": [
+          0,
+          0,
+          0
+        ],
+        "maxComponentDiff_mm": [
+          0,
+          0,
+          0
+        ],
+        "bitwise": [
+          true,
+          true,
+          true
+        ],
+        "unassociatedOnCircle": [
+          1,
+          0,
+          0
+        ],
+        "wrongSideOwners": [
+          0,
+          0,
+          0
+        ],
+        "centroidOffset_mm": [
+          0,
+          1.4210854715202004E-14,
+          0
+        ]
+      },
+      "expectedPass": false,
+      "expectedFailed": [
+        "I3_noUncontrolledNodes"
+      ],
+      "mode": "exact",
+      "asExpected": true
+    }
+  },
+  "calls": {
+    "generateMesh": 0,
+    "decsg": 0,
+    "geometryFromEdges": 0,
+    "exteriorEngines": 0,
+    "joins": 0
+  },
+  "allAsExpected": false,
+  "checkcodeMessages": 14,
+  "callGraphNoSolver": true,
+  "meshesGenerated": 0,
+  "cadBuilds": 0,
+  "physicalSolves": 0,
+  "pass": false
+}

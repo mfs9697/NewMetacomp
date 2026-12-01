@@ -1,0 +1,496 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Preregistration.v2",
+ "status": "PREREGISTERED_V2_ANALYSIS_PENDING",
+ "authority": {
+  "issue": "https://github.com/mfs9697/NewMetacomp/issues/87",
+  "designReview": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6102059572",
+  "startHead": "476a380658dda0e00ad0d80b4ca847aac81a6c40",
+  "v1Status": "HOLD_LP2B2_1_DESIGN",
+  "v1Preregistration": {
+   "path": "matlab/g2/lp2b2/G2_LP2B2_1_PREREG_v1.json",
+   "sha256": "33eb71ca87ef6970c079bb7233b81b389f89b86e3dc7256a4dfa40794774ec39"
+  }
+ },
+ "scope": "analytic readiness only: no S12 CAD, no mesh generation, no FEM, no GO, no admission/STATE, no S13, no B2.2-B2.4, no merge; the four pilot meshes need a separate independent review and an explicit investigator release",
+ "wp0": {
+  "freeze": {
+   "record": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+    "sha256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b"
+   },
+   "polylines": {
+    "H": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/H_S12_poly.f64",
+     "sha256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b"
+    },
+    "stiff13": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/stiff13_S12_poly.f64",
+     "sha256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b"
+    },
+    "soft2": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft2_S12_poly.f64",
+     "sha256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c"
+    },
+    "soft1": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft1_S12_poly.f64",
+     "sha256": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe"
+    }
+   }
+  },
+  "soft2ParentSHA256": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+  "issuePinNote": "Issue #85 transcribed the soft2 parent SHA with 63 hex digits; the record SHA above is used (accepted in review 6102059572)"
+ },
+ "wp1": {
+  "decision": "asymmetric convex hull E = conv(D(T,15) U D(c1,20.05)): tip-side buffer 0, ring-side buffer 1 mm; NOT a uniform Minkowski buffer; no 18 mm alternative, no fallback, no radius search, no seed tuning",
+  "parameters": {
+   "tipGuideRadius_mm": 15,
+   "tipBuffer_mm": 0,
+   "ringBuffer_mm": 1,
+   "collarMargin_mm": 1,
+   "minGap_mm": 1,
+   "minCadEdge_mm": 1.5,
+   "channelHalfWidth_mm": 0.02,
+   "rimRadius_mm": 3.3,
+   "Hmin_mm": 0.12,
+   "maxArcSpan_rad": 1.5707963267948966,
+   "plateMargin_mm": 1,
+   "otherRingMargin_mm": 1
+  },
+  "construction": "g2_lp2b2v2_envelope: the unchanged v1 hull construction with r1 = rT + bT = 15, r2 = rR + bR = 20.05; validation rT, rR > 0, bT >= 0, bR > 0",
+  "designGates": {
+   "D03_tipGuideInsideWithBuffer": "AMENDED: original 15 mm tip disk contained with tip buffer 0 (dist(T, boundary) - 15 >= 0)",
+   "D04_ringDiskInsideWithBuffer": "ring outer disk >= 1 mm inside (unchanged)",
+   "D05_ringContourToBoundaryAtLeastBuffer": "ring circle and actual polygon >= 1 mm from the boundary (unchanged)",
+   "D08_collarInsideWithBuffer": "collar disk inside with margin >= 1 mm",
+   "D13_crossingAwayFromPolylineVertices": "STRENGTHENED: both individual bank crossing stations and their mean >= Hmin from every polyline vertex",
+   "others": "D01, D02, D06, D07, D09-D12, D14-D19 unchanged from v1"
+  },
+  "seedChecks": {
+   "function": "g2_lp2b2v2_seedcheck -> g2_lp2b2v2_exterior_mesh(...,SeedOnly=true): the ACTUAL inherited seeding (mitred offsets, m_k = ceil(L_k/0.40), all guide and envelope crossings, common-index forced replacement, inherited mismatch <= 2w and min spacing >= Hmin HOLD), returned before decsg/CAD",
+   "required": [
+    "inheritedSeedingPassed",
+    "minSpacingBothBanksAtLeastHmin",
+    "forcedMismatchAtMost2w",
+    "oneEnvelopeCrossingPair",
+    "noGuideCrossing",
+    "forcedAreExactCrossings",
+    "forcedNotAtVertex",
+    "stationsStrictlyOrdered",
+    "pairedSegments"
+   ],
+   "reported": "actual minimum spacing and location on each bank, forced seeds, mismatch"
+  },
+  "independentCheck": "scripts/g2/lp2b2v2/lp2b2v2_design_check.py (Python + numpy: hull, tangents, joins, containment, separations, individual crossings, a re-implementation of the inherited seeding with its minimum spacing)",
+  "reviewPredictions_informative": {
+   "meanVertexDistance_mm": [
+    0.9960453245919112,
+    0.9990276311905077,
+    0.9958841645110255,
+    0.9911060808511252
+   ],
+   "minIndividualVertexDistance_mm": [
+    0.9952463623824883,
+    0.9985769836290501,
+    0.9950702465702008,
+    0.9899621555677456
+   ],
+   "pairMismatch_mm": [
+    0.0015979244188457642,
+    0.0009012951229152577,
+    0.00162783588164217,
+    0.00228785056675207
+   ],
+   "minJoinDistance_mm": [
+    4.4828911534070865,
+    4.107336780702626,
+    4.661401701074224,
+    4.742428136213272
+   ],
+   "envelopeArea_mm2": [
+    2189.35432759619,
+    2191.087564446175,
+    2177.7675695354965,
+    2198.182555359838
+   ],
+   "note": "independent predictions of the review; NOT acceptance targets"
+  },
+  "analysisStopRule": "any design gate, seed check or independent disagreement (> 1e-9 mm) for any candidate -> HOLD; no alternative parameters"
+ },
+ "wp3": {
+  "phaseContract": {
+   "function": "g2_lp2b2v2_phase_contract",
+   "legacy": "the unchanged g2_lp0_phase_audit and g2_material_phase_stage (15 mm) are evaluated and recorded with exact failed-check attribution; the derived copy at 15 mm must equal the unchanged audit; never silently passed",
+   "envelopeFamily": [
+    "P0 derived copy at the protected-collar radius 3.3 mm passes (owner oracle, conforming chords, four masks, q radii and minQClearance 1 mm unchanged, negatives)",
+    "P1 every protected-block element owner 0 and label 1 in all four masks",
+    "P2 every element with any T6 node inside any q-support outer radius owner 0 and label 1 in all four masks",
+    "P3 actual ring polygons: tip outside, dist - 3.3 >= 1 mm and dist - max q radius >= 1 mm",
+    "P4 every T6 node of block and q-support elements within 3.3 mm of the tip, none inside any ring polygon (whole elements inside the collar disk)",
+    "P5 owner map passes with 76 chords on every ring",
+    "P6 at most one ring fails the original 1 mm guard (multi-ring conflict fails closed)",
+    "P7 every g2_lp0_clearance reason except the legacy HOLD_TIP_GUIDE absent"
+   ],
+   "statement": "the 3.3 mm radius is a numerical applicability condition of the envelope family, not a fracture criterion and not permission to advance through an active interface; the original guard and phase audit are untouched"
+  },
+  "controls": {
+   "result": {
+    "passed": 19,
+    "total": 19,
+    "pass": true
+   },
+   "names": [
+    "A01_asymmetricGeometry",
+    "A02_bufferAndInputValidation",
+    "A03_symmetricB1FailsActualSeeding",
+    "A04_asymmetricActualSeedingS11",
+    "A05_asymmetricCadOnlyS11",
+    "A06_joinCrossingFlagged",
+    "A07_separatedIsLegacyFamily",
+    "A08_multiRingUnsupported",
+    "A09_deterministic",
+    "A10_D13IndividualBanks",
+    "A11_wrapperEqualsDirectHull",
+    "B01_soft1S11MeshPasses",
+    "B02_HS11MeshPasses",
+    "B03_expectedLegacyFailureFixture12mm",
+    "B04_wrongBlockOwnerRejected",
+    "B05_wrongQSupportLabelRejected",
+    "B06_qIntrusionFixtureRejected",
+    "B07_collarMarginFixtureRejected",
+    "B08_straddlingNodeRejected"
+   ],
+   "awaitingPilot": "P0-P7, L06, L07 and S01 on an ACTUAL S12 mesh can only be evaluated after a released pilot"
+  }
+ },
+ "pilot": {
+  "released": false,
+  "order": [
+   "H",
+   "stiff13",
+   "soft2",
+   "soft1"
+  ],
+  "oneGenerationPerCandidate": true,
+  "globalStopOnFirstFailure": true,
+  "controls": {
+   "Hmin_mm": 0.12,
+   "Hmax_mm": 6,
+   "Hgrad": 1.12,
+   "Hedge_mm": 0.45,
+   "GuideHface_mm": 1.5,
+   "TipGuideHface_mm": 1.5,
+   "EnvelopeHface_mm": 1.5,
+   "SeedSpacing_mm": 0.4,
+   "MaxT3Elements": 40000,
+   "BottomVertices_mm": [
+    25.4,
+    482.6
+   ],
+   "TopVertices_mm": 254,
+   "MaxArcSpan_rad": 1.5707963267948966
+  },
+  "limits": {
+   "minAngle_deg": 20,
+   "maxNeighborRatio": 1.8,
+   "maxT3": 40000,
+   "eulerCharacteristic": -2,
+   "boundaryLoops": 4
+  },
+  "blockTolerances": {
+   "rigid_mm": 1e-09,
+   "analytic_mm": 1e-12,
+   "innerRing_mm": 1e-08,
+   "q_abs": 1e-14,
+   "node_mm": 1e-09,
+   "nearTip_mm": 3.3
+  },
+  "phaseAreaRelTol": 1e-10,
+  "nearTipStations": 57,
+  "reference": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+   "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"
+  },
+  "checkNames": [
+   "Q01_independentAgreesWithJoin",
+   "Q02_join13",
+   "Q03_minAngleAtLeast20",
+   "Q04_maxNeighborRatioAtMost1p8",
+   "Q05_allAreasPositive",
+   "Q06_noNonmanifoldEdges",
+   "Q07_eulerMinus2",
+   "Q08_fourBoundaryLoops",
+   "Q09_allQAnnuliInsideCore",
+   "Q10_exactPolylineTangent",
+   "Q11_T3Budget",
+   "B_A1_layout",
+   "B_A2_frame",
+   "B_A3_collarOuter",
+   "B_A4_innerRing",
+   "B_A5_collarTopology",
+   "B_A6_kernel",
+   "B_A7_blockT6",
+   "B_A8_nodalQ",
+   "B_A9_qActive",
+   "B_A10_banks",
+   "B_X1_blockTopology",
+   "B_X2_blockLocal",
+   "B_X3_blockT6Local",
+   "B_X4_qRows",
+   "B_X5_qLocal",
+   "B_X6_nearTipBanks",
+   "B_nearTipStations57",
+   "A01_pairingP1toP10",
+   "A02_auditorAllButLegacyG10",
+   "A03_stateAdapter",
+   "A04_phaseAuditProtectedCollar",
+   "A05_ownerReMap",
+   "A06_chords76",
+   "A07_phase_positiveAreas",
+   "A08_phase_ringAnnuliTiled",
+   "A09_phase_totalArea",
+   "A10_phase_activeAreaEqualsActiveAnnuli",
+   "A11_phase_counts",
+   "A12_physicalClearance",
+   "L01_legacyAuditorK9AsPredicted",
+   "L02_legacyPhase15AsPredicted",
+   "L03_legacyPhaseCopyEqualsInherited",
+   "L04_legacyClearanceTipGuideAsPredicted",
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass",
+   "E02_cadExactPartition",
+   "E03_fiveFacesIdentified",
+   "E04_oneEnvelopeCrossingPair",
+   "E05_hface1p5EnvelopeAndRings",
+   "E06_noMaterialOwnerFromEnvelope",
+   "E07_qSupportOwnerFree",
+   "E08_bothOriginalRegionsInRefinedFaces",
+   "C_P0_copy3p3",
+   "C_P1_blockMatrix",
+   "C_P2_qSupportMatrix",
+   "C_P3_ringClearance",
+   "C_P4_wholeElements",
+   "C_P5_ownerMap",
+   "C_P6_singleRing",
+   "C_P7_physical",
+   "L06_legacyStageAttribution",
+   "L07_legacyCopy15EqualsInherited",
+   "S01_actualSeedSpacingBothBanks"
+  ],
+  "checksTotal": 64,
+  "predictions": {
+   "H": {
+    "K9": false,
+    "clearanceHoldTipGuide": true,
+    "legacyClassification": "PASSIVE_CONTOUR_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": false,
+    "ring1VerticesWithin15mm_parentPolygon": 1,
+    "guardGap_mm": [
+     -0.06177869703875061,
+     26.807115488567916,
+     72.7828499284687
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [
+     "tipGuideMatrixOnly"
+    ],
+    "originalGuardPass": false
+   },
+   "stiff13": {
+    "K9": false,
+    "clearanceHoldTipGuide": true,
+    "legacyClassification": "INTERFACE_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": false,
+    "ring1VerticesWithin15mm_parentPolygon": 1,
+    "guardGap_mm": [
+     -0.011774069123074327,
+     26.772163246921693,
+     72.72710550276666
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [
+     "tipGuideMatrixOnly"
+    ],
+    "originalGuardPass": false
+   },
+   "soft2": {
+    "K9": false,
+    "clearanceHoldTipGuide": true,
+    "legacyClassification": "PASSIVE_CONTOUR_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": false,
+    "ring1VerticesWithin15mm_parentPolygon": 3,
+    "guardGap_mm": [
+     -0.3961046801657666,
+     26.733677739566474,
+     72.80507142338436
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [
+     "tipGuideMatrixOnly"
+    ],
+    "originalGuardPass": false
+   },
+   "soft1": {
+    "K9": true,
+    "clearanceHoldTipGuide": false,
+    "legacyClassification": "INTERFACE_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": true,
+    "ring1VerticesWithin15mm_parentPolygon": 0,
+    "guardGap_mm": [
+     0.19290231178521466,
+     26.931197203339025,
+     72.84301411210453
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [],
+    "originalGuardPass": false
+   }
+  },
+  "invocation": "g2_lp2b2v2_pilot with a readiness record = this preregistration + the analytic v2 design records (pr.wp1.designRecords), after release"
+ },
+ "sourcePins": {
+  "lp2b2v2Digest": "a5358d0eca23976584efcab47724652efc3cfba135be50a4f67875e0228119d3",
+  "lp2b2v2Files": {
+   "g2_lp2b2v2_analysis.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_analysis.m",
+    "sha256": "fec361071438b473567e7ca9b7702d2dd0e391899ea05c6c46156fabac550c0f"
+   },
+   "g2_lp2b2v2_checks.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_checks.m",
+    "sha256": "911be34b21489f3837d39f7e4cab1c50fa0d3790517245cdfd827786ea57c546"
+   },
+   "g2_lp2b2v2_design.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_design.m",
+    "sha256": "58e031619364f1218582e362f5a07c57f4890815dfb2618f3767f95befe6f765"
+   },
+   "g2_lp2b2v2_envelope.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_envelope.m",
+    "sha256": "9c717793a2bb747acff4a59025cd31b8c2bf5ac920bcf3edac7b1780babee969"
+   },
+   "g2_lp2b2v2_exterior_mesh.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_exterior_mesh.m",
+    "sha256": "1a1826205e76388cc18e9be758e9b01e2e02954bdfa96cef322b25613ad1d470"
+   },
+   "g2_lp2b2v2_join.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_join.m",
+    "sha256": "48a488fdb93c343aca371ee4ddd4d7c5e766f51e7288795c206618e7ca6b3134"
+   },
+   "g2_lp2b2v2_phase_contract.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_phase_contract.m",
+    "sha256": "e8c6c6736e2711430f1524cffca4c1ce7cf82661eb1f7fb88bcf9f9915797954"
+   },
+   "g2_lp2b2v2_pilot.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_pilot.m",
+    "sha256": "4dceeaf861dcbceecab0a7f3c67138e5727def51858007c922e51e32815069b1"
+   },
+   "g2_lp2b2v2_seedcheck.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_seedcheck.m",
+    "sha256": "1800813a3f7f6216cd13743c84d49f5f3655114db73b34ee3d8e747117387d38"
+   },
+   "g2_lp2b2v2_tests.m": {
+    "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_tests.m",
+    "sha256": "5bdbca6b774c30d5be4a922f35099db28f23438153d12a411bc6344c9827a594"
+   }
+  },
+  "lp2b2v1Digest": "e1d380d1a0898f65c21fb1cbfbd0303ada220991cf6a30941bf955748c45df7b",
+  "lp2b2v1Files": {
+   "g2_lp2b2_cad.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_cad.m",
+    "sha256": "c9e1737eaa75e483488ca31494ea0ff94506e72811e92a0e5ec5ab381070b8dd"
+   },
+   "g2_lp2b2_checks.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_checks.m",
+    "sha256": "01c3a57aadfd99f9a80d974bec69a3427c97df831d051b72437e81e99def5a07"
+   },
+   "g2_lp2b2_design.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_design.m",
+    "sha256": "273d71de64ff0616754bf6326d2c25afd3f3aa416e5d3ec5b1d02a6e504368d7"
+   },
+   "g2_lp2b2_envelope.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_envelope.m",
+    "sha256": "1ba1d50bb719139578198d7c0dbbad79fbb7314841bacdc2252c0fb9f16447d3"
+   },
+   "g2_lp2b2_envq.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_envq.m",
+    "sha256": "29b06f16c382476906904b5b4eed737d057ac059122b1c8bc4922f334ad852a0"
+   },
+   "g2_lp2b2_exterior_mesh.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_exterior_mesh.m",
+    "sha256": "54588f1463710a8ba1e30e4b8debec0e86856059104ee6189aee032b59a52166"
+   },
+   "g2_lp2b2_freeze.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_freeze.m",
+    "sha256": "c9249f884c1b5e7fea31c2a88b11d50fb3550adc699436d950c031ce055be1be"
+   },
+   "g2_lp2b2_join.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_join.m",
+    "sha256": "a8ddb591a64963569ff70ec6f0bb57302d4ec68eed4c278b0548f1f10c07dc72"
+   },
+   "g2_lp2b2_phase_audit.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_phase_audit.m",
+    "sha256": "81fb98181a2db8dfba39640becb594fd124531d302f9775003813cc70e14399f"
+   },
+   "g2_lp2b2_pilot.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_pilot.m",
+    "sha256": "39abac651b4968a35c8a4f85d532b2526e609ea2d8beada95df7c3911ae559b3"
+   },
+   "g2_lp2b2_tests.m": {
+    "path": "matlab/g2/lp2b2/g2_lp2b2_tests.m",
+    "sha256": "e97bc198d61c9c043c6c7601cd1650b4f06b055f23714abb42dca3b02c7dd2a0"
+   }
+  },
+  "derivation": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_derive_sources.py",
+   "sha256": "999f0922e814d8a9e059667b1d8718a68e4782e1f71ad49e02ab35b5517f9c53"
+  },
+  "inherited": {
+   "lp2a2Exterior": {
+    "path": "matlab/g2/lp2a2/g2_lp2a2_exterior_mesh.m",
+    "sha256": "d5b664dcf88322c6e28fd6e3cce9e392b26f4780f3210c2b4f7004f16d84a088"
+   },
+   "lp2a2Join": {
+    "path": "matlab/g2/lp2a2/g2_lp2a2_join.m",
+    "sha256": "731464bfb2163806fe94fa64c440540587eab2328375e16dc878bdf564039a87"
+   },
+   "lp0PhaseAudit": {
+    "path": "matlab/g2/g2_lp0_phase_audit.m",
+    "sha256": "552b38c0aa9b59446c0e3a63696f9546b870e0139dfbcc52d68cf6607a45d6eb"
+   },
+   "kinkedAuditor": {
+    "path": "matlab/g2/g2_kinked_mesh_auditor.m",
+    "sha256": "369980067f67c484dd02e6ce3608d977557741f4ee951fe899d31c4cdce73131"
+   },
+   "kinkedBlock": {
+    "path": "matlab/g2/g2_kinked_regular_block.m",
+    "sha256": "a5712d207c3b6fd32933967504e27d16ba787196fee3320e2b645150d23c8743"
+   },
+   "kinkAdmissibility": {
+    "path": "matlab/g2/g2_kink_admissibility.m",
+    "sha256": "244151447735fc96bcfff9109f3e006b0426ccf2bbf618925d4d2c1c8ae1f398"
+   },
+   "lp0Clearance": {
+    "path": "matlab/g2/g2_lp0_clearance.m",
+    "sha256": "59115a39dc5facef444bf82d89a2ab56e0d6c791dc9f79b19277088f6435ee09"
+   },
+   "a3Guard": {
+    "path": "matlab/g2/lp2a3/g2_lp2a3_guard.m",
+    "sha256": "791c6307b0adb4ba5eec203e81f73a88bcd9a47db0e4963cad83726aded30e1d"
+   },
+   "materialPolicy": {
+    "path": "matlab/g2/G2_MATERIAL_POLICY_v1.json",
+    "sha256": "e60156f60dc8bae05f2ab1b1a25bc93bd84cedb7485591b01ada2413d946a971"
+   },
+   "s11Policy": {
+    "path": "matlab/g2/lp2b1s11/campaign/G2_LP2B1S11_POLICY_v1.json",
+    "sha256": "8f31da2682093282cc17347deea0f4ad194670758d4e61fc87a5629878a278fa"
+   }
+  },
+  "independentCheck": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_design_check.py",
+   "sha256": "da0612f75a10ebc75f777dc47b812b3b595855fd99fb9491f861d903d17c8018"
+  },
+  "analysisDriver": {
+   "path": "matlab/g2/lp2b2v2/g2_lp2b2v2_analysis.m",
+   "sha256": "fec361071438b473567e7ca9b7702d2dd0e391899ea05c6c46156fabac550c0f"
+  },
+  "controlsRecord": {
+   "path": "outputs/g2_lp2b2_1_v2/controls_v2/LP2B2V2_TESTS.json",
+   "sha256": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3"
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "checks": {
+  "H1_count152": true,
+  "H2_parentCoordinates": true,
+  "H3_noUncontrolledNodes": true,
+  "H4_voidSideOwnership": true,
+  "H5_equalCountsAllHoles": true
+ },
+ "info": {
+  "cornerOnCircle": [
+   152,
+   152,
+   152
+  ],
+  "allOnCircle": [
+   152,
+   152,
+   152
+  ],
+  "chords": [
+   152,
+   152,
+   152
+  ],
+  "singleCycle": [
+   true,
+   true,
+   true
+  ],
+  "anchorDistance_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "maxComponentDiff_mm": [
+   1.4210854715202004e-14,
+   1.4210854715202004e-14,
+   2.842170943040401e-14
+  ],
+  "bitwise": [
+   false,
+   false,
+   false
+  ],
+  "unassociatedOnCircle": [
+   0,
+   0,
+   0
+  ],
+  "nonConsecutiveEdges": [
+   0,
+   0,
+   0
+  ],
+  "midsideMax_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "voidSideDefects": [
+   0,
+   0,
+   0
+  ],
+  "ownerDefects": [
+   0,
+   0,
+   0
+  ],
+  "centroidsInside": [
+   0,
+   0,
+   0
+  ],
+  "centroidOffset_mm": [
+   1.4210854715202004e-14,
+   1.4210854715202004e-14,
+   2.842170943040401e-14
+  ]
+ },
+ "pass": true,
+ "failed": [],
+ "nExpected": 152,
+ "tolerances": {
+  "H2_hard_mm": 1e-12,
+  "onCircle_mm": 1e-09,
+  "centroid_mm": 1e-06
+ },
+ "bitwiseIsCriterion": false,
+ "schema": "NewMetacomp.G2.LP2B2_1.HoleVerify.v2d.r1",
+ "parentStatePinVerified": true
+}

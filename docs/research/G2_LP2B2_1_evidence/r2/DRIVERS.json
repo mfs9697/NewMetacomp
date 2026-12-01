@@ -1,0 +1,23 @@
+{
+ "template": "b87decf882f2029d46fa8492ade278df2de94bdb6ae810fb580260dd85942973",
+ "head": "d22b0ec7eced1fb9fdd6697de8c50baafa268694",
+ "readiness": "8187614a69a35eab6dcdcc4ebd9d982ca5addf82720e5da517ae40525d079ef1",
+ "files": {
+  "H": {
+   "driver": "4ee5df22db799732d5e6e12ef7d7176976b4a8ab792834f966a8cac67eb1b28e",
+   "wrapper": "7c34f044829f757e1c4c305a04716e6b0bd65f778ce4ba969db905171b70eaa0"
+  },
+  "stiff13": {
+   "driver": "8e26137677f24674a980eb3320b500f257e2d81499551bf77db9972c187a7f04",
+   "wrapper": "f1126aa7df059cef880990221b887e28700909a215034e61e198141eb07dd4d3"
+  },
+  "soft2": {
+   "driver": "cafefcef846e698d5f5b8cbf6b9668ae1ab266fd360c3dd000f55579fc7cda50",
+   "wrapper": "a4aee2e9f79d51580d0cee9e756c94087e2361cfe5cfad0d9bc1c1008c9c0a47"
+  },
+  "soft1": {
+   "driver": "166279f2621a244e8f59cb88f833f01d96a160aebdd4887f7a860a191cc98671",
+   "wrapper": "2407afb541feb22d4114034afc9dda3c5f2c5424bc21a39672895006db25d483"
+  }
+ }
+}

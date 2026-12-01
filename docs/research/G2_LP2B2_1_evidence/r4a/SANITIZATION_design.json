@@ -1,0 +1,214 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r4a",
+ "phase": "design",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "DESIGN_ASSIGNMENT.md",
+   "sourceSHA256": "33d85afdddd80ba0fee59635fe90eb0f7d767b950314cc347b8aeaf88d9117bd",
+   "publishedSHA256": "33d85afdddd80ba0fee59635fe90eb0f7d767b950314cc347b8aeaf88d9117bd",
+   "replacements": {}
+  },
+  {
+   "file": "GRADATION_AUDIT.json",
+   "sourceSHA256": "155427f30b67c834e042e259d9c8b5c063bbddda366b0ac536998f6d7f0c7b26",
+   "publishedSHA256": "155427f30b67c834e042e259d9c8b5c063bbddda366b0ac536998f6d7f0c7b26",
+   "replacements": {}
+  },
+  {
+   "file": "GRADATION_AUDIT_r1_unfitted_superseded.json",
+   "sourceSHA256": "689b34c7bcf26e8aae1293a8b5f32488bf146f80241c11c09bbb48f770204cf0",
+   "publishedSHA256": "689b34c7bcf26e8aae1293a8b5f32488bf146f80241c11c09bbb48f770204cf0",
+   "replacements": {}
+  },
+  {
+   "file": "GRADATION_AUDIT_DRAFT.json",
+   "sourceSHA256": "689b34c7bcf26e8aae1293a8b5f32488bf146f80241c11c09bbb48f770204cf0",
+   "publishedSHA256": "689b34c7bcf26e8aae1293a8b5f32488bf146f80241c11c09bbb48f770204cf0",
+   "replacements": {}
+  },
+  {
+   "file": "GRADATION_AUDIT_r2_draft.json",
+   "sourceSHA256": "155427f30b67c834e042e259d9c8b5c063bbddda366b0ac536998f6d7f0c7b26",
+   "publishedSHA256": "155427f30b67c834e042e259d9c8b5c063bbddda366b0ac536998f6d7f0c7b26",
+   "replacements": {}
+  },
+  {
+   "file": "E3_ACCEPT_SELFTEST.json",
+   "sourceSHA256": "97908db055caa19a8c7414873fcc993abd556c10695d24aa03a8b97842139647",
+   "publishedSHA256": "97908db055caa19a8c7414873fcc993abd556c10695d24aa03a8b97842139647",
+   "replacements": {}
+  },
+  {
+   "file": "E3_SOURCE_DIFFS.md",
+   "sourceSHA256": "cf09949cac164ade689fc884ef8a5a4c978c640c7027745969dccfea2701ca63",
+   "publishedSHA256": "81d4fc2743b8d8048a334a42ee1eb5f636ba6baaf75c1145d9071562962682ca",
+   "replacements": {
+    "<repo>": 2
+   }
+  },
+  {
+   "file": "edit_fig4.py",
+   "sourceSHA256": "75f1c3c2dc60172950d8defcf93b922a1ebac588b1bfa8a0b1f3dbac19e089de",
+   "publishedSHA256": "9dfb2ef69427c137283f3f9c1e9b446a86c534458b1eadd835336616996482b9",
+   "replacements": {
+    "<scratch>": 1
+   }
+  },
+  {
+   "file": "edit_fig4b.py",
+   "sourceSHA256": "f1ff5366cd64679871066b6848d7e9f568f48c728e94c9752a380391b7e882ee",
+   "publishedSHA256": "a4703502e787eccf82f3befa3ea63ae7fd3156aea1802e754334c43f074aaba8",
+   "replacements": {
+    "<scratch>": 1
+   }
+  },
+  {
+   "file": "drivers/s_e3_static.log",
+   "sourceSHA256": "b4767038465a91e920c9ca7765d2c4fbc25f35aa90bf5f0e4b7b2e4095d8a771",
+   "publishedSHA256": "9e706a192daba11b440aac883826929dd70e52d6539312243722f3a1263310ba",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_e3_static.m",
+   "sourceSHA256": "f1beb9f71f61417e2efdd8a9ae4e7cb06239f49a1ba96c689692877a49468d59",
+   "publishedSHA256": "15aec829ec866ec1c957c543490bf439073612e55881bcf115ea4e7959a45170",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_figures_r4a.log",
+   "sourceSHA256": "7fe8da7d88bcccb82c5f99103a34351502bb912d14bb637660a5716a3143fdb3",
+   "publishedSHA256": "c5d636f9d53dd2e9f0fd62cf73991a6d5b5237da909aa0c1698ae7d693c8ef96",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_figures_r4a.m",
+   "sourceSHA256": "8dcfb3ed109f20fb81f2591d4978b815987d41512e6c4eaec29c13c72d53315c",
+   "publishedSHA256": "83174d32a0ae80ed68144984a5f71f49e28922894e9778d8b7a2a11bbbbaf3ad",
+   "replacements": {
+    "<scratch>": 1,
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_figures_r4a_run1_fieldname.log",
+   "sourceSHA256": "175ea04f54bf8ec5bb2efca5461ad9594c828f5f6354ab75f9e6eed154f0241e",
+   "publishedSHA256": "8b00d58da78f99e80902763c8feae515ef9c235af01c1ad2618c294f346efbf8",
+   "replacements": {
+    "<scratch>": 1,
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_figures_r4a_run2.log",
+   "sourceSHA256": "352cfd7c57e531d3a317b3b3d1d9fd5d52e0b693fdb57bb8a6b45038f7c4e36f",
+   "publishedSHA256": "96601dfa5701747281a755152dcf884360899f70b16382242dcfbefc7cd00723",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_figures_r4a_run3_unedited.log",
+   "sourceSHA256": "352cfd7c57e531d3a317b3b3d1d9fd5d52e0b693fdb57bb8a6b45038f7c4e36f",
+   "publishedSHA256": "96601dfa5701747281a755152dcf884360899f70b16382242dcfbefc7cd00723",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_figures_r4a_run4.log",
+   "sourceSHA256": "7fe8da7d88bcccb82c5f99103a34351502bb912d14bb637660a5716a3143fdb3",
+   "publishedSHA256": "c5d636f9d53dd2e9f0fd62cf73991a6d5b5237da909aa0c1698ae7d693c8ef96",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "logs/PRESTART_01_e3_static.json",
+   "sourceSHA256": "644569fa76e426b3c30b18e06215adcd33c86a67178fc58ef2424b69557a7cdb",
+   "publishedSHA256": "9aebebfe6b3cc7025e20480df630f761a41932262d5d821d2716b69ef44187a7",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_02_figures.json",
+   "sourceSHA256": "23fae38d2ed56001dbe7b9fe03a5bb9f01b0a95bb8246970f5ea262d317feff0",
+   "publishedSHA256": "bd4fb03b05958c54fe7e3d74719519d251454f3b0cfa7dc4bddf14435ca100f5",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_03_figures_run2.json",
+   "sourceSHA256": "88d62376c7d95e5bf9bcca03c0d78e2aa2eb9bb3e31090de117e2cf3438d4b36",
+   "publishedSHA256": "18873ed51fe8f3a6a0885158090eb2ce1ef1a89e2fd73827bd542313701f65e7",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_04_figures_run3.json",
+   "sourceSHA256": "82a725f87b007c8051c520e14060624a312d25ac25074dd68a432114ec4d9356",
+   "publishedSHA256": "880e6f67eea8fe19cd578aa3042b2e285e4feeb32db597813a0cc7036f7fe76b",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_05_figures_run4.json",
+   "sourceSHA256": "c95ac010950483412021041b71dfd9552c3da9059ee82e36afb7a4bdff71d48a",
+   "publishedSHA256": "c75b266acdabca7a42386c448ff954809fa789f1b0f6c3ba71766aa5484a1be7",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_06_figures_run5.json",
+   "sourceSHA256": "302fce940d9272e923f22c2682be21e2b98c4335adf1dec532de022c8b9f1bbf",
+   "publishedSHA256": "bfafeedb6061008dec564568f4e0519c97ef6d3b82b744f27707f39a0d446d3f",
+   "replacements": {}
+  },
+  {
+   "file": "E3_STATIC.json",
+   "sourceSHA256": "aa66777224a3348b0a81ae08160bc989f5f6aadfb062226297c236286cb4ab1c",
+   "publishedSHA256": "aa66777224a3348b0a81ae08160bc989f5f6aadfb062226297c236286cb4ab1c",
+   "replacements": {}
+  },
+  {
+   "file": "figures/LP2B2_R4A_critical_pairs_ua.png",
+   "sourceSHA256": "3ffe30a11b7df47c0e67e0274b859844caabe4e9a96df31017d6700a02daa11c",
+   "publishedSHA256": "3ffe30a11b7df47c0e67e0274b859844caabe4e9a96df31017d6700a02daa11c",
+   "replacements": {}
+  },
+  {
+   "file": "figures/LP2B2_R4A_grading_ua.png",
+   "sourceSHA256": "115c93f50e0a7640d2bb78492a3b347b9e7c89da0c0491751039227f03fd3faa",
+   "publishedSHA256": "115c93f50e0a7640d2bb78492a3b347b9e7c89da0c0491751039227f03fd3faa",
+   "replacements": {}
+  },
+  {
+   "file": "figures/LP2B2_R4A_regions_ua.png",
+   "sourceSHA256": "dc3378957ed9062119e58c25c13c6d7f6fcd785140fecc3aa75f1fc0659ef2a7",
+   "publishedSHA256": "dc3378957ed9062119e58c25c13c6d7f6fcd785140fecc3aa75f1fc0659ef2a7",
+   "replacements": {}
+  },
+  {
+   "file": "figures/LP2B2_R4A_spatial_ua.png",
+   "sourceSHA256": "149262582db28fbcd149f42d3389f79ddef5dc8d0d4f8feb3ac14519a204698e",
+   "publishedSHA256": "149262582db28fbcd149f42d3389f79ddef5dc8d0d4f8feb3ac14519a204698e",
+   "replacements": {}
+  },
+  {
+   "file": "publish_r4a.py",
+   "sourceSHA256": "b73a1d57c9d05d8c0b618a07cd76b4d6d42b3afa6812a9af22ad4f03a235404f",
+   "publishedSHA256": "42c15c287f1b6a078451c90475a99cdd20aff03c69dfefc33a52e2e7f958d615",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1,
+    "<repo>": 1,
+    "<worktree>": 1,
+    "<backup>": 1,
+    "<matlabroot>": 2,
+    "<drive>": 1,
+    "<home>": 1
+   }
+  }
+ ]
+}

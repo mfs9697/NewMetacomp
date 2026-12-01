@@ -1,0 +1,15 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=c87ee3dbeb8869aa3c6849c92658f051a82e7a45
+SOURCE_STATUS=[]
+CG g2_lp2b2v2d_experiment_e4 files=28 solver=[]
+CG g2_lp2b2v2d_join files=9 solver=[]
+CG g2_lp2b2v2d_exterior_mesh files=7 solver=[]
+CG g2_lp2b2v2c_exterior_mesh files=7 solver=[]
+CG g2_lp2b2v2d_circle_subdivide files=1 solver=[]
+CG g2_lp2b2v2d_checks files=19 solver=[]
+CG g2_lp2b2v2d_hole_check files=1 solver=[]
+CG g2_lp2b2v2c_join files=9 solver=[]
+CG v2d-join minus v2c-join: g2_lp2b2v2d_circle_subdivide, g2_lp2b2v2d_exterior_mesh, g2_lp2b2v2d_join
+CG_JSON encoded=[158.70166949006656,0.33333333333333331,314.15926535897933,74.98395216425439] bitwise=1 maxdiff=0
+CG_RESULT pass=1 init=1 generateMesh=0 decsg=0 geometryFromEdges=0

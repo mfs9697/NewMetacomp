@@ -1,0 +1,57 @@
+{
+  "arm": "E4CAD",
+  "head": "c87ee3dbeb8869aa3c6849c92658f051a82e7a45",
+  "readinessSHA256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c",
+  "exception": "",
+  "armPass": true,
+  "armStage": "CAD_ONLY_READY",
+  "wall_s": 10.1922453,
+  "memoryBefore_GiB": 8.44278335571289,
+  "memoryAfter_GiB": 8.3362197875976562,
+  "peakWorkingSet_GiB": 0.96609878540039062,
+  "generateMeshMethodCalls": 0,
+  "generateMeshMethodRows": [],
+  "generateMeshRegexTotal": 0,
+  "decsg": 2,
+  "geometryFromEdges": 2,
+  "solverFunctions": 0,
+  "physicalSolves": 0,
+  "rows": [
+    {
+      "FunctionName": "g2_lp2b2v2d_exterior_mesh",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2d\\g2_lp2b2v2d_exterior_mesh.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "g2_lp2b2v2c_exterior_mesh",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2c\\g2_lp2b2v2c_exterior_mesh.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "g2_lp2b2v2c_ring_subdivide_v2",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2c\\g2_lp2b2v2c_ring_subdivide_v2.m",
+      "Type": "M-function",
+      "NumCalls": 1
+    },
+    {
+      "FunctionName": "g2_lp2b2v2c_ring_subdivide_v2>faceAreas",
+      "FileName": "<repo>\\matlab\\g2\\lp2b2v2c\\g2_lp2b2v2c_ring_subdivide_v2.m",
+      "Type": "M-subfunction",
+      "NumCalls": 2
+    },
+    {
+      "FunctionName": "decsg",
+      "FileName": "<matlabroot>\\toolbox\\shared\\pdelib\\decsg.m",
+      "Type": "M-function",
+      "NumCalls": 2
+    },
+    {
+      "FunctionName": "EquationModel.geometryFromEdges",
+      "FileName": "<matlabroot>\\toolbox\\pde\\+pde\\@EquationModel\\geometryFromEdges.m",
+      "Type": "M-function",
+      "NumCalls": 2
+    }
+  ]
+}

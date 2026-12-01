@@ -1,0 +1,37 @@
+cadverify_pass True [] True
+cadverify_swapped_void_label False ['c_holeArcs', 'c_faceAreas'] True
+cadverify_endpoint_2e-12 False ['c_endpoints'] True
+cadverify_missing_subarc False ['c_partition', 'c_endpoints', 'c_faceAreas', 'c_edgeIDs'] True
+cadverify_duplicate_hole_id False ['c_edgeIDs'] True
+cadverify_ring_hole_id_overlap False ['c_edgeIDs'] True
+cadverify_load_vertex_moved False ['c_partition', 'c_physicalPoints'] True
+cadverify_ring_subarc_changed False ['c_partition', 'c_faceAreas'] True
+cadverify_extra_column False ['c_partition', 'c_physicalPoints', 'c_edgeIDs'] True
+cadverify_sideLabels_false False ['c_subdivision'] True
+cadverify_parentOrdered_2e-12 False ['c_subdivision'] True
+gate_pass True [] True
+gate_verdict_hold False ['g_pinnedVerdict'] True
+gate_verdict_readiness_wrong False ['g_pinnedVerdict'] True
+gate_13_gates False ['g_14gates'] True
+gate_gate_false False ['g_14gates'] True
+gate_wrong_head False ['g_identity'] True
+gate_decsg_1 False ['g_accounting'] True
+gate_one_generation False ['g_accounting'] True
+gate_verify_failed False ['g_independent'] True
+gate_digest_abbreviated False ['g_protection'] True
+gate_e4_folder_present False ['g_protection'] True
+supplement_pass E4_PASS [] True
+supplement_pinned_hold E4_HOLD ['s_pinned'] True
+supplement_e4cad_changed_after_gate E4_HOLD ['s_gate'] True
+supplement_cad_binding_ring_ids E4_HOLD ['s_cadBinding'] True
+supplement_hface_changed_vs_e3 E4_HOLD ['s_cadBinding', 's_settingsVsE3'] True
+supplement_hgrad_1p12 E4_HOLD ['s_cadBinding', 's_settingsVsE3'] True
+supplement_profiler_path E4_HOLD ['s_profiler'] True
+supplement_duplicate_pin_node E4_HOLD ['s_bcNodes'] True
+supplement_python_hole_failed_list_inconsistent E4_HOLD ['s_interfaceHoles'] True
+supplement_matlab_hole_error_2e-12 E4_HOLD ['s_interfaceHoles'] True
+supplement_audit_pass_false E4_HOLD ['s_audit'] True
+supplement_owner_changed E4_HOLD ['s_phaseAreas'] True
+supplement_digest_abbreviated E4_HOLD ['s_protectedDigest'] True
+supplement_e4_folder_missing E4_HOLD ['s_protectedDigest'] True
+ALL_AS_EXPECTED True cases 36

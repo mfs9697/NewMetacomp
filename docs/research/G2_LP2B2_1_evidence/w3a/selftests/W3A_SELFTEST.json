@@ -1,0 +1,272 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ASelftest.v1",
+ "zeroCad": true,
+ "zeroMesh": true,
+ "matlab": 0,
+ "executionHead": "a5370f95e2daa2061635f93e864afcefa138d84c",
+ "tests": 34,
+ "passed": 34,
+ "failedTests": [],
+ "results": [
+  {
+   "name": "V00_cadVerifyPass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "V01_tangentDisplaced",
+   "ok": true,
+   "detail": [
+    "v06b_tangentSegments",
+    "v07_faceAreas"
+   ]
+  },
+  {
+   "name": "V02_tangentShortened",
+   "ok": true,
+   "detail": [
+    "v06b_tangentSegments",
+    "v07_faceAreas"
+   ]
+  },
+  {
+   "name": "V03_tangentMissing",
+   "ok": true,
+   "detail": [
+    "v06b_tangentSegments",
+    "v07_faceAreas",
+    "v09_edgeIDs"
+   ]
+  },
+  {
+   "name": "V04_dlExportChanged",
+   "ok": true,
+   "detail": [
+    "v11_dlExport"
+   ]
+  },
+  {
+   "name": "B00_bindingV2Pass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "B01_meshDlValueChanged",
+   "ok": true,
+   "detail": [
+    "b13_dlExact"
+   ]
+  },
+  {
+   "name": "B02_meshDlExportChanged",
+   "ok": true,
+   "detail": [
+    "b13_dlExact"
+   ]
+  },
+  {
+   "name": "B03_meshDlColumnsPermuted",
+   "ok": true,
+   "detail": {
+    "failed": [
+     "b13_dlExact"
+    ],
+    "canonical": true
+   }
+  },
+  {
+   "name": "B04_arraysHashNoneMissingFile",
+   "ok": true,
+   "detail": [
+    "b14_arraysHash"
+   ]
+  },
+  {
+   "name": "A00_acceptCadPass",
+   "ok": true,
+   "detail": "W3A CAD S11soft1fixture W3A_CAD_PASS []\n"
+  },
+  {
+   "name": "A02_protectionDigestMismatch",
+   "ok": true,
+   "detail": [
+    "protected"
+   ]
+  },
+  {
+   "name": "A03_wrongReleaseKind",
+   "ok": true,
+   "detail": [
+    "identity"
+   ]
+  },
+  {
+   "name": "A04_wrongReviewedHead",
+   "ok": true,
+   "detail": [
+    "identity"
+   ]
+  },
+  {
+   "name": "A05_authorizationTextHashWrong",
+   "ok": true,
+   "detail": [
+    "identity"
+   ]
+  },
+  {
+   "name": "A01_staleVerification",
+   "ok": true,
+   "detail": [
+    "verify"
+   ]
+  },
+  {
+   "name": "A10_acceptMeshE4HoldsOnlyOnChecks64",
+   "ok": true,
+   "detail": {
+    "failed": [
+     "checks64"
+    ],
+    "checksFalse": [
+     "E01_designGatesPass",
+     "L05_legacyClassificationAsFrozen"
+    ],
+    "out": "W3A MESH S11soft1fixture W3A_MESH_HOLD ['checks64']\n"
+   }
+  },
+  {
+   "name": "G00_cadAcceptancePass",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "G01_cadAcceptanceStaleInput",
+   "ok": true,
+   "detail": [
+    "soft2"
+   ]
+  },
+  {
+   "name": "G02_cadAcceptanceIndependentHold",
+   "ok": true,
+   "detail": [
+    "H"
+   ]
+  },
+  {
+   "name": "G03_cadAcceptanceWrongCaseId",
+   "ok": true,
+   "detail": [
+    "stiff13"
+   ]
+  },
+  {
+   "name": "G04_cadAcceptanceWrongStatePin",
+   "ok": true,
+   "detail": [
+    "soft1"
+   ]
+  },
+  {
+   "name": "G05_cadAcceptanceMeshFolderExists",
+   "ok": true,
+   "detail": [
+    "meshFolderExists"
+   ]
+  },
+  {
+   "name": "G10_launchCadHPass",
+   "ok": true,
+   "detail": "W3A GATE launch True []\n"
+  },
+  {
+   "name": "G11_launchCadStiff13AfterHPass",
+   "ok": true,
+   "detail": "W3A GATE launch True []\n"
+  },
+  {
+   "name": "G12_priorDriverOnlyFolder",
+   "ok": true,
+   "detail": [
+    "previousIndependentPass",
+    "precedingHashesValid"
+   ]
+  },
+  {
+   "name": "G13_priorMatlabPassIndependentHold",
+   "ok": true,
+   "detail": [
+    "previousIndependentPass"
+   ]
+  },
+  {
+   "name": "G14_ownDriverOnlyFolder",
+   "ok": true,
+   "detail": [
+    "ownAndLaterAbsent"
+   ]
+  },
+  {
+   "name": "G15_unexpectedEntry",
+   "ok": true,
+   "detail": [
+    "noUnexpectedEntries"
+   ]
+  },
+  {
+   "name": "G20_launchMeshHPass",
+   "ok": true,
+   "detail": "W3A GATE launch True []\n"
+  },
+  {
+   "name": "G22_wrongReviewedHead",
+   "ok": true,
+   "detail": [
+    "release"
+   ]
+  },
+  {
+   "name": "G23_protectionDigestMismatch",
+   "ok": true,
+   "detail": [
+    "protection"
+   ]
+  },
+  {
+   "name": "G24_meshAfterStartedUnverdictedH",
+   "ok": true,
+   "detail": {
+    "failed": [
+     "previousIndependentPass",
+     "precedingHashesValid"
+    ],
+    "started": 1
+   }
+  },
+  {
+   "name": "G21_acceptedCadInputChanged",
+   "ok": true,
+   "detail": [
+    "cadAcceptance"
+   ]
+  }
+ ],
+ "sourcesSHA256": {
+  "lp2b2w3a_common.py": "30ec5ed6519103c417747c1c895203383de3ce33a8592f5b08ca9e719be69483",
+  "lp2b2w3a_binding.py": "b4c028f7e03315b45154cc7e565b4b50aceca79bfd8fee34728a23172236954c",
+  "lp2b2w3a_cad_verify.py": "ac8f527938c1227bdb48eaaf28717c36168c80e753ba7fd37e389c11da192088",
+  "lp2b2w3a_accept.py": "cacafd18ba269e41784ac43501785b6bf78cc5681efd6b431343df07aa88de2b",
+  "lp2b2w3a_gates.py": "2e35099b20cbaf5b6cadd85501c5577112f7f23ec2d98c06cd4bf2758797f776",
+  "lp2b2w3_binding.py": "816278f02c1e9966ac42174e02d4798c3c801dda10dddd7d7cc2aaa7fe9dbf1f",
+  "lp2b2w3_binding_selftest_fixture.py": "6c81daa2ec35deaffc82efaa39ed24839cde5138af1be5e376cc2a8fa300c64a"
+ },
+ "syntheticDeclared": [
+  "W3 identity fields on copies of E4CAD / E4",
+  "W3 CAD boolean set",
+  "MESH exterior.dl = E4CAD dl (E4 recorded no dl)",
+  "release, authorization text, protection and verdict records",
+  "campaign folder states"
+ ],
+ "pass": true
+}

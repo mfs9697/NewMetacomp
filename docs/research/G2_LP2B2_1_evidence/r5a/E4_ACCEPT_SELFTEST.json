@@ -1,0 +1,251 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DE4AcceptSelftest.v1",
+ "cases": {
+  "mesh_E4_pass": {
+   "verdict": "E4_PASS",
+   "failed": [],
+   "expected": "E4_PASS",
+   "asExpected": true
+  },
+  "mesh_E3_arrays_as_E4_156": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "holes",
+    "audit11"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_hole_parent_byte_mismatch": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "parents",
+    "holes"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_matlab_H2_false": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "holes"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_python_H3_false": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "holes"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_matlab_hole_error_2e-12": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "holes"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_hole_quadrant_unequal": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "holes"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_audit_R_false": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "audit11"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_holeHedge_0p2327": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "controls"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_exterior_Hgrad_1p12": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "controls"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_hole_hedge_edges_4": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "controls"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_cad_edges_plus440": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "controls"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_missing_named_check": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "checks64"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_extra_65th_name": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "checks64"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_noninformative_failure": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "checks64"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_two_generations": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "accounting"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_no_profiler_method_row": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "accounting"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_solver_call": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "accounting"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_wrong_head": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "identity"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_wrong_readiness_sha": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "identity"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_protected_changed": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "protected"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "mesh_exception": {
+   "verdict": "E4_HOLD",
+   "failed": [
+    "identity"
+   ],
+   "expected": "E4_HOLD",
+   "asExpected": true
+  },
+  "cad_E4CAD_pass": {
+   "verdict": "E4CAD_PASS",
+   "failed": [],
+   "expected": "E4CAD_PASS",
+   "asExpected": true
+  },
+  "cad_boolean_false": {
+   "verdict": "E4CAD_HOLD",
+   "failed": [
+    "cad"
+   ],
+   "expected": "E4CAD_HOLD",
+   "asExpected": true
+  },
+  "cad_boolean_missing": {
+   "verdict": "E4CAD_HOLD",
+   "failed": [
+    "cad"
+   ],
+   "expected": "E4CAD_HOLD",
+   "asExpected": true
+  },
+  "cad_decsg_1": {
+   "verdict": "E4CAD_HOLD",
+   "failed": [
+    "accounting"
+   ],
+   "expected": "E4CAD_HOLD",
+   "asExpected": true
+  },
+  "cad_one_generation": {
+   "verdict": "E4CAD_HOLD",
+   "failed": [
+    "accounting"
+   ],
+   "expected": "E4CAD_HOLD",
+   "asExpected": true
+  },
+  "cad_stage_not_cad_only": {
+   "verdict": "E4CAD_HOLD",
+   "failed": [
+    "cad"
+   ],
+   "expected": "E4CAD_HOLD",
+   "asExpected": true
+  },
+  "cad_arm_E4": {
+   "verdict": "E4CAD_HOLD",
+   "failed": [
+    "identity"
+   ],
+   "expected": "E4CAD_HOLD",
+   "asExpected": true
+  }
+ },
+ "count": 29,
+ "allAsExpected": true,
+ "verifiersOnSyntheticE4": {
+  "interface": true,
+  "holes": true
+ },
+ "verifiersOnE3Arrays": {
+  "interface": true,
+  "holes": false,
+  "holeFailed": [
+   "H1_count152",
+   "H2_parentCoordinates"
+  ]
+ },
+ "meshes": 0,
+ "cadBuilds": 0
+}

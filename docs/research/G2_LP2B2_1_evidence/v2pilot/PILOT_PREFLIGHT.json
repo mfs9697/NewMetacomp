@@ -1,0 +1,47 @@
+{
+  "head": "db70da238df32287614f6ce8ce64c6f2899bb9ca",
+  "pins": {
+    "readiness": "a9a39b15b2eac2050320a90699d9e536a7bf6f3e8e0a2cb63bc23ed0a6a963d8",
+    "prereg_v2a": "4030c82abbc9e8e8c66f8243d99f73e3c60d84582136c508dfd286966ada9c37",
+    "analysis": "d3e45e5beb02b4449752ab34d1e2b11bcd0e2982edfead7d1937f9e302d22d64",
+    "independent": "882bb7aab763193e6a1022102b348e93755bff0c915a8c34e390c385a58187fb",
+    "controls": "cd24c132f111693c69d7df0e2e184420ad8fb83eacdf48350b03c92182872ca3"
+  },
+  "pinsOK": true,
+  "readinessStatus": "V2_DESIGN_READY_PILOT_NOT_RELEASED",
+  "pilotReleasedFieldInRecord": false,
+  "analysisReplay": {
+    "designGatesPassed": 76,
+    "seedChecksPassed": 36,
+    "equalToCommitted": true,
+    "outcome": "V2_DESIGN_READY"
+  },
+  "controlsReplay": {
+    "passed": 19,
+    "total": 19,
+    "sameVerdicts": true
+  },
+  "callGraph": {
+    "files": 26,
+    "solverFunctionsReachable": [],
+    "products": [
+      "MATLAB"
+    ],
+    "noSolver": true
+  },
+  "dryRun": {
+    "ran": true,
+    "checks": 64,
+    "namesEqualReadiness": true,
+    "trueCount": 62,
+    "falseChecks": [
+      "L05_legacyClassificationAsFrozen",
+      "E01_designGatesPass"
+    ],
+    "auditError": false,
+    "contractError": false
+  },
+  "meshesGenerated": 0,
+  "physicalSolves": 0,
+  "pass": true
+}

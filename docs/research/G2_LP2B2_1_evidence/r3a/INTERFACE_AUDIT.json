@@ -1,0 +1,924 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.InterfaceAudit.v2c",
+ "head": "0b96a51cc36a28367b59945bc2a35e4d7f485a4e",
+ "meshesGenerated": 0,
+ "cadBuilt": false,
+ "perMesh": {
+  "S11_H": [
+   {
+    "ring": 1,
+    "count": 76,
+    "chord_mm": [
+     1.5496621968937068,
+     1.5955657297686825
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577252
+    ],
+    "polygonArea_mm2": 1138.7931012206518,
+    "annulusArea_mm2": 1012.1525285981616,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 1.7763568394002505e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 2,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577266
+    ],
+    "polygonArea_mm2": 1138.79310122065,
+    "annulusArea_mm2": 1012.1525285981679,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 3,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.80031103157728
+    ],
+    "polygonArea_mm2": 1138.7931012206554,
+    "annulusArea_mm2": 1012.1525285981588,
+    "vertexCentroidOffset_mm": 5.684341886080802e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   }
+  ],
+  "S11_stiff13": [
+   {
+    "ring": 1,
+    "count": 76,
+    "chord_mm": [
+     1.5496621968937068,
+     1.5955657297686825
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577252
+    ],
+    "polygonArea_mm2": 1138.7931012206518,
+    "annulusArea_mm2": 1012.1525285981616,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 1.7763568394002505e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 2,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577266
+    ],
+    "polygonArea_mm2": 1138.79310122065,
+    "annulusArea_mm2": 1012.1525285981679,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 3,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.80031103157728
+    ],
+    "polygonArea_mm2": 1138.7931012206554,
+    "annulusArea_mm2": 1012.1525285981588,
+    "vertexCentroidOffset_mm": 5.684341886080802e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   }
+  ],
+  "S11_soft2": [
+   {
+    "ring": 1,
+    "count": 76,
+    "chord_mm": [
+     1.5496621968937068,
+     1.5955657297686825
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577252
+    ],
+    "polygonArea_mm2": 1138.7931012206518,
+    "annulusArea_mm2": 1012.1525285981616,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 1.7763568394002505e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 2,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577266
+    ],
+    "polygonArea_mm2": 1138.79310122065,
+    "annulusArea_mm2": 1012.1525285981679,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 3,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.80031103157728
+    ],
+    "polygonArea_mm2": 1138.7931012206554,
+    "annulusArea_mm2": 1012.1525285981588,
+    "vertexCentroidOffset_mm": 5.684341886080802e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   }
+  ],
+  "S11_soft1": [
+   {
+    "ring": 1,
+    "count": 76,
+    "chord_mm": [
+     1.5496621968937068,
+     1.5955657297686825
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577252
+    ],
+    "polygonArea_mm2": 1138.7931012206518,
+    "annulusArea_mm2": 1012.1525285981616,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 1.7763568394002505e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 2,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577266
+    ],
+    "polygonArea_mm2": 1138.79310122065,
+    "annulusArea_mm2": 1012.1525285981679,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   },
+   {
+    "ring": 3,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.80031103157728
+    ],
+    "polygonArea_mm2": 1138.7931012206554,
+    "annulusArea_mm2": 1012.1525285981588,
+    "vertexCentroidOffset_mm": 5.684341886080802e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": {
+     "count": 76,
+     "sameCount": true,
+     "maxCoordDiff_mm": 0.0,
+     "bitwise": true
+    }
+   }
+  ],
+  "S12_H_pilot": [
+   {
+    "ring": 1,
+    "count": 78,
+    "chord_mm": [
+     1.4635596965149673,
+     1.5955657297686825
+    ],
+    "angularStep_deg": [
+     4.402962227051873,
+     4.800311031577252
+    ],
+    "polygonArea_mm2": 1138.8561710174477,
+    "annulusArea_mm2": 1012.2155983949574,
+    "vertexCentroidOffset_mm": 0.31515930480572646,
+    "maxRadialDeviation_mm": 1.7763568394002505e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": null
+   },
+   {
+    "ring": 2,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.800311031577273
+    ],
+    "polygonArea_mm2": 1138.7931012206518,
+    "annulusArea_mm2": 1012.1525285981697,
+    "vertexCentroidOffset_mm": 1.4210854715202004e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": null
+   },
+   {
+    "ring": 3,
+    "count": 76,
+    "chord_mm": [
+     1.549662196893714,
+     1.5955657297686774
+    ],
+    "angularStep_deg": [
+     4.662131390408945,
+     4.80031103157728
+    ],
+    "polygonArea_mm2": 1138.7931012206554,
+    "annulusArea_mm2": 1012.1525285981588,
+    "vertexCentroidOffset_mm": 5.684341886080802e-14,
+    "maxRadialDeviation_mm": 2.4868995751603507e-14,
+    "innerOwnerRing": true,
+    "outerOwnerMatrix": true,
+    "equalsParentState": null
+   }
+  ]
+ },
+ "parentCrossConfiguration": {
+  "S11_H/ring1": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 0.0,
+   "bitwiseEqualRelative": true
+  },
+  "S11_H/ring2": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.684341886080802e-14,
+   "bitwiseEqualRelative": false
+  },
+  "S11_H/ring3": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.123796534383003e-14,
+   "bitwiseEqualRelative": false
+  },
+  "S11_stiff13/ring1": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 0.0,
+   "bitwiseEqualRelative": true
+  },
+  "S11_stiff13/ring2": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.684341886080802e-14,
+   "bitwiseEqualRelative": false
+  },
+  "S11_stiff13/ring3": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.123796534383003e-14,
+   "bitwiseEqualRelative": false
+  },
+  "S11_soft2/ring1": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 0.0,
+   "bitwiseEqualRelative": true
+  },
+  "S11_soft2/ring2": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.684341886080802e-14,
+   "bitwiseEqualRelative": false
+  },
+  "S11_soft2/ring3": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.123796534383003e-14,
+   "bitwiseEqualRelative": false
+  },
+  "S11_soft1/ring1": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 0.0,
+   "bitwiseEqualRelative": true
+  },
+  "S11_soft1/ring2": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.684341886080802e-14,
+   "bitwiseEqualRelative": false
+  },
+  "S11_soft1/ring3": {
+   "count": 76,
+   "maxDiffToS11HRing1_mm": 5.123796534383003e-14,
+   "bitwiseEqualRelative": false
+  }
+ },
+ "parentsIdentical": {
+  "allCount76": true,
+  "maxDiff_mm": 5.684341886080802e-14
+ },
+ "canonicalParent": {
+  "anglesDeg": [
+   0.0,
+   4.66415733733823,
+   9.405241826601811,
+   14.199836544053522,
+   18.990510426836696,
+   23.75589294026181,
+   28.44488609992192,
+   33.10701749033089,
+   37.82730047185978,
+   42.599844484211424,
+   47.40015551578866,
+   52.17269952814031,
+   56.89298250966919,
+   61.55511390007816,
+   66.24410705973818,
+   71.00948957316338,
+   75.80016345594656,
+   80.59475817339823,
+   85.33584266266176,
+   90.0,
+   94.66415733733824,
+   99.40524182660194,
+   104.19983654405353,
+   108.9905104268367,
+   113.7558929402618,
+   118.44488609992185,
+   123.1070174903308,
+   127.82730047185969,
+   132.59984448421142,
+   137.40015551578858,
+   142.1726995281403,
+   146.89298250966905,
+   151.55511390007806,
+   156.24410705973813,
+   161.00948957316317,
+   165.8001634559464,
+   170.5947581733981,
+   175.3358426626617,
+   180.0,
+   184.66415733733822,
+   189.4052418266018,
+   194.19983654405345,
+   198.9905104268367,
+   203.75589294026182,
+   208.44488609992186,
+   213.10701749033083,
+   217.82730047185967,
+   222.5998444842114,
+   227.40015551578864,
+   232.17269952814038,
+   236.8929825096692,
+   241.55511390007814,
+   246.2441070597382,
+   251.00948957316336,
+   255.80016345594646,
+   260.59475817339825,
+   265.3358426626618,
+   270.0,
+   274.6641573373382,
+   279.4052418266019,
+   284.1998365440536,
+   288.99051042683675,
+   293.7558929402618,
+   298.44488609992186,
+   303.1070174903308,
+   307.8273004718597,
+   312.5998444842114,
+   317.4001555157886,
+   322.1726995281403,
+   326.8929825096691,
+   331.55511390007814,
+   336.24410705973816,
+   341.0094895731633,
+   345.80016345594646,
+   350.5947581733982,
+   355.3358426626618
+  ],
+  "angularSteps_deg": [
+   4.66415733733823,
+   4.7410844892635815,
+   4.7945947174517105,
+   4.7906738827831745,
+   4.765382513425113,
+   4.688993159660111,
+   4.66213139040897,
+   4.720282981528889,
+   4.772544012351645,
+   4.8003110315772375,
+   4.772544012351652,
+   4.720282981528875,
+   4.662131390408973,
+   4.688993159660022,
+   4.765382513425195,
+   4.790673882783182,
+   4.794594717451673,
+   4.741084489263528,
+   4.664157337338239,
+   4.664157337338239,
+   4.741084489263699,
+   4.794594717451588,
+   4.790673882783182,
+   4.765382513425095,
+   4.688993159660043,
+   4.662131390408959,
+   4.720282981528882,
+   4.77254401235173,
+   4.800311031577166,
+   4.772544012351716,
+   4.720282981528754,
+   4.662131390409002,
+   4.688993159660072,
+   4.765382513425038,
+   4.7906738827832385,
+   4.794594717451702,
+   4.741084489263585,
+   4.66415733733831,
+   4.664157337338224,
+   4.741084489263585,
+   4.794594717451645,
+   4.7906738827832385,
+   4.7653825134251235,
+   4.688993159660043,
+   4.662131390408973,
+   4.72028298152884,
+   4.772544012351716,
+   4.800311031577252,
+   4.772544012351744,
+   4.720282981528811,
+   4.662131390408945,
+   4.688993159660072,
+   4.765382513425152,
+   4.790673882783096,
+   4.794594717451787,
+   4.741084489263528,
+   4.664157337338224,
+   4.664157337338224,
+   4.741084489263699,
+   4.794594717451673,
+   4.790673882783153,
+   4.765382513425038,
+   4.688993159660072,
+   4.662131390408945,
+   4.7202829815288965,
+   4.772544012351716,
+   4.800311031577166,
+   4.772544012351716,
+   4.720282981528783,
+   4.662131390409058,
+   4.688993159660015,
+   4.765382513425152,
+   4.790673882783153,
+   4.79459471745173,
+   4.741084489263585,
+   4.664157337338224
+  ],
+  "chords_mm": [
+   1.5503352366576664,
+   1.5758908428553802,
+   1.5936668051666376,
+   1.5923643255691613,
+   1.58396262778168,
+   1.5585859049426052,
+   1.5496621968937117,
+   1.568980541687834,
+   1.5863416586414294,
+   1.5955657297686674,
+   1.5863416586414276,
+   1.568980541687829,
+   1.549662196893714,
+   1.5585859049425799,
+   1.5839626277817065,
+   1.5923643255691613,
+   1.5936668051666236,
+   1.575890842855364,
+   1.5503352366576675,
+   1.5503352366576675,
+   1.5758908428554206,
+   1.5936668051665959,
+   1.5923643255691613,
+   1.58396262778168,
+   1.5585859049425799,
+   1.549662196893714,
+   1.568980541687829,
+   1.5863416586414585,
+   1.5955657297686372,
+   1.5863416586414585,
+   1.5689805416877893,
+   1.549662196893714,
+   1.5585859049425925,
+   1.5839626277816563,
+   1.5923643255691828,
+   1.5936668051666376,
+   1.5758908428553766,
+   1.550335236657696,
+   1.5503352366576664,
+   1.5758908428553802,
+   1.5936668051666236,
+   1.5923643255691748,
+   1.5839626277816867,
+   1.5585859049425799,
+   1.54966219689372,
+   1.5689805416878115,
+   1.5863416586414476,
+   1.5955657297686825,
+   1.586341658641454,
+   1.5689805416878018,
+   1.5496621968937068,
+   1.558585904942586,
+   1.5839626277817092,
+   1.5923643255691318,
+   1.5936668051666514,
+   1.575890842855364,
+   1.5503352366576675,
+   1.5503352366576675,
+   1.5758908428554206,
+   1.593666805166625,
+   1.5923643255691613,
+   1.583962627781651,
+   1.558585904942583,
+   1.5496621968937103,
+   1.568980541687829,
+   1.5863416586414631,
+   1.5955657297686372,
+   1.5863416586414476,
+   1.568980541687795,
+   1.549662196893753,
+   1.5585859049425737,
+   1.58396262778168,
+   1.5923643255691544,
+   1.5936668051666514,
+   1.5758908428553802,
+   1.5503352366576664
+  ],
+  "quadrantBreakpointsPresent": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "ring1DecsgArcs": [
+  {
+   "from_deg": 0.0,
+   "to_deg": 90.0,
+   "labels": [
+    2,
+    5
+   ],
+   "segmentsH": 20,
+   "segmentsParentS11H": 19
+  },
+  {
+   "from_deg": 90.0,
+   "to_deg": 180.0,
+   "labels": [
+    2,
+    5
+   ],
+   "segmentsH": 19,
+   "segmentsParentS11H": 19
+  },
+  {
+   "from_deg": 180.0,
+   "to_deg": 270.0,
+   "labels": [
+    2,
+    5
+   ],
+   "segmentsH": 19,
+   "segmentsParentS11H": 19
+  },
+  {
+   "from_deg": 270.0,
+   "to_deg": 0.0,
+   "labels": [
+    2,
+    5
+   ],
+   "segmentsH": 20,
+   "segmentsParentS11H": 19
+  }
+ ],
+ "H_vs_parents": {
+  "S11_H": [
+   {
+    "ring": 1,
+    "H": 78,
+    "parent": 76,
+    "HverticesEqualParent": 40,
+    "HverticesMovedOrNew": 38,
+    "parentVerticesAbsentInH": 36
+   },
+   {
+    "ring": 2,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   },
+   {
+    "ring": 3,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   }
+  ],
+  "S11_stiff13": [
+   {
+    "ring": 1,
+    "H": 78,
+    "parent": 76,
+    "HverticesEqualParent": 40,
+    "HverticesMovedOrNew": 38,
+    "parentVerticesAbsentInH": 36
+   },
+   {
+    "ring": 2,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   },
+   {
+    "ring": 3,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   }
+  ],
+  "S11_soft2": [
+   {
+    "ring": 1,
+    "H": 78,
+    "parent": 76,
+    "HverticesEqualParent": 40,
+    "HverticesMovedOrNew": 38,
+    "parentVerticesAbsentInH": 36
+   },
+   {
+    "ring": 2,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   },
+   {
+    "ring": 3,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   }
+  ],
+  "S11_soft1": [
+   {
+    "ring": 1,
+    "H": 78,
+    "parent": 76,
+    "HverticesEqualParent": 40,
+    "HverticesMovedOrNew": 38,
+    "parentVerticesAbsentInH": 36
+   },
+   {
+    "ring": 2,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   },
+   {
+    "ring": 3,
+    "H": 76,
+    "parent": 76,
+    "HverticesEqualParent": 76,
+    "HverticesMovedOrNew": 0,
+    "parentVerticesAbsentInH": 0
+   }
+  ]
+ },
+ "ring1Arcs": {
+  "envelopeArcSector_deg": [
+   260.92019103463497,
+   98.00958247597532
+  ],
+  "tipDirectionFromC1_deg": 179.46488675530517,
+  "envelopeFacing": {
+   "vertices": 43,
+   "equalParent": 5,
+   "movedOrNew": 38,
+   "gapToEnvelope_mm": [
+    0.9999999999999893,
+    1.0000000000000178
+   ]
+  },
+  "tipFacing": {
+   "vertices": 35,
+   "equalParent": 35,
+   "movedOrNew": 0
+  },
+  "movedAngleRange_deg": [
+   4.648294038100785,
+   355.39971931659494
+  ],
+  "movedAnglesWrapped": [
+   4.648294038100785,
+   9.09223381103023,
+   13.645436570915912,
+   18.053505420674135,
+   22.613014817278888,
+   27.015977044330988,
+   31.574348641104674,
+   36.005358076870706,
+   40.531362901029034,
+   44.99999999999979,
+   49.46863709897042,
+   53.994641923128576,
+   58.42565135889529,
+   62.984022955669246,
+   67.38698518272112,
+   71.94649457932572,
+   76.35456342908397,
+   80.90776618896973,
+   85.35170596189921,
+   274.600280683405,
+   279.054743724109,
+   283.60462359980136,
+   288.0321737978075,
+   292.5929564515575,
+   297.0140221071549,
+   301.5704841886108,
+   306.01464662466435,
+   310.53124137346606,
+   315.0000000000007,
+   319.46875862653553,
+   323.9853533753373,
+   328.42951581139005,
+   332.9859778928455,
+   337.40704354844274,
+   341.96782620219267,
+   346.39537640019864,
+   350.945256275891,
+   355.39971931659494
+  ],
+  "H_steps_deg": [
+   4.402962227051873,
+   4.800311031577252
+  ]
+ },
+ "dependencies": {
+  "countDependent": {
+   "A06_chords76": "chords per interface == [76 76 76]",
+   "activationVerify.chordsConforming": "size(chords,1) == expectedChords (76) when expectedChords is set (g2_lp2b2_phase_audit, g2_lp0_phase_audit pass 76)",
+   "g2_lp0_clearance.validpoly": "ring polygon row count == policy geometry.expectedChords (76); otherwise HOLD_OWNER_MASK with no reasons",
+   "audit.R_ringHoleConforming": "ring nodes == 76 per circle",
+   "activationVerify.jumpEdgeCount": "jump edges == (total chords / 3) * active rings: implicitly EQUAL chord counts on all rings",
+   "lp2b1s11 run expectedChords": "chordsPerCircle equals the policy record"
+  },
+  "geometryDependent": {
+   "activationVerify.interfaceIdsOneToOne": "vertex centroid within 1e-6 mm of the ring centre, inner/outer owners",
+   "ringAreaIdentity": "annulus area from the same polygon (self-consistent)",
+   "phaseOwners": "element centroid inside the actual polygon (audit P, phase map)",
+   "clearance distances": "tip / segments to the actual polygons (g2_lp0_clearance, audit C)",
+   "guard": "analytic circles ||tip - c|| - 19.05 - 15 (g2_lp2a3_guard): independent of the discretization"
+  },
+  "informative": {
+   "ringPolygonsIdenticalToParent": "reported only"
+  },
+  "evidenceH": {
+   "ring1Count": 78,
+   "ring1CentroidOffset_mm": 0.31515930480572646,
+   "parentCentroidOffset_mm": 1.4210854715202004e-14,
+   "centroidTolerance_mm": 1e-06,
+   "jumpEdgeFormula": "230 chords / 3 = 76.67 per ring (non-integer) for the active-ring masks",
+   "failedCountChecks": [
+    "A06_chords76",
+    "chordsConforming",
+    "validpoly (L04/L05)",
+    "audit R"
+   ],
+   "failedGeometryChecks": [
+    "interfaceIdsOneToOne"
+   ]
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r5b",
+ "phase": "manifest",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "RELEASE_ASSIGNMENT.md",
+   "sourceSHA256": "f2e6749bf3dce35e11a2c5f4c1e6ed876d7146e8e24e9b186e1307255ac70f2e",
+   "publishedSHA256": "f2e6749bf3dce35e11a2c5f4c1e6ed876d7146e8e24e9b186e1307255ac70f2e",
+   "replacements": {}
+  },
+  {
+   "file": "E4_MANIFEST.json",
+   "sourceSHA256": "a81822ad61f71a6b1360ea9902651f447047fc00a2c1d5b6faef31af2480f3ef",
+   "publishedSHA256": "a81822ad61f71a6b1360ea9902651f447047fc00a2c1d5b6faef31af2480f3ef",
+   "replacements": {}
+  },
+  {
+   "file": "DRIVER.json",
+   "sourceSHA256": "fcbfcb8b76fd3fa43097d3aeaa922aab73bb470279b699f603f3bca6c1bf5dcc",
+   "publishedSHA256": "fcbfcb8b76fd3fa43097d3aeaa922aab73bb470279b699f603f3bca6c1bf5dcc",
+   "replacements": {}
+  },
+  {
+   "file": "drivers/s_E4CAD.m",
+   "sourceSHA256": "d2396b4c37e59199dc7e9ba6632affe03a1cae0df8791843e65664cebbe513de",
+   "publishedSHA256": "1e8a758cf3d88ef05916e356a5e0b7d172f75330e2db41e3fc7bbae12a2383ce",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_E4.m",
+   "sourceSHA256": "0de54cee6188ee3465eed57b8becbaeec415574c9d359e5f1f8f3f0d9b6f57fc",
+   "publishedSHA256": "dea4ec6847e10cac1d0f5db22f5f8cc54a604127492b0030508ff85b3e5727ab",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/make_drivers_e4.py",
+   "sourceSHA256": "e658ada408263e6e5b255d9adda1b0f02374291b63b4fba425a82a014ffc9842",
+   "publishedSHA256": "e658ada408263e6e5b255d9adda1b0f02374291b63b4fba425a82a014ffc9842",
+   "replacements": {}
+  },
+  {
+   "file": "drivers/s_pf_callgraph_r5b.m",
+   "sourceSHA256": "1488889e1ccbd4b1ffebbbe0b59c69afc2d462015dba490373485bea693059e4",
+   "publishedSHA256": "a87a26c71ddfafcc8a412ac8533ef3135f6aba3a4d3f7f85f4f9d654b2a7a8a2",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "logs/s_pf_callgraph_r5b.log",
+   "sourceSHA256": "30539d6aeb5bf26892cb10b576b779b589d1c233a415c0030baf5033ef5b6890",
+   "publishedSHA256": "2d85eeb561f3d73c1cc4ddc98143c24ce3610ab987be8ba3e054e0c968598cbf",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "preflight/V2D_R5B_CALLGRAPH.json",
+   "sourceSHA256": "612f88011185012b3ba417610f6bc2f0d77de698141f9e78c92070df26c2abd6",
+   "publishedSHA256": "0a9c8ae3b85ce184794bb3c24822874a0be8d5ebf6dc547b37b0e32fe2970a1c",
+   "replacements": {
+    "<repo>": 3
+   }
+  },
+  {
+   "file": "logs/PRESTART_01_pf_callgraph_REFUSED_ram7p18.json",
+   "sourceSHA256": "38f0547bf5e1d3f67534dc4982ad710fac2dd65a8a68d7f5cac3c9c5498e253c",
+   "publishedSHA256": "1a931b85c1c036e18690c0504babe0c0b011a48d6738a3d9aa132f67cd5a3d6d",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_02_pf_callgraph.json",
+   "sourceSHA256": "62c251e407d16c1a47c36b461555121c83879fb0bde3a308cbce127c15a25acb",
+   "publishedSHA256": "71dc684128988a5e7a5c14b359bb782a3dc04638da6cfee0e72c8f0dbf24c951",
+   "replacements": {}
+  },
+  {
+   "file": "R5B_SELFTEST.json",
+   "sourceSHA256": "9f0203b3e3ac9a5e2fba3ae23ad1e55a9c8a2e5e0749b033df29dad9db188ec9",
+   "publishedSHA256": "9f0203b3e3ac9a5e2fba3ae23ad1e55a9c8a2e5e0749b033df29dad9db188ec9",
+   "replacements": {}
+  },
+  {
+   "file": "logs/r5b_selftest.log",
+   "sourceSHA256": "795adc20e233f03ffc85a24ebdf1c30656070f6a46b1f0f9149b51695ff03939",
+   "publishedSHA256": "0b41672b853c056b6d49a45998a54b8fed3955f26a47112ffbe7170892f8eb35",
+   "replacements": {}
+  },
+  {
+   "file": "drafts/R5B_SELFTEST_DRAFT1.json",
+   "sourceSHA256": "9f0203b3e3ac9a5e2fba3ae23ad1e55a9c8a2e5e0749b033df29dad9db188ec9",
+   "publishedSHA256": "9f0203b3e3ac9a5e2fba3ae23ad1e55a9c8a2e5e0749b033df29dad9db188ec9",
+   "replacements": {}
+  },
+  {
+   "file": "preflight/PROTECTED_GUARD_preflight.json",
+   "sourceSHA256": "5dce49e2046a5ee271b1d9859faec59b37538e7360b12ad8d666cb4b8baa48ea",
+   "publishedSHA256": "5dce49e2046a5ee271b1d9859faec59b37538e7360b12ad8d666cb4b8baa48ea",
+   "replacements": {}
+  },
+  {
+   "file": "logs/protected_guard_preflight.log",
+   "sourceSHA256": "fc261715f991c06d0e7a238973459d45f0859cedda0c7d3539121ca6dd65e05c",
+   "publishedSHA256": "2291e2c90649bbf843ab4da3156a735586e9658a9a5ad918c1959cec192bc83a",
+   "replacements": {}
+  },
+  {
+   "file": "preflight/ARCHIVES_preflight.json",
+   "sourceSHA256": "02392301239bae206d54c19bbe56b27c125858090f2aafe87ce09510952346dc",
+   "publishedSHA256": "02392301239bae206d54c19bbe56b27c125858090f2aafe87ce09510952346dc",
+   "replacements": {}
+  }
+ ]
+}

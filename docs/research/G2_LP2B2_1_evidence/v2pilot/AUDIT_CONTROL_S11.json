@@ -1,0 +1,211 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.PilotAudit.v1",
+ "caseId": "soft1",
+ "checks": {
+  "A_arrays": true,
+  "A_straightT6PositiveJacobian": true,
+  "Q_quality": true,
+  "E_envelopeRealizedConforming": false,
+  "R_ringHoleConforming": true,
+  "P_phaseOwnersLabelsAreas": true,
+  "B_protectedBlock": true,
+  "I_integrationDomainsExact": true,
+  "C_ringPolygonClearance": true,
+  "S_seedsRealized": true,
+  "Z_refinedRegionsAtMostHface": true,
+  "M_agreesWithMatlab": true
+ },
+ "info": {
+  "jacobian": {
+   "midsideMaxError_mm": 0.0,
+   "minDetJ_mm2": 0.001503516326014257,
+   "maxDetJ_mm2": 51.328615381216125,
+   "minArea_mm2": 0.0007517581630071285
+  },
+  "quality": {
+   "T3": 30561,
+   "T3nodes": 15837,
+   "T6nodes": 62237,
+   "estimatedDOF": 124474,
+   "minAngle_deg": 23.247398698222597,
+   "maxNeighborRatio": 1.7641171511502325,
+   "euler": -2,
+   "boundaryLoops": 4,
+   "edges": 46400,
+   "boundaryEdges": 1117
+  },
+  "envelope": {
+   "nodesOnBoundary": 37,
+   "tangentPointsAreNodes": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "straddlingT3": 179,
+   "straddlingT3TouchingBanks": 4,
+   "area_mm2": null,
+   "r1_mm": 15.0,
+   "r2_mm": 20.05
+  },
+  "rings": {
+   "ringNodes": [
+    76,
+    76,
+    76
+   ],
+   "holeNodes": [
+    152,
+    152,
+    152
+   ],
+   "straddlingT3": 0
+  },
+  "phase": {
+   "ownerCounts": [
+    18295,
+    4094,
+    4084,
+    4088
+   ],
+   "ownerAreas_mm2": [
+    1012.1525285981617,
+    1012.1525285981617,
+    1012.1525285981616
+   ],
+   "polygonAnnuli_mm2": [
+    1012.1525285981616,
+    1012.1525285981679,
+    1012.1525285981588
+   ],
+   "labelCounts": {
+    "H": [
+     30561,
+     0
+    ],
+    "stiff13": [
+     22379,
+     8182
+    ],
+    "soft2": [
+     26477,
+     4084
+    ],
+    "soft1": [
+     26467,
+     4094
+    ]
+   }
+  },
+  "block": {
+   "localMaxDiff_mm": 0.0,
+   "blockNodes": 1519
+  },
+  "integration": {
+   "1.0": {
+    "trianglesIntersectingDisk": 1111,
+    "nodeInDiskElements": 1111,
+    "sameSet": true,
+    "maxNodeRadius_mm": 1.0595598004015354,
+    "pass": true
+   },
+   "1.6": {
+    "trianglesIntersectingDisk": 1885,
+    "nodeInDiskElements": 1885,
+    "sameSet": true,
+    "maxNodeRadius_mm": 1.7129272194933651,
+    "pass": true
+   },
+   "2.4": {
+    "trianglesIntersectingDisk": 2530,
+    "nodeInDiskElements": 2530,
+    "sameSet": true,
+    "maxNodeRadius_mm": 2.5561329703361277,
+    "pass": true
+   },
+   "2.6": {
+    "trianglesIntersectingDisk": 2659,
+    "nodeInDiskElements": 2659,
+    "sameSet": true,
+    "maxNodeRadius_mm": 2.769187409874679,
+    "pass": true
+   }
+  },
+  "clearance": {
+   "tipToRingPolygon_mm": [
+    17.31649391148905,
+    45.92303398420463,
+    91.77025085284139
+   ],
+   "collarMargin_mm": 14.01649391148905,
+   "qMargin_mm": 14.716493911489051
+  },
+  "seeds": {
+   "seedPairs": 167,
+   "upperVertexNodesOutsideCollar": 166,
+   "maxStationDeviation_mm": 1.4210854715202004e-14,
+   "maxOffCentreLine_mm": 3.552713678800501e-15
+  },
+  "sizes": {
+   "nearTipBlock": {
+    "n": 2916,
+    "max": 0.43051412507665365,
+    "p95": 0.2944060459645119,
+    "mean": 0.1610790410901398
+   },
+   "tipGuideDisk": {
+    "n": 2368,
+    "max": 1.5337781181201302,
+    "p95": 1.3527227840228475,
+    "mean": 0.7859245214783523
+   },
+   "envelopeTransition": {
+    "n": 380,
+    "max": 2.633949325410566,
+    "p95": 2.103018086661655,
+    "mean": 1.7137623367150956
+   },
+   "ring1Annulus": {
+    "n": 4094,
+    "max": 1.5955657297686825,
+    "p95": 1.4552691626510241,
+    "mean": 0.6861529438374429
+   },
+   "matrixOutsideEnvelope": {
+    "n": 12631,
+    "max": 8.402766132872054,
+    "p95": 6.517622522853983,
+    "mean": 3.741506059232618
+   },
+   "maxRatioAcrossEnvelopeBoundary": 1.4181168018410364,
+   "maxRatioAcrossRing1Contour": 1.2535766813713307,
+   "note": "Z is informative (Hface 1.5 mm is a target size, not a hard bound); p95 <= 1.8 mm reported as a sanity flag only"
+  },
+  "matlab": {
+   "T3": 30561,
+   "minAngle_deg": 23.247398698222614,
+   "maxNeighborRatio": 1.7641171511502325,
+   "checksPassed": 40,
+   "checksTotal": 40,
+   "pass": true,
+   "stage": "KINKED_PROTECTED_MESH_JOIN_PASS"
+  }
+ },
+ "hardChecks": [
+  "A_arrays",
+  "A_straightT6PositiveJacobian",
+  "Q_quality",
+  "E_envelopeRealizedConforming",
+  "R_ringHoleConforming",
+  "P_phaseOwnersLabelsAreas",
+  "B_protectedBlock",
+  "I_integrationDomainsExact",
+  "C_ringPolygonClearance",
+  "S_seedsRealized",
+  "M_agreesWithMatlab"
+ ],
+ "pass": false,
+ "failed": [
+  "E_envelopeRealizedConforming"
+ ]
+}

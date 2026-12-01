@@ -1,0 +1,117 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E4MeshAvailability.r6",
+ "pass": true,
+ "checks": {
+  "armFilesPresent": true,
+  "arraysMatEqualsArmRecord": true,
+  "armFilesEqualArchiveRecord": true,
+  "bothArchiveCopiesHoldIdenticalMembers": true,
+  "arrayIntegrity": true,
+  "crackPolylineEqualsParentBitwise": true,
+  "parentPolygonsEqualProtectedExports": true,
+  "parentFilesPresentWithPins": true
+ },
+ "failed": [],
+ "e4": {
+  "files": {
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/ARM.json": "b66be2ba31f2b75031812c64dfa6578723068efabac3af1e8a49e703949642e0",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/ARM_ARRAYS.mat": "b1ff4e36bdba44a7824d60a9a32448d45729171a73440a739d8b8e12c30f0935",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/RAW_INDEX.json": "ca8b711a2a3c3f33c6addbd8a9ce4e2aa328efd4bc1c7f82e22c5fb4033c1ce4",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/PARENT_PINS.json": "1a9eaf54888af438807367991e8893398277b07896520300c41707e2ef22ad78",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/X3.f64": "0562011d99faad150564aeb9713183e6f4aefa6e63437b0df9385a01e7054892",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/T3.f64": "c72fc05afdfc2835f7678aa819931aec9b213b81748ff3fcff8966050fd72561",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/X6.f64": "a9850f617607225aebf1d08db7b06905661da35b5efe971c1a623e7c93b56024",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/T6.f64": "5b34619ecc67c89e48aa04c72c4ffc6d234fa0768bd6719c18cd638df5f6e13c",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/upperBankT6.f64": "11c3a046a04ffbfae4f5ad04de378246f8869446959006333ca80930263eec38",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/lowerBankT6.f64": "b31f3d0eb36e13e7a6fbd5b7563dea655864d7b8057a59a1d6a259a68a5387ba",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/qActiveT6Rows.f64": "7ba52efc55003a362a140dc811e9250a086e3bebde2a8327cd28f66e211334f1",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/crackPolyline.f64": "8c83d021cba085f3666a3ed530093280bb47cd353d39742894ea1d064b608e47",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/nodalQ.f64": "fa9e104f4f4c4e861dae70c14f5c711f37455a4436473a776cc50da3a6f3619a",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/owner.f64": "44d1026bb944be924c8024f3a25dca8de92d90d7a453555bd56d3ebd8766f0db",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/coreLast.f64": "365b25f619daea129ecbb20e77b68503deaefbc146e9c805f24bfd13c41e1594",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/seedStationsUL.f64": "8a78e4a76c73b239928c077c29b03a1cd9df7c900c81716f053a2abab49aa530",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/refBlockX3.f64": "816af2b377445aa85ed25db34c1c48a6d9bddbf24646296098aa8a61e9ccdf92",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/refBlockT3.f64": "01aed4c233843a760c7c342964ec010093df154b8543d5658a5eb010589e826d",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/refPolyline.f64": "8c83d021cba085f3666a3ed530093280bb47cd353d39742894ea1d064b608e47",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/parentRing1.f64": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/parentRing2.f64": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/parentRing3.f64": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/parentHole1.f64": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/parentHole2.f64": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+   "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/export/parentHole3.f64": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d"
+  },
+  "canonicalSHA256": "cabb1fe5356b84bba9f27b480e44df63d817365e2c19883548d8e4770252912c",
+  "metadataSHA256": "f98dd09780bb2323b29d6f8409df783ee397792639042a60cd0ef543d809524d",
+  "arraysFileSHA256": "b1ff4e36bdba44a7824d60a9a32448d45729171a73440a739d8b8e12c30f0935",
+  "archive": {
+   "name": "NewMetacomp_G2_LP2B2_1_E4_20261129.zip",
+   "sha256": "63b482439e11495097cad8ff9fc5213b91b73ce1566063774e4cbd343949ede7",
+   "copies": {
+    "local": {
+     "present": true,
+     "sha256": "63b482439e11495097cad8ff9fc5213b91b73ce1566063774e4cbd343949ede7",
+     "membersEqualExec": true,
+     "pass": true
+    },
+    "offDevice": {
+     "present": true,
+     "sha256": "63b482439e11495097cad8ff9fc5213b91b73ce1566063774e4cbd343949ede7",
+     "membersEqualExec": true,
+     "pass": true
+    }
+   }
+  },
+  "integrity": {
+   "T3": 29182,
+   "X3": 15151,
+   "T6nodes": 59486,
+   "minSignedArea_mm2": 0.0007517581630071285,
+   "meshArea_mm2": 102845.67828213252,
+   "maxMidsideOffset_mm": 0.0,
+   "owners": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "bankNodes": [
+    389,
+    389
+   ],
+   "cornerNodesOfT6EqualT3": true
+  }
+ },
+ "parentS11soft1": {
+  "STATE": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/STATE.mat",
+   "pin": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+   "sha256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0"
+  },
+  "TERMINAL": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/TERMINAL.mat",
+   "pin": "5f8ee80e44be22af5b327ac1df51bbb3d2691bd5c1905aafc39d96268cfad635",
+   "sha256": "5f8ee80e44be22af5b327ac1df51bbb3d2691bd5c1905aafc39d96268cfad635"
+  },
+  "MESH": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+   "pin": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7",
+   "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"
+  },
+  "PHASE": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/PHASE.mat",
+   "pin": "cfc13ece06afd57c4a01e5ffa8327f54feb24077035ab4b5964eb789ff8c82fa",
+   "sha256": "cfc13ece06afd57c4a01e5ffa8327f54feb24077035ab4b5964eb789ff8c82fa"
+  },
+  "SOLUTION": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/SOLUTION.mat",
+   "pin": "5d30980abb3e3dbc66510e29e57a70c0459d37aeff954d111cf878272cd228f2",
+   "sha256": "5d30980abb3e3dbc66510e29e57a70c0459d37aeff954d111cf878272cd228f2"
+  }
+ },
+ "purpose": "future WP4 fixed-geometry equivalence (E4 mesh vs accepted soft1 S11 mesh); NOT authorized here; no solve performed",
+ "noComputation": {
+  "matlab": 0,
+  "meshes": 0,
+  "solves": 0
+ }
+}

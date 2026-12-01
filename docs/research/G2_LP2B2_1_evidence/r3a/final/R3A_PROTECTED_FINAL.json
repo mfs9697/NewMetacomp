@@ -1,0 +1,31 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.r3a",
+ "r2CheckerStdout": "v2 checker True | 1053 rebuilt True | HOLD outputs 20 True {'local': True, 'offDevice': True} | H guard True | WP2 evidence 33 True | v2b pins 65 True | union 1127 2c039bb3a33c | overlap 0 | GO [] | removable True PASS\nv2b checker True | 1127 rebuilt True | R2 outputs 46 True {'local': True, 'offDevice': True} | only H True | R2 evidence 65 True | union 1238 1440a9d963ac | GO [] | removable True PASS",
+ "r2CheckerPassUnion1238": true,
+ "union1238Rebuilt": true,
+ "r3aOutputs": 137,
+ "r3aOutputsEqualArchiveRecord": true,
+ "archiveCopies": {
+  "local": {
+   "present": true,
+   "sha256": "c8bc3490618851a8bd65412f2477c0c8137683b38f2f597ec80ea4ebc73a4dd5",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "c8bc3490618851a8bd65412f2477c0c8137683b38f2f597ec80ea4ebc73a4dd5",
+   "pass": true
+  }
+ },
+ "r3aEvidenceCommit": "9d5c044e6460abaf401d397c119b22fb63dc79a9",
+ "r3aEvidenceFiles": 23,
+ "r3aEvidenceEqualCommit": true,
+ "overlapWithPreviouslyProtected": [],
+ "unionFiles": 1398,
+ "unionManifestSHA256": "2c559e5649423b68e143d2c95171d4d4aac94688df798b2458f63a5ce23b8213",
+ "unionFormula": "1238 (R2) + R3A outputs + committed R3A evidence",
+ "goFiles": [],
+ "onlyHAttempted": true,
+ "offDeviceRemovable": true,
+ "pass": true
+}

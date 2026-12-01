@@ -1,0 +1,20 @@
+{
+  "caseId": "H",
+  "head": "db70da238df32287614f6ce8ce64c6f2899bb9ca",
+  "readinessSHA256": "a9a39b15b2eac2050320a90699d9e536a7bf6f3e8e0a2cb63bc23ed0a6a963d8",
+  "exception": "G2KB:Vendor: The pinned vendor builder must be first on the path.",
+  "pilotPass": false,
+  "pilotStage": "EXCEPTION",
+  "wall_s": 0.6969606,
+  "memoryBefore_GiB": 8.31619644165039,
+  "memoryAfter_GiB": 8.2973518371582031,
+  "calls": {
+    "generateMesh": 0,
+    "decsg": 0,
+    "geometryFromEdges": 0,
+    "g2_lp2b2v2_join": 1,
+    "g2_lp2b2v2_exterior_mesh": 0,
+    "solverFunctions": 0
+  },
+  "physicalSolves": 0
+}

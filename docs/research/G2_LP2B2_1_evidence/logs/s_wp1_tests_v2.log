@@ -1,0 +1,23 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=9234f773c437278a1736a0a4d009df4697278f4a
+SOURCE_STATUS=[]
+LP2B2_TEST T01_regularTangencyOrientationArea       1
+LP2B2_TEST T02_equalRadii                           1
+LP2B2_TEST T03_containmentHold                      1
+LP2B2_TEST T04_wrongInputsHold                      1
+LP2B2_TEST T05_separatedIsLegacy                    1
+LP2B2_TEST T06_nearTouchEnvelopeDesignPasses        0
+LP2B2_TEST T07_overlapEnvelopeDesignPasses          1
+LP2B2_TEST T08_crossingAtJoinFlagged                1
+LP2B2_TEST T09_tangentSegmentCrossing               1
+LP2B2_TEST T10_mismatchEquals2wCotBeta              1
+LP2B2_TEST T11_twoFailingRingsUnsupported           1
+LP2B2_TEST T12_ring2TooCloseFailsD06                1
+LP2B2_TEST T13_b1DegenerateCrossingHoldsBeforeCad   1
+LP2B2_TEST T13b_cadInsertionCodeControlArc          1
+LP2B2_TEST T14_cadOnlyTangentSegmentCrossing        0
+LP2B2_TEST T15_legacyTipGuideRefused                1
+LP2B2_TEST T16_phaseAuditCopyControl                1
+LP2B2_TEST T17_ownerRadiusArithmetic                1
+LP2B2_TESTS 16/18

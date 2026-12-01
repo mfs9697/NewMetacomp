@@ -1,0 +1,229 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.InterfaceVerifyControls.v2c",
+ "controls": {
+  "P_S11_H": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipCentroid": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "maxParentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "centroidOffset_mm": [
+     1.4210854715202004e-14,
+     1.4210854715202004e-14,
+     5.684341886080802e-14
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "P_S11_stiff13": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipCentroid": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "maxParentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "centroidOffset_mm": [
+     1.4210854715202004e-14,
+     1.4210854715202004e-14,
+     5.684341886080802e-14
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "P_S11_soft2": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipCentroid": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "maxParentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "centroidOffset_mm": [
+     1.4210854715202004e-14,
+     1.4210854715202004e-14,
+     5.684341886080802e-14
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "P_S11_soft1": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipCentroid": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "maxParentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "centroidOffset_mm": [
+     1.4210854715202004e-14,
+     1.4210854715202004e-14,
+     5.684341886080802e-14
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "N1_H_S12_78": {
+   "checks": {
+    "I1_count76": false,
+    "I2_parentCoordinates": false,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipCentroid": false,
+    "I5_equalCountsAllRings": false
+   },
+   "info": {
+    "chords": [
+     78,
+     76,
+     76
+    ],
+    "maxParentDiff_mm": [
+     null,
+     5.684341886080802e-14,
+     0.0
+    ],
+    "centroidOffset_mm": [
+     0.31515930480572646,
+     1.4210854715202004e-14,
+     5.684341886080802e-14
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I1_count76",
+    "I2_parentCoordinates",
+    "I4_ownershipCentroid",
+    "I5_equalCountsAllRings"
+   ],
+   "expectedPass": false,
+   "asExpected": true
+  },
+  "N2_rotated76_0p5deg": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": false,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipCentroid": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "maxParentDiff_mm": [
+     0.1662405012440331,
+     0.0,
+     0.0
+    ],
+    "centroidOffset_mm": [
+     0.0,
+     1.4210854715202004e-14,
+     5.684341886080802e-14
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I2_parentCoordinates"
+   ],
+   "expectedFailedExactly": [
+    "I2_parentCoordinates"
+   ],
+   "asExpected": true
+  },
+  "N3_oneVertex1em9mm": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": false,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipCentroid": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "maxParentDiff_mm": [
+     1.0000036354540498e-09,
+     0.0,
+     0.0
+    ],
+    "centroidOffset_mm": [
+     1.3159251466277055e-11,
+     1.4210854715202004e-14,
+     5.684341886080802e-14
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I2_parentCoordinates"
+   ],
+   "expectedFailedExactly": [
+    "I2_parentCoordinates"
+   ],
+   "asExpected": true
+  }
+ },
+ "allAsExpected": true
+}

@@ -1,0 +1,234 @@
+{
+  "controls": [
+    {
+      "name": "P01_preflightCadH",
+      "expected": "PREFLIGHT_PASS",
+      "got": "PREFLIGHT_PASS",
+      "message": "",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "P02_preflightCadStiff13AfterH",
+      "expected": "PREFLIGHT_PASS",
+      "got": "PREFLIGHT_PASS",
+      "message": "",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "P03_preflightMeshH",
+      "expected": "PREFLIGHT_PASS",
+      "got": "PREFLIGHT_PASS",
+      "message": "",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "P04_preflightCadSoft2AfterHStiff13",
+      "expected": "PREFLIGHT_PASS",
+      "got": "PREFLIGHT_PASS",
+      "message": "",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N01_staleGatePrecedingChanged",
+      "expected": "HOLD_GATE",
+      "got": "HOLD_GATE",
+      "message": "Stale gate: outputs/g2_lp2b2_1_w3/prep3/ctl/N01_staleGatePrecedingChanged/cad/H/ARM.json changed or missing.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N02_gateOtherCase",
+      "expected": "HOLD_GATE",
+      "got": "HOLD_GATE",
+      "message": "No valid launch gate for CAD stiff13.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N03_gatePassFalse",
+      "expected": "HOLD_GATE",
+      "got": "HOLD_GATE",
+      "message": "No valid launch gate for CAD H.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N04_gateHeadAltered",
+      "expected": "HOLD_GATE",
+      "got": "HOLD_GATE",
+      "message": "No valid launch gate for CAD H.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N05_releaseKindMeshForCad",
+      "expected": "HOLD_RELEASE",
+      "got": "HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N06_releaseReviewedHeadWrong",
+      "expected": "HOLD_RELEASE",
+      "got": "HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N07_authorizationTextHashWrong",
+      "expected": "HOLD_RELEASE",
+      "got": "HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N08_contractShaWrong",
+      "expected": "HOLD_RELEASE",
+      "got": "HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N09_priorIndependentHoldRehashedGate",
+      "expected": "HOLD_STOPPED",
+      "got": "HOLD_STOPPED",
+      "message": "Previous case H independent verdict is not PASS: global stop.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N10_ownDriverOnlyFolder",
+      "expected": "HOLD_ONE_ATTEMPT",
+      "got": "HOLD_ONE_ATTEMPT",
+      "message": "CAD attempt H already started (driver folder exists).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N11_laterFolderExists",
+      "expected": "HOLD_ORDER",
+      "got": "HOLD_ORDER",
+      "message": "Later case stiff13 exists.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N12_meshLaterDriverExists",
+      "expected": "HOLD_ORDER",
+      "got": "HOLD_ORDER",
+      "message": "Later case stiff13 exists.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "N13_meshAcceptanceChanged",
+      "expected": "HOLD_RELEASE",
+      "got": "HOLD_RELEASE",
+      "message": "CAD acceptance record absent or not the released one.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "F01_fullNoAttemptFolder",
+      "expected": "HOLD_ATTEMPT",
+      "got": "HOLD_ATTEMPT",
+      "message": "Attempt folder missing or not exactly ATTEMPT_STARTED.json.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "F02_fullAttemptOtherGate",
+      "expected": "HOLD_ATTEMPT",
+      "got": "HOLD_ATTEMPT",
+      "message": "Attempt not bound to this gate.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "F03_fullAttemptExtraFile",
+      "expected": "HOLD_ATTEMPT",
+      "got": "HOLD_ATTEMPT",
+      "message": "Attempt folder missing or not exactly ATTEMPT_STARTED.json.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "L01_launchHeadWrong",
+      "expected": "HOLD_HEAD",
+      "got": "HOLD_HEAD",
+      "message": "Execution clone not at the released head or not clean.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "L02_launchReadinessShaWrong",
+      "expected": "HOLD_READINESS",
+      "got": "HOLD_READINESS",
+      "message": "Readiness amendment absent or changed.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "L03_launchReleaseShaWrong",
+      "expected": "HOLD_RELEASE",
+      "got": "HOLD_RELEASE",
+      "message": "Release record absent or changed.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "L04_launchGateShaWrong",
+      "expected": "HOLD_GATE",
+      "got": "HOLD_GATE",
+      "message": "Launch gate absent or changed.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "L05_launchStaleGate",
+      "expected": "HOLD_GATE",
+      "got": "HOLD_GATE",
+      "message": "Stale gate: outputs/g2_lp2b2_1_w3/prep3/ctl/L05_launchStaleGate/cad/H/ARM.json changed or missing.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "L06_launchOwnDriverOnly",
+      "expected": "HOLD_ONE_ATTEMPT",
+      "got": "HOLD_ONE_ATTEMPT",
+      "message": "CAD attempt H already started (driver folder exists).",
+      "newFolders": [],
+      "ok": true
+    }
+  ],
+  "calls": {
+    "generateMesh": 0,
+    "generateMeshFileRows": 0,
+    "decsg": 0,
+    "geometryFromEdges": 0,
+    "createpde": 0,
+    "exteriorMesh": 0,
+    "join": 0,
+    "solver": 0,
+    "pilot": 22,
+    "launch": 6,
+    "forecast": 4,
+    "design": 4
+  },
+  "wall_s": 14.467504,
+  "memory": {
+    "before_GiB": 8.129180908203125,
+    "after_GiB": 7.9799766540527344
+  },
+  "controlsPassed": 26,
+  "controlsTotal": 26,
+  "pass": true
+}

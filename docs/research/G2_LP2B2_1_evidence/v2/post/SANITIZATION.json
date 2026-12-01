@@ -1,0 +1,30 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2",
+ "rule": "as publish.py",
+ "files": [
+  {
+   "file": "LP2B2V2_PROTECTED_PREARCHIVE_attempt1_D_absent.json",
+   "sourceSHA256": "bae8693abb287452a394b4284c62c0ee5b63910b5f447283e76dff1b3f8f11a6",
+   "publishedSHA256": "bae8693abb287452a394b4284c62c0ee5b63910b5f447283e76dff1b3f8f11a6",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2V2_ARCHIVE_RECORD.json",
+   "sourceSHA256": "8a6ca268f03769c42ab5b5dc3cf522d0084cecf39b42e8ae2cac61fb4a72f0b2",
+   "publishedSHA256": "8a6ca268f03769c42ab5b5dc3cf522d0084cecf39b42e8ae2cac61fb4a72f0b2",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2V2_PROTECTED_FINAL.json",
+   "sourceSHA256": "140828eec90ad0f47d8762a56fbbc023fa0e2a8ca50504a14e77084aa7bfeb2d",
+   "publishedSHA256": "140828eec90ad0f47d8762a56fbbc023fa0e2a8ca50504a14e77084aa7bfeb2d",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2V2_ARCHIVES_FINAL.json",
+   "sourceSHA256": "4ae88b33fe7a2dbfda760a51bdf6184c43ef0011781d91ba7755e0184ec87466",
+   "publishedSHA256": "4ae88b33fe7a2dbfda760a51bdf6184c43ef0011781d91ba7755e0184ec87466",
+   "replacements": {}
+  }
+ ]
+}

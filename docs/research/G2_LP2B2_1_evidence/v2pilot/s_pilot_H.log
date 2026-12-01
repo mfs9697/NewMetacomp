@@ -1,0 +1,5 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=db70da238df32287614f6ce8ce64c6f2899bb9ca
+SOURCE_STATUS=[]
+PILOT_CALLS H generateMesh=0 decsg=0 geometryFromEdges=0 join=1 solver=0 wall=0.7s pass=0 stage=EXCEPTION G2KB:Vendor: The pinned vendor builder must be first on the path.

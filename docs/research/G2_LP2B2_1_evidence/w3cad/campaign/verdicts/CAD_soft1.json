@@ -1,0 +1,81 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ACadVerdict.v1",
+ "case": "soft1",
+ "armKind": "CAD",
+ "checks": {
+  "identity": true,
+  "protected": true,
+  "binding": true,
+  "cad": true,
+  "verify": true
+ },
+ "failed": [],
+ "verdict": "W3A_CAD_PASS",
+ "readinessSHA256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+ "contractSHA256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+ "releaseSHA256": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4",
+ "reviewedHead": "b1ba7377019c10049b7b44e5f54d851b97ca43dd",
+ "stateSHA256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+ "inputsSHA256": {
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/ARM.json": "4efed6329fce2cbf828e8ea75f9b5ed7a64161131e1cf51079451daf6c3ec688",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1_driver/ARM_CALLS.json": "5fed9484e0c01fa541d862c49008916a78377bc8710ff59bbe69d458e145b55f",
+  "outputs/g2_lp2b2_1_w3/campaign/logs/s_cad_soft1.log": "264573e82c25218e0ba0c7fab1dee0c161e8132cec1f7456b802a6b7ed4b84c2",
+  "outputs/g2_lp2b2_1_w3/campaign/checks/soft1/PROTECTED_GUARD.json": "9a88f52bd4f326f6e46632ca6ec0aec06bc532e22569610fdd09473cafd1e63f",
+  "matlab/g2/lp2b2w3/G2_LP2B2_1_W3A_READINESS.json": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+  "matlab/g2/lp2b2w3/W3_INPUT_CONTRACT.json": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+  "outputs/g2_lp2b2_1_w3/campaign/release/W3A_RELEASE_CAD.json": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/RAW_INDEX.json": "b2f81ba055c4ccf319acca205d51ff9b1e0d9db9ad3710f0cc9b5dbff2ada71f",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/dl.f64": "8a3a677616509301501e21f069aa4289fe2b3c7ab1722b8ea21d1cab07c8ebad",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/parentHole1.f64": "9ead595c0b744f4ef8858f51d443f7dd3049d83936a79c024ef9ec0e584fa46e",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/parentHole2.f64": "c75b1eda8643c471d603ccbea2a37aa8435db435a59ba483ac9b16596f0273e2",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/parentHole3.f64": "4ab5ee253dbc008f1681648744cc5c5335569f683eddca8ee29e9784d844812d",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/parentRing1.f64": "3ac11c58a34efc96bd3514d26724c1015c75995fdce5eb764aa3de3d320a8199",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/parentRing2.f64": "2dde6423ab3cc807ce6a631d50f8333108254bddf2b39fe2fe27e43e4378e4ae",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/parentRing3.f64": "c02eb3ef40a267d8ad23985b8931fd2c2ca7c3d5eff63226056a68a0daa9b4f3",
+  "outputs/g2_lp2b2_1_w3/campaign/cad/soft1/export/polyline.f64": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe",
+  "outputs/g2_lp2b2_1_w3/campaign/verdicts/CAD_VERIFY_soft1.json": "31de78433115e0ce7528b93c8b6c3e2982c5ee6e7cd3659cc6efffd3d0c8a4fe"
+ },
+ "releaseChecks": {
+  "schema": true,
+  "released": true,
+  "releaseSHA": true,
+  "kind": true,
+  "readiness": true,
+  "contract": true,
+  "reviewedHead": true,
+  "order": true,
+  "budget": true,
+  "review": true,
+  "authorization": true,
+  "protectionDigest": true
+ },
+ "staleVerifyInputs": [],
+ "binding": {
+  "pass": true,
+  "checks": {
+   "b01_schemaCad": true,
+   "b07_plannedSummaryCad": true,
+   "b05_subdivisionCad": true,
+   "b08_parentsCad": true,
+   "b09_envelopeCad": true,
+   "b10_identityCad": true,
+   "b11_accountingCad": true,
+   "c12_dlCad": true
+  },
+  "failed": [],
+  "info": {
+   "accountingCad": {
+    "got": {
+     "generateMeshMethodCalls": 0,
+     "generateMeshRegexTotal": 0,
+     "decsg": 1,
+     "geometryFromEdges": 1,
+     "solverFunctions": 0,
+     "physicalSolves": 0
+    },
+    "regexReconciled": true,
+    "solverRow": false
+   }
+  }
+ }
+}

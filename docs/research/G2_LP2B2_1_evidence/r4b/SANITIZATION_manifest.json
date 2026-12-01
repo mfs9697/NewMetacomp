@@ -1,0 +1,120 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r4b",
+ "phase": "manifest",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "RELEASE_ASSIGNMENT.md",
+   "sourceSHA256": "689749927629abc711adf470507996e3478147e7f03b2f250ada51bd255ac12e",
+   "publishedSHA256": "689749927629abc711adf470507996e3478147e7f03b2f250ada51bd255ac12e",
+   "replacements": {}
+  },
+  {
+   "file": "DRIVER.json",
+   "sourceSHA256": "dc472215bf57b55492562cf491df23972c91dbf2306c6c2864b8b51fec4c20bc",
+   "publishedSHA256": "dc472215bf57b55492562cf491df23972c91dbf2306c6c2864b8b51fec4c20bc",
+   "replacements": {}
+  },
+  {
+   "file": "make_driver_e3.py",
+   "sourceSHA256": "c5de02c8b2f4ee71af597e251a8c099dc0d881d3081bce533ed9008434667bac",
+   "publishedSHA256": "c5de02c8b2f4ee71af597e251a8c099dc0d881d3081bce533ed9008434667bac",
+   "replacements": {}
+  },
+  {
+   "file": "prep_s11_export.py",
+   "sourceSHA256": "3c0333af4f3a6094a164b55125bcfafd1de16a61137986c586f25f160571448f",
+   "publishedSHA256": "3c0333af4f3a6094a164b55125bcfafd1de16a61137986c586f25f160571448f",
+   "replacements": {}
+  },
+  {
+   "file": "E3_SUPPLEMENT_SELFTEST.json",
+   "sourceSHA256": "953ff8bd104a75169f0e4f64e45e3f03cdc55ea7a8f4c43c9bacd1dcada79c69",
+   "publishedSHA256": "953ff8bd104a75169f0e4f64e45e3f03cdc55ea7a8f4c43c9bacd1dcada79c69",
+   "replacements": {}
+  },
+  {
+   "file": "E3_SUPPLEMENT_SELFTEST_DRAFT.json",
+   "sourceSHA256": "953ff8bd104a75169f0e4f64e45e3f03cdc55ea7a8f4c43c9bacd1dcada79c69",
+   "publishedSHA256": "953ff8bd104a75169f0e4f64e45e3f03cdc55ea7a8f4c43c9bacd1dcada79c69",
+   "replacements": {}
+  },
+  {
+   "file": "VERIFY_S11_SELFTEST_INPUT.json",
+   "sourceSHA256": "01fbf3e10be51192ea439c017d185028a34232570de2cf0b0956eaf90e43c207",
+   "publishedSHA256": "01fbf3e10be51192ea439c017d185028a34232570de2cf0b0956eaf90e43c207",
+   "replacements": {}
+  },
+  {
+   "file": "drivers/s_E3.m",
+   "sourceSHA256": "0c0d86508c2ac6b5d5d194108180d68b349a9a539dd146e97530eae36517ebda",
+   "publishedSHA256": "efdb2a19d0eb8bf73caff047a20392322824f41fd535308dd169d7097214c3e4",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "drivers/s_pf_callgraph.log",
+   "sourceSHA256": "d4689521b3197951ab5018bd523fdea86788ade9663fca22db3fe940c1ba9649",
+   "publishedSHA256": "592647856289df7dfa15e7c70c9792634e99f9e72aa5ff9b7b21b781ab49d7aa",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "drivers/s_pf_callgraph.m",
+   "sourceSHA256": "b0b55d8bdc3ed2f08dc61de441de57ffea593617d195a2d08fedd6d536ca8baa",
+   "publishedSHA256": "5ec2e92fdbe03d3cbd88c70ee35f7a1329bd0b6a66f6da5780a6bfd9c2e649d1",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "logs/PRESTART_01_pf_callgraph_REFUSED_ram7p11.json",
+   "sourceSHA256": "d083acd3b6fcf225bb8725feba3ef52c0899f7842b9da12d131248c77360b41c",
+   "publishedSHA256": "ea0f36d0b8eaa8d3f3dd79e82ec91386491d950e41ebc7d1815fa78f63b1359a",
+   "replacements": {}
+  },
+  {
+   "file": "logs/PRESTART_02_pf_callgraph.json",
+   "sourceSHA256": "5bb159c13f4015d78bcb78ca1d4bf8c1ce95f975ff10c6ecf0e67cdc7b0e1254",
+   "publishedSHA256": "797422f181c7a4afd7793804ca7add63d5e00f4632c102527c9e524691780811",
+   "replacements": {}
+  },
+  {
+   "file": "preflight/CALLGRAPH.json",
+   "sourceSHA256": "7b9e9ffe670e4b30633dfe9aeee9410caa77bc2e602c9de425a9545082e71915",
+   "publishedSHA256": "80330445dc1dafd7a9887068898088c02273db1245b9537a43fdd40e36f548e1",
+   "replacements": {
+    "<repo>": 3
+   }
+  },
+  {
+   "file": "preflight/PROTECTED_GUARD_PRE.json",
+   "sourceSHA256": "0581bc1c65ccc831d1749a8c26742bad7e081cb732e09b61530977cc55c1928a",
+   "publishedSHA256": "0581bc1c65ccc831d1749a8c26742bad7e081cb732e09b61530977cc55c1928a",
+   "replacements": {}
+  },
+  {
+   "file": "preflight/ARCHIVES_PRE.json",
+   "sourceSHA256": "f6c41dc989bec01ebf4602b41519f75590927f49376e322faf59569a39e463c8",
+   "publishedSHA256": "f6c41dc989bec01ebf4602b41519f75590927f49376e322faf59569a39e463c8",
+   "replacements": {}
+  },
+  {
+   "file": "publish_r4b.py",
+   "sourceSHA256": "3b602cbb77da81d906c4dea812d4161305c672c17810e8278791c3d4dc3e4c20",
+   "publishedSHA256": "c56eb03b38ffe2030cc72c476b0cf7f96207174fa343ff21d1e54b1a45236821",
+   "replacements": {
+    "<scratch>": 1,
+    "<temp>": 1,
+    "<repo>": 1,
+    "<worktree>": 1,
+    "<backup>": 1,
+    "<matlabroot>": 2,
+    "<drive>": 1,
+    "<home>": 1
+   }
+  }
+ ]
+}

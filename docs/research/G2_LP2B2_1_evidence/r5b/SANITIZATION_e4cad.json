@@ -1,0 +1,80 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.r5b",
+ "phase": "e4cad",
+ "rule": "as publish.py: absolute local paths replaced by <repo>, <worktree>, <temp>, <scratch>, <backup>, <home>, <drive>, <matlabroot>; UTF-16 logs converted to UTF-8; MATLAB startup path warnings removed from logs; RELEASE_ASSIGNMENT.md verbatim; bin: entries byte for byte",
+ "files": [
+  {
+   "file": "arms/E4CAD/ARM.json",
+   "sourceSHA256": "0064a441c3a28ad15b3aedb047ab9280e9fb63349ebe11f4223af25da693f7ca",
+   "publishedSHA256": "cc6c28d441a8b52148cb37eb4968139e9a5fd6f69ad54ec218cc06a4ab30c0f0",
+   "replacements": {
+    "<repo>": 3
+   }
+  },
+  {
+   "file": "arms/E4CAD_driver/ARM_CALLS.json",
+   "sourceSHA256": "abf87cf74dffb1d7fcf530bfd522c46bf4d9d22fdaa271b90c1641a42f4250ef",
+   "publishedSHA256": "e2c4baf655076d8a8a8e999bccf25fb034a2cddba3cc24fe02e193abd8970004",
+   "replacements": {
+    "<repo>": 4,
+    "<matlabroot>": 2
+   }
+  },
+  {
+   "file": "logs/s_E4CAD.log",
+   "sourceSHA256": "b0c6e7f5b4af01846940244d51287472738cd7f5be93cf11ebdbcaf2c87c2c9e",
+   "publishedSHA256": "4bd98174805fef158cfaa7a5476562b2df0fd1ac401478ee3ca9a72825401434",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "logs/PRESTART_10_E4CAD.json",
+   "sourceSHA256": "754897eaa53b7a6d808c2253391b5a515f6a99d6656bbd92f8e9d460d1aafeb4",
+   "publishedSHA256": "925b175e7e9d5c585f77dd09ab22000ea97096d0c047a7582c2b6cc86b6f4985",
+   "replacements": {}
+  },
+  {
+   "file": "e4cad/VERIFY_E4CAD.json",
+   "sourceSHA256": "30f506bbe12500be36b84ceca19ec963c1d047c8ce6c6b2c4a044d0f617715b9",
+   "publishedSHA256": "30f506bbe12500be36b84ceca19ec963c1d047c8ce6c6b2c4a044d0f617715b9",
+   "replacements": {}
+  },
+  {
+   "file": "e4cad/PROTECTED_GUARD_after_E4CAD.json",
+   "sourceSHA256": "639edb5ae83c0e850d8437db959540c8586305370c75e8d9c8b70b049b398967",
+   "publishedSHA256": "639edb5ae83c0e850d8437db959540c8586305370c75e8d9c8b70b049b398967",
+   "replacements": {}
+  },
+  {
+   "file": "logs/protected_guard_after_E4CAD.log",
+   "sourceSHA256": "35a258ac3fd378244b7f3adec83886d07c7d9a32e8451030af0373326c56d4a2",
+   "publishedSHA256": "a1b11afffc34a45c4edb87532a77d8d0f0efbe84988c5a8dc7b439f50c6951f8",
+   "replacements": {}
+  },
+  {
+   "file": "e4cad/PINNED_E4CAD.json",
+   "sourceSHA256": "f071838cae040314ba0d1ba29160be214cc7721993cbb64335d4645275e527c2",
+   "publishedSHA256": "f071838cae040314ba0d1ba29160be214cc7721993cbb64335d4645275e527c2",
+   "replacements": {}
+  },
+  {
+   "file": "e4cad/E4_LAUNCH_GATE.json",
+   "sourceSHA256": "00c2f8c842b2933ba82e0c945b6aee4fac60fedb01157d06413dd3e94ac9335d",
+   "publishedSHA256": "00c2f8c842b2933ba82e0c945b6aee4fac60fedb01157d06413dd3e94ac9335d",
+   "replacements": {}
+  },
+  {
+   "file": "e4cad/superseded/PINNED_E4CAD_run1_badpath.json",
+   "sourceSHA256": "553110804dfdcb49f9b232c0d18682ae8abbedeb5e11235349fb2709dd7ce7ae",
+   "publishedSHA256": "553110804dfdcb49f9b232c0d18682ae8abbedeb5e11235349fb2709dd7ce7ae",
+   "replacements": {}
+  },
+  {
+   "file": "e4cad/superseded/E4_LAUNCH_GATE_run1_badpath.json",
+   "sourceSHA256": "23fcc72ac3f48914c1ccdc0f22aff20782de4614d7e37309621c53aad458666d",
+   "publishedSHA256": "23fcc72ac3f48914c1ccdc0f22aff20782de4614d7e37309621c53aad458666d",
+   "replacements": {}
+  }
+ ]
+}

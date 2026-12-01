@@ -1,0 +1,10 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=7492e1ef5453eef94739b9d6f75f7f3a74952b2e
+SOURCE_STATUS=[]
+S11_CONTEXT token ok=1
+G2_LP2B2_FREEZE H state=591c894b.. term=5dfc398f.. links=1 forecast=1 legacy=PASSIVE_CONTOUR_APPROACH(1) gap1=-0.061779 pass=1
+G2_LP2B2_FREEZE stiff13 state=dfe386d5.. term=26dd99bd.. links=1 forecast=1 legacy=INTERFACE_APPROACH(1) gap1=-0.011774 pass=1
+G2_LP2B2_FREEZE soft2 state=77f0916d.. term=1866fee8.. links=1 forecast=1 legacy=PASSIVE_CONTOUR_APPROACH(1) gap1=-0.396105 pass=1
+G2_LP2B2_FREEZE soft1 state=71deed2b.. term=5f8ee80e.. links=1 forecast=1 legacy=INTERFACE_APPROACH(1) gap1=+0.192902 pass=1
+G2_LP2B2_FREEZE_RESULT pass=1

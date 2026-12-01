@@ -1,0 +1,10 @@
+{
+ "kind": "review",
+ "html_url": "https://github.com/mfs9697/NewMetacomp/pull/84#pullrequestreview-6101782170",
+ "author": "mfs9697",
+ "state": "COMMENTED",
+ "commit_id": "94b0f554c88bc7a61e1dc828dadbf0b5efb84c80",
+ "time": "2026-11-29T06:41:01Z",
+ "bodySHA256": "b317a7acec874a376c8dc7c9869ae0fa6f01d9e5c2246c4062c1b7dcc04c7212",
+ "decisionLine": "**SCIENTIFIC_ACCEPT_LP2B1_S11_DEMONSTRATION / STATE_ACCEPTED** at exact head `94b0f554c88bc7a61e1dc828dadbf0b5efb84c80`. Accept numerical soft1 S11 and completion of the four comparable matrix-confine"
+}

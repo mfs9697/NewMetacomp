@@ -1,0 +1,86 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2",
+ "rule": "as publish.py",
+ "files": [
+  {
+   "file": "s_v2_analysis.log",
+   "sourceSHA256": "c68844aa448223690c3219c730ed2d629a5d1950e72a6894097e53b6b4804d91",
+   "publishedSHA256": "a651a163d3b5c29d2af41903e14cd4ec1dd96ff38fc4fe29937a43da3c8f479d",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_v2_analysis.m",
+   "sourceSHA256": "be4287c89f85305c8177ce86981dedbdde7e0c3d4cc1da76ce7e88fbdbf783f1",
+   "publishedSHA256": "ebf537f03d102f4cefccdaff9d119c257ff3d345278ea37e1cf5147d141f3880",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_v2_analysis_attempt1_missing_w.log",
+   "sourceSHA256": "ad0636448fe6ffd66b1f1124cf3f00b95db7fbf165aac7b2542b4df22657cd9b",
+   "publishedSHA256": "cb6721af6a80e977f73ef62bec67ad98168ffbe6b42c36b00df696b5407ff971",
+   "replacements": {
+    "<scratch>": 1,
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_v2_tests.log",
+   "sourceSHA256": "a0b10db1b76e49b109e7fb164334c94750f18d987d99360dbed4e62d73f22ec4",
+   "publishedSHA256": "39e92cfedebab9f6f68771c2c8865f4d625a54087604aff175fa4ef7146cb2ed",
+   "replacements": {
+    "<scratch>": 1,
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "s_v2_tests.m",
+   "sourceSHA256": "fd8aaa934c96fe53b27cecda147be609ef73f258a12487c2e18ea2d15565719e",
+   "publishedSHA256": "ab0ac640ad457bb94343e662cad459b8ff5b48f214eb441a4fcea0dfedfc1b90",
+   "replacements": {
+    "<repo>": 1
+   }
+  },
+  {
+   "file": "s_v2_tests_run2.log",
+   "sourceSHA256": "1255f95ccfbfdcb769e068ca63b842564a88606fdd93fa6131e0ff4bf390afb9",
+   "publishedSHA256": "a22dff2aea9b1435dc13dea946d2a207e35dbee8d03f2c293b12bb9c68e8eea7",
+   "replacements": {
+    "<drive>": 2
+   }
+  },
+  {
+   "file": "PRESTART_01_v2_tests.json",
+   "sourceSHA256": "6cfc4a92f2c27811253c3e110a07fd1c69ec0d952028ba77db4d873994e59170",
+   "publishedSHA256": "d89feb71aecfd73c3358e3077a11c98566517bb344f13629d462f87ae6a6e5dd",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_02_v2_tests.json",
+   "sourceSHA256": "0f0d71ee609ec19f4a46a4d1bc6cdff0bf36e600250ebb403f95962d4d54c079",
+   "publishedSHA256": "9cb5d508de6951b96fb4c188bf98ab64feb82bcda588c53ce51c25fa59445915",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_03_v2_analysis.json",
+   "sourceSHA256": "ff54ddcea9d00b0d4c57547066c3f04d29b05541b135117b0267c671efd9982b",
+   "publishedSHA256": "d05c64907fe2bf5159e342a74b5e4d7908dda806607a59bee8e09d6e0289d1fe",
+   "replacements": {}
+  },
+  {
+   "file": "PRESTART_04_v2_analysis_run2.json",
+   "sourceSHA256": "cb241f35e7106f22dc2925b568d3a2825ae91163b8619bfb60bb10a24a64b460",
+   "publishedSHA256": "94aa0d00d2d90997db292d41f32a6d5b42ba7e58c589c86ae0d7981c90278dec",
+   "replacements": {}
+  },
+  {
+   "file": "publish_v2.py",
+   "sourceSHA256": "b17e337f08105038ff17698256ce69abe54f1b02a59e8ac005ca97a624ddd672",
+   "publishedSHA256": "b17e337f08105038ff17698256ce69abe54f1b02a59e8ac005ca97a624ddd672",
+   "replacements": {}
+  }
+ ]
+}

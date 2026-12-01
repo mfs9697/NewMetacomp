@@ -1,0 +1,25 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.PilotManifestAmendment.v1",
+ "amends": {
+  "path": "docs/research/G2_LP2B2_1_evidence/v2pilot/PILOT_MANIFEST.json",
+  "sha256": "cd7c0a8b9daeb8655ed3702e8081b2e491eade6ec7cbd60f1242d57c8b0d7b48"
+ },
+ "defect": "driver launch for H (attempt 0) called g2_sha256_file before g2_lp2b1s11_context had put matlab/g2 on the path; MATLAB:UndefinedFunction at the readiness hash check, BEFORE the driver folder, any pilot call, CAD or mesh (no outputs/g2_lp2b2_1_v2/pilot_v1 exists)",
+ "change": "the readiness SHA-256 check now follows the context call; nothing else in the drivers changed",
+ "drivers": {
+  "H": "ea4006d59b7a3dc49c336e3f1ef6c7df9723f300e95d4fba8d27d2d66e9d625d",
+  "stiff13": "646550212fe452db06a3aeb8d6d6152009070dc6297d98dadc4d2df7ba115d19",
+  "soft2": "9ecbda2461b65f17544436a11cf876910d472f2fc91701e85b851fac9d162815",
+  "soft1": "3021b49c5c67bfe493ba1e7bffb349183d8b0bcc7d6a7fa6ccde078d90294d79"
+ },
+ "driverTemplate": "c147a0f5116ea5fbf056d6a05fd53a27647e18f83db131ec6d80cad158f1f0f4",
+ "supersededDrivers": {
+  "H": "3ff014ebcb7fdcca95b1fb9872320f7a7f94619aa50efcb2ffa4428a3f7d9ec0",
+  "stiff13": "3de159334abb314d913629bc7209aad560e3e2aa7c9fc96f4e7236ac8902f062",
+  "soft2": "59b85c65f969f016a75bfa21df1d7b80911d5a2e01122edd6e94aff1c303a1fe",
+  "soft1": "4e90bd4c1729d4877d1a1958522f7894a41392fd03691d77a8d6379a89619c82"
+ },
+ "meshGenerationsSoFar": 0,
+ "pilotCallsSoFar": 0,
+ "unchanged": "release, head, readiness, preregistration, sources, order, limits, verification"
+}

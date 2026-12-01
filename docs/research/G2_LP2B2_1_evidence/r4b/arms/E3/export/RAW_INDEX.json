@@ -1,0 +1,146 @@
+[
+  {
+    "file": "X3.f64",
+    "shape": [
+      16096,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "T3.f64",
+    "shape": [
+      31060,
+      3
+    ],
+    "class": "double"
+  },
+  {
+    "file": "X6.f64",
+    "shape": [
+      63254,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "T6.f64",
+    "shape": [
+      31060,
+      6
+    ],
+    "class": "double"
+  },
+  {
+    "file": "upperBankT6.f64",
+    "shape": [
+      389,
+      1
+    ],
+    "class": "double"
+  },
+  {
+    "file": "lowerBankT6.f64",
+    "shape": [
+      389,
+      1
+    ],
+    "class": "double"
+  },
+  {
+    "file": "qActiveT6Rows.f64",
+    "shape": [
+      2443,
+      1
+    ],
+    "class": "double"
+  },
+  {
+    "file": "crackPolyline.f64",
+    "shape": [
+      13,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "nodalQ.f64",
+    "shape": [
+      63254,
+      1
+    ],
+    "class": "double"
+  },
+  {
+    "file": "owner.f64",
+    "shape": [
+      31060,
+      1
+    ],
+    "class": "double"
+  },
+  {
+    "file": "coreLast.f64",
+    "shape": [
+      1,
+      1
+    ],
+    "class": "double"
+  },
+  {
+    "file": "seedStationsUL.f64",
+    "shape": [
+      167,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "refBlockX3.f64",
+    "shape": [
+      1519,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "refBlockT3.f64",
+    "shape": [
+      2916,
+      3
+    ],
+    "class": "double"
+  },
+  {
+    "file": "refPolyline.f64",
+    "shape": [
+      13,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentRing1.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentRing2.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  },
+  {
+    "file": "parentRing3.f64",
+    "shape": [
+      76,
+      2
+    ],
+    "class": "double"
+  }
+]

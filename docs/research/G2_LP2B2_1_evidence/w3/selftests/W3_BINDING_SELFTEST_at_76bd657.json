@@ -1,0 +1,1360 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3CadBindingSelftest.v1",
+ "zeroMesh": true,
+ "matlab": 0,
+ "tests": 155,
+ "passed": 155,
+ "positive": [
+  {
+   "name": "P00_actualE4CADandE4bind",
+   "expected": "PASS",
+   "failed": [],
+   "ok": true
+  },
+  {
+   "name": "P01_noExportFolder",
+   "expected": "PASS",
+   "failed": [],
+   "ok": true
+  }
+ ],
+ "failedTests": [],
+ "results": [
+  {
+   "name": "P00_actualE4CADandE4bind",
+   "expected": "PASS",
+   "failed": [],
+   "ok": true
+  },
+  {
+   "name": "P01_noExportFolder",
+   "expected": "PASS",
+   "failed": [],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_cadEdges",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_cadEdges",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_cadEdges",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_cadVertices",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_cadVertices",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_cadVertices",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_cadFaces",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_cadFaces",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_cadFaces",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_cadPolygonSignedArea",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_cadPolygonSignedArea",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_cadPolygonSignedArea",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_faceIDs",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_faceIDs",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_faceIDs",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_hedgeEdges",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_hedgeEdges",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_hedgeEdges",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_holeEdgeIDs",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_holeEdgeIDs",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_holeEdgeIDs",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_ringEdgeIDs",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_ringEdgeIDs",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_ringEdgeIDs",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_hface",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_hface",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_hface",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_envelopeProbe",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_envelopeProbe",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_envelopeProbe",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_seedsPerSegment",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_seedsPerSegment",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_seedsPerSegment",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_holeHedge_mm",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_holeHedge_mm",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_holeHedge_mm",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadMissing_ringHedge_mm",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissing_ringHedge_mm",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAltered_ringHedge_mm",
+   "expected": "HOLD:b03_cad13",
+   "failed": [
+    "b03_cad13",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadHasMeshOnlyField_controls",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadHasMeshOnlyField_channelHalfWidth_mm",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadHasMeshOnlyField_rimRadius_mm",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadHasMeshOnlyField_nativeT3",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissingMeshOnly_channelHalfWidth_mm",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissingMeshOnly_rimChord_mm",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMissingMeshOnly_lipPairs",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadRecordMissing",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b04_cadRecord"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadRecordFieldMissing",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b04_cadRecord"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadRecordAlteredFaceArea",
+   "expected": "HOLD:b04_cadRecord",
+   "failed": [
+    "b04_cadRecord"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadRecordAlteredMinEdge",
+   "expected": "HOLD:b04_cadRecord",
+   "failed": [
+    "b04_cadRecord"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionMissing",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b05_subdivision",
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionFieldMissing_pass",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionFieldMissing_checks",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionFieldMissing_subArcs",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionFieldMissing_breakpointMismatch_mm",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionFieldMissing_matches",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionFieldMissing_faceAreas_mm2",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionFieldMissing_parentOrdered",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision",
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionSubArcsAltered",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionMatchesAltered",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionParentCoordinateAltered1e-9",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision",
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionParentAlteredBothRecords",
+   "expected": "HOLD:b08_parents",
+   "failed": [
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_ringSubdivisionMismatchAboveBound",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionMissing",
+   "expected": "HOLD:b01_schemaCad",
+   "failed": [
+    "b01_schemaCad",
+    "b05_subdivision",
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionFieldMissing_pass",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionFieldMissing_checks",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionFieldMissing_subArcs",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionFieldMissing_breakpointMismatch_mm",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionFieldMissing_matches",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionFieldMissing_faceAreas_mm2",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionFieldMissing_parentOrdered",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b05_subdivision",
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionSubArcsAltered",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionMatchesAltered",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionParentCoordinateAltered1e-9",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision",
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionParentAlteredBothRecords",
+   "expected": "HOLD:b08_parents",
+   "failed": [
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_holeSubdivisionMismatchAboveBound",
+   "expected": "HOLD:b05_subdivision",
+   "failed": [
+    "b05_subdivision"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshControlsMissing",
+   "expected": "HOLD:b02_schemaMesh",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls",
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_Hmin_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_Hmin_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_Hmax_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_Hmax_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_Hgrad",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_Hgrad",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_lipHedge_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_lipHedge_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_guideHface_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_guideHface_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_rimHedge_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_rimHedge_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_tipGuideRadius_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_tipGuideRadius_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_tipGuideHface_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_tipGuideHface_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_envelopeHface_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_envelopeHface_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_envelopeBuffer_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls",
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_envelopeBuffer_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls",
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlMissing_envelopeRadii_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls",
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlAltered_envelopeRadii_mm",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls",
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_controlExtra",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b02_schemaMesh",
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_contractHgrad1p12",
+   "expected": "HOLD:b06_controls",
+   "failed": [
+    "b06_controls"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_contractRingHedge1p5745",
+   "expected": "HOLD:b07_plannedSummary",
+   "failed": [
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_contractSeedSpacing0p45",
+   "expected": "HOLD:b07_plannedSummary",
+   "failed": [
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_contractChannel0p03",
+   "expected": "HOLD:b07_plannedSummary",
+   "failed": [
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_bothHoleHedgeAltered",
+   "expected": "HOLD:b07_plannedSummary",
+   "failed": [
+    "b07_plannedSummary"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_contractFieldListAltered",
+   "expected": "HOLD:contract",
+   "failed": [
+    "contract"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_contractUnknownCase",
+   "expected": "HOLD:contract",
+   "failed": [
+    "contract"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_parentHashChanged",
+   "expected": "HOLD:b08_parents",
+   "failed": [
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_parentPathMissing",
+   "expected": "HOLD:b08_parents",
+   "failed": [
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_parentSwappedRing1Ring2",
+   "expected": "HOLD:b08_parents",
+   "failed": [
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshExportParentBytesAltered",
+   "expected": "HOLD:b08_parents",
+   "failed": [
+    "b08_parents"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_envelopeTipAltered",
+   "expected": "HOLD:b09_envelope",
+   "failed": [
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_envelopeMissingCad",
+   "expected": "HOLD:b09_envelope",
+   "failed": [
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_envelopeR2Altered",
+   "expected": "HOLD:b09_envelope",
+   "failed": [
+    "b09_envelope"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_identityWrongCase",
+   "expected": "HOLD:b10_identity",
+   "failed": [
+    "b10_identity"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_identityWrongState",
+   "expected": "HOLD:b10_identity",
+   "failed": [
+    "b10_identity"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_identityArmKindsSwapped",
+   "expected": "HOLD:b10_identity",
+   "failed": [
+    "b10_identity"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_arm",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b08_parents",
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_arm",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b08_parents",
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_head",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b08_parents",
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_head",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b08_parents",
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_readinessSHA256",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b08_parents",
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_readinessSHA256",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b08_parents",
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_exception",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_exception",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_generateMeshMethodCalls",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_generateMeshMethodCalls",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_generateMeshMethodRows",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_generateMeshMethodRows",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_generateMeshRegexTotal",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_generateMeshRegexTotal",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_decsg",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_decsg",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_geometryFromEdges",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_geometryFromEdges",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_solverFunctions",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_solverFunctions",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_physicalSolves",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_physicalSolves",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadAccountingMissing_rows",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshAccountingMissing_rows",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadRowsEmpty",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadIllegalGenerateMesh",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadHiddenGenerateMeshRow",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadSolverCall",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadSolverRowOnly",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadDecsgCountWrong",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_cadException",
+   "expected": "HOLD:b11_accountingCad",
+   "failed": [
+    "b11_accountingCad"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshTwoGenerations",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshMethodRowCalls2",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshRegexNotReconciled",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshSolverCall",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  },
+  {
+   "name": "N_meshRowMissingField",
+   "expected": "HOLD:b12_accountingMesh",
+   "failed": [
+    "b12_accountingMesh"
+   ],
+   "ok": true
+  }
+ ],
+ "inputsSHA256": {
+  "E4CAD/ARM.json": "0064a441c3a28ad15b3aedb047ab9280e9fb63349ebe11f4223af25da693f7ca",
+  "E4/ARM.json": "b66be2ba31f2b75031812c64dfa6578723068efabac3af1e8a49e703949642e0",
+  "E4CAD_driver/ARM_CALLS.json": "abf87cf74dffb1d7fcf530bfd522c46bf4d9d22fdaa271b90c1641a42f4250ef",
+  "E4_driver/ARM_CALLS.json": "23dcabe3a4d0a2749f0125e65480f42c4a5ae5967ef5594fca14c9f434ae21b8"
+ },
+ "bindingSHA256": "2598677539d721291ce5edc3463e7f8f6746312b099ac5c73c231321a8dd8e76",
+ "note": "positive control on the actual E4 pair is informative for the prospective guard; the frozen R5B supplement verdict E4_HOLD is unchanged",
+ "pass": true
+}

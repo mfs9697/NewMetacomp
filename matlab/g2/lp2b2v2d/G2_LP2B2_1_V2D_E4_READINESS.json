@@ -1,0 +1,326 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DE4Readiness.v1",
+ "status": "E4_PREREGISTERED_NOT_RELEASED",
+ "authority": {
+  "assignment": "LP2-B2.1-WP2-R5A Comprehensive Boundary-Discretization Contract (pasted verbatim, r5a/DESIGN_ASSIGNMENT.md)",
+  "startHead": "b1eac03fb7f1f2f2fe98d28939c1ad267a4d27b7",
+  "review": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6103386026"
+ },
+ "basedOn": {
+  "e3Readiness": {
+   "path": "matlab/g2/lp2b2v2c/G2_LP2B2_1_V2C_E3_READINESS.json",
+   "sha256": "1323d2deac76c9c64f4e0732141cf5ddc95a5b341ca64d5d32d56c2f221ec62a"
+  },
+  "negativeComparatorE3": {
+   "path": "outputs/g2_lp2b2_1_v2/experiment_v2c_e3/E3/ARM.json",
+   "sha256": "3f84d985c09d14c9002ebbc7e92d2dbd63a8fbc169392fb8efc626af5bb2be05"
+  },
+  "e3Result": {
+   "path": "docs/research/G2_LP2B2_1_evidence/r4b/post/E3_RESULT.json",
+   "sha256": "d0a76f46e1a81c0b8e331985191b998ab1127c6d5a30cd4a9bd97e268ad39f9a"
+  },
+  "boundaryAudit": {
+   "path": "docs/research/G2_LP2B2_1_evidence/r5a/BOUNDARY_AUDIT.json",
+   "sha256": "435242c2f57e2154b9acf75a1e8228617c70feaf034659803217d0f77f0f65dd"
+  },
+  "boundaryAuditScript": {
+   "path": "scripts/g2/lp2b2v2d/lp2b2v2d_boundary_audit.py",
+   "sha256": "b91369bcdae21ff11a3cec005c5ed0c7c8bc087f3242a4c4040a8d7b02bc4069"
+  }
+ },
+ "ringHedge_mm": 1.75,
+ "holeHedge_mm": 0.31,
+ "holeHedgeJustification": {
+  "rule": "Hedge on every prescribed sub-arc above its length so that one segment is the mesher target (the v2c ring rule, demonstrated on rings in E2 and E3); one fixed value, no tuning",
+  "longestParentHoleSubArc_mm": 0.28225935185350437,
+  "shortestParentHoleSubArc_mm": 0.23948946811129646,
+  "ratioHedgeToLongest": 1.0982807051895072,
+  "ringPrecedent": {
+   "hedge_mm": 1.75,
+   "longestParentRingSubArc_mm": 1.5960324814267934,
+   "ratio": 1.0964689129857592
+  },
+  "Hmin_mm": 0.12,
+  "inheritedHoleHedge_mm": 0.23271307045699227,
+  "status": "HYPOTHESIS: one segment per hole sub-arc is expected by analogy with the rings (sub-arc / Hedge 0.77-0.91 vs rings 0.89-0.91); to be demonstrated by E4"
+ },
+ "fixture": {
+  "mesh": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+   "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"
+  },
+  "state": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/STATE.mat",
+   "sha256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0"
+  },
+  "v2bReadiness": {
+   "path": "matlab/g2/lp2b2v2b/G2_LP2B2_1_V2B_READINESS.json",
+   "sha256": "8187614a69a35eab6dcdcc4ebd9d982ca5addf82720e5da517ae40525d079ef1"
+  },
+  "freeze": {
+   "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+   "sha256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b"
+  },
+  "definition": "accepted soft1 S11 crack polyline, tip tangent, 13 vertices; envelope g2_lp2b2v2_envelope(T11, 15, 0, c1, 19.05, 1); v2b pilot controls; parent polygons = S11 soft1 STATE clearance polygons; mask [1 0 0]; state index 11; no S12 polyline, tip or CAD",
+  "narrowGapQuadrants_deg": [
+   [
+    270,
+    360
+   ],
+   [
+    0,
+    90
+   ]
+  ],
+  "tipSideQuadrants_deg": [
+   [
+    90,
+    180
+   ],
+   [
+    180,
+    270
+   ]
+  ]
+ },
+ "e4": {
+  "hgrad": 1.1,
+  "applicable64": [
+   "Q01_independentAgreesWithJoin",
+   "Q02_join13",
+   "Q03_minAngleAtLeast20",
+   "Q04_maxNeighborRatioAtMost1p8",
+   "Q05_allAreasPositive",
+   "Q06_noNonmanifoldEdges",
+   "Q07_eulerMinus2",
+   "Q08_fourBoundaryLoops",
+   "Q09_allQAnnuliInsideCore",
+   "Q10_exactPolylineTangent",
+   "Q11_T3Budget",
+   "B_A1_layout",
+   "B_A2_frame",
+   "B_A3_collarOuter",
+   "B_A4_innerRing",
+   "B_A5_collarTopology",
+   "B_A6_kernel",
+   "B_A7_blockT6",
+   "B_A8_nodalQ",
+   "B_A9_qActive",
+   "B_A10_banks",
+   "B_X1_blockTopology",
+   "B_X2_blockLocal",
+   "B_X3_blockT6Local",
+   "B_X4_qRows",
+   "B_X5_qLocal",
+   "B_X6_nearTipBanks",
+   "B_nearTipStations57",
+   "A01_pairingP1toP10",
+   "A02_auditorAllButLegacyG10",
+   "A03_stateAdapter",
+   "A04_phaseAuditProtectedCollar",
+   "A05_ownerReMap",
+   "A06_chords76",
+   "A07_phase_positiveAreas",
+   "A08_phase_ringAnnuliTiled",
+   "A09_phase_totalArea",
+   "A10_phase_activeAreaEqualsActiveAnnuli",
+   "A11_phase_counts",
+   "A12_physicalClearance",
+   "L02_legacyPhase15AsPredicted",
+   "L03_legacyPhaseCopyEqualsInherited",
+   "E02_cadExactPartition",
+   "E03_fiveFacesIdentified",
+   "E04_oneEnvelopeCrossingPair",
+   "E05_hface1p5EnvelopeAndRings",
+   "E06_noMaterialOwnerFromEnvelope",
+   "E07_qSupportOwnerFree",
+   "E08_bothOriginalRegionsInRefinedFaces",
+   "C_P0_copy3p3",
+   "C_P1_blockMatrix",
+   "C_P2_qSupportMatrix",
+   "C_P3_ringClearance",
+   "C_P4_wholeElements",
+   "C_P5_ownerMap",
+   "C_P6_singleRing",
+   "C_P7_physical",
+   "L06_legacyStageAttribution",
+   "L07_legacyCopy15EqualsInherited",
+   "S01_actualSeedSpacingBothBanks"
+  ],
+  "informative64": [
+   "L01_legacyAuditorK9AsPredicted",
+   "L04_legacyClearanceTipGuideAsPredicted",
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass"
+  ],
+  "informativeAttribution": {
+   "L01_legacyAuditorK9AsPredicted": "compares the auditor K9 gate with the prediction of the frozen S12 candidate soft1",
+   "L04_legacyClearanceTipGuideAsPredicted": "compares HOLD_TIP_GUIDE with the S12 prediction of soft1",
+   "L05_legacyClassificationAsFrozen": "compares the classification with the frozen S12 TERMINAL classification",
+   "E01_designGatesPass": "the analytic design gates are preregistered for the S12 targets; on the S11 polyline they are not the S12 design"
+  },
+  "auditHard": [
+   "A_arrays",
+   "A_straightT6PositiveJacobian",
+   "Q_quality",
+   "E_envelopeRealizedConforming",
+   "R_ringHoleConforming",
+   "P_phaseOwnersLabelsAreas",
+   "B_protectedBlock",
+   "I_integrationDomainsExact",
+   "C_ringPolygonClearance",
+   "S_seedsRealized",
+   "M_agreesWithMatlab"
+  ],
+  "auditInformative": [
+   "Z_refinedRegionsAtMostHface"
+  ],
+  "holeChecks": [
+   "H1_count152",
+   "H2_parentCoordinates",
+   "H3_noUncontrolledNodes",
+   "H4_voidSideOwnership",
+   "H5_equalCountsAllHoles"
+  ],
+  "e4cadBooleans": [
+   "stageReady",
+   "ringSubdivision",
+   "holeSubdivision",
+   "holeParentsExact",
+   "cadExact",
+   "fiveFaces",
+   "ringEdges76",
+   "holeEdges152",
+   "otherEdgesAsV2c",
+   "edgeVertexIncrease444",
+   "faceIDsAsV2c",
+   "ringHedge175",
+   "holeHedge031",
+   "holeHedgeAboveLongestSubArc"
+  ],
+  "change": "the ONLY change from E3: the three hole circles are split at the 152 actual parent hole vertices (exact circular sub-arcs, void side checked) and the 456 hole sub-arcs get Hedge_hole 0.31 mm instead of the inherited 0.2327 mm on 4 quadrant arcs; added hard checks H1-H5",
+  "unchanged": "fixture, Hgrad 1.10, v2c ring subdivision and Hedge_ring 1.75, all other mesh controls, protected block, seeding, the 64 checks, I1-I5, the 11 audit hard checks (R_ringHoleConforming unchanged: rings 76, holes 152)",
+  "functions": {
+   "g2_lp2b2v2d_experiment_e4": {
+    "path": "matlab/g2/lp2b2v2d/g2_lp2b2v2d_experiment_e4.m",
+    "sha256": "e67080c5fe1e8a6f6d8aee0e1453ce4c76551e4861d2b3d8bd6dd132b14594a6"
+   },
+   "g2_lp2b2v2d_join": {
+    "path": "matlab/g2/lp2b2v2d/g2_lp2b2v2d_join.m",
+    "sha256": "509ce9e8ba133e2df0d9c7a122cfba2ab104ecc1cdbd58b44bbcf80b30618713"
+   },
+   "g2_lp2b2v2d_exterior_mesh": {
+    "path": "matlab/g2/lp2b2v2d/g2_lp2b2v2d_exterior_mesh.m",
+    "sha256": "173991ed3daccdb4e6d83acd69ce162f111de18ba3d1831ee18d6cae109e110f"
+   },
+   "g2_lp2b2v2d_circle_subdivide": {
+    "path": "matlab/g2/lp2b2v2d/g2_lp2b2v2d_circle_subdivide.m",
+    "sha256": "903a1fa73ab0ab4feed9d59a72de3154d9dfc03cd22eb03d4b836b8f84be90c2"
+   },
+   "g2_lp2b2v2d_checks": {
+    "path": "matlab/g2/lp2b2v2d/g2_lp2b2v2d_checks.m",
+    "sha256": "e06b8ce8b5f866d3f8b23dbaf8f3e99193b454d4dd27407a7da341160188a332"
+   },
+   "g2_lp2b2v2d_hole_check": {
+    "path": "matlab/g2/lp2b2v2d/g2_lp2b2v2d_hole_check.m",
+    "sha256": "b9c39b7fd01a53cc3686954638f8ca3733a5fcc561e3dafbaa687d99628f0566"
+   }
+  },
+  "derivation": {
+   "path": "scripts/g2/lp2b2v2d/lp2b2v2d_derive.py",
+   "sha256": "1d415d1b4d2d266a55c822df966aab92da41d615ceabb76bf7aa210a452656c9"
+  },
+  "driverTemplate": {
+   "path": "matlab/g2/lp2b2v2d/s_lp2b2v2d_e4_template.m",
+   "sha256": "5085122ff10005ce4a885067314921f4a6613dfbdebdb6b94f054dc289bee70f"
+  },
+  "outputRoot": "outputs/g2_lp2b2_1_v2/experiment_v2d_e4",
+  "arms": {
+   "E4CAD": {
+    "generations": 0,
+    "decsg": 2,
+    "geometryFromEdges": 2,
+    "what": "v2d CAD (rings 76, holes 152) and the unchanged v2c CAD as reference; CAD-only qualification of the hole subdivision and the 456 midpoint identifications"
+   },
+   "E4": {
+    "generations": 1,
+    "decsg": 1,
+    "geometryFromEdges": 1,
+    "what": "v2d join, Hgrad 1.10, Hedge_ring 1.75, Hedge_hole 0.31",
+    "requires": "E4CAD_PASS"
+   }
+  },
+  "acceptance": {
+   "script": {
+    "path": "scripts/g2/lp2b2v2d/lp2b2v2d_e4_accept.py",
+    "sha256": "b194287716c95e067d4f56de92d22b577d2033f2f8219eb93687056e2c60494f"
+   },
+   "selftest": {
+    "path": "scripts/g2/lp2b2v2d/lp2b2v2d_e4_accept_selftest.py",
+    "sha256": "9b3b929703d1abb05aaa38526e12c40b41848bb5d0c9fa66171b6aafbd403e38"
+   },
+   "criteriaE4CAD": [
+    "identity",
+    "generateMesh 0, decsg 2, geometryFromEdges 2, solver 0",
+    "stage CAD_ONLY_READY and the 14 preregistered booleans true",
+    "protected union unchanged"
+   ],
+   "criteriaE4": [
+    "identity: arm E4, reviewed head, full readiness SHA-256, initialization, no exception, fixture STATE",
+    "controls: Hgrad 1.10, Hedge_hole 0.31, Hedge_ring 1.75; exterior controls identical to E3; holes 152 hedge edges; CAD edges and vertices E3 + 444",
+    "accounting: one generateMesh method row and call, decsg 1, geometryFromEdges 1, solver 0, regex reconciled",
+    "parents: ring and hole polygons byte-identical to the protected R3A exports; both Python pins verified",
+    "interface: 12 ring quadrants equal (MATLAB and independent); I1-I5 in MATLAB and Python; error <= 1e-12 mm",
+    "holes: 12 hole quadrants equal (MATLAB and independent); H1-H5 in MATLAB and Python; error <= 1e-12 mm",
+    "checks: 64 names exactly; 60 applicable true; only the four informative may be false",
+    "audit: 11 hard checks true (R_ringHoleConforming included), audit pass; ratio <= 1.8, angle >= 20 deg, T3 <= 40000",
+    "records complete; protected union unchanged"
+   ],
+   "informative": [
+    "L01",
+    "L04",
+    "L05",
+    "E01 (S12-specific)",
+    "audit Z",
+    "bitwise interface and hole reproduction",
+    "comparison with E3 (156-gon holes)"
+   ]
+  },
+  "stop": "E4CAD_HOLD -> design HOLD, E4 not run; E4_PASS -> review stop with evidence (no S12 pilots); E4_HOLD -> design HOLD; no retry, tuning, fallback or repair"
+ },
+ "verifiers": {
+  "interface": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py",
+   "sha256": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde"
+  },
+  "holes": {
+   "path": "scripts/g2/lp2b2v2d/lp2b2v2d_hole_verify.py",
+   "sha256": "ab93d6f2a6ae9d9571988f2005ddd640e7ba72bb3824e1994d9119f902f4ca6a"
+  },
+  "audit": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py",
+   "sha256": "698b5ff75e715c4643477880123aa0aabeab83a6dbf7a58a76ae0b3911895c3a"
+  }
+ },
+ "procedure": [
+  "independent review of the exact commit; budget extension to a cumulative cap of 5; fresh investigator release naming E4CAD and E4",
+  "pre-start check (>= 8.2 GiB, no MATLAB process, removable D:) before EACH MATLAB session; exec clone exactly at the reviewed commit and clean",
+  "driver = s_lp2b2v2d_e4_template.m with __HEAD__, __RSHA__, __ARM__ substituted only; manifest committed before the first run",
+  "E4CAD session -> protected check -> lp2b2v2d_e4_accept.py --cad; only on E4CAD_PASS: E4 session",
+  "E4: interface verifier --attempt -> hole verifier --attempt -> audit (lp2b2v2_pilot_audit.py ... soft1) -> protected check -> lp2b2v2d_e4_accept.py --mesh",
+  "archive outputs/g2_lp2b2_1_v2/experiment_v2d_e4 on both devices; extend the protection ledger with a new versioned checker"
+ ],
+ "budget": {
+  "consumed": 4,
+  "cap": 4,
+  "exhausted": true,
+  "proposedCap": 5,
+  "e4cad": 0,
+  "e4": 1,
+  "cumulativeAfterE4": 5,
+  "note": "if E4 passes, a complete four-candidate S12 pilot campaign needs a cumulative cap of at least 9 (separate investigator decision); no retroactive waiver of E3"
+ },
+ "releaseRequires": "independent review, budget extension and investigator authorization",
+ "meshesGenerated": 0,
+ "cadBuilds": 0
+}

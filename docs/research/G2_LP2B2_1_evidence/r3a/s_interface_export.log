@@ -1,0 +1,10 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=0b96a51cc36a28367b59945bc2a35e4d7f485a4e
+SOURCE_STATUS=[]
+IA_EXPORT S11_H phaseMap=1 18297 matrix + 12262 reinforcement elements; chords per circle [76 76 76]. dl=0
+IA_EXPORT S11_stiff13 phaseMap=1 18257 matrix + 12252 reinforcement elements; chords per circle [76 76 76]. dl=0
+IA_EXPORT S11_soft2 phaseMap=1 18297 matrix + 12254 reinforcement elements; chords per circle [76 76 76]. dl=0
+IA_EXPORT S11_soft1 phaseMap=1 18295 matrix + 12266 reinforcement elements; chords per circle [76 76 76]. dl=0
+IA_EXPORT S12_H_pilot phaseMap=1 18651 matrix + 12276 reinforcement elements; chords per circle [78 76 76]. dl=1
+IA_DONE

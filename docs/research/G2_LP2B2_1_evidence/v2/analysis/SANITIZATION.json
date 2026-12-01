@@ -1,0 +1,18 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.v2",
+ "rule": "as publish.py",
+ "files": [
+  {
+   "file": "V2_ANALYSIS.json",
+   "sourceSHA256": "d3e45e5beb02b4449752ab34d1e2b11bcd0e2982edfead7d1937f9e302d22d64",
+   "publishedSHA256": "d3e45e5beb02b4449752ab34d1e2b11bcd0e2982edfead7d1937f9e302d22d64",
+   "replacements": {}
+  },
+  {
+   "file": "LP2B2V2_INDEPENDENT.json",
+   "sourceSHA256": "882bb7aab763193e6a1022102b348e93755bff0c915a8c34e390c385a58187fb",
+   "publishedSHA256": "882bb7aab763193e6a1022102b348e93755bff0c915a8c34e390c385a58187fb",
+   "replacements": {}
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentVerdict.v1",
+ "arm": "E0",
+ "noException": true,
+ "protectedUnchanged": true,
+ "generateMeshMethodCalls": 0,
+ "solverCalls": 0,
+ "e0": {
+  "stageReady": true,
+  "subdivision": true,
+  "cadExact": true,
+  "fiveFaces": true,
+  "ringEdges76": true,
+  "otherEdgesAsV2": true,
+  "edgeVertexIncrease216": true,
+  "faceIDsAsV2": true,
+  "ringHedge175": true
+ },
+ "verdict": "E0_PASS"
+}

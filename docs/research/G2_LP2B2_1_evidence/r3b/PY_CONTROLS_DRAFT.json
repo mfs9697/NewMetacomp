@@ -1,0 +1,770 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.InterfaceVerifyControls.v2c.r1",
+ "controls": {
+  "P_S11_H": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     true,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     9.532931148469529e-14,
+     8.987733679556355e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "P_S11_stiff13": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     true,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     9.532931148469529e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "P_S11_soft2": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     true,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     9.532931148469529e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "P_S11_soft1": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     true,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     8.987733679556355e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "N1_H_S12_78": {
+   "checks": {
+    "I1_count76": false,
+    "I2_parentCoordinates": false,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": false,
+    "I5_equalCountsAllRings": false
+   },
+   "info": {
+    "cornerOnCircle": [
+     78,
+     76,
+     76
+    ],
+    "chords": [
+     78,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     null,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     null,
+     5.684341886080802e-14,
+     0.0
+    ],
+    "bitwise": [
+     false,
+     false,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     0.3151593048056695,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I1_count76",
+    "I2_parentCoordinates",
+    "I4_ownershipSides",
+    "I5_equalCountsAllRings"
+   ],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": false,
+   "expectedFailedContains": [
+    "I1_count76",
+    "I2_parentCoordinates"
+   ],
+   "asExpected": true
+  },
+  "P_wrapAroundWithinTolerance_5e-13": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     4.973799150320701e-13,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     4.973799150320701e-13,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     false,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     9.532931148469529e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": true,
+   "failed": [],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": true,
+   "asExpected": true
+  },
+  "N_displaced_2e-12": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": false,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     2.003932077112863e-12,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     2.0037305148434825e-12,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     false,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     8.526512829121202e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I2_parentCoordinates"
+   ],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": false,
+   "expectedFailedExactly": [
+    "I2_parentCoordinates"
+   ],
+   "asExpected": true
+  },
+  "N_rotated76_0p5deg": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": false,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     0.1662420837488398,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     0.1662405012440331,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     false,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     8.644125458514252e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I2_parentCoordinates"
+   ],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": false,
+   "expectedFailedExactly": [
+    "I2_parentCoordinates"
+   ],
+   "asExpected": true
+  },
+  "N_wrongOwner": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": true,
+    "I4_ownershipSides": false,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     true,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     0,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     1,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     8.987733679556355e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I4_ownershipSides"
+   ],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": false,
+   "expectedFailedExactly": [
+    "I4_ownershipSides"
+   ],
+   "asExpected": true
+  },
+  "N_missingChord": {
+   "checks": {
+    "I1_count76": false,
+    "I2_parentCoordinates": false,
+    "I3_noUncontrolledNodes": false,
+    "I4_ownershipSides": false,
+    "I5_equalCountsAllRings": false
+   },
+   "info": {
+    "cornerOnCircle": [
+     75,
+     76,
+     76
+    ],
+    "chords": [
+     0,
+     76,
+     76
+    ],
+    "singleCycle": [
+     false,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     null,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     null,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     false,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     75,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     1,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     null,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I1_count76",
+    "I2_parentCoordinates",
+    "I3_noUncontrolledNodes",
+    "I4_ownershipSides",
+    "I5_equalCountsAllRings"
+   ],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": false,
+   "expectedFailedContains": [
+    "I1_count76"
+   ],
+   "asExpected": true
+  },
+  "N_extraOnCircleNode": {
+   "checks": {
+    "I1_count76": true,
+    "I2_parentCoordinates": true,
+    "I3_noUncontrolledNodes": false,
+    "I4_ownershipSides": true,
+    "I5_equalCountsAllRings": true
+   },
+   "info": {
+    "cornerOnCircle": [
+     76,
+     76,
+     76
+    ],
+    "chords": [
+     76,
+     76,
+     76
+    ],
+    "singleCycle": [
+     true,
+     true,
+     true
+    ],
+    "anchorDistance_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maxComponentDiff_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bitwise": [
+     true,
+     true,
+     true
+    ],
+    "unassociatedOnCircle": [
+     1,
+     0,
+     0
+    ],
+    "wrongSideOwners": [
+     0,
+     0,
+     0
+    ],
+    "centroidOffset_mm": [
+     8.987733679556355e-14,
+     8.644125458514252e-14,
+     1.0247593068766006e-13
+    ]
+   },
+   "pass": false,
+   "failed": [
+    "I3_noUncontrolledNodes"
+   ],
+   "tolerances": {
+    "I2_hard_mm": 1e-12,
+    "onCircle_mm": 1e-09,
+    "centroid_mm": 1e-06
+   },
+   "bitwiseIsCriterion": false,
+   "expectedPass": false,
+   "expectedFailedExactly": [
+    "I3_noUncontrolledNodes"
+   ],
+   "asExpected": true
+  }
+ },
+ "allAsExpected": true
+}

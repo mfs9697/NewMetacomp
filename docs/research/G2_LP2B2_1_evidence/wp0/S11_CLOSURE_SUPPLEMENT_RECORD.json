@@ -1,0 +1,98 @@
+{
+ "schema": "NewMetacomp.G2.LP2B1S11.ClosureSupplementRecord.v1",
+ "acceptedHead": "94b0f554c88bc7a61e1dc828dadbf0b5efb84c80",
+ "cloneHead": "94b0f554c88bc7a61e1dc828dadbf0b5efb84c80",
+ "cloneClean": true,
+ "scientificAcceptance": "https://github.com/mfs9697/NewMetacomp/pull/84#pullrequestreview-6101782170",
+ "review": {
+  "kind": "review",
+  "html_url": "https://github.com/mfs9697/NewMetacomp/pull/84#pullrequestreview-6101782170",
+  "author": "mfs9697",
+  "state": "COMMENTED",
+  "commit_id": "94b0f554c88bc7a61e1dc828dadbf0b5efb84c80",
+  "time": "2026-11-29T06:41:01Z",
+  "bodySHA256": "b317a7acec874a376c8dc7c9869ae0fa6f01d9e5c2246c4062c1b7dcc04c7212",
+  "decisionLine": "**SCIENTIFIC_ACCEPT_LP2B1_S11_DEMONSTRATION / STATE_ACCEPTED** at exact head `94b0f554c88bc7a61e1dc828dadbf0b5efb84c80`. Accept numerical soft1 S11 and completion of the four comparable matrix-confine"
+ },
+ "originalCampaignArchive": {
+  "name": "NewMetacomp_G2_LP2B1S11_Campaign_20261129.zip",
+  "sha256": "69ea84ca4f0a0ad739938be885afce939aa172f987ec22d7034f0eee6569b07f",
+  "bytes": 11809484,
+  "members": 167,
+  "copies": {
+   "local": {
+    "present": true,
+    "sha256": "69ea84ca4f0a0ad739938be885afce939aa172f987ec22d7034f0eee6569b07f",
+    "bytes": 11809484,
+    "members": 167,
+    "pass": true
+   },
+   "offDevice": {
+    "present": true,
+    "sha256": "69ea84ca4f0a0ad739938be885afce939aa172f987ec22d7034f0eee6569b07f",
+    "bytes": 11809484,
+    "members": 167,
+    "pass": true
+   }
+  },
+  "relation": "the original ZIP is NOT rewritten; this supplement adds only documents that postdate it"
+ },
+ "files": {
+  "docs/research/G2_LP2B1S11_DEMONSTRATION_MEMO_UA.md": {
+   "sha256": "fea19ab5b3437ecfd1572a1450d3db3195158efbababf5ee6f083ef6b4896d48",
+   "committedAtAcceptedHeadSHA256": "fea19ab5b3437ecfd1572a1450d3db3195158efbababf5ee6f083ef6b4896d48"
+  },
+  "docs/research/G2_LP2B1S11_evidence/README.md": {
+   "sha256": "b7a09fe2a1bb7201347bf2864aa0931a60d60b47f41601a9c5793ef77d0bb184",
+   "committedAtAcceptedHeadSHA256": "b7a09fe2a1bb7201347bf2864aa0931a60d60b47f41601a9c5793ef77d0bb184"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/README.md": {
+   "sha256": "efb884b580edde796995977376d1fee4a6015bb3f567f8d9254d1ca10dd8e3e6",
+   "committedAtAcceptedHeadSHA256": "efb884b580edde796995977376d1fee4a6015bb3f567f8d9254d1ca10dd8e3e6"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_POSTCAMPAIGN.json": {
+   "sha256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+   "committedAtAcceptedHeadSHA256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_POSTCAMPAIGN_ADJUDICATION.json": {
+   "sha256": "cce499c813d16d706d17c2f6f42f3c67f9209a323567b83a508a0146e75f7374",
+   "committedAtAcceptedHeadSHA256": "cce499c813d16d706d17c2f6f42f3c67f9209a323567b83a508a0146e75f7374"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_POSTCAMPAIGN_ADJUDICATION_attempt1_s11PinsNew_is_list.json": {
+   "sha256": "584e2744889023ca070b7f6c9e8db3d9d9f5a16e100757942d02d175f92bb27a",
+   "committedAtAcceptedHeadSHA256": "584e2744889023ca070b7f6c9e8db3d9d9f5a16e100757942d02d175f92bb27a"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_FINAL_bfcf31f.json": {
+   "sha256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6",
+   "committedAtAcceptedHeadSHA256": "7d86ad191401f4a4ac8a42a5ee2d148c5fd9f1c902a58085bab4296d84bb75f6"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_PROTECTED_FINAL_ADJUDICATION_bfcf31f.json": {
+   "sha256": "eb12df30069f332796cc941a91440d7d75c22c58a22125b5a7d18c0b8206827d",
+   "committedAtAcceptedHeadSHA256": "eb12df30069f332796cc941a91440d7d75c22c58a22125b5a7d18c0b8206827d"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_ARCHIVES_POSTCAMPAIGN.json": {
+   "sha256": "07f1b48a19088a6d18ecbe441deea07d35632bead8d337c6a37592eb7ea0c042",
+   "committedAtAcceptedHeadSHA256": "07f1b48a19088a6d18ecbe441deea07d35632bead8d337c6a37592eb7ea0c042"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/LP2B1S11_CAMPAIGN_ARCHIVE_RECORD.json": {
+   "sha256": "c475ee160fb7f2415d7d2063788b15847ce338763706e7d883ede0ff25581b45",
+   "committedAtAcceptedHeadSHA256": "c475ee160fb7f2415d7d2063788b15847ce338763706e7d883ede0ff25581b45"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/post/SANITIZATION.json": {
+   "sha256": "d4035a99a720a65739e48eac3c113addc65af20a896b4d102be33f38426765f7",
+   "committedAtAcceptedHeadSHA256": "d4035a99a720a65739e48eac3c113addc65af20a896b4d102be33f38426765f7"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/logs/adjudicate_postcampaign.py": {
+   "sha256": "00ba69c92434813cfdc73cfc021dcdeb6775ceab17be5acf748af159f108b0f9",
+   "committedAtAcceptedHeadSHA256": "00ba69c92434813cfdc73cfc021dcdeb6775ceab17be5acf748af159f108b0f9"
+  },
+  "docs/research/G2_LP2B1S11_evidence/campaign/logs/publish_append.py": {
+   "sha256": "b9a4cc44dc5ec0914814ed42d861429c0301eca0879b11dc6052ea834d5e1619",
+   "committedAtAcceptedHeadSHA256": "b9a4cc44dc5ec0914814ed42d861429c0301eca0879b11dc6052ea834d5e1619"
+  }
+ },
+ "filesEqualAcceptedHead": true,
+ "filesAlsoInOriginalArchiveByName": [],
+ "note": "the original archive predates the final memo, the protected-record adjudications and the final archive recheck (PR #84 disclosure)",
+ "pass": true
+}

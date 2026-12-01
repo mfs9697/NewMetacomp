@@ -1,0 +1,23 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E4LaunchGate.r5b",
+ "checks": {
+  "g_pinnedVerdict": true,
+  "g_14gates": true,
+  "g_identity": true,
+  "g_accounting": true,
+  "g_independent": true,
+  "g_protection": true
+ },
+ "failed": [],
+ "pass": true,
+ "e4Permitted": true,
+ "reviewedHead": "c87ee3dbeb8869aa3c6849c92658f051a82e7a45",
+ "readinessSHA256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c",
+ "hashes": {
+  "E4CAD/ARM.json": "0064a441c3a28ad15b3aedb047ab9280e9fb63349ebe11f4223af25da693f7ca",
+  "E4CAD_driver/ARM_CALLS.json": "abf87cf74dffb1d7fcf530bfd522c46bf4d9d22fdaa271b90c1641a42f4250ef",
+  "pinnedVerdict": "f071838cae040314ba0d1ba29160be214cc7721993cbb64335d4645275e527c2",
+  "independentVerify": "30f506bbe12500be36b84ceca19ec963c1d047c8ce6c6b2c4a044d0f617715b9",
+  "protectionGuard": "639edb5ae83c0e850d8437db959540c8586305370c75e8d9c8b70b049b398967"
+ }
+}

@@ -1,0 +1,11 @@
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\czm_project\CrackPath\CrackFromHoleLEFM\cfh] 
+[Warning: Name is nonexistent or not a directory: <drive>\Projects\8 - CohZonFEM\Asphalt\remmers2003] 
+SOURCE_COMMIT=d22b0ec7eced1fb9fdd6697de8c50baafa268694
+SOURCE_STATUS=[]
+PF_PINS readiness=1 lp2b2v2b 3 files unchanged=1 budget ok=1
+PF_ANALYSIS design 76/76 seed 36/36 equal=1 outcome=V2_DESIGN_READY frozen=1
+PF_CONTROLS 19/19 same=1
+PF_CALLGRAPH files=27 solverReachable=[] init=1
+PF_DRYRUN ran=1 checks=64 names=1 errors=0/0
+PF_DRYRUN false (S11 harness, not S12 evidence): L05_legacyClassificationAsFrozen, E01_designGatesPass
+PF_RESULT pass=1

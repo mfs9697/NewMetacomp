@@ -1,0 +1,322 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2CExperimentResult.v1",
+ "status": "HOLD_LP2B2_1_V2C_E2_GLOBAL_NEIGHBOR_RATIO",
+ "verdicts": {
+  "E0": "E0_PASS (pinned + supplement)",
+  "E1": "REPRODUCED (pinned + supplement)",
+  "E2": "E2_HOLD (pinned + supplement)"
+ },
+ "budget": {
+  "before": 1,
+  "thisAssignment": 2,
+  "cumulative": 3,
+  "cap": 4
+ },
+ "E0": {
+  "e0": {
+   "stageReady": true,
+   "subdivision": true,
+   "cadExact": true,
+   "fiveFaces": true,
+   "ringEdges76": true,
+   "otherEdgesAsV2": true,
+   "edgeVertexIncrease216": true,
+   "faceIDsAsV2": true,
+   "ringHedge175": true
+  },
+  "subArcs": [
+   76,
+   76,
+   76
+  ],
+  "breakpointMismatch_mm": [
+   2.842170943040401e-14,
+   2.842170943040401e-14,
+   2.842170943040401e-14
+  ],
+  "cadEdges": [
+   652,
+   436
+  ],
+  "cadVertices": [
+   651,
+   435
+  ],
+  "calls": {
+   "generateMeshMethodCalls": 0,
+   "decsg": 2,
+   "geometryFromEdges": 2,
+   "solverFunctions": 0
+  }
+ },
+ "E1": {
+  "stage": "KINKED_PROTECTED_MESH_JOIN_PASS",
+  "joinPass": true,
+  "joinMessage": "Joined; the independent kink-aware audit is still required.",
+  "T3": 30825,
+  "T3nodes": 15969,
+  "T6nodes": 62765,
+  "estimatedDOF": 125530,
+  "minAngle_deg": 22.449993513925754,
+  "maxNeighborRatio": 1.69704619943726,
+  "ratioViolationsAbove1p8": 0,
+  "minSignedArea_mm2": 0.0007517581630071285,
+  "ring1QuadrantSegments": [
+   20,
+   19,
+   19,
+   20
+  ],
+  "chordsPerRing": [
+   78,
+   76,
+   76
+  ],
+  "interfaceFailedMatlab": [
+   "I1_count76",
+   "I2_parentCoordinates",
+   "I4_ownershipSides",
+   "I5_equalCountsAllRings"
+  ],
+  "interfaceFailedPython": [
+   "I1_count76",
+   "I2_parentCoordinates",
+   "I4_ownershipSides",
+   "I5_equalCountsAllRings"
+  ],
+  "interfaceMaxComponentDiff_mm": [
+   null,
+   5.684341886080802e-14,
+   0.0
+  ],
+  "interfaceBitwise_informative": [
+   false,
+   false,
+   true
+  ],
+  "centroidOffset_mm": [
+   0.3152624576183831,
+   8.644125458514252e-14,
+   1.0247593068766006e-13
+  ],
+  "auditFailed": [
+   "R_ringHoleConforming"
+  ],
+  "ringNodes": [
+   78,
+   76,
+   76
+  ],
+  "phaseOwnerCounts": [
+   18541,
+   4120,
+   4082,
+   4082
+  ],
+  "ownerAreas_mm2": [
+   1012.2155891773177,
+   1012.1525285981614,
+   1012.1525285981616
+  ],
+  "polygonAnnuli_mm2": [
+   1012.2155891773214,
+   1012.1525285981697,
+   1012.1525285981588
+  ],
+  "blockLocalMaxDiff_mm": 0.0,
+  "integrationDomains": {
+   "1.0": 1111,
+   "1.6": 1885,
+   "2.4": 2530,
+   "2.6": 2659
+  },
+  "integrationPass": true,
+  "collarMargin_mm": 14.01649391148905,
+  "ratioAcrossRing1Contour": 1.3109995939338732,
+  "ratioAcrossEnvelopeBoundary": 1.3761737195832389,
+  "applicableFailed": [
+   "A04_phaseAuditProtectedCollar",
+   "A06_chords76",
+   "C_P0_copy3p3",
+   "C_P5_ownerMap",
+   "L02_legacyPhase15AsPredicted"
+  ],
+  "joinSeconds": 5.6715633,
+  "nativeMeshingSeconds": 2.3263615,
+  "driverWall_s": 29.8003396,
+  "peakWorkingSet_GiB": 1.0162010192871094,
+  "generateMeshMethodCalls": 1,
+  "solverCalls": 0
+ },
+ "E2": {
+  "stage": "HOLD_KINKED_PROTECTED_MESH_JOIN",
+  "joinPass": false,
+  "joinMessage": "globalNeighborRatioAtMost1p8",
+  "T3": 29806,
+  "T3nodes": 15459,
+  "T6nodes": 60726,
+  "estimatedDOF": 121452,
+  "minAngle_deg": 22.449993513925754,
+  "maxNeighborRatio": 1.8703027327661357,
+  "ratioViolationsAbove1p8": 1,
+  "minSignedArea_mm2": 0.0007517581630071285,
+  "ring1QuadrantSegments": [
+   19,
+   19,
+   19,
+   19
+  ],
+  "chordsPerRing": [
+   76,
+   76,
+   76
+  ],
+  "interfaceFailedMatlab": [],
+  "interfaceFailedPython": [],
+  "interfaceMaxComponentDiff_mm": [
+   1.4210854715202004e-14,
+   2.842170943040401e-14,
+   2.842170943040401e-14
+  ],
+  "interfaceBitwise_informative": [
+   false,
+   false,
+   false
+  ],
+  "centroidOffset_mm": [
+   9.532931148469529e-14,
+   8.987733679556355e-14,
+   1.0247593068766006e-13
+  ],
+  "auditFailed": [
+   "Q_quality"
+  ],
+  "ringNodes": [
+   76,
+   76,
+   76
+  ],
+  "phaseOwnerCounts": [
+   18348,
+   3814,
+   3832,
+   3812
+  ],
+  "ownerAreas_mm2": [
+   1012.1525285981617,
+   1012.1525285981617,
+   1012.1525285981616
+  ],
+  "polygonAnnuli_mm2": [
+   1012.1525285981629,
+   1012.1525285981679,
+   1012.1525285981588
+  ],
+  "blockLocalMaxDiff_mm": 0.0,
+  "integrationDomains": {
+   "1.0": 1111,
+   "1.6": 1885,
+   "2.4": 2530,
+   "2.6": 2659
+  },
+  "integrationPass": true,
+  "collarMargin_mm": 14.01649391148905,
+  "ratioAcrossRing1Contour": 1.3703307399669828,
+  "ratioAcrossEnvelopeBoundary": 1.3761725246223298,
+  "applicableFailed": [
+   "A01_pairingP1toP10",
+   "A02_auditorAllButLegacyG10",
+   "A03_stateAdapter",
+   "A04_phaseAuditProtectedCollar",
+   "A05_ownerReMap",
+   "A06_chords76",
+   "A07_phase_positiveAreas",
+   "A08_phase_ringAnnuliTiled",
+   "A09_phase_totalArea",
+   "A10_phase_activeAreaEqualsActiveAnnuli",
+   "A11_phase_counts",
+   "A12_physicalClearance",
+   "C_P0_copy3p3",
+   "C_P1_blockMatrix",
+   "C_P2_qSupportMatrix",
+   "C_P3_ringClearance",
+   "C_P4_wholeElements",
+   "C_P5_ownerMap",
+   "C_P6_singleRing",
+   "C_P7_physical",
+   "E06_noMaterialOwnerFromEnvelope",
+   "E07_qSupportOwnerFree",
+   "L02_legacyPhase15AsPredicted",
+   "L03_legacyPhaseCopyEqualsInherited",
+   "L06_legacyStageAttribution",
+   "L07_legacyCopy15EqualsInherited",
+   "Q02_join13",
+   "Q04_maxNeighborRatioAtMost1p8"
+  ],
+  "joinSeconds": 7.3034915,
+  "nativeMeshingSeconds": 2.8577237,
+  "driverWall_s": 8.8558348,
+  "peakWorkingSet_GiB": 0.9735298156738281,
+  "generateMeshMethodCalls": 1,
+  "solverCalls": 0
+ },
+ "E1Attribution": {
+  "traced": {
+   "A06_chords76": true,
+   "A04_phaseAuditProtectedCollar": true,
+   "C_P0_copy3p3": true,
+   "C_P5_ownerMap": true,
+   "L02_legacyPhase15AsPredicted": true
+  },
+  "informativeS11": [
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass"
+  ],
+  "audit": "R_ringHoleConforming: ring nodes [78, 76, 76]"
+ },
+ "E2Failure": {
+  "joinGate": "globalNeighborRatioAtMost1p8 (the only failed join gate; stage HOLD_KINKED_PROTECTED_MESH_JOIN)",
+  "maxNeighborRatio": 1.8703027327661357,
+  "location_mm": [
+   95.26226538874396,
+   26.848118783427527
+  ],
+  "region": "free exterior (graded, Hgrad 1.12, Hmax 6 mm)",
+  "distanceToRing1_mm": 52.46141520534002,
+  "distanceToTip_mm": 45.02036788095291,
+  "distanceToPolyline_mm": 6.499242389610644,
+  "pairEdgeLengths_mm": [
+   1.3672877594753212,
+   2.55724203302438
+  ],
+  "violationsAbove1p8": 1,
+  "auditFailed": [
+   "Q_quality"
+  ],
+  "gatedNotEvaluated": "the A, L, E06/E07 and C_P* checks are evaluated only after a passing join (g2_lp2b2_checks / g2_lp2b2v2_checks gate on D.pass); their false values are consequences of the join HOLD, not separate findings",
+  "interfaceIndependentOfFailure": "I1-I5 pass in MATLAB and Python; the independent audit passes R (76 / 152), P, B, I, C, S, E, A, M; only Q_quality fails (same ratio)"
+ },
+ "demonstrated": [
+  "E0: the v2c CAD keeps exact circular ring contours split into 228 sub-arcs at the parent vertices (decsg breakpoints within 2.8e-14 mm), face areas and face identities unchanged, lip / rim / hole edges unchanged",
+  "E1: on the non-S12 S11 fixture the unchanged engine reproduces the H S12 interface defect exactly: ring 1 with 20/19/19/20 segments (78 nodes) on the two narrow-gap quadrants, rings 2 and 3 unchanged; all other failures traced",
+  "E2: the v2c engine preserves the parent interface: 76/76/76 chords, coordinates within 2.8e-14 mm (I2 hard 1e-12; not bitwise), one segment per prescribed sub-arc, ownership and phase areas correct, protected block and integration domains valid",
+  "E2 fails the inherited global quality limit: one element pair with neighbour ratio 1.8703 > 1.8 in the free graded exterior, 52.5 mm from ring 1 and 6.5 mm from the crack polyline; the ratio across the ring-1 contour (1.37) and the envelope boundary (1.38) is within limits"
+ ],
+ "hypotheses": [
+  "the narrow-gap mechanism inside generateMesh (E1 supports the correlation, not a unique internal mechanism)",
+  "the remote ratio violation as a non-local response of the global triangulation to the changed ring boundary discretization (only the ring edges differ between E1 and E2); the inherited family already operates near the limit (accepted S11 1.764, E1 1.697, H S12 1.655)"
+ ],
+ "records": {
+  "AUDIT_E1.json": "4eba3e6ddb27a2adbb90e5d7fed3984f929b89711b7f05827bda0a364dfc5fdf",
+  "AUDIT_E2.json": "5984d5a65d7af8223ccec7b8b73e2776d4260a4297cdf463609a69c6fdb4008e",
+  "PINNED_E0.json": "cf0a591264858530cbfad51ac31cc24c81b27456c406dfe9c93b7682d1f27bda",
+  "PINNED_E1.json": "9a0a01aef2552c40e297fc942c337574eaaafd0afe1d5e89c08b66ce341c9663",
+  "PINNED_E2.json": "338302e249381417ef9f4d46fedb74ae3ce16143f5768870d04335d8d24806dd",
+  "SUPPLEMENT_E0.json": "4cc8a95fd85d18b00eb4003db92f11348b5ba04863915eb0c6b0489090165d9a",
+  "SUPPLEMENT_E1.json": "d6c965db046c659397f497639123e6989852d2d20b0284a842e98c2df9020272",
+  "SUPPLEMENT_E2.json": "8f889468663aa48103e0fbab4433c504d381ea175be455b959b5525590777b79",
+  "VERIFY_E1.json": "ef5fdaf9f24e181db3b40e7a516b9f25f5ec548b040dee9b82678c940c5aa39f",
+  "VERIFY_E2.json": "42806382e9c8b47882d7951fdc9d849233b951c5ee8fa80351d963aec73b1151"
+ },
+ "next": "independent scientific review; no retry, tuning, fallback or repair; any change (e.g. of exterior grading) is a new design decision; corrected S12 pilots not authorized"
+}

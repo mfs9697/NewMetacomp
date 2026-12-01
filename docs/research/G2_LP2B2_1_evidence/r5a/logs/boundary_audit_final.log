@@ -1,0 +1,47 @@
+variants {
+"count": 1,
+"groups": [
+{
+"members": [
+"S11_H/hole1",
+"S11_H/hole2",
+"S11_H/hole3",
+"S11_stiff13/hole1",
+"S11_stiff13/hole2",
+"S11_stiff13/hole3",
+"S11_soft2/hole1",
+"S11_soft2/hole2",
+"S11_soft2/hole3",
+"S11_soft1/hole1",
+"S11_soft1/hole2",
+"S11_soft1/hole3",
+"H_S12_pilot/hole1",
+"H_S12_pilot/hole2",
+"H_S12_pilot/hole3",
+"E1/hole1",
+"E1/hole2",
+"E1/hole3",
+"E2/hole1",
+"E2/hole2",
+"E2/hole3"
+],
+"selfSymmetric": {
+"reflect_x": true,
+"reflect_y": true,
+"rotate_90": true
+}
+}
+],
+"relation01": {}
+}
+canonical {'all12S11HolesCount152': True, 'all12S11HolesSameAsS11Hhole1_maxDiff_mm': 4.263256414560601e-14, 'all12S11HolesBitwiseRelative': False, 'all12S11EqualOwnParentState': True, 'canonicalChords_mm': [0.23947527450206887, 0.2822361150919343], 'canonicalArcs_mm': [0.23948946811129646, 0.2822593518534831]}
+S11_H [(152, [38, 38, 38, 38], True, True, True, True, 0, 0.0, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 2.8e-14, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 4.3e-14, 0.0)] plate {'bottom': 115, 'top': 93, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env None
+S11_stiff13 [(152, [38, 38, 38, 38], True, True, True, True, 0, 0.0, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 2.8e-14, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 4.3e-14, 0.0)] plate {'bottom': 115, 'top': 93, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env None
+S11_soft2 [(152, [38, 38, 38, 38], True, True, True, True, 0, 0.0, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 2.8e-14, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 4.3e-14, 0.0)] plate {'bottom': 115, 'top': 93, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env None
+S11_soft1 [(152, [38, 38, 38, 38], True, True, True, True, 0, 0.0, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 2.8e-14, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 4.3e-14, 0.0)] plate {'bottom': 115, 'top': 93, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env None
+H_S12_pilot [(152, [38, 38, 38, 38], True, True, True, True, 0, 0.0, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 2.8e-14, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 4.3e-14, 0.0)] plate {'bottom': 115, 'top': 93, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env {'tangentPointsAreNodes': [True, True, True, True]}
+E1 [(152, [38, 38, 38, 38], True, True, True, True, 0, 0.0, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 2.8e-14, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 4.3e-14, 0.0)] plate {'bottom': 115, 'top': 93, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env {'tangentPointsAreNodes': [True, True, True, True]}
+E2 [(152, [38, 38, 38, 38], True, True, True, True, 0, 0.0, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 2.8e-14, 0.0), (152, [38, 38, 38, 38], True, True, True, True, 0, 4.3e-14, 0.0)] plate {'bottom': 115, 'top': 92, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env {'tangentPointsAreNodes': [True, True, True, True]}
+E3 [(156, [39, 39, 39, 39], True, True, True, True, 0, None, None), (156, [39, 39, 39, 39], True, True, True, True, 0, None, None), (156, [39, 39, 39, 39], True, True, True, True, 0, None, None)] plate {'bottom': 121, 'top': 94, 'left': 35, 'right': 35} bc {'pin_25p4_0': True, 'roller_482p6_0': True, 'load_254_203p2': True} rim 65 env {'tangentPointsAreNodes': [True, True, True, True]}
+hole details S11_H h1 {'vertices': 152, 'boundaryEdges': 152, 'singleCycle': True, 'quadrantPointsPresent': [True, True, True, True], 'segmentsPerQuadrant': [38, 38, 38, 38], 'chord_mm': [0.23947527450206887, 0.2822361150919343], 'polygonArea_mm2': 126.64057262249025, 'circleArea_mm2': 126.67686977437442, 'perimeter_mm': 39.89536847135425, 'maxRadialDeviation_mm': 1.509903313490213e-14, 'sagitta_mm': [0.0011290060180275674, 0.0015682492575912477], 'midsideToChordMid_max_mm': 0.0, 'midsideToCircle_max_mm': 0.0015682492575912477, 'adjacentSolidSide': True, 'voidOnRightOfCcwElementEdge': True, 'adjacentOwnerRingK': True, 'elementCentroidsInsideHole': 0}
+hole details E3 h1 {'vertices': 156, 'boundaryEdges': 156, 'singleCycle': True, 'quadrantPointsPresent': [True, True, True, True], 'segmentsPerQuadrant': [39, 39, 39, 39], 'chord_mm': [0.23618420115160102, 0.27293651120727597], 'polygonArea_mm2': 126.64246336524502, 'circleArea_mm2': 126.67686977437442, 'perimeter_mm': 39.89551736792387, 'maxRadialDeviation_mm': 1.4210854715202004e-14, 'sagitta_mm': [0.0010981850573843488, 0.0014665933609254722], 'midsideToChordMid_max_mm': 0.0, 'midsideToCircle_max_mm': 0.0014665933609254722, 'adjacentSolidSide': True, 'voidOnRightOfCcwElementEdge': True, 'adjacentOwnerRingK': True, 'elementCentroidsInsideHole': 0, 'vsParentState': {'parent': 'S11_soft1', 'parentVertices': 152, 'sameCount': False, 'maxComponentDiff_mm': None, 'bitwise': False, 'byQuadrant': [{'quadrant': 0, 'meshVertices': 40, 'parentVertices': 39, 'meshVerticesEqualParent': 2}, {'quadrant': 90, 'meshVertices': 40, 'parentVertices': 39, 'meshVerticesEqualParent': 2}, {'quadrant': 180, 'meshVertices': 40, 'parentVertices': 39, 'meshVerticesEqualParent': 2}, {'quadrant': 270, 'meshVertices': 40, 'parentVertices': 39, 'meshVerticesEqualParent': 2}]}}
