@@ -133,6 +133,36 @@ def bind(contract, case, cadRec, cadCalls, meshRec, meshCalls, meshExportDir=Non
     return {'pass': all(c.values()), 'checks': c, 'failed': [k for k, v in c.items() if not v], 'info': info}
 
 
+def cad_only(contract, case, cadRec, cadCalls, root=None):
+    """the CAD-arm part of the safeguard, evaluated right after the CAD arm (before any mesh exists): b01 schema, planned summary values that
+    are DEFINED in the CAD-only domain, b05 subdivision (CAD record only), b08 parents (CAD record), b09 envelope (CAD record), b10 identity,
+    b11 accounting. Mesh-only fields are never compared here."""
+    K = contract; cs = (K.get('cases') or {}).get(case)
+    if not cs:
+        return {'pass': False, 'checks': {'contract': False}, 'failed': ['contract']}
+    root = root or K.get('_root', '.'); xc = cad_part(cadRec) or {}; sc = xc.get('summary') or {}; c = {}
+    c['b01_schemaCad'] = bool((cadRec or {}).get('stage') == 'CAD_ONLY_READY' and xc.get('stage') == 'CAD_ONLY_READY' and all(k in sc for k in CAD13)
+                              and not any(k in sc for k in K['meshOnlySummaryFields']) and isinstance(xc.get('cad'), dict) and all(k in xc['cad'] for k in K['cadRecordFields'])
+                              and all(isinstance(xc.get(n), dict) and all(k in xc[n] for k in SUB7) for n in ('ringSubdivision', 'holeSubdivision')))
+    c['b07_plannedSummaryCad'] = bool(all(_get(sc, k) == v for k, v in K['plannedSummary'].items()))
+    ps = K['plannedSubdivision']
+    c['b05_subdivisionCad'] = bool(all((xc.get(n) or {}).get(k) is not None for n in ('ringSubdivision', 'holeSubdivision') for k in SUB7) and all(
+        (xc.get(n) or {}).get('pass') is True and _lst((xc.get(n) or {}).get('subArcs')) == ps[kind]['subArcs'] and max(_lst((xc.get(n) or {}).get('breakpointMismatch_mm')) or [9]) <= ps['breakpointMismatchMax_mm']
+        for kind, n in (('ring', 'ringSubdivision'), ('hole', 'holeSubdivision'))))
+    okP = True
+    for k, e in cs['parentPolygons'].items():
+        p = os.path.join(root, *e['path'].split('/')); okP &= os.path.isfile(p) and hashlib.sha256(open(p, 'rb').read()).hexdigest() == e['sha256']
+    if okP:
+        for kind, n in (('ring', 'ringSubdivision'), ('hole', 'holeSubdivision')):
+            po = _lst((xc.get(n) or {}).get('parentOrdered'))
+            okP &= len(po) == 3 and all(_rows(po[i]) == _rows(_poly(os.path.join(root, *cs['parentPolygons'][f'{kind}{i + 1}']['path'].split('/')))) for i in range(3))
+    c['b08_parentsCad'] = bool(okP)
+    c['b09_envelopeCad'] = bool((cadRec or {}).get('envelope') == cs['envelope'])
+    c['b10_identityCad'] = bool((cadRec or {}).get('caseId') == case and str((cadRec or {}).get('stateSHA256', '')).lower() == cs['stateSHA256'] and (cadRec or {}).get('armKind') == 'CAD')
+    c['b11_accountingCad'], acc = accounting(cadCalls, K['expectedAccounting']['cad'], set(K['solverFunctions']))
+    return {'pass': all(c.values()), 'checks': c, 'failed': [k for k, v in c.items() if not v], 'info': {'accountingCad': acc}}
+
+
 if __name__ == '__main__':
     CJ, CASE, CA, CK, MA, MK, MX, OUT = sys.argv[1:9]
     J = lambda p: json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else None

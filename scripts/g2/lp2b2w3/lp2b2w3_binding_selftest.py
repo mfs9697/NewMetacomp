@@ -18,32 +18,10 @@ fsha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 E = P('outputs', 'g2_lp2b2_1_v2', 'experiment_v2d_e4')
 CA = J(os.path.join(E, 'E4CAD', 'ARM.json')); CK = J(os.path.join(E, 'E4CAD_driver', 'ARM_CALLS.json'))
 MA = J(os.path.join(E, 'E4', 'ARM.json')); MK = J(os.path.join(E, 'E4_driver', 'ARM_CALLS.json')); MX = os.path.join(E, 'E4', 'export')
-REF = 'outputs/g2_lp2b2_1_v2/interface_audit_v2c/S11_soft1'
-tip = np.fromfile(os.path.join(MX, 'refPolyline.f64'), dtype='<f8').reshape((-1, 2), order='F')[-1].tolist()
-env = {'tip_mm': tip, 'centre_mm': [152.4, 69.85], 'r1_mm': 15, 'r2_mm': 20.05, 'buffers_mm': [0, 1]}
-MO = ['PDEToolboxVersion', 'channelHalfWidth_mm', 'controls', 'lipCADEdges', 'lipInteriorNodesPerSegment', 'lipMaxStationGap_mm', 'lipNodesPerBank', 'lipOffsetMaxDistance_mm',
-      'lipPairs', 'lipStationMismatch_mm', 'nativeMeshingSeconds', 'nativeNodes', 'nativeT3', 'pairCollapseResidual_mm', 'pairStationResidual_mm', 'rimChord_mm', 'rimNodeCount',
-      'rimRadius_mm', 'rimVertexMaxDeviation_mm', 'seedMaxDeviation_mm']
-CF = ['Hmin_mm', 'Hmax_mm', 'Hgrad', 'lipHedge_mm', 'guideHface_mm', 'rimHedge_mm', 'tipGuideRadius_mm', 'tipGuideHface_mm', 'envelopeHface_mm', 'envelopeBuffer_mm', 'envelopeRadii_mm']
-SOLVER = ['g2_m4b_sif_partial', 'g2_t6_elasticity', 'g2_t6_elasticity_phase', 'g2_sif_interaction', 'g2_sif_cod', 'g2_sif_cod_banks', 'g2_lp1_admit_state', 'g2_material_sif_on_mesh',
-          'g2_trajectory_sif_on_mesh']
-K0 = {'schema': 'NewMetacomp.G2.LP2B2_1.W3InputContract.fixture', 'cadSummaryFields': B.CAD13, 'subdivisionFields': B.SUB7, 'meshOnlySummaryFields': MO,
-      'cadRecordFields': sorted(CA['v2d']['cad']), 'controlFields': CF,
-      'plannedControls': {'Hmin_mm': 0.12, 'Hmax_mm': 6, 'Hgrad': 1.1, 'lipHedge_mm': 0.45, 'guideHface_mm': 1.5, 'rimHedge_mm': 0.3238466505609589, 'tipGuideRadius_mm': [],
-                          'tipGuideHface_mm': 1.5, 'envelopeHface_mm': 1.5, 'envelopeBuffer_mm': [0, 1], 'envelopeRadii_mm': [15, 20.05]},
-      'plannedSummary': {'ringHedge_mm': 1.75, 'holeHedge_mm': 0.31, 'seedSpacing_mm': 0.4, 'hface': {'rings': 1.5, 'envelope': 1.5}, 'cadFaces': 5,
-                         'hedgeEdges.rings': [76, 76, 76], 'hedgeEdges.holes': [152, 152, 152]},
-      'plannedMeshSummary': {'channelHalfWidth_mm': 0.02, 'rimRadius_mm': 3.3, 'rimChord_mm': 0.3238466505609589},
-      'plannedSubdivision': {'ring': {'subArcs': [76, 76, 76]}, 'hole': {'subArcs': [152, 152, 152]}, 'breakpointMismatchMax_mm': 1e-12},
-      'expectedAccounting': {'cad': {'generateMeshMethodCalls': 0, 'generateMeshRegexTotal': 0, 'decsg': 2, 'geometryFromEdges': 2, 'solverFunctions': 0, 'physicalSolves': 0},
-                             'mesh': {'generateMeshMethodCalls': 1, 'decsg': 1, 'geometryFromEdges': 1, 'solverFunctions': 0, 'physicalSolves': 0}},
-      'solverFunctions': SOLVER,
-      'cases': {'S11soft1fixture': {'stateSHA256': '71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0', 'envelope': env,
-                                    'parentPolygons': {f'{k}{i}': {'path': f'{REF}/state{k.capitalize()}{i}.f64', 'sha256': fsha(P(*f'{REF}/state{k.capitalize()}{i}.f64'.split('/')))}
-                                                       for k in ('ring', 'hole') for i in (1, 2, 3)}}}}
-CASE = 'S11soft1fixture'
+import lp2b2w3_binding_selftest_fixture as FX
+REF = FX.REF; CF = FX.CF; CASE = FX.CASE; K0 = FX.contract(R); env = K0['cases'][CASE]['envelope']
 def aug(r, kind):
-    r = copy.deepcopy(r); r.update({'caseId': CASE, 'armKind': kind, 'envelope': copy.deepcopy(env)}); return r
+    return FX.augment(r, kind, R)
 CA0, MA0 = aug(CA, 'CAD'), aug(MA, 'MESH')
 tests = []
 def run(name, expect, mutate=None, export=MX):
@@ -128,7 +106,7 @@ res = {'schema': 'NewMetacomp.G2.LP2B2_1.W3CadBindingSelftest.v1', 'zeroMesh': T
        'positive': [t for t in tests if t['expected'] == 'PASS'], 'failedTests': [t for t in tests if not t['ok']], 'results': tests,
        'inputsSHA256': {'E4CAD/ARM.json': fsha(os.path.join(E, 'E4CAD', 'ARM.json')), 'E4/ARM.json': fsha(os.path.join(E, 'E4', 'ARM.json')),
                         'E4CAD_driver/ARM_CALLS.json': fsha(os.path.join(E, 'E4CAD_driver', 'ARM_CALLS.json')), 'E4_driver/ARM_CALLS.json': fsha(os.path.join(E, 'E4_driver', 'ARM_CALLS.json'))},
-       'bindingSHA256': fsha(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lp2b2w3_binding.py')),
+       'bindingSHA256': fsha(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lp2b2w3_binding.py')), 'fixtureSHA256': fsha(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lp2b2w3_binding_selftest_fixture.py')),
        'note': 'positive control on the actual E4 pair is informative for the prospective guard; the frozen R5B supplement verdict E4_HOLD is unchanged', 'pass': ok}
 for n in os.listdir(tmp):
     os.remove(os.path.join(tmp, n))
