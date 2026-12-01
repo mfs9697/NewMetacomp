@@ -1,0 +1,9 @@
+{
+ "schema": "W3ACadOpsAddendum.v1",
+ "note": "orchestration helpers written after the manifest froze; they only sequence the manifest procedure (no CAD / mesh logic, no parameter); recorded before the first actual CAD construction",
+ "manifestSHA256": "ae0169c339182bdb6893390075c4aee1a27f700a36ae8bee8ecfceedce838cf0",
+ "helpers": {
+  "pre_arm.ps1": "5d0a61659c08a192ba97e8f017295c3d24675dff00abb1b8e14c395b409c00e9",
+  "run_arm.ps1": "2a61b9fc838bcb29eb11dff3af0585e46d01f438cf405b73653543bf020ef4aa"
+ }
+}
