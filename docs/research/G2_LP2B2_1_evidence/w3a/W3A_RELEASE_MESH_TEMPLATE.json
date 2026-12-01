@@ -1,0 +1,35 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ARelease.v1",
+ "template": true,
+ "released": false,
+ "kind": "MESH",
+ "readinessSHA256": "<SHA-256 of matlab/g2/lp2b2w3/G2_LP2B2_1_W3A_READINESS.json at the reviewed commit>",
+ "contractSHA256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+ "reviewedHead": "<40-hex reviewed execution commit>",
+ "authorizedOrder": [
+  "H",
+  "stiff13",
+  "soft2",
+  "soft1"
+ ],
+ "meshBudget": {
+  "consumedBefore": 5,
+  "cap": 9
+ },
+ "independentReview": {
+  "url": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-<id>",
+  "reviewedCommit": "<same as reviewedHead>"
+ },
+ "investigatorAuthorization": {
+  "url": "https://github.com/mfs9697/NewMetacomp/<issue-or-comment>",
+  "textPath": "docs/research/G2_LP2B2_1_evidence/<release folder>/AUTHORIZATION_MESH.md (verbatim, committed)",
+  "textSHA256": "<SHA-256 of that file>"
+ },
+ "protection": {
+  "unionFiles": "<int>",
+  "unionManifestSHA256": "<FULL base digest of lp2b2w3a_protected final at the reviewed commit>"
+ },
+ "cadAcceptanceSHA256": "<SHA-256 of the reviewed outputs/g2_lp2b2_1_w3/campaign/cad/CAD_ACCEPTANCE.json>",
+ "cadReleaseSHA256": "<SHA-256 of the CAD release record>",
+ "note": "TEMPLATE ONLY - authorizes nothing. Separate CAD-only and MESH-only records; the manifest pins the release and authorization-text SHA-256 before the first session."
+}

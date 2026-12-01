@@ -1,0 +1,899 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3AReadiness.v1",
+ "status": "W3A_PREPARED_NOT_RELEASED",
+ "authority": {
+  "authorization": "https://github.com/mfs9697/NewMetacomp/pull/86#issuecomment-7302904926",
+  "review": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6126198385",
+  "startHead": "ab1bba443f4426d38f9eced3f86c3e4df96c8209",
+  "issues": [
+   "https://github.com/mfs9697/NewMetacomp/issues/85",
+   "https://github.com/mfs9697/NewMetacomp/issues/87"
+  ],
+  "r6Adjudication": "docs/research/G2_LP2B2_1_evidence/r6/E4_ADJUDICATION.json"
+ },
+ "scope": "readiness only: NO S12 CAD, NO mesh, NO FEM, NO SIF / G, NO GO, NO admission / STATE, NO S13, NO B2.2-B2.4, NO merge; execution requires an independent review and a separate investigator release (budget 5 -> 9)",
+ "wp0": {
+  "freeze": {
+   "record": {
+    "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/S12_CANDIDATES.json",
+    "sha256": "594caed885597b3645733e4df4dc6104a06dc246a9f47d243e24ecf1b424c69b"
+   },
+   "polylines": {
+    "H": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/H_S12_poly.f64",
+     "sha256": "31710608a887e2b58e68e3cd18c293d85eda6eeb16d7819cd3bae4a94086e52b"
+    },
+    "stiff13": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/stiff13_S12_poly.f64",
+     "sha256": "be3ba3657fb3e1c970233db9c3ec92e76505e9456d9eae64a0736febe52d155b"
+    },
+    "soft2": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft2_S12_poly.f64",
+     "sha256": "b7c2204da57d412a5cdf0c6a9236d7ad84396cade9081650ed42f079f892f14c"
+    },
+    "soft1": {
+     "path": "outputs/g2_lp2b2_1_v1/wp0_freeze_v1/raw/soft1_S12_poly.f64",
+     "sha256": "242085ac616a0cfbc7fd30bda7686c74a4087a45dee67588ef5de3e6d371fefe"
+    }
+   }
+  },
+  "soft2ParentSHA256": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+  "soft2PinDisclosure": {
+   "issue85Transcription63hex": "77f0916df6b2d8f42c007836ab163065c0bebecd94f333ac7fb0fb791d51c1a",
+   "correctedIssue87": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a"
+  }
+ },
+ "wp1": {
+  "parameters": {
+   "tipGuideRadius_mm": 15,
+   "tipBuffer_mm": 0,
+   "ringBuffer_mm": 1,
+   "collarMargin_mm": 1,
+   "minGap_mm": 1,
+   "minCadEdge_mm": 1.5,
+   "channelHalfWidth_mm": 0.02,
+   "rimRadius_mm": 3.3,
+   "Hmin_mm": 0.12,
+   "maxArcSpan_rad": 1.5707963267948966,
+   "plateMargin_mm": 1,
+   "otherRingMargin_mm": 1
+  },
+  "designRecords": {
+   "H": {
+    "family": "ENVELOPE",
+    "pass": true,
+    "failedGates": [],
+    "gateNames": [
+     "D01_legacyGuardFailsExactlyOneRing",
+     "D02_envelopeNonDegenerate",
+     "D03_tipGuideInsideWithBuffer",
+     "D04_ringDiskInsideWithBuffer",
+     "D05_ringContourToBoundaryAtLeastBuffer",
+     "D06_otherRingsOutsideWithMargin",
+     "D07_insidePlateWithMargin",
+     "D08_collarInsideWithBuffer",
+     "D09_centrelineCrossesOnce",
+     "D10_bankCrossingsPaired",
+     "D11_predictedMismatchAtMost2w",
+     "D12_crossingsAwayFromJoins",
+     "D13_crossingAwayFromPolylineVertices",
+     "D14_envelopeCadEdgesNotShort",
+     "D15_noArtificialCircleInside",
+     "D16_crackClearOfRingContours",
+     "D17_envelopeProbeExists",
+     "D18_qSupportClearOfRingPolygons",
+     "D19_collarClearOfRingPolygons"
+    ],
+    "envelopeArea_mm2": 2189.3543275961893,
+    "minJoinDistance_mm": 4.482891153407094,
+    "crossingToPolylineVertex_mm": 0.9960453245919112,
+    "upperCrossingToVertex_mm": 0.9968442868013341,
+    "lowerCrossingToVertex_mm": 0.9952463623824883,
+    "predictedMismatch_mm": 0.0015979244188457642,
+    "actualMinSeedSpacing_mm": [
+     0.20317810841321426,
+     0.2047310662530566
+    ],
+    "additionalRefinedArea_mm2": 342.48800610594253
+   },
+   "stiff13": {
+    "family": "ENVELOPE",
+    "pass": true,
+    "failedGates": [],
+    "gateNames": [
+     "D01_legacyGuardFailsExactlyOneRing",
+     "D02_envelopeNonDegenerate",
+     "D03_tipGuideInsideWithBuffer",
+     "D04_ringDiskInsideWithBuffer",
+     "D05_ringContourToBoundaryAtLeastBuffer",
+     "D06_otherRingsOutsideWithMargin",
+     "D07_insidePlateWithMargin",
+     "D08_collarInsideWithBuffer",
+     "D09_centrelineCrossesOnce",
+     "D10_bankCrossingsPaired",
+     "D11_predictedMismatchAtMost2w",
+     "D12_crossingsAwayFromJoins",
+     "D13_crossingAwayFromPolylineVertices",
+     "D14_envelopeCadEdgesNotShort",
+     "D15_noArtificialCircleInside",
+     "D16_crackClearOfRingContours",
+     "D17_envelopeProbeExists",
+     "D18_qSupportClearOfRingPolygons",
+     "D19_collarClearOfRingPolygons"
+    ],
+    "envelopeArea_mm2": 2191.0875644461726,
+    "minJoinDistance_mm": 4.107336780702626,
+    "crossingToPolylineVertex_mm": 0.9990276311905077,
+    "upperCrossingToVertex_mm": 0.9994782787519654,
+    "lowerCrossingToVertex_mm": 0.9985769836290501,
+    "predictedMismatch_mm": 0.0009012951229152577,
+    "actualMinSeedSpacing_mm": [
+     0.20053611837827012,
+     0.20140855452919804
+    ],
+    "additionalRefinedArea_mm2": 344.1443677947916
+   },
+   "soft2": {
+    "family": "ENVELOPE",
+    "pass": true,
+    "failedGates": [],
+    "gateNames": [
+     "D01_legacyGuardFailsExactlyOneRing",
+     "D02_envelopeNonDegenerate",
+     "D03_tipGuideInsideWithBuffer",
+     "D04_ringDiskInsideWithBuffer",
+     "D05_ringContourToBoundaryAtLeastBuffer",
+     "D06_otherRingsOutsideWithMargin",
+     "D07_insidePlateWithMargin",
+     "D08_collarInsideWithBuffer",
+     "D09_centrelineCrossesOnce",
+     "D10_bankCrossingsPaired",
+     "D11_predictedMismatchAtMost2w",
+     "D12_crossingsAwayFromJoins",
+     "D13_crossingAwayFromPolylineVertices",
+     "D14_envelopeCadEdgesNotShort",
+     "D15_noArtificialCircleInside",
+     "D16_crackClearOfRingContours",
+     "D17_envelopeProbeExists",
+     "D18_qSupportClearOfRingPolygons",
+     "D19_collarClearOfRingPolygons"
+    ],
+    "envelopeArea_mm2": 2177.767569535497,
+    "minJoinDistance_mm": 4.66140170107423,
+    "crossingToPolylineVertex_mm": 0.9958841645110255,
+    "upperCrossingToVertex_mm": 0.996698082451843,
+    "lowerCrossingToVertex_mm": 0.9950702465702008,
+    "predictedMismatch_mm": 0.00162783588164217,
+    "actualMinSeedSpacing_mm": [
+     0.20332471247595235,
+     0.20490677598331333
+    ],
+    "additionalRefinedArea_mm2": 332.1766463842407
+   },
+   "soft1": {
+    "family": "ENVELOPE",
+    "pass": true,
+    "failedGates": [],
+    "gateNames": [
+     "D01_legacyGuardFailsExactlyOneRing",
+     "D02_envelopeNonDegenerate",
+     "D03_tipGuideInsideWithBuffer",
+     "D04_ringDiskInsideWithBuffer",
+     "D05_ringContourToBoundaryAtLeastBuffer",
+     "D06_otherRingsOutsideWithMargin",
+     "D07_insidePlateWithMargin",
+     "D08_collarInsideWithBuffer",
+     "D09_centrelineCrossesOnce",
+     "D10_bankCrossingsPaired",
+     "D11_predictedMismatchAtMost2w",
+     "D12_crossingsAwayFromJoins",
+     "D13_crossingAwayFromPolylineVertices",
+     "D14_envelopeCadEdgesNotShort",
+     "D15_noArtificialCircleInside",
+     "D16_crackClearOfRingContours",
+     "D17_envelopeProbeExists",
+     "D18_qSupportClearOfRingPolygons",
+     "D19_collarClearOfRingPolygons"
+    ],
+    "envelopeArea_mm2": 2198.18255535984,
+    "minJoinDistance_mm": 4.742428136213272,
+    "crossingToPolylineVertex_mm": 0.9911060808511181,
+    "upperCrossingToVertex_mm": 0.9922500061344977,
+    "lowerCrossingToVertex_mm": 0.9899621555677456,
+    "predictedMismatch_mm": 0.00228785056675207,
+    "actualMinSeedSpacing_mm": [
+     0.20778084651209508,
+     0.21000665202033522
+    ],
+    "additionalRefinedArea_mm2": 351.2323803327665
+   }
+  },
+  "designRecordsSource": {
+   "path": "matlab/g2/lp2b2v2/G2_LP2B2_1_V2_READINESS.json",
+   "sha256": "a9a39b15b2eac2050320a90699d9e536a7bf6f3e8e0a2cb63bc23ed0a6a963d8"
+  }
+ },
+ "pilot": {
+  "controls": {
+   "Hmin_mm": 0.12,
+   "Hmax_mm": 6,
+   "Hgrad": 1.1,
+   "Hedge_mm": 0.45,
+   "GuideHface_mm": 1.5,
+   "TipGuideHface_mm": 1.5,
+   "EnvelopeHface_mm": 1.5,
+   "SeedSpacing_mm": 0.4,
+   "MaxT3Elements": 40000,
+   "BottomVertices_mm": [
+    25.4,
+    482.6
+   ],
+   "TopVertices_mm": 254,
+   "MaxArcSpan_rad": 1.5707963267948966,
+   "ChannelHalfWidth_mm": 0.02,
+   "RingHedge_mm": 1.75,
+   "HoleHedge_mm": 0.31
+  },
+  "checkNames": [
+   "Q01_independentAgreesWithJoin",
+   "Q02_join13",
+   "Q03_minAngleAtLeast20",
+   "Q04_maxNeighborRatioAtMost1p8",
+   "Q05_allAreasPositive",
+   "Q06_noNonmanifoldEdges",
+   "Q07_eulerMinus2",
+   "Q08_fourBoundaryLoops",
+   "Q09_allQAnnuliInsideCore",
+   "Q10_exactPolylineTangent",
+   "Q11_T3Budget",
+   "B_A1_layout",
+   "B_A2_frame",
+   "B_A3_collarOuter",
+   "B_A4_innerRing",
+   "B_A5_collarTopology",
+   "B_A6_kernel",
+   "B_A7_blockT6",
+   "B_A8_nodalQ",
+   "B_A9_qActive",
+   "B_A10_banks",
+   "B_X1_blockTopology",
+   "B_X2_blockLocal",
+   "B_X3_blockT6Local",
+   "B_X4_qRows",
+   "B_X5_qLocal",
+   "B_X6_nearTipBanks",
+   "B_nearTipStations57",
+   "A01_pairingP1toP10",
+   "A02_auditorAllButLegacyG10",
+   "A03_stateAdapter",
+   "A04_phaseAuditProtectedCollar",
+   "A05_ownerReMap",
+   "A06_chords76",
+   "A07_phase_positiveAreas",
+   "A08_phase_ringAnnuliTiled",
+   "A09_phase_totalArea",
+   "A10_phase_activeAreaEqualsActiveAnnuli",
+   "A11_phase_counts",
+   "A12_physicalClearance",
+   "L01_legacyAuditorK9AsPredicted",
+   "L02_legacyPhase15AsPredicted",
+   "L03_legacyPhaseCopyEqualsInherited",
+   "L04_legacyClearanceTipGuideAsPredicted",
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass",
+   "E02_cadExactPartition",
+   "E03_fiveFacesIdentified",
+   "E04_oneEnvelopeCrossingPair",
+   "E05_hface1p5EnvelopeAndRings",
+   "E06_noMaterialOwnerFromEnvelope",
+   "E07_qSupportOwnerFree",
+   "E08_bothOriginalRegionsInRefinedFaces",
+   "C_P0_copy3p3",
+   "C_P1_blockMatrix",
+   "C_P2_qSupportMatrix",
+   "C_P3_ringClearance",
+   "C_P4_wholeElements",
+   "C_P5_ownerMap",
+   "C_P6_singleRing",
+   "C_P7_physical",
+   "L06_legacyStageAttribution",
+   "L07_legacyCopy15EqualsInherited",
+   "S01_actualSeedSpacingBothBanks"
+  ],
+  "checksTotal": 64,
+  "limits": {
+   "minAngle_deg": 20,
+   "maxNeighborRatio": 1.8,
+   "maxT3": 40000,
+   "eulerCharacteristic": -2,
+   "boundaryLoops": 4
+  },
+  "blockTolerances": {
+   "rigid_mm": 1e-09,
+   "analytic_mm": 1e-12,
+   "innerRing_mm": 1e-08,
+   "q_abs": 1e-14,
+   "node_mm": 1e-09,
+   "nearTip_mm": 3.3
+  },
+  "phaseAreaRelTol": 1e-10,
+  "nearTipStations": 57,
+  "reference": {
+   "path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat",
+   "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"
+  },
+  "predictions": {
+   "H": {
+    "K9": false,
+    "clearanceHoldTipGuide": true,
+    "legacyClassification": "PASSIVE_CONTOUR_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": false,
+    "ring1VerticesWithin15mm_parentPolygon": 1,
+    "guardGap_mm": [
+     -0.06177869703875061,
+     26.807115488567916,
+     72.7828499284687
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [
+     "tipGuideMatrixOnly"
+    ],
+    "originalGuardPass": false
+   },
+   "stiff13": {
+    "K9": false,
+    "clearanceHoldTipGuide": true,
+    "legacyClassification": "INTERFACE_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": false,
+    "ring1VerticesWithin15mm_parentPolygon": 1,
+    "guardGap_mm": [
+     -0.011774069123074327,
+     26.772163246921693,
+     72.72710550276666
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [
+     "tipGuideMatrixOnly"
+    ],
+    "originalGuardPass": false
+   },
+   "soft2": {
+    "K9": false,
+    "clearanceHoldTipGuide": true,
+    "legacyClassification": "PASSIVE_CONTOUR_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": false,
+    "ring1VerticesWithin15mm_parentPolygon": 3,
+    "guardGap_mm": [
+     -0.3961046801657666,
+     26.733677739566474,
+     72.80507142338436
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [
+     "tipGuideMatrixOnly"
+    ],
+    "originalGuardPass": false
+   },
+   "soft1": {
+    "K9": true,
+    "clearanceHoldTipGuide": false,
+    "legacyClassification": "INTERFACE_APPROACH",
+    "legacyPhase15Pass_ifRingPolygonsUnchanged": true,
+    "ring1VerticesWithin15mm_parentPolygon": 0,
+    "guardGap_mm": [
+     0.19290231178521466,
+     26.931197203339025,
+     72.84301411210453
+    ],
+    "legacyStage15FailedIfRingPolygonsUnchanged": [],
+    "originalGuardPass": false
+   }
+  },
+  "applicable64": [
+   "Q01_independentAgreesWithJoin",
+   "Q02_join13",
+   "Q03_minAngleAtLeast20",
+   "Q04_maxNeighborRatioAtMost1p8",
+   "Q05_allAreasPositive",
+   "Q06_noNonmanifoldEdges",
+   "Q07_eulerMinus2",
+   "Q08_fourBoundaryLoops",
+   "Q09_allQAnnuliInsideCore",
+   "Q10_exactPolylineTangent",
+   "Q11_T3Budget",
+   "B_A1_layout",
+   "B_A2_frame",
+   "B_A3_collarOuter",
+   "B_A4_innerRing",
+   "B_A5_collarTopology",
+   "B_A6_kernel",
+   "B_A7_blockT6",
+   "B_A8_nodalQ",
+   "B_A9_qActive",
+   "B_A10_banks",
+   "B_X1_blockTopology",
+   "B_X2_blockLocal",
+   "B_X3_blockT6Local",
+   "B_X4_qRows",
+   "B_X5_qLocal",
+   "B_X6_nearTipBanks",
+   "B_nearTipStations57",
+   "A01_pairingP1toP10",
+   "A02_auditorAllButLegacyG10",
+   "A03_stateAdapter",
+   "A04_phaseAuditProtectedCollar",
+   "A05_ownerReMap",
+   "A06_chords76",
+   "A07_phase_positiveAreas",
+   "A08_phase_ringAnnuliTiled",
+   "A09_phase_totalArea",
+   "A10_phase_activeAreaEqualsActiveAnnuli",
+   "A11_phase_counts",
+   "A12_physicalClearance",
+   "L01_legacyAuditorK9AsPredicted",
+   "L02_legacyPhase15AsPredicted",
+   "L03_legacyPhaseCopyEqualsInherited",
+   "L04_legacyClearanceTipGuideAsPredicted",
+   "L05_legacyClassificationAsFrozen",
+   "E01_designGatesPass",
+   "E02_cadExactPartition",
+   "E03_fiveFacesIdentified",
+   "E04_oneEnvelopeCrossingPair",
+   "E05_hface1p5EnvelopeAndRings",
+   "E06_noMaterialOwnerFromEnvelope",
+   "E07_qSupportOwnerFree",
+   "E08_bothOriginalRegionsInRefinedFaces",
+   "C_P0_copy3p3",
+   "C_P1_blockMatrix",
+   "C_P2_qSupportMatrix",
+   "C_P3_ringClearance",
+   "C_P4_wholeElements",
+   "C_P5_ownerMap",
+   "C_P6_singleRing",
+   "C_P7_physical",
+   "L06_legacyStageAttribution",
+   "L07_legacyCopy15EqualsInherited",
+   "S01_actualSeedSpacingBothBanks"
+  ],
+  "informative64": [],
+  "applicabilityNote": "ALL 64 checks are applicable on S12. L01 / L04 / L05 / E01 were informative only on the E4 S11 fixture (they compare with S12 predictions); on the S12 candidates they are strict."
+ },
+ "campaign": {
+  "order": [
+   "H",
+   "stiff13",
+   "soft2",
+   "soft1"
+  ],
+  "parentPins": {
+   "H": {
+    "state": "591c894b68e29751dbd8b06b5af50a6ce832e5b2bcf82c3c1052784d61781e7f",
+    "terminal": "5dfc398f5ecf4881c9177d0f0be775331f7a475ea124e2f7acc255ceb038d197"
+   },
+   "stiff13": {
+    "state": "dfe386d5a48f0421489715a2b050b8dda960c5535c8b6c53151441107160599f",
+    "terminal": "26dd99bdca58f8096fbc462ca84b78b612c4401387be72542bb13c413c36ac07"
+   },
+   "soft2": {
+    "state": "77f0916df6b2d8f42c007836ab163065c0bebaecd94f333ac7fb0fb791d51c1a",
+    "terminal": "1866fee8fdd3fd576d72fd28b082f73d16e76b837103a5846b5520e982d55dc1"
+   },
+   "soft1": {
+    "state": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0",
+    "terminal": "5f8ee80e44be22af5b327ac1df51bbb3d2691bd5c1905aafc39d96268cfad635"
+   }
+  },
+  "seed": {
+   "H": {
+    "minSpacingUpper_mm": 0.20317810841321426,
+    "minSpacingLower_mm": 0.2047310662530566,
+    "minSpacingUpperAt": {
+     "index": 147,
+     "station_mm": 58.39684428680133,
+     "xy": [
+      111.75403669528264,
+      56.726641852443514
+     ]
+    },
+    "minSpacingLowerAt": {
+     "index": 147,
+     "station_mm": 58.39524636238249,
+     "xy": [
+      111.78992346515447,
+      56.70892137754951
+     ]
+    },
+    "seedCount": 177,
+    "forcedMismatch_mm": 0.0015979244188457642,
+    "forcedToVertexSeed_mm": [
+     0.9969541756216636,
+     0.9951366497120686
+    ]
+   },
+   "stiff13": {
+    "minSpacingUpper_mm": 0.20053611837827012,
+    "minSpacingLower_mm": 0.20140855452919804,
+    "minSpacingUpperAt": {
+     "index": 147,
+     "station_mm": 58.39947827875197,
+     "xy": [
+      112.01648970715036,
+      56.65201423188031
+     ]
+    },
+    "minSpacingLowerAt": {
+     "index": 147,
+     "station_mm": 58.398576983629056,
+     "xy": [
+      112.0527603040493,
+      56.63513296284882
+     ]
+    },
+    "seedCount": 177,
+    "forcedMismatch_mm": 0.0009012951229152577,
+    "forcedToVertexSeed_mm": [
+     0.999550039650819,
+     0.9985052874417139
+    ]
+   },
+   "soft2": {
+    "minSpacingUpper_mm": 0.20332471247595235,
+    "minSpacingLower_mm": 0.20490677598331333,
+    "minSpacingUpperAt": {
+     "index": 147,
+     "station_mm": 58.39669808245185,
+     "xy": [
+      111.96019389184825,
+      56.655747068587225
+     ]
+    },
+    "minSpacingLowerAt": {
+     "index": 147,
+     "station_mm": 58.39507024657021,
+     "xy": [
+      111.9959117772734,
+      56.63768660917993
+     ]
+    },
+    "seedCount": 177,
+    "forcedMismatch_mm": 0.00162783588164217,
+    "forcedToVertexSeed_mm": [
+     0.9968098357549697,
+     0.9949586757857694
+    ]
+   },
+   "soft1": {
+    "minSpacingUpper_mm": 0.20778084651209508,
+    "minSpacingLower_mm": 0.21000665202033522,
+    "minSpacingUpperAt": {
+     "index": 147,
+     "station_mm": 58.392250006134496,
+     "xy": [
+      111.2751455637919,
+      56.862416623268736
+     ]
+    },
+    "minSpacingLowerAt": {
+     "index": 147,
+     "station_mm": 58.389962155567744,
+     "xy": [
+      111.31075375213624,
+      56.84408486917314
+     ]
+    },
+    "seedCount": 177,
+    "forcedMismatch_mm": 0.00228785056675207,
+    "forcedToVertexSeed_mm": [
+     0.9923973637262218,
+     0.9898151377413508
+    ]
+   }
+  },
+  "seedSpacing": {
+   "nominal_mm": 0.4,
+   "rule": "m_k = ceil(L_k/0.40 - 1e-9) common parametric stations on both banks, analytic envelope / guide crossings, common-index forced replacement (inherited LP2-A2 / LP2-B1 paired seeding)",
+   "qualified": "LP2-B1 geometry (0.40 mm selected 19/19) and every later accepted state; E4 summary.seedSpacing_mm = 0.4",
+   "notLipHedge": "Hedge_mm (lip) = 0.45 mm is a mesher edge target; the exterior uses Hedge_mm as seed spacing ONLY if SeedSpacing_mm is omitted, so 0.40 is passed explicitly and bound in both records"
+  },
+  "cadBooleans": [
+   "stageReady",
+   "ringSubdivision",
+   "holeSubdivision",
+   "ringParentsExact",
+   "holeParentsExact",
+   "cadExact",
+   "fiveFaces",
+   "ringEdges76",
+   "holeEdges152",
+   "oneEnvelopeCrossingPair",
+   "seedSpacing040",
+   "seedRecordEqualsReadiness",
+   "ringHedge175",
+   "holeHedge031",
+   "holeHedgeAboveLongestSubArc",
+   "ringHedgeAboveLongestSubArc"
+  ],
+  "auditHard": [
+   "A_arrays",
+   "A_straightT6PositiveJacobian",
+   "Q_quality",
+   "E_envelopeRealizedConforming",
+   "R_ringHoleConforming",
+   "P_phaseOwnersLabelsAreas",
+   "B_protectedBlock",
+   "I_integrationDomainsExact",
+   "C_ringPolygonClearance",
+   "S_seedsRealized",
+   "M_agreesWithMatlab"
+  ],
+  "entryPoint": "g2_lp2b2w3a_launch(armKind, caseId, ex, HEAD, RSHA, RELPATH, RELSHA, GATEPATH, GATESHA, root) -> g2_lp2b2w3a_pilot (preflight, attempt, full run)",
+  "driverTemplate": {
+   "path": "matlab/g2/lp2b2w3/s_lp2b2w3a_template.m",
+   "sha256": "3ce5cbc9b2d4f0ff387d0e33479d80f99386b0086651cf2c3910573f0853fbd3"
+  },
+  "placeholders": [
+   "__HEAD__",
+   "__RSHA__",
+   "__RELPATH__",
+   "__RELSHA__",
+   "__GATEPATH__",
+   "__GATESHA__",
+   "__ARMKIND__",
+   "__CASE__"
+  ],
+  "outputRoot": "outputs/g2_lp2b2_1_w3/campaign",
+  "sequence": [
+   "CAD release (separate record, kind CAD) reviewed; manifest committed with release and authorization-text hashes",
+   "per CAD arm in order H, stiff13, soft2, soft1: pre-start check -> lp2b2w3a_protected guard (base digest = release) -> lp2b2w3a_gates launch -> driver (g2_lp2b2w3a_launch: preflight, attempt, run) -> lp2b2w3a_cad_verify -> lp2b2w3a_accept --cad (verdicts/CAD_<case>.json); global stop on the first HOLD",
+   "lp2b2w3a_gates cad-acceptance -> independent review of the four CAD arms -> MESH release (kind MESH) pinning CAD_ACCEPTANCE.json and the CAD release SHA-256",
+   "per MESH arm in order: pre-start -> guard -> lp2b2w3a_gates launch (re-hashes every accepted CAD input and every preceding mesh verdict input) -> driver -> interface verify -> hole verify -> audit -> lp2b2w3a_accept --mesh (verdicts/MESH_<case>.json); global stop on the first HOLD"
+  ],
+  "stopRule": "global stop on the first failure of any arm, verifier or gate; one attempt per arm; no retry, fallback, repair, tuning or parameter change",
+  "meshBudget": {
+   "consumed": 5,
+   "cap": 5,
+   "proposedCap": 9,
+   "proposedNew": 4,
+   "authorized": false
+  },
+  "layout": {
+   "arm": "<root>/<cad|mesh>/<case>",
+   "attempt": "<root>/<cad|mesh>/<case>_driver (ATTEMPT_STARTED.json, ARM_CALLS.json)",
+   "verdicts": "<root>/verdicts/{CAD,CAD_VERIFY,MESH}_<case>.json",
+   "gates": "<root>/gates/<KIND>_<case>.json",
+   "cadAcceptance": "<root>/cad/CAD_ACCEPTANCE.json"
+  },
+  "releaseTemplates": {
+   "CAD": "docs/research/G2_LP2B2_1_evidence/w3a/W3A_RELEASE_CAD_TEMPLATE.json",
+   "MESH": "docs/research/G2_LP2B2_1_evidence/w3a/W3A_RELEASE_MESH_TEMPLATE.json"
+  },
+  "attemptCounting": "every started attempt (arm OR driver folder) counts; a driver-only folder is a failed attempt and blocks the order; failed attempts are preserved"
+ },
+ "contract": {
+  "path": "matlab/g2/lp2b2w3/W3_INPUT_CONTRACT.json",
+  "sha256": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da"
+ },
+ "acceptanceMatrix": {
+  "path": "docs/research/G2_LP2B2_1_evidence/w3/S12_ACCEPTANCE_MATRIX.json",
+  "sha256": "52d754722bf1180d3e137967149471c0167107bcae316613fc209093b18e0cb4",
+  "rows": 162
+ },
+ "verifiers": {
+  "common": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3a_common.py",
+   "sha256": "30ec5ed6519103c417747c1c895203383de3ce33a8592f5b08ca9e719be69483"
+  },
+  "binding": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3a_binding.py",
+   "sha256": "b4c028f7e03315b45154cc7e565b4b50aceca79bfd8fee34728a23172236954c"
+  },
+  "bindingBase": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_binding.py",
+   "sha256": "816278f02c1e9966ac42174e02d4798c3c801dda10dddd7d7cc2aaa7fe9dbf1f"
+  },
+  "accept": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3a_accept.py",
+   "sha256": "cacafd18ba269e41784ac43501785b6bf78cc5681efd6b431343df07aa88de2b"
+  },
+  "cadVerify": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3a_cad_verify.py",
+   "sha256": "ac8f527938c1227bdb48eaaf28717c36168c80e753ba7fd37e389c11da192088"
+  },
+  "gates": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3a_gates.py",
+   "sha256": "2e35099b20cbaf5b6cadd85501c5577112f7f23ec2d98c06cd4bf2758797f776"
+  },
+  "protected": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3a_protected.py",
+   "sha256": "1f35a966a567675b64e1604a32ad86c2a0905c2335e53f6228255150d123ba1f"
+  },
+  "archives": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_archives.py",
+   "sha256": "29c574e1f4c76d1d4776273594758e0f9d1a8b71439c4b95f9f2a041f35c91ad"
+  },
+  "interface": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py",
+   "sha256": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde"
+  },
+  "holes": {
+   "path": "scripts/g2/lp2b2v2d/lp2b2v2d_hole_verify.py",
+   "sha256": "ab93d6f2a6ae9d9571988f2005ddd640e7ba72bb3824e1994d9119f902f4ca6a"
+  },
+  "audit": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py",
+   "sha256": "698b5ff75e715c4643477880123aa0aabeab83a6dbf7a58a76ae0b3911895c3a"
+  }
+ },
+ "sourcePins": {
+  "matlab/g2/lp2b2w3/g2_lp2b2w3_pilot.m": "8e6795dc70c80e3355b853f3564ae0889476ed7253f3b5dd54ac590b5fa81875",
+  "matlab/g2/lp2b2w3/g2_lp2b2w3_reproduce.m": "fa495d2aacccc8c590afa53cae94a13fec22e30dba302cf38d3129cc322d34d1",
+  "matlab/g2/lp2b2w3/s_lp2b2w3_template.m": "b6bcf9552054a901032566db0ae60155d4fddf4f2d857e825d4eeba441e71519",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_exterior_mesh.m": "173991ed3daccdb4e6d83acd69ce162f111de18ba3d1831ee18d6cae109e110f",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_join.m": "509ce9e8ba133e2df0d9c7a122cfba2ab104ecc1cdbd58b44bbcf80b30618713",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_checks.m": "e06b8ce8b5f866d3f8b23dbaf8f3e99193b454d4dd27407a7da341160188a332",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_hole_check.m": "b9c39b7fd01a53cc3686954638f8ca3733a5fcc561e3dafbaa687d99628f0566",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_circle_subdivide.m": "903a1fa73ab0ab4feed9d59a72de3154d9dfc03cd22eb03d4b836b8f84be90c2",
+  "matlab/g2/lp2b2v2c/g2_lp2b2v2c_interface_check_v2.m": "6e09f3e9ea3d92097b699facaf7ed1748c0cecc401e0c30b491855ba9e739ef7",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_design.m": "58e031619364f1218582e362f5a07c57f4890815dfb2618f3767f95befe6f765",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_envelope.m": "9c717793a2bb747acff4a59025cd31b8c2bf5ac920bcf3edac7b1780babee969",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_seedcheck.m": "1800813a3f7f6216cd13743c84d49f5f3655114db73b34ee3d8e747117387d38",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_checks.m": "911be34b21489f3837d39f7e4cab1c50fa0d3790517245cdfd827786ea57c546",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_exterior_mesh.m": "1a1826205e76388cc18e9be758e9b01e2e02954bdfa96cef322b25613ad1d470",
+  "matlab/g2/lp2b2v2b/g2_lp2b2v2b_init.m": "9f50a642ee0b5029f478265a137e9c7fe6be4072c3042bb5c9c20b1e5a089423",
+  "matlab/g2/lp2b2/g2_lp2b2_checks.m": "01c3a57aadfd99f9a80d974bec69a3427c97df831d051b72437e81e99def5a07",
+  "matlab/g2/g2_pde_toolbox_preflight.m": "99670e82a85f2f265d01d7f7b1ac8c1c188496a4f1a2e759d2308b7b55130ed2",
+  "matlab/g2/lp2b2w3/g2_lp2b2w3a_pilot.m": "2da9db7f3e2ce7911c7786e9433e4d3405580523c712b6c98a465f9fe1cc7e6a",
+  "matlab/g2/lp2b2w3/g2_lp2b2w3a_launch.m": "417aef94b549a475ef7bc5d291ba70df41ca54d324b7d42d2c6163b803209f33",
+  "matlab/g2/lp2b2w3/s_lp2b2w3a_template.m": "3ce5cbc9b2d4f0ff387d0e33479d80f99386b0086651cf2c3910573f0853fbd3"
+ },
+ "prep": {
+  "spec": {
+   "path": "matlab/g2/lp2b2w3/G2_LP2B2_1_W3_PREP_SPEC.json",
+   "sha256": "3ef571463250b80d241b219f7d9fdfdfc5b65b3843f7ae5161e9b9df305f76c5"
+  },
+  "analysis": {
+   "path": "outputs/g2_lp2b2_1_w3/prep1/analysis/W3_ANALYSIS.json",
+   "sha256": "9bd8f75d5717b683edd7c1a3ed5917d5839fabc0f6c8d514cb5b3a3fa9cb2244"
+  },
+  "callgraph": {
+   "path": "outputs/g2_lp2b2_1_w3/prep1/W3_PREP1_CALLGRAPH.json",
+   "sha256": "2405b5625792011a135f505aa6ee65ae209d0fb0508ef6871e456a5164f8681a"
+  },
+  "independent": {
+   "W3_REPRODUCE_INDEPENDENT.json": "5a72312341650e459a44725d37c99e0c01df58dde74074b3c3765f74f330978b",
+   "W3_DESIGN_INDEPENDENT.json": "882bb7aab763193e6a1022102b348e93755bff0c915a8c34e390c385a58187fb",
+   "W3_CANDIDATES_CLEARANCE.json": "4a7311567bcf506a78a5ef24e54074b4d5351247ddd8ca557ec03565a1de30ea"
+  }
+ },
+ "legacyExpected": {
+  "H": {
+   "originalGuideGuardPass": false,
+   "guideGap_mm": [
+    -0.06177869703875061,
+    26.807115488567916,
+    72.7828499284687
+   ],
+   "K9": false,
+   "holdTipGuide": true,
+   "legacyClassification": "PASSIVE_CONTOUR_APPROACH",
+   "legacyPhase15Pass": false,
+   "activeRing1": false
+  },
+  "stiff13": {
+   "originalGuideGuardPass": false,
+   "guideGap_mm": [
+    -0.011774069123074327,
+    26.772163246921693,
+    72.72710550276665
+   ],
+   "K9": false,
+   "holdTipGuide": true,
+   "legacyClassification": "INTERFACE_APPROACH",
+   "legacyPhase15Pass": false,
+   "activeRing1": true
+  },
+  "soft2": {
+   "originalGuideGuardPass": false,
+   "guideGap_mm": [
+    -0.3961046801657808,
+    26.733677739566474,
+    72.80507142338436
+   ],
+   "K9": false,
+   "holdTipGuide": true,
+   "legacyClassification": "PASSIVE_CONTOUR_APPROACH",
+   "legacyPhase15Pass": false,
+   "activeRing1": false
+  },
+  "soft1": {
+   "originalGuideGuardPass": false,
+   "guideGap_mm": [
+    0.19290231178522177,
+    26.931197203339025,
+    72.84301411210453
+   ],
+   "K9": true,
+   "holdTipGuide": false,
+   "legacyClassification": "INTERFACE_APPROACH",
+   "legacyPhase15Pass": true,
+   "activeRing1": true
+  }
+ },
+ "physicalInterface": "geometry-only: no crack advance, no STATE, no admission; every physical clearance gate strict; the legacy 1 mm guide guard is unchanged and no legacy admission path is bypassed",
+ "procedure": [
+  "independent review of the exact readiness commit; separate investigator release record (schema NewMetacomp.G2.LP2B2_1.W3Release.v1, budget consumedBefore 5 / cap 9, armKinds)",
+  "manifest committed before the first MATLAB session; exec clone exactly at the reviewed commit and clean",
+  "pre-start check (>= 8.2 GiB free, no MATLAB process, removable D:) before EACH MATLAB session; one session at a time",
+  "per CAD arm: driver -> lp2b2w3_cad_verify -> lp2b2w3_protected guard -> lp2b2w3_accept --cad; stop on the first HOLD",
+  "after the four CAD arms: lp2b2w3_gates cad-acceptance -> independent review -> MESH release pinning CAD_ACCEPTANCE.json",
+  "per MESH arm: lp2b2w3_gates mesh-gate -> driver -> interface verify --attempt -> hole verify --attempt -> audit (lp2b2v2_pilot_audit.py <export> <ARM.json> <freeze> <case>) -> protected guard -> lp2b2w3_accept --mesh",
+  "archive outputs/g2_lp2b2_1_w3/campaign on both devices; extend the protection ledger with a new versioned checker"
+ ],
+ "releaseRequires": "independent review of this amendment; then an explicit CAD-only release (prospective cumulative cap 9), independent review of the four CAD arms, and a separate MESH release",
+ "meshesGenerated": 0,
+ "cadBuilds": 0,
+ "physicalSolves": 0,
+ "amends": {
+  "readiness": {
+   "path": "matlab/g2/lp2b2w3/G2_LP2B2_1_W3_READINESS.json",
+   "sha256": "eaaccb599674d9a84c3790f9049e185c3aaa320880a61c088445683514fc13e5",
+   "status": "W3_PREPARED_NOT_RELEASED",
+   "preserved": true
+  },
+  "review": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6128611424",
+  "reviewedHead": "d2d32f15c5d663d9a1c7f2195e813cebe1c3a1b1",
+  "scope": "launch / verification integrity corrections only (W3_RELEASE_CHAIN_BINDING); no geometric parameter, mesh control, physical criterion or tolerance changed",
+  "corrections": [
+   "1 independent preceding-arm PASS enforced at the actual MATLAB launch path (hash-bound case-specific launch gate, preflight before any attempt folder, conservative attempt count)",
+   "2 end-to-end release / source / evidence hash binding (separate CAD and MESH releases, reviewedHead = execution head, readiness / contract / authorization text / full protection digest, hash-bound verdicts and CAD acceptance, re-hash before every mesh launch, no None == None)",
+   "3 independent tangent-segment and arc-span verification of the envelope; full dl of the MESH arm equal to the reviewed CAD arm"
+  ]
+ },
+ "acceptanceMatrixAddendum": {
+  "path": "docs/research/G2_LP2B2_1_evidence/w3a/S12_ACCEPTANCE_MATRIX_W3A_ADDENDUM.json",
+  "sha256": "04145c8bbe5f44eb76b56741d2d88b62b032b98af7d141277b56df40229c3734"
+ },
+ "verifiersOriginal": {
+  "binding": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_binding.py",
+   "sha256": "816278f02c1e9966ac42174e02d4798c3c801dda10dddd7d7cc2aaa7fe9dbf1f"
+  },
+  "accept": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_accept.py",
+   "sha256": "c49b5c79d9d73d10bc73d6a573bcb8157d5bbdcf11a54328b90b2533ee27398e"
+  },
+  "cadVerify": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_cad_verify.py",
+   "sha256": "bcf97074337369d97d55d2204cad2f32b66c07dba51665f170ebf00effae035e"
+  },
+  "gates": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_gates.py",
+   "sha256": "3fb0d195ad92efacad3ac77d1efe480935cb167f398a7f691822a7cd42b12cdd"
+  },
+  "protected": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_protected.py",
+   "sha256": "575faf4e608b5482ec1883d9713d1ec82e2364306a82b1034142a01310698e0d"
+  },
+  "archives": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_archives.py",
+   "sha256": "29c574e1f4c76d1d4776273594758e0f9d1a8b71439c4b95f9f2a041f35c91ad"
+  },
+  "interface": {
+   "path": "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py",
+   "sha256": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde"
+  },
+  "holes": {
+   "path": "scripts/g2/lp2b2v2d/lp2b2v2d_hole_verify.py",
+   "sha256": "ab93d6f2a6ae9d9571988f2005ddd640e7ba72bb3824e1994d9119f902f4ca6a"
+  },
+  "audit": {
+   "path": "scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py",
+   "sha256": "698b5ff75e715c4643477880123aa0aabeab83a6dbf7a58a76ae0b3911895c3a"
+  },
+  "reproduceCheck": {
+   "path": "scripts/g2/lp2b2w3/lp2b2w3_reproduce_check.py",
+   "sha256": "6fd7c680a9e0b65158a529f632d7bbcc06d0b5a076ecc5e8916ccb279631a265"
+  }
+ },
+ "protection": {
+  "rule": "the release pins the FULL base-union digest (baseUnionManifestSHA256) reported by lp2b2w3a_protected.py final at the W3A closure (w3a/final/W3A_PROTECTED_FINAL.json); before every launch the guard must reproduce it with campaignOnly true"
+ },
+ "gitignore": "the earlier preparation added \"__pycache__/\" to .gitignore (commit ed474da) after Python bytecode of the self-tests had been committed by mistake (removed in the same commit); no other .gitignore change"
+}
