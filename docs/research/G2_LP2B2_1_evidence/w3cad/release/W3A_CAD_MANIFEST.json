@@ -1,0 +1,103 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ACadManifest.v1",
+ "frozenBeforeFirstCad": true,
+ "executionHead": "b1ba7377019c10049b7b44e5f54d851b97ca43dd",
+ "executionCloneClean": true,
+ "release": {
+  "path": "outputs/g2_lp2b2_1_w3/campaign/release/W3A_RELEASE_CAD.json",
+  "sha256": "d1c099df7c2fb594756c83b4e7fccade38a8d0ad2eed8275f17758122a460cc4"
+ },
+ "authorizationText": {
+  "path": "outputs/g2_lp2b2_1_w3/campaign/release/AUTHORIZATION_CAD.md",
+  "sha256": "11cdc5ef3045e3e389567eae99bfc580ca5207ff55f35eccfa6f2920d6bed6f2",
+  "source": "https://github.com/mfs9697/NewMetacomp/pull/86#issuecomment-7309245713"
+ },
+ "reviewText": {
+  "path": "outputs/g2_lp2b2_1_w3/campaign/release/REVIEW_6129726761.md",
+  "sha256": "a2ec4a1af45e6ade72e89c4ca2924dbdf97a0407086e12cf4685e3c8c0fd673f"
+ },
+ "readiness": {
+  "path": "matlab/g2/lp2b2w3/G2_LP2B2_1_W3A_READINESS.json",
+  "sha256": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88"
+ },
+ "pins": {
+  "docs/research/G2_LP2B2_1_evidence/w3/S12_ACCEPTANCE_MATRIX.json": "52d754722bf1180d3e137967149471c0167107bcae316613fc209093b18e0cb4",
+  "docs/research/G2_LP2B2_1_evidence/w3a/S12_ACCEPTANCE_MATRIX_W3A_ADDENDUM.json": "04145c8bbe5f44eb76b56741d2d88b62b032b98af7d141277b56df40229c3734",
+  "docs/research/G2_LP2B2_1_evidence/w3a/final/W3A_ARCHIVES_FINAL.json": "557b56fc965bed68d716c5aae6785d5f9e14299deee7333e8acd6d023cfa8dd1",
+  "docs/research/G2_LP2B2_1_evidence/w3a/final/W3A_ARCHIVE_RECORD.json": "2ebacd76500365086c31dce0a47c7ab9cbb04ca8f5773e8222637f2c1f8d9c4a",
+  "docs/research/G2_LP2B2_1_evidence/w3a/final/W3A_PROTECTED_FINAL.json": "99165641d0018d735e97587dd1a042b45c971a4ad49109a41d788d34c9d67bcf",
+  "matlab/g2/g2_pde_toolbox_preflight.m": "99670e82a85f2f265d01d7f7b1ac8c1c188496a4f1a2e759d2308b7b55130ed2",
+  "matlab/g2/lp2b2/g2_lp2b2_checks.m": "01c3a57aadfd99f9a80d974bec69a3427c97df831d051b72437e81e99def5a07",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_checks.m": "911be34b21489f3837d39f7e4cab1c50fa0d3790517245cdfd827786ea57c546",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_design.m": "58e031619364f1218582e362f5a07c57f4890815dfb2618f3767f95befe6f765",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_envelope.m": "9c717793a2bb747acff4a59025cd31b8c2bf5ac920bcf3edac7b1780babee969",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_exterior_mesh.m": "1a1826205e76388cc18e9be758e9b01e2e02954bdfa96cef322b25613ad1d470",
+  "matlab/g2/lp2b2v2/g2_lp2b2v2_seedcheck.m": "1800813a3f7f6216cd13743c84d49f5f3655114db73b34ee3d8e747117387d38",
+  "matlab/g2/lp2b2v2b/g2_lp2b2v2b_init.m": "9f50a642ee0b5029f478265a137e9c7fe6be4072c3042bb5c9c20b1e5a089423",
+  "matlab/g2/lp2b2v2c/g2_lp2b2v2c_interface_check_v2.m": "6e09f3e9ea3d92097b699facaf7ed1748c0cecc401e0c30b491855ba9e739ef7",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_checks.m": "e06b8ce8b5f866d3f8b23dbaf8f3e99193b454d4dd27407a7da341160188a332",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_circle_subdivide.m": "903a1fa73ab0ab4feed9d59a72de3154d9dfc03cd22eb03d4b836b8f84be90c2",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_exterior_mesh.m": "173991ed3daccdb4e6d83acd69ce162f111de18ba3d1831ee18d6cae109e110f",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_hole_check.m": "b9c39b7fd01a53cc3686954638f8ca3733a5fcc561e3dafbaa687d99628f0566",
+  "matlab/g2/lp2b2v2d/g2_lp2b2v2d_join.m": "509ce9e8ba133e2df0d9c7a122cfba2ab104ecc1cdbd58b44bbcf80b30618713",
+  "matlab/g2/lp2b2w3/G2_LP2B2_1_W3A_READINESS.json": "9d87784336b026cc8f2a9affa014c9504559e27803faeb4c3a060615f4ef4f88",
+  "matlab/g2/lp2b2w3/W3_INPUT_CONTRACT.json": "20ea62c19adcc21649d2190381bdc13e6527d021aab84fe66278a5e70ab154da",
+  "matlab/g2/lp2b2w3/g2_lp2b2w3_pilot.m": "8e6795dc70c80e3355b853f3564ae0889476ed7253f3b5dd54ac590b5fa81875",
+  "matlab/g2/lp2b2w3/g2_lp2b2w3_reproduce.m": "fa495d2aacccc8c590afa53cae94a13fec22e30dba302cf38d3129cc322d34d1",
+  "matlab/g2/lp2b2w3/g2_lp2b2w3a_launch.m": "f7b6c5dc986662a984a3dd8da43c7a69a2f408c0cc7d215f9aefae5be4c94b97",
+  "matlab/g2/lp2b2w3/g2_lp2b2w3a_pilot.m": "7461c8300a422f012b85e3a80a4a73dc395d7b063b5dfb1cbb729bbf9d1a654f",
+  "matlab/g2/lp2b2w3/s_lp2b2w3_template.m": "b6bcf9552054a901032566db0ae60155d4fddf4f2d857e825d4eeba441e71519",
+  "matlab/g2/lp2b2w3/s_lp2b2w3a_template.m": "3ce5cbc9b2d4f0ff387d0e33479d80f99386b0086651cf2c3910573f0853fbd3",
+  "scripts/g2/lp2b2v2/lp2b2v2_pilot_audit.py": "698b5ff75e715c4643477880123aa0aabeab83a6dbf7a58a76ae0b3911895c3a",
+  "scripts/g2/lp2b2v2c/lp2b2v2c_interface_verify_v2.py": "d205c94e755ecdad33c0d08f64d5918a63247c653ffafcaa044e31d769051fde",
+  "scripts/g2/lp2b2v2d/lp2b2v2d_hole_verify.py": "ab93d6f2a6ae9d9571988f2005ddd640e7ba72bb3824e1994d9119f902f4ca6a",
+  "scripts/g2/lp2b2w3/lp2b2w3_archives.py": "29c574e1f4c76d1d4776273594758e0f9d1a8b71439c4b95f9f2a041f35c91ad",
+  "scripts/g2/lp2b2w3/lp2b2w3_binding.py": "816278f02c1e9966ac42174e02d4798c3c801dda10dddd7d7cc2aaa7fe9dbf1f",
+  "scripts/g2/lp2b2w3/lp2b2w3a_accept.py": "cacafd18ba269e41784ac43501785b6bf78cc5681efd6b431343df07aa88de2b",
+  "scripts/g2/lp2b2w3/lp2b2w3a_binding.py": "b4c028f7e03315b45154cc7e565b4b50aceca79bfd8fee34728a23172236954c",
+  "scripts/g2/lp2b2w3/lp2b2w3a_cad_verify.py": "ac8f527938c1227bdb48eaaf28717c36168c80e753ba7fd37e389c11da192088",
+  "scripts/g2/lp2b2w3/lp2b2w3a_common.py": "30ec5ed6519103c417747c1c895203383de3ce33a8592f5b08ca9e719be69483",
+  "scripts/g2/lp2b2w3/lp2b2w3a_gates.py": "2e35099b20cbaf5b6cadd85501c5577112f7f23ec2d98c06cd4bf2758797f776",
+  "scripts/g2/lp2b2w3/lp2b2w3a_protected.py": "1f35a966a567675b64e1604a32ad86c2a0905c2335e53f6228255150d123ba1f"
+ },
+ "pinsRehashed": 38,
+ "pinsChanged": [],
+ "driverTemplate": {
+  "path": "matlab/g2/lp2b2w3/s_lp2b2w3a_template.m",
+  "sha256": "3ce5cbc9b2d4f0ff387d0e33479d80f99386b0086651cf2c3910573f0853fbd3",
+  "instantiation": "exactly the 8 placeholders __HEAD__, __RSHA__, __RELPATH__, __RELSHA__, __GATEPATH__, __GATESHA__, __ARMKIND__=CAD, __CASE__"
+ },
+ "wrapperTemplate": {
+  "path": "outputs/g2_lp2b2_1_w3/campaign/release/s_wrap_cad_template.m",
+  "sha256": "efe5593638e85f3fcb295fbfa363d668051827fe7ab8f330643ce5792ef1b919",
+  "role": "runs the instantiated driver with run(), then reads the profiler table of the same session to report createpde rows and parents separately (no CAD / mesh call of its own)"
+ },
+ "operationalHelpers": {
+  "make_release_manifest.py": "16f2f83c73659fa0a0eeba407152952d27033d07ee1c7c188f93d0bcf4297638",
+  "pins_check.py": "d8c9135d93f68e25fd15406195ca08570cd7955cd9b87a311366311968d5d858",
+  "s_wrap_cad_template.m": "efe5593638e85f3fcb295fbfa363d668051827fe7ab8f330643ce5792ef1b919"
+ },
+ "perArmProcedure": [
+  "pre-start check (>= 8.2 GiB free, no MATLAB process, removable D:)",
+  "lp2b2w3_archives.py: 30 archives on both devices against pins",
+  "pins check: every manifest pin re-hashed",
+  "lp2b2w3a_protected.py guard (evidence commit 309dcd4, W3A archive record): base digest 1ed92cf5... in full, campaignOnly",
+  "lp2b2w3a_gates.py launch CAD <case> -> gates/CAD_<case>.json",
+  "instantiate driver + wrapper; ONE MATLAB session: g2_lp2b2w3a_launch (preflight, attempt, single CAD construction)",
+  "lp2b2w3a_cad_verify.py -> verdicts/CAD_VERIFY_<case>.json",
+  "lp2b2w3a_accept.py --cad -> verdicts/CAD_<case>.json; stop on the first non-PASS"
+ ],
+ "after4": "lp2b2w3a_gates.py cad-acceptance -> cad/CAD_ACCEPTANCE.json (W3A_CAD_ALL_PASS); figures from exported arrays only; final guard; two-device archive",
+ "expectedAccountingPerArm": {
+  "decsg": 1,
+  "geometryFromEdges": 1,
+  "generateMesh": 0,
+  "solver": 0,
+  "createpde": "reported separately (expected 2: one empty toolbox probe in g2_pde_toolbox_preflight + one CAD geometry model)"
+ },
+ "meshBudget": {
+  "consumed": 5,
+  "prospectiveCap": 9,
+  "newGenerationsAuthorized": 0
+ }
+}
