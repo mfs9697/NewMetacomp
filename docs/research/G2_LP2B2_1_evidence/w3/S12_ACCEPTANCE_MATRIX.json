@@ -1,0 +1,2120 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.S12AcceptanceMatrix.v1",
+ "cases": [
+  "H",
+  "stiff13",
+  "soft2",
+  "soft1"
+ ],
+ "rows": [
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D01_legacyGuardFailsExactlyOneRing",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D02_envelopeNonDegenerate",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D03_tipGuideInsideWithBuffer",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D04_ringDiskInsideWithBuffer",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D05_ringContourToBoundaryAtLeastBuffer",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D06_otherRingsOutsideWithMargin",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D07_insidePlateWithMargin",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D08_collarInsideWithBuffer",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D09_centrelineCrossesOnce",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D10_bankCrossingsPaired",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D11_predictedMismatchAtMost2w",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D12_crossingsAwayFromJoins",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D13_crossingAwayFromPolylineVertices",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D14_envelopeCadEdgesNotShort",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D15_noArtificialCircleInside",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D16_crackClearOfRingContours",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D17_envelopeProbeExists",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D18_qSupportClearOfRingPolygons",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Analytical envelope feasibility",
+   "gate": "D19_collarClearOfRingPolygons",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_design + Python lp2b2v2_design_check",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "inheritedSeedingPassed",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "minSpacingBothBanksAtLeastHmin",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "forcedMismatchAtMost2w",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "oneEnvelopeCrossingPair",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "noGuideCrossing",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "forcedAreExactCrossings",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "forcedNotAtVertex",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "stationsStrictlyOrdered",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations (pre-CAD)",
+   "gate": "pairedSegments",
+   "stage": "PREP (done)",
+   "verifier": "MATLAB g2_lp2b2v2_seedcheck (v2) = v2d SeedOnly; Python re-implementation",
+   "expected": {
+    "H": "true (prep1: True)",
+    "stiff13": "true (prep1: True)",
+    "soft2": "true (prep1: True)",
+    "soft1": "true (prep1: True)"
+   },
+   "note": ""
+  },
+  {
+   "category": "Exact CAD partition and face identification",
+   "gate": "CAD.stageReady",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.ringSubdivision",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.holeSubdivision",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.ringParentsExact",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.holeParentsExact",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Exact CAD partition and face identification",
+   "gate": "CAD.cadExact",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Exact CAD partition and face identification",
+   "gate": "CAD.fiveFaces",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.ringEdges76",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.holeEdges152",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations",
+   "gate": "CAD.oneEnvelopeCrossingPair",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations",
+   "gate": "CAD.seedSpacing040",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Paired crack-bank stations",
+   "gate": "CAD.seedRecordEqualsReadiness",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.ringHedge175",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.holeHedge031",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.holeHedgeAboveLongestSubArc",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CAD.ringHedgeAboveLongestSubArc",
+   "stage": "CAD arm",
+   "verifier": "MATLAB g2_lp2b2w3_pilot (CAD)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CADVERIFY.v01_parents",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CADVERIFY.v02_holeArcs",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Parent-coordinate tolerance 1e-12 mm",
+   "gate": "CADVERIFY.v03_holeChain",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CADVERIFY.v04_ringArcs",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Parent-coordinate tolerance 1e-12 mm",
+   "gate": "CADVERIFY.v05_ringChain",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Exact CAD partition and face identification",
+   "gate": "CADVERIFY.v06_envelope",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CADVERIFY.v07_faceAreas",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Unique support and load nodes",
+   "gate": "CADVERIFY.v08_physical",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Exact CAD partition and face identification",
+   "gate": "CADVERIFY.v09_edgeIDs",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Parent-coordinate tolerance 1e-12 mm",
+   "gate": "CADVERIFY.v10_subdivision",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_cad_verify (independent dl)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD-only domain)",
+   "gate": "BIND.b01_schemaCad",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_binding.cad_only",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD-only domain)",
+   "gate": "BIND.b07_plannedSummaryCad",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_binding.cad_only",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD-only domain)",
+   "gate": "BIND.b05_subdivisionCad",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_binding.cad_only",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD-only domain)",
+   "gate": "BIND.b08_parentsCad",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_binding.cad_only",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD-only domain)",
+   "gate": "BIND.b09_envelopeCad",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_binding.cad_only",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD-only domain)",
+   "gate": "BIND.b10_identityCad",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_binding.cad_only",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD-only domain)",
+   "gate": "BIND.b11_accountingCad",
+   "stage": "CAD arm",
+   "verifier": "Python lp2b2w3_binding.cad_only",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b01_schemaCad",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b02_schemaMesh",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b03_cad13",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b04_cadRecord",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b05_subdivision",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b06_controls",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b07_plannedSummary",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b08_parents",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b09_envelope",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b10_identity",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b11_accountingCad",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Corrected CAD-binding safeguard (CAD -> mesh)",
+   "gate": "BIND.b12_accountingMesh",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_binding.bind",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.Q01_independentAgreesWithJoin",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.Q02_join13",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Minimum triangle angle 20 deg",
+   "gate": "CHECK64.Q03_minAngleAtLeast20",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Edge-neighbour longest-edge ratio 1.8",
+   "gate": "CHECK64.Q04_maxNeighborRatioAtMost1p8",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Mesh topology and positive areas",
+   "gate": "CHECK64.Q05_allAreasPositive",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Mesh topology and positive areas",
+   "gate": "CHECK64.Q06_noNonmanifoldEdges",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Mesh topology and positive areas",
+   "gate": "CHECK64.Q07_eulerMinus2",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Mesh topology and positive areas",
+   "gate": "CHECK64.Q08_fourBoundaryLoops",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Integration domains and matrix ownership",
+   "gate": "CHECK64.Q09_allQAnnuliInsideCore",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.Q10_exactPolylineTangent",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "T3 count <= 40,000",
+   "gate": "CHECK64.Q11_T3Budget",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A1_layout",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A2_frame",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A3_collarOuter",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A4_innerRing",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A5_collarTopology",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A6_kernel",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Straight-sided T6 geometry",
+   "gate": "CHECK64.B_A7_blockT6",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A8_nodalQ",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A9_qActive",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_A10_banks",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_X1_blockTopology",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_X2_blockLocal",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_X3_blockT6Local",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_X4_qRows",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_X5_qLocal",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "CHECK64.B_X6_nearTipBanks",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Paired crack-bank stations",
+   "gate": "CHECK64.B_nearTipStations57",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Paired crack-bank stations",
+   "gate": "CHECK64.A01_pairingP1toP10",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.A02_auditorAllButLegacyG10",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.A03_stateAdapter",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.A04_phaseAuditProtectedCollar",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.A05_ownerReMap",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "CHECK64.A06_chords76",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.A07_phase_positiveAreas",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.A08_phase_ringAnnuliTiled",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.A09_phase_totalArea",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.A10_phase_activeAreaEqualsActiveAnnuli",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.A11_phase_counts",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Physical crack-to-interface clearance",
+   "gate": "CHECK64.A12_physicalClearance",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "S12 semantics of a diagnostic informative on the E4 S11 fixture",
+   "gate": "CHECK64.L01_legacyAuditorK9AsPredicted",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true; legacy K9 = false (expected)",
+    "stiff13": "true; legacy K9 = false (expected)",
+    "soft2": "true; legacy K9 = false (expected)",
+    "soft1": "true; legacy K9 = true (expected)"
+   },
+   "note": "STRICT on S12; no fixture exception carried over"
+  },
+  {
+   "category": "Legacy gate equal to prediction",
+   "gate": "CHECK64.L02_legacyPhase15AsPredicted",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true; legacy 15 mm phase audit fails exactly by tipGuideMatrixOnly (expected)",
+    "stiff13": "true; legacy 15 mm phase audit fails exactly by tipGuideMatrixOnly (expected)",
+    "soft2": "true; legacy 15 mm phase audit fails exactly by tipGuideMatrixOnly (expected)",
+    "soft1": "true; legacy 15 mm phase audit passes (expected)"
+   },
+   "note": "STRICT on S12; no fixture exception carried over"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.L03_legacyPhaseCopyEqualsInherited",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "S12 semantics of a diagnostic informative on the E4 S11 fixture",
+   "gate": "CHECK64.L04_legacyClearanceTipGuideAsPredicted",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true; HOLD_TIP_GUIDE = true (expected)",
+    "stiff13": "true; HOLD_TIP_GUIDE = true (expected)",
+    "soft2": "true; HOLD_TIP_GUIDE = true (expected)",
+    "soft1": "true; HOLD_TIP_GUIDE = false (expected)"
+   },
+   "note": "STRICT on S12; no fixture exception carried over"
+  },
+  {
+   "category": "S12 semantics of a diagnostic informative on the E4 S11 fixture",
+   "gate": "CHECK64.L05_legacyClassificationAsFrozen",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true; classification = PASSIVE_CONTOUR_APPROACH (frozen S12 TERMINAL)",
+    "stiff13": "true; classification = INTERFACE_APPROACH (frozen S12 TERMINAL)",
+    "soft2": "true; classification = PASSIVE_CONTOUR_APPROACH (frozen S12 TERMINAL)",
+    "soft1": "true; classification = INTERFACE_APPROACH (frozen S12 TERMINAL)"
+   },
+   "note": "STRICT on S12; no fixture exception carried over"
+  },
+  {
+   "category": "S12 semantics of a diagnostic informative on the E4 S11 fixture",
+   "gate": "CHECK64.E01_designGatesPass",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true; D01-D19 pass for the S12 candidate (prep1)",
+    "stiff13": "true; D01-D19 pass for the S12 candidate (prep1)",
+    "soft2": "true; D01-D19 pass for the S12 candidate (prep1)",
+    "soft1": "true; D01-D19 pass for the S12 candidate (prep1)"
+   },
+   "note": "STRICT on S12; no fixture exception carried over"
+  },
+  {
+   "category": "Exact CAD partition and face identification",
+   "gate": "CHECK64.E02_cadExactPartition",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Exact CAD partition and face identification",
+   "gate": "CHECK64.E03_fiveFacesIdentified",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Paired crack-bank stations",
+   "gate": "CHECK64.E04_oneEnvelopeCrossingPair",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.E05_hface1p5EnvelopeAndRings",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.E06_noMaterialOwnerFromEnvelope",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Integration domains and matrix ownership",
+   "gate": "CHECK64.E07_qSupportOwnerFree",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.E08_bothOriginalRegionsInRefinedFaces",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.C_P0_copy3p3",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Integration domains and matrix ownership",
+   "gate": "CHECK64.C_P1_blockMatrix",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Integration domains and matrix ownership",
+   "gate": "CHECK64.C_P2_qSupportMatrix",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Physical crack-to-interface clearance",
+   "gate": "CHECK64.C_P3_ringClearance",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Physical crack-to-interface clearance",
+   "gate": "CHECK64.C_P4_wholeElements",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "CHECK64.C_P5_ownerMap",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Physical crack-to-interface clearance",
+   "gate": "CHECK64.C_P6_singleRing",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Physical crack-to-interface clearance",
+   "gate": "CHECK64.C_P7_physical",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.L06_legacyStageAttribution",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Inherited check",
+   "gate": "CHECK64.L07_legacyCopy15EqualsInherited",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Paired crack-bank stations",
+   "gate": "CHECK64.S01_actualSeedSpacingBothBanks",
+   "stage": "MESH arm",
+   "verifier": "MATLAB g2_lp2b2v2d_checks",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "STRICT"
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "RING.I1_count76",
+   "stage": "MESH arm",
+   "verifier": "MATLAB interface_check_v2 + Python interface_verify_v2",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Parent-coordinate tolerance 1e-12 mm",
+   "gate": "RING.I2_parentCoordinates",
+   "stage": "MESH arm",
+   "verifier": "MATLAB interface_check_v2 + Python interface_verify_v2",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Material-interface conformity",
+   "gate": "RING.I3_noUncontrolledNodes",
+   "stage": "MESH arm",
+   "verifier": "MATLAB interface_check_v2 + Python interface_verify_v2",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Material-interface conformity",
+   "gate": "RING.I4_ownershipSides",
+   "stage": "MESH arm",
+   "verifier": "MATLAB interface_check_v2 + Python interface_verify_v2",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "RING.I5_equalCountsAllRings",
+   "stage": "MESH arm",
+   "verifier": "MATLAB interface_check_v2 + Python interface_verify_v2",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "HOLE.H1_count152",
+   "stage": "MESH arm",
+   "verifier": "MATLAB hole_check + Python hole_verify",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Parent-coordinate tolerance 1e-12 mm",
+   "gate": "HOLE.H2_parentCoordinates",
+   "stage": "MESH arm",
+   "verifier": "MATLAB hole_check + Python hole_verify",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Material-interface conformity",
+   "gate": "HOLE.H3_noUncontrolledNodes",
+   "stage": "MESH arm",
+   "verifier": "MATLAB hole_check + Python hole_verify",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Material-interface conformity",
+   "gate": "HOLE.H4_voidSideOwnership",
+   "stage": "MESH arm",
+   "verifier": "MATLAB hole_check + Python hole_verify",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "HOLE.H5_equalCountsAllHoles",
+   "stage": "MESH arm",
+   "verifier": "MATLAB hole_check + Python hole_verify",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Mesh topology and positive areas",
+   "gate": "AUDIT.A_arrays",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Straight-sided T6 geometry",
+   "gate": "AUDIT.A_straightT6PositiveJacobian",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Minimum angle / ratio / T3",
+   "gate": "AUDIT.Q_quality",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Material-interface conformity",
+   "gate": "AUDIT.E_envelopeRealizedConforming",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Ring and hole boundary preservation",
+   "gate": "AUDIT.R_ringHoleConforming",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "AUDIT.P_phaseOwnersLabelsAreas",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Protected near-tip block",
+   "gate": "AUDIT.B_protectedBlock",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Integration domains and matrix ownership",
+   "gate": "AUDIT.I_integrationDomainsExact",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Physical crack-to-interface clearance",
+   "gate": "AUDIT.C_ringPolygonClearance",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Independent audit",
+   "gate": "AUDIT.S_seedsRealized",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Independent audit",
+   "gate": "AUDIT.M_agreesWithMatlab",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2v2_pilot_audit (independent arrays)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": ""
+  },
+  {
+   "category": "Unique support and load nodes",
+   "gate": "ACCEPT.bcNodes",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_accept (exports)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "exactly one node each at pin (25.4,0), roller (482.6,0), load (254,203.2)"
+  },
+  {
+   "category": "Phase ownership and areas",
+   "gate": "ACCEPT.phaseAreas",
+   "stage": "MESH arm",
+   "verifier": "Python lp2b2w3_accept (exports)",
+   "expected": {
+    "H": "true",
+    "stiff13": "true",
+    "soft2": "true",
+    "soft1": "true"
+   },
+   "note": "owned ring area = parent 76-gon - parent 152-gon (<= 1e-9 mm2)"
+  },
+  {
+   "category": "Physical crack-to-interface clearance",
+   "gate": "PREP.fullPolylineClearance",
+   "stage": "PREP (done)",
+   "verifier": "Python lp2b2_candidates_check (actual polygons, segment-segment)",
+   "expected": {
+    "H": "polyline to ring polygons 14.9401, 41.8101, 87.7835 mm; to hole polygons 27.6386, 54.5081, 100.4831 mm; collar margin 11.6401; q margin 12.3401; tip inside any polygon: False",
+    "stiff13": "polyline to ring polygons 14.9911, 41.7757, 87.7277 mm; to hole polygons 27.6887, 54.4733, 100.4273 mm; collar margin 11.6911; q margin 12.3911; tip inside any polygon: False",
+    "soft2": "polyline to ring polygons 14.6045, 41.7348, 87.8065 mm; to hole polygons 27.3040, 54.4341, 100.5055 mm; collar margin 11.3045; q margin 12.0045; tip inside any polygon: False",
+    "soft1": "polyline to ring polygons 15.1950, 41.9359, 87.8433 mm; to hole polygons 27.8933, 54.6326, 100.5431 mm; collar margin 11.8950; q margin 12.5950; tip inside any polygon: False"
+   },
+   "note": ""
+  },
+  {
+   "category": "Expected legacy mesh-family guard outcome (NOT an admission path)",
+   "gate": "LEGACY.originalGuideGuard1mm",
+   "stage": "PREP (recorded)",
+   "verifier": "frozen record g2_lp2a3_guard",
+   "expected": {
+    "H": "FAIL expected (gap -0.061778697039 mm < 1 mm); unchanged legacy guard; no STATE / admission in W3",
+    "stiff13": "FAIL expected (gap -0.011774069123 mm < 1 mm); unchanged legacy guard; no STATE / admission in W3",
+    "soft2": "FAIL expected (gap -0.396104680166 mm < 1 mm); unchanged legacy guard; no STATE / admission in W3",
+    "soft1": "FAIL expected (gap +0.192902311785 mm < 1 mm); unchanged legacy guard; no STATE / admission in W3"
+   },
+   "note": "mesh-family applicability restriction, distinct from a physical interface encounter"
+  }
+ ],
+ "rowCount": 162,
+ "rule": "every row must hold for the candidate; anything missing, failed or inconsistent -> HOLD; global stop on the first failure; no retry, fallback, repair or tuning",
+ "interfacePolicy": "the envelope family never authorizes a crack advance across a physical material interface: W3 is geometry-only (no STATE, no admission); physical clearance rows are strict"
+}
