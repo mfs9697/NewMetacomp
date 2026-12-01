@@ -1,0 +1,26 @@
+SOURCE_COMMIT=e99fe04f7cdf3d16f190c106d4dc0b32a77a4c86
+SOURCE_STATUS=[]
+CTL C01_noRelease                      expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C02_notReleased                    expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C03_otherReadiness                 expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C04_noBudgetExtension              expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C05_wrongConsumed                  expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C06_meshNotAuthorized              expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C07_meshNoCadAcceptance            expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C08_meshCadAcceptanceNotPinned     expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C09_meshCadAcceptanceHold          expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C10_readinessStatusTampered        expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C11_reviewLinkForeign              expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C12_releaseShaMalformed            expected=HOLD_RELEASE                   got=G2LP2B2W3:HOLD_RELEASE         newFolders=0 ok=1
+CTL C13_cadStiff13First                expected=HOLD_ORDER                     got=G2LP2B2W3:HOLD_ORDER           newFolders=0 ok=1
+CTL C14_cadSecondH                     expected=HOLD_ONE_ATTEMPT               got=G2LP2B2W3:HOLD_ONE_ATTEMPT     newFolders=0 ok=1
+CTL C15_cadLaterExists                 expected=HOLD_ORDER                     got=G2LP2B2W3:HOLD_ORDER           newFolders=0 ok=1
+CTL C16_cadGlobalStop                  expected=HOLD_STOPPED                   got=G2LP2B2W3:HOLD_STOPPED         newFolders=0 ok=1
+CTL C17_meshSecondH                    expected=HOLD_ONE_ATTEMPT               got=G2LP2B2W3:HOLD_ONE_ATTEMPT     newFolders=0 ok=1
+CTL C18_cadSentinelSource              expected=HOLD_SOURCE                    got=G2LP2B2W3:HOLD_SOURCE          newFolders=0 ok=1
+CTL C19_meshSentinelSource             expected=HOLD_SOURCE                    got=G2LP2B2W3:HOLD_SOURCE          newFolders=0 ok=1
+CTL C20_badArmKind                     expected=HOLD_INPUT                     got=G2LP2B2W3:HOLD_INPUT           newFolders=0 ok=1
+CTL C21_badCase                        expected=HOLD_INPUT                     got=G2LP2B2W3:HOLD_INPUT           newFolders=0 ok=1
+CTL C22_cadSentinelParentPin           expected=HOLD_SOURCE                    got=G2LP2B2W3:HOLD_SOURCE          newFolders=0 ok=1
+CTL C23_cadSentinelDesignRecord        expected=HOLD_DESIGN                    got=G2LP2B2W3:HOLD_DESIGN          newFolders=0 ok=1
+W3Q_RESULT pass=1 controls=23/23 generateMesh=0 decsg=0 geometryFromEdges=0 createpde=0 exterior=0 solver=0 attribution=1 parents=[g2_pde_toolbox_preflight]

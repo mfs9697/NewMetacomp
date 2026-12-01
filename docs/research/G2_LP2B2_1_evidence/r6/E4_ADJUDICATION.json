@@ -1,0 +1,455 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.E4Adjudication.r6",
+ "stop": "REVIEW_STOP_LP2B2_1_E4_ADJUDICATED",
+ "authority": {
+  "review": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-6126198385",
+  "reviewedHead": "ab1bba443f4426d38f9eced3f86c3e4df96c8209",
+  "authorization": "https://github.com/mfs9697/NewMetacomp/pull/86#issuecomment-7302904926",
+  "authorizationDate": "2026-12-01",
+  "sourceCommit": "76bd657b718f5cd008a47f9fd27c86e1b4447851"
+ },
+ "checks": {
+  "identity_committedCopiesArePublishedRaw": true,
+  "identity_E3EqualsManifestPin": true,
+  "identity_E4ArraysEqualArmRecord": true,
+  "verdict_pinnedE4CADPass": true,
+  "verdict_launchGatePass": true,
+  "verdict_pinnedE4Pass": true,
+  "verdict_frozenSupplementHoldOnlyCadBinding": true,
+  "verdict_informativeV2PassInformativeOnly": true,
+  "code_frozenSupplementUnchangedSinceFrozen": true,
+  "decomposition_onlyControlsTermFalse": true,
+  "compare_13CadFieldsPresentBothAndEqual": true,
+  "compare_fullCadRecordsEqual": true,
+  "compare_subdivision7x2PresentAndEqual": true,
+  "compare_controlsAbsentInCADOnlyPresentInMesh": true,
+  "compare_E4ControlsEqualE3": true,
+  "domain_controlsDefinedOnlyAfterCadOnlyReturn": true,
+  "domain_E4CADKeysWithinCadOnlyDomain": true
+ },
+ "failed": [],
+ "originalRecords": {
+  "rawSHA256": {
+   "E4/ARM.json": "b66be2ba31f2b75031812c64dfa6578723068efabac3af1e8a49e703949642e0",
+   "E4CAD/ARM.json": "0064a441c3a28ad15b3aedb047ab9280e9fb63349ebe11f4223af25da693f7ca",
+   "E4_driver/ARM_CALLS.json": "23dcabe3a4d0a2749f0125e65480f42c4a5ae5967ef5594fca14c9f434ae21b8",
+   "E4CAD_driver/ARM_CALLS.json": "abf87cf74dffb1d7fcf530bfd522c46bf4d9d22fdaa271b90c1641a42f4250ef",
+   "E3/ARM.json": "3f84d985c09d14c9002ebbc7e92d2dbd63a8fbc169392fb8efc626af5bb2be05",
+   "E4/ARM_ARRAYS.mat": "b1ff4e36bdba44a7824d60a9a32448d45729171a73440a739d8b8e12c30f0935"
+  },
+  "publishedCopies": {
+   "arms/E4/ARM.json": {
+    "raw": "b66be2ba31f2b75031812c64dfa6578723068efabac3af1e8a49e703949642e0",
+    "sanitizationSource": "b66be2ba31f2b75031812c64dfa6578723068efabac3af1e8a49e703949642e0",
+    "sanitizationPublished": "480e46abf5121680230e0448c24f7f533e464fdd19a80b465fe1fac51cc80abc",
+    "committed": "480e46abf5121680230e0448c24f7f533e464fdd19a80b465fe1fac51cc80abc"
+   },
+   "arms/E4CAD/ARM.json": {
+    "raw": "0064a441c3a28ad15b3aedb047ab9280e9fb63349ebe11f4223af25da693f7ca",
+    "sanitizationSource": "0064a441c3a28ad15b3aedb047ab9280e9fb63349ebe11f4223af25da693f7ca",
+    "sanitizationPublished": "cc6c28d441a8b52148cb37eb4968139e9a5fd6f69ad54ec218cc06a4ab30c0f0",
+    "committed": "cc6c28d441a8b52148cb37eb4968139e9a5fd6f69ad54ec218cc06a4ab30c0f0"
+   },
+   "arms/E4_driver/ARM_CALLS.json": {
+    "raw": "23dcabe3a4d0a2749f0125e65480f42c4a5ae5967ef5594fca14c9f434ae21b8",
+    "sanitizationSource": "23dcabe3a4d0a2749f0125e65480f42c4a5ae5967ef5594fca14c9f434ae21b8",
+    "sanitizationPublished": "e648a9fa1ca66cab4a78a789f0e7dc0b9977a6a1a0dc351cb0ed06e70b6054eb",
+    "committed": "e648a9fa1ca66cab4a78a789f0e7dc0b9977a6a1a0dc351cb0ed06e70b6054eb"
+   },
+   "arms/E4CAD_driver/ARM_CALLS.json": {
+    "raw": "abf87cf74dffb1d7fcf530bfd522c46bf4d9d22fdaa271b90c1641a42f4250ef",
+    "sanitizationSource": "abf87cf74dffb1d7fcf530bfd522c46bf4d9d22fdaa271b90c1641a42f4250ef",
+    "sanitizationPublished": "e2c4baf655076d8a8a8e999bccf25fb034a2cddba3cc24fe02e193abd8970004",
+    "committed": "e2c4baf655076d8a8a8e999bccf25fb034a2cddba3cc24fe02e193abd8970004"
+   }
+  },
+  "verdictFilesSHA256": {
+   "pinnedE4CAD": "f071838cae040314ba0d1ba29160be214cc7721993cbb64335d4645275e527c2",
+   "verifyE4CAD": "30f506bbe12500be36b84ceca19ec963c1d047c8ce6c6b2c4a044d0f617715b9",
+   "launchGateE4": "00c2f8c842b2933ba82e0c945b6aee4fac60fedb01157d06413dd3e94ac9335d",
+   "pinnedE4": "0b45007af76ba93aba4412ba48a4f02deca27720870cbbd98ad08908c3b31979",
+   "frozenSupplementE4": "d18ba95029ca1c6dee2cb868e6bdbb54dc866506012090fed69d0645477d4171",
+   "informativeSupplementE4v2": "077d2838af8ff0a24a7368a5cbe30e63fb244432034a536703583fd4a031e7d1",
+   "auditE4": "df5ad5c764f420310429eba735a08944bb9631d1aa9a81efddc0ec127d105874",
+   "verifyE4": "705f4404a525cc39ec104dac486cba0bd5afd4d626692a938b79ff2b737123d5",
+   "holeVerifyE4": "0c00b10f9b48ed744268a081e548988dd51ac50fec4432556ad70398b74636f4"
+  },
+  "sourcesSHA256": {
+   "frozen": "e8e501dbb02500b341800854f8504e11d04711485d357ae2bb55af2ce960024c",
+   "informativeV2": "778c528c8ba35f957e103ae3e1796391502ab514bb5e11ee6222ccff2a35f75b",
+   "exterior": "173991ed3daccdb4e6d83acd69ce162f111de18ba3d1831ee18d6cae109e110f"
+  },
+  "readinessE4SHA256": "374517c07795ae5d95a622a40f5abb8b7f48eab3f2d62cea5f9664220c81208c",
+  "manifestE4": {
+   "path": "docs/research/G2_LP2B2_1_evidence/r5b/E4_MANIFEST.json",
+   "sha256": "a81822ad61f71a6b1360ea9902651f447047fc00a2c1d5b6faef31af2480f3ef"
+  }
+ },
+ "verdictsPreserved": {
+  "E4CAD_pinned": "E4CAD_PASS",
+  "E4_pinned": "E4_PASS",
+  "E4_frozenSupplement": "E4_HOLD",
+  "E4_frozenSupplementFailed": [
+   "s_cadBinding"
+  ],
+  "E4_informativeSupplementV2": "E4_PASS",
+  "historicalStatus": "HOLD_LP2B2_1_V2D_E4_SUPPLEMENT_CAD_BINDING_RECORD (unchanged)"
+ },
+ "frozenExpressionTerms": {
+  "bool(E4CAD summary)": true,
+  "summary.cadEdges: in E4 and equal to E4CAD": true,
+  "summary.cadVertices: in E4 and equal to E4CAD": true,
+  "summary.cadFaces: in E4 and equal to E4CAD": true,
+  "summary.cadPolygonSignedArea: in E4 and equal to E4CAD": true,
+  "summary.faceIDs: in E4 and equal to E4CAD": true,
+  "summary.hedgeEdges: in E4 and equal to E4CAD": true,
+  "summary.holeEdgeIDs: in E4 and equal to E4CAD": true,
+  "summary.ringEdgeIDs: in E4 and equal to E4CAD": true,
+  "summary.hface: in E4 and equal to E4CAD": true,
+  "summary.envelopeProbe: in E4 and equal to E4CAD": true,
+  "summary.seedsPerSegment: in E4 and equal to E4CAD": true,
+  "summary.controls: in E4 and equal to E4CAD": false,
+  "summary.holeHedge_mm: in E4 and equal to E4CAD": true,
+  "summary.ringHedge_mm: in E4 and equal to E4CAD": true,
+  "cad record equal and not None": true,
+  "ringSubdivision.pass: equal and not None": true,
+  "ringSubdivision.checks: equal and not None": true,
+  "ringSubdivision.subArcs: equal and not None": true,
+  "ringSubdivision.breakpointMismatch_mm: equal and not None": true,
+  "ringSubdivision.matches: equal and not None": true,
+  "ringSubdivision.faceAreas_mm2: equal and not None": true,
+  "ringSubdivision.parentOrdered: equal and not None": true,
+  "holeSubdivision.pass: equal and not None": true,
+  "holeSubdivision.checks: equal and not None": true,
+  "holeSubdivision.subArcs: equal and not None": true,
+  "holeSubdivision.breakpointMismatch_mm: equal and not None": true,
+  "holeSubdivision.matches: equal and not None": true,
+  "holeSubdivision.faceAreas_mm2: equal and not None": true,
+  "holeSubdivision.parentOrdered: equal and not None": true
+ },
+ "frozenExpressionFalseTerms": [
+  "summary.controls: in E4 and equal to E4CAD"
+ ],
+ "cad13": {
+  "cadEdges": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "cadVertices": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "cadFaces": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "cadPolygonSignedArea": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "faceIDs": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "hedgeEdges": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "holeEdgeIDs": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "ringEdgeIDs": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "hface": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "envelopeProbe": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "seedsPerSegment": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "holeHedge_mm": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  },
+  "ringHedge_mm": {
+   "inE4": true,
+   "inE4CAD": true,
+   "equal": true
+  }
+ },
+ "subdivision": {
+  "ringSubdivision": {
+   "pass": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "checks": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "subArcs": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "breakpointMismatch_mm": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "matches": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "faceAreas_mm2": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "parentOrdered": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   }
+  },
+  "holeSubdivision": {
+   "pass": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "checks": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "subArcs": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "breakpointMismatch_mm": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "matches": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "faceAreas_mm2": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   },
+   "parentOrdered": {
+    "inE4": true,
+    "inE4CAD": true,
+    "equal": true
+   }
+  }
+ },
+ "controlsE4": {
+  "Hmin_mm": 0.12,
+  "Hmax_mm": 6,
+  "Hgrad": 1.1,
+  "lipHedge_mm": 0.45,
+  "guideHface_mm": 1.5,
+  "rimHedge_mm": 0.3238466505609589,
+  "tipGuideRadius_mm": [],
+  "tipGuideHface_mm": 1.5,
+  "envelopeHface_mm": 1.5,
+  "envelopeBuffer_mm": [
+   0,
+   1
+  ],
+  "envelopeRadii_mm": [
+   15,
+   20.05
+  ]
+ },
+ "controlsE3": {
+  "Hmin_mm": 0.12,
+  "Hmax_mm": 6,
+  "Hgrad": 1.1,
+  "lipHedge_mm": 0.45,
+  "guideHface_mm": 1.5,
+  "rimHedge_mm": 0.3238466505609589,
+  "tipGuideRadius_mm": [],
+  "tipGuideHface_mm": 1.5,
+  "envelopeHface_mm": 1.5,
+  "envelopeBuffer_mm": [
+   0,
+   1
+  ],
+  "envelopeRadii_mm": [
+   15,
+   20.05
+  ]
+ },
+ "exteriorDomain": {
+  "cadOnlyReturnLine": 235,
+  "summaryFieldsAssignedBeforeReturn": [
+   "cadEdges",
+   "cadFaces",
+   "cadPolygonSignedArea",
+   "cadPolygonSimple",
+   "cadVertices",
+   "envelopeCrossingPairs",
+   "envelopeProbe",
+   "faceIDs",
+   "guideCrossingPairs",
+   "guideCrossingSegments",
+   "hedgeEdges",
+   "hface",
+   "holeEdgeIDs",
+   "holeHedge_mm",
+   "minSeedSpacing_mm",
+   "ringEdgeIDs",
+   "ringHedge_mm",
+   "seedCount",
+   "seedSpacing_mm",
+   "seedStationMismatchForced_mm",
+   "seedStationMismatchRegular_mm",
+   "seedsPerSegment"
+  ],
+  "summaryFieldsAssignedOnlyAfterReturn": [
+   "PDEToolboxVersion",
+   "channelHalfWidth_mm",
+   "controls",
+   "lipCADEdges",
+   "lipInteriorNodesPerSegment",
+   "lipMaxStationGap_mm",
+   "lipNodesPerBank",
+   "lipOffsetMaxDistance_mm",
+   "lipPairs",
+   "lipStationMismatch_mm",
+   "nativeMeshingSeconds",
+   "nativeNodes",
+   "nativeT3",
+   "pairCollapseResidual_mm",
+   "pairStationResidual_mm",
+   "rimChord_mm",
+   "rimNodeCount",
+   "rimRadius_mm",
+   "rimVertexMaxDeviation_mm",
+   "seedMaxDeviation_mm"
+  ],
+  "controlsAssignedOnlyAfterReturn": true,
+  "E4CADSummaryKeys": [
+   "cadEdges",
+   "cadFaces",
+   "cadPolygonSignedArea",
+   "cadPolygonSimple",
+   "cadVertices",
+   "envelopeCrossingPairs",
+   "envelopeProbe",
+   "faceIDs",
+   "guideCrossingPairs",
+   "guideCrossingSegments",
+   "hedgeEdges",
+   "hface",
+   "holeEdgeIDs",
+   "holeHedge_mm",
+   "minSeedSpacing_mm",
+   "ringEdgeIDs",
+   "ringHedge_mm",
+   "seedCount",
+   "seedSpacing_mm",
+   "seedStationMismatchForced_mm",
+   "seedStationMismatchRegular_mm",
+   "seedsPerSegment"
+  ],
+  "E4SummaryKeys": [
+   "PDEToolboxVersion",
+   "cadEdges",
+   "cadFaces",
+   "cadPolygonSignedArea",
+   "cadPolygonSimple",
+   "cadVertices",
+   "channelHalfWidth_mm",
+   "controls",
+   "envelopeCrossingPairs",
+   "envelopeProbe",
+   "faceIDs",
+   "guideCrossingPairs",
+   "guideCrossingSegments",
+   "hedgeEdges",
+   "hface",
+   "holeEdgeIDs",
+   "holeHedge_mm",
+   "lipCADEdges",
+   "lipInteriorNodesPerSegment",
+   "lipMaxStationGap_mm",
+   "lipNodesPerBank",
+   "lipOffsetMaxDistance_mm",
+   "lipPairs",
+   "lipStationMismatch_mm",
+   "minSeedSpacing_mm",
+   "nativeMeshingSeconds",
+   "nativeNodes",
+   "nativeT3",
+   "pairCollapseResidual_mm",
+   "pairStationResidual_mm",
+   "rimChord_mm",
+   "rimNodeCount",
+   "rimRadius_mm",
+   "rimVertexMaxDeviation_mm",
+   "ringEdgeIDs",
+   "ringHedge_mm",
+   "seedCount",
+   "seedMaxDeviation_mm",
+   "seedSpacing_mm",
+   "seedStationMismatchForced_mm",
+   "seedStationMismatchRegular_mm",
+   "seedsPerSegment"
+  ]
+ },
+ "failureExplanation": "The frozen supplement lists 'controls' among the CAD-binding keys and requires it to be present in the E4 summary AND equal to the E4CAD value. g2_lp2b2v2d_exterior_mesh returns at the CADOnly branch (line 235) before R.summary.controls is assigned, so the CAD-only E4CAD record never has that field; sc.get('controls') is None while the E4 value is a struct, and the term is false by construction. Every other term (13 CAD summary fields, the full cad record, 7 + 7 subdivision fields) is true. Specification / record-domain mismatch, not a demonstrated geometric or mesh mismatch.",
+ "decision": {
+  "scientific": "RESTRICTED_ACCEPTANCE: E4 accepted as a restricted mesh-construction demonstration on the accepted soft1 S11 fixture",
+  "notRetroactive": "the frozen supplement verdict E4_HOLD and the historical HOLD status remain the recorded results; this record is a separate prospective adjudication",
+  "doesNotEstablish": [
+   "physical equivalence of the E4 mesh and the accepted soft1 S11 mesh",
+   "general boundary-node preservation on S12 geometries",
+   "acceptance or qualification of any S12 state or geometry"
+  ],
+  "safeguardCorrection": "prospective only, in the isolated WP3 namespace (scripts/g2/lp2b2w3, matlab/g2/lp2b2w3)",
+  "e4Repeat": "not authorized, not performed",
+  "meshBudget": {
+   "consumed": 5,
+   "cap": 5
+  }
+ },
+ "noComputation": {
+  "matlab": 0,
+  "cad": 0,
+  "meshes": 0,
+  "solves": 0,
+  "rawMatRerun": false
+ }
+}

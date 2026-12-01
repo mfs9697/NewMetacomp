@@ -1,0 +1,331 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.V2DesignIndependent.v1",
+ "cases": {
+  "H": {
+   "area_mm2": 2189.3543275961893,
+   "areaClosedForm_mm2": 2189.35432759619,
+   "tipBuffer_mm": -1.7763568394002505e-15,
+   "ringBuffer_mm": 1.0,
+   "ringPolygonToBoundary_mm": 0.9999999999999929,
+   "collarMargin_mm": 11.7,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCross": [
+    1,
+    1,
+    1
+   ],
+   "plateMargin_mm": 49.800000572911344,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    10,
+    10
+   ],
+   "stations_mm": [
+    58.39684428680133,
+    58.39524636238249
+   ],
+   "mismatch_mm": 0.0015979244188457642,
+   "angle_deg": [
+    87.96268759159322,
+    88.11556590376959
+   ],
+   "minJoin_mm": 4.4828911534070865,
+   "upperVertex_mm": 0.9968442868013341,
+   "lowerVertex_mm": 0.9952463623824883,
+   "meanVertex_mm": 0.9960453245919112,
+   "minCadPiece_mm": 4.482891153407094,
+   "cadPieces": 8,
+   "seedMinUpper_mm": 0.20317810841321424,
+   "seedMinLower_mm": 0.2047310662530566,
+   "seedMinUpperIndex": 147,
+   "seedMinLowerIndex": 147,
+   "seedCount": 177,
+   "forcedPairs": 1,
+   "forcedUpper": [
+    [
+     111.75403669528264,
+     56.726641852443514
+    ]
+   ],
+   "forcedLower": [
+    [
+     111.78992346515447,
+     56.70892137754951
+    ]
+   ],
+   "agreementWithMatlab": {
+    "area": 0.0,
+    "closedForm": 9.094947017729282e-13,
+    "tipBuffer": 0.0,
+    "ringBuffer": 0.0,
+    "meanVertex": 0.0,
+    "upperVertex": 0.0,
+    "lowerVertex": 0.0,
+    "mismatch": 0.0,
+    "join": 7.105427357601002e-15,
+    "seedMinUpper": 2.7755575615628914e-17,
+    "seedMinLower": 0.0,
+    "forcedSeed": 0.0
+   },
+   "vsReviewPrediction": {
+    "meanVertex": 0.0,
+    "minIndividual": 0.0,
+    "mismatch": 0.0,
+    "minJoin": 0.0,
+    "area": -9.094947017729282e-13
+   },
+   "independentGatesPass": true,
+   "agreement": true,
+   "pass": true
+  },
+  "stiff13": {
+   "area_mm2": 2191.0875644461726,
+   "areaClosedForm_mm2": 2191.087564446175,
+   "tipBuffer_mm": -5.329070518200751e-15,
+   "ringBuffer_mm": 1.0,
+   "ringPolygonToBoundary_mm": 0.9999999999999929,
+   "collarMargin_mm": 11.699999999999996,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCross": [
+    1,
+    1,
+    1
+   ],
+   "plateMargin_mm": 49.80000269766758,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    10,
+    10
+   ],
+   "stations_mm": [
+    58.39947827875197,
+    58.398576983629056
+   ],
+   "mismatch_mm": 0.0009012951229152577,
+   "angle_deg": [
+    88.87752803156756,
+    89.0303422901586
+   ],
+   "minJoin_mm": 4.107336780702626,
+   "upperVertex_mm": 0.9994782787519654,
+   "lowerVertex_mm": 0.9985769836290501,
+   "meanVertex_mm": 0.9990276311905077,
+   "minCadPiece_mm": 4.107336780702626,
+   "cadPieces": 8,
+   "seedMinUpper_mm": 0.2005361183782701,
+   "seedMinLower_mm": 0.20140855452919804,
+   "seedMinUpperIndex": 147,
+   "seedMinLowerIndex": 147,
+   "seedCount": 177,
+   "forcedPairs": 1,
+   "forcedUpper": [
+    [
+     112.01648970715036,
+     56.65201423188031
+    ]
+   ],
+   "forcedLower": [
+    [
+     112.0527603040493,
+     56.63513296284882
+    ]
+   ],
+   "agreementWithMatlab": {
+    "area": 0.0,
+    "closedForm": 2.2737367544323206e-12,
+    "tipBuffer": 1.7763568394002505e-15,
+    "ringBuffer": 0.0,
+    "meanVertex": 0.0,
+    "upperVertex": 0.0,
+    "lowerVertex": 0.0,
+    "mismatch": 0.0,
+    "join": 0.0,
+    "seedMinUpper": 2.7755575615628914e-17,
+    "seedMinLower": 0.0,
+    "forcedSeed": 0.0
+   },
+   "vsReviewPrediction": {
+    "meanVertex": 0.0,
+    "minIndividual": 0.0,
+    "mismatch": 0.0,
+    "minJoin": 0.0,
+    "area": -2.2737367544323206e-12
+   },
+   "independentGatesPass": true,
+   "agreement": true,
+   "pass": true
+  },
+  "soft2": {
+   "area_mm2": 2177.767569535498,
+   "areaClosedForm_mm2": 2177.767569535496,
+   "tipBuffer_mm": -3.552713678800501e-15,
+   "ringBuffer_mm": 0.9999999999999964,
+   "ringPolygonToBoundary_mm": 0.9999999999999929,
+   "collarMargin_mm": 11.699999999999996,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCross": [
+    1,
+    1,
+    1
+   ],
+   "plateMargin_mm": 49.80000352221033,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    10,
+    10
+   ],
+   "stations_mm": [
+    58.39669808245185,
+    58.39507024657021
+   ],
+   "mismatch_mm": 0.00162783588164217,
+   "angle_deg": [
+    87.92540508589403,
+    88.0782868361996
+   ],
+   "minJoin_mm": 4.661401701074217,
+   "upperVertex_mm": 0.996698082451843,
+   "lowerVertex_mm": 0.9950702465702008,
+   "meanVertex_mm": 0.9958841645110255,
+   "minCadPiece_mm": 4.661401701074217,
+   "cadPieces": 8,
+   "seedMinUpper_mm": 0.20332471247595235,
+   "seedMinLower_mm": 0.20490677598331333,
+   "seedMinUpperIndex": 147,
+   "seedMinLowerIndex": 147,
+   "seedCount": 177,
+   "forcedPairs": 1,
+   "forcedUpper": [
+    [
+     111.96019389184825,
+     56.655747068587225
+    ]
+   ],
+   "forcedLower": [
+    [
+     111.9959117772734,
+     56.63768660917993
+    ]
+   ],
+   "agreementWithMatlab": {
+    "area": 9.094947017729282e-13,
+    "closedForm": 1.8189894035458565e-12,
+    "tipBuffer": 1.7763568394002505e-15,
+    "ringBuffer": 3.552713678800501e-15,
+    "meanVertex": 0.0,
+    "upperVertex": 0.0,
+    "lowerVertex": 0.0,
+    "mismatch": 0.0,
+    "join": 1.3322676295501878e-14,
+    "seedMinUpper": 0.0,
+    "seedMinLower": 0.0,
+    "forcedSeed": 0.0
+   },
+   "vsReviewPrediction": {
+    "meanVertex": 0.0,
+    "minIndividual": 0.0,
+    "mismatch": 0.0,
+    "minJoin": -7.105427357601002e-15,
+    "area": 1.3642420526593924e-12
+   },
+   "independentGatesPass": true,
+   "agreement": true,
+   "pass": true
+  },
+  "soft1": {
+   "area_mm2": 2198.182555359839,
+   "areaClosedForm_mm2": 2198.1825553598383,
+   "tipBuffer_mm": -1.7763568394002505e-15,
+   "ringBuffer_mm": 0.9999999999999964,
+   "ringPolygonToBoundary_mm": 0.9999999999999929,
+   "collarMargin_mm": 11.7,
+   "ring2Margin_mm": 11.70000000000001,
+   "ring3Margin_mm": 62.5,
+   "nCross": [
+    1,
+    1,
+    1
+   ],
+   "plateMargin_mm": 49.80000038343489,
+   "component": [
+    3,
+    3
+   ],
+   "segment": [
+    10,
+    10
+   ],
+   "stations_mm": [
+    58.39225000613449,
+    58.38996215556774
+   ],
+   "mismatch_mm": 0.00228785056675207,
+   "angle_deg": [
+    87.06243222389975,
+    87.21541170428421
+   ],
+   "minJoin_mm": 4.7424281362132925,
+   "upperVertex_mm": 0.9922500061344977,
+   "lowerVertex_mm": 0.9899621555677456,
+   "meanVertex_mm": 0.9911060808511252,
+   "minCadPiece_mm": 4.7424281362132925,
+   "cadPieces": 8,
+   "seedMinUpper_mm": 0.20778084651209508,
+   "seedMinLower_mm": 0.2100066520203352,
+   "seedMinUpperIndex": 147,
+   "seedMinLowerIndex": 147,
+   "seedCount": 177,
+   "forcedPairs": 1,
+   "forcedUpper": [
+    [
+     111.2751455637919,
+     56.862416623268736
+    ]
+   ],
+   "forcedLower": [
+    [
+     111.31075375213624,
+     56.84408486917314
+    ]
+   ],
+   "agreementWithMatlab": {
+    "area": 9.094947017729282e-13,
+    "closedForm": 9.094947017729282e-13,
+    "tipBuffer": 7.105427357601002e-15,
+    "ringBuffer": 3.552713678800501e-15,
+    "meanVertex": 7.105427357601002e-15,
+    "upperVertex": 0.0,
+    "lowerVertex": 0.0,
+    "mismatch": 0.0,
+    "join": 2.042810365310288e-14,
+    "seedMinUpper": 0.0,
+    "seedMinLower": 2.7755575615628914e-17,
+    "forcedSeed": 0.0
+   },
+   "vsReviewPrediction": {
+    "meanVertex": 0.0,
+    "minIndividual": 0.0,
+    "mismatch": 0.0,
+    "minJoin": 2.042810365310288e-14,
+    "area": 1.3642420526593924e-12
+   },
+   "independentGatesPass": true,
+   "agreement": true,
+   "pass": true
+  }
+ },
+ "problems": [],
+ "pass": true
+}

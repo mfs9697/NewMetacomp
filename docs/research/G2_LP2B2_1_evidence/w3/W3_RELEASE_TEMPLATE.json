@@ -1,0 +1,14 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3Release.v1",
+ "template": true,
+ "released": false,
+ "note": "TEMPLATE ONLY. A future investigator release copies this file, sets released true, fills the review / authorization links and the readiness SHA-256, and (for the MESH arms) the reviewed CAD acceptance SHA-256. The release file and its SHA-256 are passed to the driver (__RELPATH__, __RELSHA__). This template is not a release and does not authorize anything.",
+ "readinessSHA256": "<SHA-256 of matlab/g2/lp2b2w3/G2_LP2B2_1_W3_READINESS.json at the reviewed commit>",
+ "reviewedHead": "<reviewed commit>",
+ "meshBudget": {"consumedBefore": 5, "cap": 9},
+ "authorizedArms": ["CAD"],
+ "independentReview": "https://github.com/mfs9697/NewMetacomp/pull/86#pullrequestreview-<id>",
+ "investigatorAuthorization": "https://github.com/mfs9697/NewMetacomp/<issue-or-comment>",
+ "cadAcceptanceSHA256": "<only in the MESH release: SHA-256 of outputs/g2_lp2b2_1_w3/campaign/cad/CAD_ACCEPTANCE.json after its independent review>",
+ "stopRule": "global stop on the first failure; one attempt per arm; no retry, fallback, repair or tuning"
+}

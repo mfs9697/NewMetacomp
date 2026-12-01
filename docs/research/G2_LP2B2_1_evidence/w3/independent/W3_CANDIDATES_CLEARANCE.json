@@ -1,0 +1,379 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.S12CandidatesIndependent.v1",
+ "cases": {
+  "H": {
+   "mtsTheta_deg": -1.1925078331893162,
+   "stationarity": 2.4714698002588822e-18,
+   "tensileMaximum": true,
+   "tipError_mm": 0.0,
+   "prefixEqual": true,
+   "tangentError": 5.551115123125783e-17,
+   "arc_mm": 73.4,
+   "polygonsValid": true,
+   "polylineToRingPolygon_mm": [
+    14.940111512872264,
+    41.810115985022925,
+    87.78353552584156
+   ],
+   "polylineToHolePolygon_mm": [
+    27.638561869817543,
+    54.50810028137361,
+    100.4830680359425
+   ],
+   "lastSegmentToRingPolygon_mm": [
+    14.940111512872264,
+    41.810115985022925,
+    87.78353552584156
+   ],
+   "lastSegmentToHolePolygon_mm": [
+    27.638561869817543,
+    54.50810028137361,
+    100.4830680359425
+   ],
+   "tipToRingPolygon_mm": [
+    14.940111512872264,
+    41.810115985022925,
+    87.78353552584156
+   ],
+   "tipInsideAnyRingOrHole": false,
+   "polylineToNominalRing_mm": [
+    14.93822130296125,
+    41.807115488567916,
+    87.7828499284687
+   ],
+   "polylineToNominalHole_mm": [
+    27.63822130296125,
+    54.50711548856792,
+    100.48284992846871
+   ],
+   "tipToNominalRing_mm": [
+    14.93822130296125,
+    41.807115488567916,
+    87.7828499284687
+   ],
+   "legacyGuideGap_mm": [
+    -0.06177869703875061,
+    26.807115488567916,
+    72.7828499284687
+   ],
+   "legacyGuardPass": false,
+   "tipToPlate_mm": [
+    118.41326101517032,
+    389.5867389848297,
+    70.16742796998204,
+    133.03257203001795
+   ],
+   "polylineToPlate_mm": 25.4,
+   "collarMarginToRingPolygon_mm": [
+    11.640111512872263,
+    38.51011598502293,
+    84.48353552584156
+   ],
+   "collarMarginToHolePolygon_mm": [
+    24.338561869817543,
+    51.20810028137361,
+    97.1830680359425
+   ],
+   "coreMarginToRingPolygon_mm": [
+    11.940111512872264,
+    38.810115985022925,
+    84.78353552584156
+   ],
+   "qSupportMarginToRingPolygon_mm": [
+    12.340111512872264,
+    39.210115985022924,
+    85.18353552584156
+   ],
+   "collarMarginToPlate_mm": 66.86742796998205,
+   "agreementWithMatlab_mm": {
+    "tipToRingPolygon": 1.4210854715202004e-14,
+    "segmentToRingPolygon": 1.4210854715202004e-14,
+    "segmentToHolePolygon": 1.4210854715202004e-14,
+    "tipToNominalRing": 0.0,
+    "guideGap": 0.0
+   },
+   "pass": true
+  },
+  "stiff13": {
+   "mtsTheta_deg": -0.4827983212474627,
+   "stationarity": 1.3190700802162296e-18,
+   "tensileMaximum": true,
+   "tipError_mm": 0.0,
+   "prefixEqual": true,
+   "tangentError": 0.0,
+   "arc_mm": 73.39999999999999,
+   "polygonsValid": true,
+   "polylineToRingPolygon_mm": [
+    14.991105940467143,
+    41.77574643355287,
+    87.72767829722487
+   ],
+   "polylineToHolePolygon_mm": [
+    27.688745646087295,
+    54.473315767326824,
+    100.42728919607721
+   ],
+   "lastSegmentToRingPolygon_mm": [
+    14.991105940467143,
+    41.77574643355287,
+    87.72767829722487
+   ],
+   "lastSegmentToHolePolygon_mm": [
+    27.688745646087295,
+    54.473315767326824,
+    100.42728919607721
+   ],
+   "tipToRingPolygon_mm": [
+    14.991105940467143,
+    41.77574643355287,
+    87.72767829722487
+   ],
+   "tipInsideAnyRingOrHole": false,
+   "polylineToNominalRing_mm": [
+    14.988225930876926,
+    41.77216324692169,
+    87.72710550276665
+   ],
+   "polylineToNominalHole_mm": [
+    27.688225930876925,
+    54.472163246921696,
+    100.42710550276665
+   ],
+   "tipToNominalRing_mm": [
+    14.988225930876926,
+    41.77216324692169,
+    87.72710550276665
+   ],
+   "legacyGuideGap_mm": [
+    -0.011774069123074327,
+    26.772163246921693,
+    72.72710550276665
+   ],
+   "legacyGuardPass": false,
+   "tipToPlate_mm": [
+    118.36404023088942,
+    389.63595976911057,
+    70.24276852840778,
+    132.9572314715922
+   ],
+   "polylineToPlate_mm": 25.4,
+   "collarMarginToRingPolygon_mm": [
+    11.691105940467143,
+    38.47574643355287,
+    84.42767829722487
+   ],
+   "collarMarginToHolePolygon_mm": [
+    24.388745646087294,
+    51.17331576732683,
+    97.12728919607721
+   ],
+   "coreMarginToRingPolygon_mm": [
+    11.991105940467143,
+    38.77574643355287,
+    84.72767829722487
+   ],
+   "qSupportMarginToRingPolygon_mm": [
+    12.391105940467144,
+    39.17574643355287,
+    85.12767829722488
+   ],
+   "collarMarginToPlate_mm": 66.94276852840778,
+   "agreementWithMatlab_mm": {
+    "tipToRingPolygon": 7.105427357601002e-15,
+    "segmentToRingPolygon": 7.105427357601002e-15,
+    "segmentToHolePolygon": 7.105427357601002e-15,
+    "tipToNominalRing": 1.4210854715202004e-14,
+    "guideGap": 1.4210854715202004e-14
+   },
+   "pass": true
+  },
+  "soft2": {
+   "mtsTheta_deg": -1.2204832310417044,
+   "stationarity": 2.473225570575289e-18,
+   "tensileMaximum": true,
+   "tipError_mm": 0.0,
+   "prefixEqual": true,
+   "tangentError": 1.2412670766236366e-16,
+   "arc_mm": 73.4,
+   "polygonsValid": true,
+   "polylineToRingPolygon_mm": [
+    14.604542690541956,
+    41.73478268925067,
+    87.80648647840944
+   ],
+   "polylineToHolePolygon_mm": [
+    27.30401074077203,
+    54.43409752360469,
+    100.50550984837966
+   ],
+   "lastSegmentToRingPolygon_mm": [
+    14.604542690541956,
+    41.73478268925067,
+    87.80648647840944
+   ],
+   "lastSegmentToHolePolygon_mm": [
+    27.30401074077203,
+    54.43409752360469,
+    100.50550984837966
+   ],
+   "tipToRingPolygon_mm": [
+    14.604542690541956,
+    41.73478268925067,
+    87.80648647840944
+   ],
+   "tipInsideAnyRingOrHole": false,
+   "polylineToNominalRing_mm": [
+    14.60389531983422,
+    41.733677739566474,
+    87.80507142338436
+   ],
+   "polylineToNominalHole_mm": [
+    27.30389531983422,
+    54.43367773956647,
+    100.50507142338436
+   ],
+   "tipToNominalRing_mm": [
+    14.60389531983422,
+    41.733677739566474,
+    87.80507142338436
+   ],
+   "legacyGuideGap_mm": [
+    -0.3961046801657808,
+    26.733677739566474,
+    72.80507142338436
+   ],
+   "legacyGuardPass": false,
+   "tipToPlate_mm": [
+    118.74660097116804,
+    389.25339902883195,
+    70.03276762451665,
+    133.16723237548334
+   ],
+   "polylineToPlate_mm": 25.4,
+   "collarMarginToRingPolygon_mm": [
+    11.304542690541957,
+    38.434782689250675,
+    84.50648647840944
+   ],
+   "collarMarginToHolePolygon_mm": [
+    24.004010740772028,
+    51.134097523604694,
+    97.20550984837966
+   ],
+   "coreMarginToRingPolygon_mm": [
+    11.604542690541956,
+    38.73478268925067,
+    84.80648647840944
+   ],
+   "qSupportMarginToRingPolygon_mm": [
+    12.004542690541957,
+    39.13478268925067,
+    85.20648647840945
+   ],
+   "collarMarginToPlate_mm": 66.73276762451665,
+   "agreementWithMatlab_mm": {
+    "tipToRingPolygon": 7.105427357601002e-15,
+    "segmentToRingPolygon": 7.105427357601002e-15,
+    "segmentToHolePolygon": 7.105427357601002e-15,
+    "tipToNominalRing": 1.4210854715202004e-14,
+    "guideGap": 1.4210854715202004e-14
+   },
+   "pass": true
+  },
+  "soft1": {
+   "mtsTheta_deg": -1.903547690341306,
+   "stationarity": 0.0,
+   "tensileMaximum": true,
+   "tipError_mm": 0.0,
+   "prefixEqual": true,
+   "tangentError": 0.0,
+   "arc_mm": 73.39999999999999,
+   "polygonsValid": true,
+   "polylineToRingPolygon_mm": [
+    15.195014513157505,
+    41.93587465455828,
+    87.84334801852032
+   ],
+   "polylineToHolePolygon_mm": [
+    27.893285832042082,
+    54.6326334170064,
+    100.54312436077103
+   ],
+   "lastSegmentToRingPolygon_mm": [
+    15.195014513157505,
+    41.93587465455828,
+    87.84334801852032
+   ],
+   "lastSegmentToHolePolygon_mm": [
+    27.893285832042082,
+    54.6326334170064,
+    100.54312436077103
+   ],
+   "tipToRingPolygon_mm": [
+    15.195014513157505,
+    41.93587465455828,
+    87.84334801852032
+   ],
+   "tipInsideAnyRingOrHole": false,
+   "polylineToNominalRing_mm": [
+    15.192902311785222,
+    41.931197203339025,
+    87.84301411210453
+   ],
+   "polylineToNominalHole_mm": [
+    27.89290231178522,
+    54.63119720333902,
+    100.54301411210453
+   ],
+   "tipToNominalRing_mm": [
+    15.192902311785222,
+    41.931197203339025,
+    87.84301411210453
+   ],
+   "legacyGuideGap_mm": [
+    0.19290231178522177,
+    26.931197203339025,
+    72.84301411210453
+   ],
+   "legacyGuardPass": false,
+   "tipToPlate_mm": [
+    118.15878234437274,
+    389.84121765562725,
+    70.18966482659393,
+    133.01033517340608
+   ],
+   "polylineToPlate_mm": 25.4,
+   "collarMarginToRingPolygon_mm": [
+    11.895014513157506,
+    38.635874654558286,
+    84.54334801852032
+   ],
+   "collarMarginToHolePolygon_mm": [
+    24.59328583204208,
+    51.332633417006406,
+    97.24312436077103
+   ],
+   "coreMarginToRingPolygon_mm": [
+    12.195014513157505,
+    38.93587465455828,
+    84.84334801852032
+   ],
+   "qSupportMarginToRingPolygon_mm": [
+    12.595014513157505,
+    39.33587465455828,
+    85.24334801852032
+   ],
+   "collarMarginToPlate_mm": 66.88966482659393,
+   "agreementWithMatlab_mm": {
+    "tipToRingPolygon": 1.4210854715202004e-14,
+    "segmentToRingPolygon": 1.4210854715202004e-14,
+    "segmentToHolePolygon": 3.552713678800501e-15,
+    "tipToNominalRing": 7.105427357601002e-15,
+    "guideGap": 7.105427357601002e-15
+   },
+   "pass": true
+  }
+ },
+ "problems": [],
+ "pass": true
+}

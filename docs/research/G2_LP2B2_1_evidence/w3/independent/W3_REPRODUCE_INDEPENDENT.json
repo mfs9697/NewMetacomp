@@ -1,0 +1,257 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.W3ReproduceIndependent.v1",
+ "pass": true,
+ "cases": {
+  "H": {
+   "checks": {
+    "r1_mts": true,
+    "r2_tip": true,
+    "r3_bitwiseFrozen": true,
+    "r4_issuePins": true,
+    "r5_parentPolygons": true
+   },
+   "info": {
+    "theta_deg": -1.1925078331893162,
+    "frozenTheta_deg": -1.1925078331893162,
+    "stationarity_rel": 2.4714698002588822e-18,
+    "tip_mm": [
+     118.41326101517032,
+     70.16742796998204
+    ],
+    "tipDiff_mm": 0.0,
+    "tipBitwise_informative": true,
+    "arc_mm": 73.4,
+    "tangentDiff": 5.551115123125783e-17,
+    "guideGap1_mm": -0.06177869703875061,
+    "nominalTipToRing1_mm": 14.93822130296125,
+    "issueTipDiff_mm": 0.0,
+    "longestRingSubArc_mm": 1.5960324814267934,
+    "longestHoleSubArc_mm": 0.28225935185350437,
+    "canonical": {
+     "ring1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     }
+    },
+    "ringHedgeOverLongest": 1.0964689129857592,
+    "holeHedgeOverLongest": 1.0982807051895072
+   },
+   "pass": true
+  },
+  "stiff13": {
+   "checks": {
+    "r1_mts": true,
+    "r2_tip": true,
+    "r3_bitwiseFrozen": true,
+    "r4_issuePins": true,
+    "r5_parentPolygons": true
+   },
+   "info": {
+    "theta_deg": -0.4827983212474627,
+    "frozenTheta_deg": -0.4827983212474627,
+    "stationarity_rel": 1.3190700802162296e-18,
+    "tip_mm": [
+     118.36404023088942,
+     70.24276852840778
+    ],
+    "tipDiff_mm": 0.0,
+    "tipBitwise_informative": true,
+    "arc_mm": 73.39999999999999,
+    "tangentDiff": 0.0,
+    "guideGap1_mm": -0.011774069123074327,
+    "nominalTipToRing1_mm": 14.988225930876926,
+    "issueTipDiff_mm": 0.0,
+    "longestRingSubArc_mm": 1.5960324814267934,
+    "longestHoleSubArc_mm": 0.28225935185350437,
+    "canonical": {
+     "ring1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     }
+    },
+    "ringHedgeOverLongest": 1.0964689129857592,
+    "holeHedgeOverLongest": 1.0982807051895072
+   },
+   "pass": true
+  },
+  "soft2": {
+   "checks": {
+    "r1_mts": true,
+    "r2_tip": true,
+    "r3_bitwiseFrozen": true,
+    "r4_issuePins": true,
+    "r5_parentPolygons": true
+   },
+   "info": {
+    "theta_deg": -1.2204832310417044,
+    "frozenTheta_deg": -1.2204832310417044,
+    "stationarity_rel": 2.473225570575289e-18,
+    "tip_mm": [
+     118.74660097116804,
+     70.03276762451665
+    ],
+    "tipDiff_mm": 0.0,
+    "tipBitwise_informative": true,
+    "arc_mm": 73.4,
+    "tangentDiff": 1.1102230246251565e-16,
+    "guideGap1_mm": -0.3961046801657808,
+    "nominalTipToRing1_mm": 14.60389531983422,
+    "issueTipDiff_mm": 0.0,
+    "longestRingSubArc_mm": 1.5960324814267934,
+    "longestHoleSubArc_mm": 0.28225935185350437,
+    "canonical": {
+     "ring1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     }
+    },
+    "ringHedgeOverLongest": 1.0964689129857592,
+    "holeHedgeOverLongest": 1.0982807051895072
+   },
+   "pass": true
+  },
+  "soft1": {
+   "checks": {
+    "r1_mts": true,
+    "r2_tip": true,
+    "r3_bitwiseFrozen": true,
+    "r4_issuePins": true,
+    "r5_parentPolygons": true
+   },
+   "info": {
+    "theta_deg": -1.903547690341306,
+    "frozenTheta_deg": -1.903547690341306,
+    "stationarity_rel": 0.0,
+    "tip_mm": [
+     118.15878234437274,
+     70.18966482659393
+    ],
+    "tipDiff_mm": 0.0,
+    "tipBitwise_informative": true,
+    "arc_mm": 73.39999999999999,
+    "tangentDiff": 0.0,
+    "guideGap1_mm": 0.19290231178522177,
+    "nominalTipToRing1_mm": 15.192902311785222,
+    "issueTipDiff_mm": 0.0,
+    "longestRingSubArc_mm": 1.5960324814267934,
+    "longestHoleSubArc_mm": 0.28225935185350437,
+    "canonical": {
+     "ring1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "ring3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole1": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole2": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     },
+     "hole3": {
+      "rowSetEqualR3Asoft1_le1e-12": true,
+      "maxRowDiff_mm": 0.0,
+      "bytewiseEqualR3Asoft1": true
+     }
+    },
+    "ringHedgeOverLongest": 1.0964689129857592,
+    "holeHedgeOverLongest": 1.0982807051895072
+   },
+   "pass": true
+  }
+ },
+ "analysisSHA256": "9bd8f75d5717b683edd7c1a3ed5917d5839fabc0f6c8d514cb5b3a3fa9cb2244",
+ "specSHA256": "3ef571463250b80d241b219f7d9fdfdfc5b65b3843f7ae5161e9b9df305f76c5",
+ "matlabFunctionsReused": 0
+}

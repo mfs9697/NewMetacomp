@@ -1,0 +1,66 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.Sanitization.w3",
+ "rule": "LP2-B2.1-WP2-R6 / WP3-PREP: copy evidence files into docs/research/G2_LP2B2_1_evidence/<dst> with the inherited publication rule: absolute",
+ "files": [
+  {
+   "file": "r6/E4_ADJUDICATION.json",
+   "sourceSHA256": "abbfea594b9ed62a4f061417dfd0651d816cecd25e4c0ab49e3344bdcc888f85",
+   "publishedSHA256": "abbfea594b9ed62a4f061417dfd0651d816cecd25e4c0ab49e3344bdcc888f85",
+   "replacements": {}
+  },
+  {
+   "file": "r6/E4_MESH_AVAILABILITY.json",
+   "sourceSHA256": "5cd6c7cf4430683e73f8a219c6ffa70a6d47f658d5be1c5f9ba06e68942965c6",
+   "publishedSHA256": "5cd6c7cf4430683e73f8a219c6ffa70a6d47f658d5be1c5f9ba06e68942965c6",
+   "replacements": {}
+  },
+  {
+   "file": "r6/R6_ARCHIVES_PINNED.json",
+   "sourceSHA256": "bdb6e565c34500a1f4e3e73e099b321774b17c8c4927a6ad129d48890367de4d",
+   "publishedSHA256": "bdb6e565c34500a1f4e3e73e099b321774b17c8c4927a6ad129d48890367de4d",
+   "replacements": {}
+  },
+  {
+   "file": "r6/R6_ARCHIVES_INHERITED.json",
+   "sourceSHA256": "ef9aa5425cd31b4a9801ebf4ab08e986a226bbd09b0b10d1d42ae64fe65fffb3",
+   "publishedSHA256": "ef9aa5425cd31b4a9801ebf4ab08e986a226bbd09b0b10d1d42ae64fe65fffb3",
+   "replacements": {}
+  },
+  {
+   "file": "r6/R6_PROTECTED_R5B_FINAL.json",
+   "sourceSHA256": "c2bff789f1115d4dd2045de5f255dcb3dac382d5e8493672c822afc547e652ba",
+   "publishedSHA256": "c2bff789f1115d4dd2045de5f255dcb3dac382d5e8493672c822afc547e652ba",
+   "replacements": {}
+  },
+  {
+   "file": "r6/r6_protected_r5b_final.log",
+   "sourceSHA256": "9ff98e33b84050c95bf246296cc0b87aeee16af4fcf10df56cbe0ce1c982dbb6",
+   "publishedSHA256": "9ff98e33b84050c95bf246296cc0b87aeee16af4fcf10df56cbe0ce1c982dbb6",
+   "replacements": {}
+  },
+  {
+   "file": "r6/superseded/E4_ADJUDICATION_trial_precommit.json",
+   "sourceSHA256": "a92157b137bca21a28ab1e4834b7e21707a4054ea80af23d4776d542a0ef0910",
+   "publishedSHA256": "a92157b137bca21a28ab1e4834b7e21707a4054ea80af23d4776d542a0ef0910",
+   "replacements": {}
+  },
+  {
+   "file": "r6/superseded/E4_MESH_AVAILABILITY_trial_precommit.json",
+   "sourceSHA256": "5cd6c7cf4430683e73f8a219c6ffa70a6d47f658d5be1c5f9ba06e68942965c6",
+   "publishedSHA256": "5cd6c7cf4430683e73f8a219c6ffa70a6d47f658d5be1c5f9ba06e68942965c6",
+   "replacements": {}
+  },
+  {
+   "file": "r6/superseded/R6_ARCHIVES_PINNED_trial_precommit.json",
+   "sourceSHA256": "bdb6e565c34500a1f4e3e73e099b321774b17c8c4927a6ad129d48890367de4d",
+   "publishedSHA256": "bdb6e565c34500a1f4e3e73e099b321774b17c8c4927a6ad129d48890367de4d",
+   "replacements": {}
+  },
+  {
+   "file": "w3/selftests/W3_BINDING_SELFTEST_at_76bd657.json",
+   "sourceSHA256": "4315d18f7d9f94b8392d79887cbe991391d20917ca1c24ffaa03ef33d51c460a",
+   "publishedSHA256": "4315d18f7d9f94b8392d79887cbe991391d20917ca1c24ffaa03ef33d51c460a",
+   "replacements": {}
+  }
+ ]
+}

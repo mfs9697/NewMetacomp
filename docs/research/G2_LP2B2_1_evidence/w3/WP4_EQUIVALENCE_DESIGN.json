@@ -1,0 +1,70 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.WP4EquivalenceDesign.v1",
+ "id": "WP4-E4-S11soft1-EQ",
+ "status": "PROSPECTIVE_DESIGN_NOT_IMPLEMENTED_NOT_AUTHORIZED",
+ "authority": {
+  "authorization": "https://github.com/mfs9697/NewMetacomp/pull/86#issuecomment-7302904926 (prepare, do not implement or execute)",
+  "methodologyBasis": "G2-LP2-B1-EQ (Issue #78, policy matlab/g2/lp2b1eq/G2_LP2B1EQ_POLICY_v1.json, demonstrated EQUIVALENT_AT_0p40, audit 59/59)"
+ },
+ "question": "Does the E4 envelope-family mesh (asymmetric envelope, ring 76 / hole 152 boundary subdivision, Hgrad 1.10) reproduce the physical response of the ORIGINAL accepted soft1 S11 mesh at IDENTICAL geometry, material and loading?",
+ "compared": {
+  "new": {
+   "mesh": "outputs/g2_lp2b2_1_v2/experiment_v2d_e4/E4/ARM_ARRAYS.mat",
+   "arraysFileSHA256": "b1ff4e36bdba44a7824d60a9a32448d45729171a73440a739d8b8e12c30f0935",
+   "canonicalSHA256": "cabb1fe5356b84bba9f27b480e44df63d817365e2c19883548d8e4770252912c",
+   "T3": 29182,
+   "T6nodes": 59486,
+   "availability": "docs/research/G2_LP2B2_1_evidence/r6/E4_MESH_AVAILABILITY.json (both archive copies, array integrity, polyline bitwise = parent, parent polygons byte-identical)"
+  },
+  "archived": {
+   "STATE": {"path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/STATE.mat", "sha256": "71deed2b8e742b2c20e3ef0bcd04f867636e325f00602fae480c50bf2419b5f0"},
+   "MESH": {"path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/MESH.mat", "sha256": "187ee630e21b4e88fcafa520cfce837f6319c8608a37d96733bb2704242a19e7"},
+   "PHASE": {"path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/PHASE.mat", "sha256": "cfc13ece06afd57c4a01e5ffa8327f54feb24077035ab4b5964eb789ff8c82fa"},
+   "SOLUTION": {"path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/S11/SOLUTION.mat", "sha256": "5d30980abb3e3dbc66510e29e57a70c0459d37aeff954d111cf878272cd228f2"},
+   "TERMINAL": {"path": "outputs/g2_lp2b1_s11_v1/run_lp2b1_s11_v1/soft1/TERMINAL.mat", "sha256": "5f8ee80e44be22af5b327ac1df51bbb3d2691bd5c1905aafc39d96268cfad635"},
+   "T3": 30561
+  }
+ },
+ "identicalByConstruction": [
+  "crack polyline (13 vertices, bitwise equal: E4 crackPolyline = refPolyline)",
+  "material mask [1 0 0] (ring 1 active), ratio 0.5, matrix modulus and Poisson ratio of the accepted soft1 S11 state, plane condition of the accepted BVP",
+  "loading and supports: pin (25.4, 0), roller (482.6, 0), load P = 1 N at (254, 203.2); exactly one node each in E4",
+  "ring polygons 3 x 76 and hole polygons 3 x 152 equal to the parent (<= 2.8e-14 mm); owned ring areas equal to the parent (<= 6e-12 mm2)",
+  "protected near-tip block rows 1..2916 (local-frame difference <= 1e-9 mm), q annuli and their 2443 active parents, integration-domain row sets 1111 / 1885 / 2530 / 2659",
+  "solver, SIF extraction (EDI 6 x 6, COD), J, phase map tolerances and the 16 inherited solver gates: unchanged accepted versions of the LP2-B1-S11 campaign"
+ ],
+ "differsByDesign": ["exterior mesh outside the protected block (envelope refinement, Hgrad 1.10 instead of 1.12, boundary subdivision)", "element count 29,182 vs 30,561", "bank seed stations outside the collar (same 0.40 mm paired seeding rule, different envelope crossing)"],
+ "criteria": {
+  "source": "g2_lp2b1eq_criteria (unchanged inequalities; every bound inclusive)",
+  "tolerances": {"KI_overKeq": 0.0005, "KII_overKeq": 5e-05, "KIIoverKI_abs": 0.0001, "G_rel": 0.001, "J_rel": 0.001, "newJoverGminus1": 0.0001, "MTS_deg": 0.006,
+                 "newCODminusEDI_gate": 0.03, "dCODminusEDI": 0.001, "spreadFloor": 1e-05, "spreadFactor": 5, "quadFloor": 1e-05, "quadFactor": 5,
+                 "openingNearTipRel": 0.001, "openingWholeCrackRel": 0.002, "activeArea_rel": 1e-09, "compliance_rel": 0.001, "nextTipDisplacement_mm": 0.0005,
+                 "activeAreaExactZeroWhenArchivedZero": true, "nearTipRadius_mm": 3.3, "nodeMatch_mm": 1e-09},
+  "requiredQuantities": {
+   "signedSIF": "C1 |dKI|/Keq <= 5e-4; C2 |dKII|/Keq <= 5e-5 (signed); C3 |d(KII/KI)| <= 1e-4",
+   "energyReleaseRate": "C4 |G_new/G_arch - 1| <= 1e-3, G = (KI^2 + KII^2)/E",
+   "Jintegral": "C4 |J_new/J_arch - 1| <= 1e-3 and |J_new/G_new - 1| <= 1e-4",
+   "localMTS": "C5 |d theta_MTS| <= 0.006 deg and admissible tensile root",
+   "compliance": "C11 |C_new/C_arch - 1| <= 1e-3",
+   "crackBankDisplacementJumps": "C8 near tip (<= 3.3 mm, identical node positions within 1e-9 mm) max|dj| / max j_new <= 1e-3; whole crack (archived j interpolated in arc station, no extrapolation) <= 2e-3"
+  },
+  "alsoRequired": ["C6 COD-EDI consistency", "C7 EDI path spread and 4x4 quadrature drift", "C9 phase activation (16 gates, 76 chords, active area)",
+                   "C10 next predictor: forecast(new K) vs the frozen S12 soft1 tip (118.15878234437274, 70.18966482659393) <= 5e-4 mm"],
+  "outcomes": ["EQUIVALENT_E4_S11_SOFT1 (all C1-C11 true and the independent read-only verifier agrees)", "NOT_EQUIVALENT_E4_S11_SOFT1 (any criterion false; no retuning)", "HOLD_* (any provenance, accounting or protection failure)"]
+ },
+ "execution": {
+  "solves": 1, "attempts": 1, "newMeshes": 0, "meshBudgetEffect": "none (E4 already generated; cumulative mesh budget stays 5 or the then-current value)",
+  "order": "single solve on the E4 arrays; archived side is READ ONLY (no re-solve of the accepted state)",
+  "implementationPlan": ["derive (asserted replacements, as in LP2-B1-EQ) a runner that loads the E4 ARM_ARRAYS.mat instead of meshing and calls the unchanged accepted solver path",
+                         "derive a comparator from g2_lp2b1eq_compare_case with unchanged g2_lp2b1eq_criteria and tolerances; next state = frozen S12 soft1 candidate",
+                         "independent read-only verifier recomputing every metric and C1-C11 from the records (Python), independent audit",
+                         "prestart >= 8.2 GiB, one MATLAB session, removable drive, protection guard before and after, archive on both devices"],
+  "noRetry": true, "noAdaptiveStep": true, "noNewState": true
+ },
+ "interpretation": {
+  "proves": "numerical equivalence of the E4 envelope-family mesh and the accepted soft1 S11 mesh at ONE fixed accepted geometry",
+  "doesNotProve": ["qualification of any S12 mesh or state", "physical equivalence for other geometries, masks or ratios", "a replacement propagation guard", "crack advance across a material interface"],
+  "s12MeshesAlone": "S12 geometry meshes (WP3) are construction evidence only and never physical-equivalence evidence"
+ },
+ "requires": "separate independent review of an implementation readiness and an explicit investigator authorization of the physical solve"
+}

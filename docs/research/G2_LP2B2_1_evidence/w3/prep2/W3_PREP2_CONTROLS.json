@@ -1,0 +1,225 @@
+{
+  "controls": [
+    {
+      "name": "C01_noRelease",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C02_notReleased",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C03_otherReadiness",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C04_noBudgetExtension",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C05_wrongConsumed",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C06_meshNotAuthorized",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the MESH arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C07_meshNoCadAcceptance",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "CAD acceptance record absent or not the released one.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C08_meshCadAcceptanceNotPinned",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "CAD acceptance record absent or not the released one.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C09_meshCadAcceptanceHold",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "CAD acceptance is not W3_CAD_ALL_PASS for all four cases.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C10_readinessStatusTampered",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C11_reviewLinkForeign",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C12_releaseShaMalformed",
+      "expected": "G2LP2B2W3:HOLD_RELEASE",
+      "got": "G2LP2B2W3:HOLD_RELEASE",
+      "message": "No valid investigator release for the CAD arm (WP3 is prepared, not released).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C13_cadStiff13First",
+      "expected": "G2LP2B2W3:HOLD_ORDER",
+      "got": "G2LP2B2W3:HOLD_ORDER",
+      "message": "Previous case H has no record.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C14_cadSecondH",
+      "expected": "G2LP2B2W3:HOLD_ONE_ATTEMPT",
+      "got": "G2LP2B2W3:HOLD_ONE_ATTEMPT",
+      "message": "CAD arm H already exists (no second attempt).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C15_cadLaterExists",
+      "expected": "G2LP2B2W3:HOLD_ORDER",
+      "got": "G2LP2B2W3:HOLD_ORDER",
+      "message": "Later case stiff13 exists.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C16_cadGlobalStop",
+      "expected": "G2LP2B2W3:HOLD_STOPPED",
+      "got": "G2LP2B2W3:HOLD_STOPPED",
+      "message": "Previous case H failed: global stop.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C17_meshSecondH",
+      "expected": "G2LP2B2W3:HOLD_ONE_ATTEMPT",
+      "got": "G2LP2B2W3:HOLD_ONE_ATTEMPT",
+      "message": "MESH arm H already exists (no second attempt).",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C18_cadSentinelSource",
+      "expected": "G2LP2B2W3:HOLD_SOURCE",
+      "got": "G2LP2B2W3:HOLD_SOURCE",
+      "message": "Frozen record changed.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C19_meshSentinelSource",
+      "expected": "G2LP2B2W3:HOLD_SOURCE",
+      "got": "G2LP2B2W3:HOLD_SOURCE",
+      "message": "Frozen record changed.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C20_badArmKind",
+      "expected": "G2LP2B2W3:HOLD_INPUT",
+      "got": "G2LP2B2W3:HOLD_INPUT",
+      "message": "Unknown arm kind FEM.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C21_badCase",
+      "expected": "G2LP2B2W3:HOLD_INPUT",
+      "got": "G2LP2B2W3:HOLD_INPUT",
+      "message": "Unknown case S13.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C22_cadSentinelParentPin",
+      "expected": "G2LP2B2W3:HOLD_SOURCE",
+      "got": "G2LP2B2W3:HOLD_SOURCE",
+      "message": "Parent STATE differs from the W3 pin.",
+      "newFolders": [],
+      "ok": true
+    },
+    {
+      "name": "C23_cadSentinelDesignRecord",
+      "expected": "G2LP2B2W3:HOLD_DESIGN",
+      "got": "G2LP2B2W3:HOLD_DESIGN",
+      "message": "Design differs from the W3 record or fails: ",
+      "newFolders": [],
+      "ok": true
+    }
+  ],
+  "calls": {
+    "generateMesh": 0,
+    "generateMeshFileRows": 0,
+    "decsg": 0,
+    "geometryFromEdges": 0,
+    "createpde": 0,
+    "exteriorMesh": 0,
+    "join": 0,
+    "solver": 0,
+    "pilot": 23,
+    "vendorInit": 4,
+    "forecast": 1,
+    "design": 1
+  },
+  "wall_s": 1.7924087,
+  "attribution": {
+    "stage": "SEED_ONLY_READY",
+    "createpdeRows": [
+      "createpde"
+    ],
+    "createpdeCalls": 1,
+    "createpdeParents": [
+      "g2_pde_toolbox_preflight"
+    ],
+    "preflightCalls": 1,
+    "decsg": 0,
+    "geometryFromEdges": 0,
+    "generateMesh": 0,
+    "pass": true
+  },
+  "memory": {
+    "before_GiB": 7.8944587707519531,
+    "after_GiB": 7.7661514282226562
+  },
+  "controlsPassed": 23,
+  "controlsTotal": 23,
+  "pass": true
+}
