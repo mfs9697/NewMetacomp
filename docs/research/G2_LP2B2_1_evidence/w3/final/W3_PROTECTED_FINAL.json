@@ -1,0 +1,60 @@
+{
+ "schema": "NewMetacomp.G2.LP2B2_1.ProtectedCheck.w3",
+ "mode": "final",
+ "criteria": {
+  "r5bFinalPass": true,
+  "r5bUnion1865FullDigest": true,
+  "r5bArchiveBothCopies": true,
+  "w3OnlyPreparationFolders": true,
+  "noS12CadOrMeshRecord": true,
+  "w3DisjointFrom1865": true
+ },
+ "r5bCriteria": {
+  "r4bCheckerPass": true,
+  "r4bUnion1693": true,
+  "union1693Rebuilt": true,
+  "r5aOutputsEqualArchiveRecord": true,
+  "archiveCopiesR5A": true,
+  "noGO": true,
+  "r5aEvidenceEqualCommit": true,
+  "noOverlap": true,
+  "union1762RebuiltFullDigest": true,
+  "preExistingExactlyTwoOriginal": true,
+  "all1762FilesUnchangedOnDisk": true,
+  "onlyR5BOutputsNew": true,
+  "historicalAttemptsPresent": true
+ },
+ "r5bUnionFiles": 1865,
+ "r5bUnionManifestSHA256": "a5a4eab7c51ad55e66525eb727952a07004933d64ac30bafdada2670d0ab8ad3",
+ "w3TopFolders": [
+  "prep1",
+  "prep2"
+ ],
+ "w3Outputs": 56,
+ "unionFiles": 1979,
+ "unionManifestSHA256": "9519c2a70112df2ea885356c18fff95a1d1820d1d4e106c2181ffa387c5043cb",
+ "w3OutputsEqualArchiveRecord": true,
+ "archiveCopiesW3": {
+  "local": {
+   "present": true,
+   "sha256": "8f2dc0cd2e6dd53b738f5bbcb3f5f6b724aa70dccc8e2a6fe38d1385e67e4149",
+   "pass": true
+  },
+  "offDevice": {
+   "present": true,
+   "sha256": "8f2dc0cd2e6dd53b738f5bbcb3f5f6b724aa70dccc8e2a6fe38d1385e67e4149",
+   "pass": true
+  }
+ },
+ "evidenceCommit": "99d923701c4fe1295b4904a54c53c6cd10fff918",
+ "evidenceFiles": 58,
+ "evidenceAlreadyProtected": 0,
+ "evidenceEqualCommit": true,
+ "outputOverlap": [],
+ "unionFormula": "1865 (R5B) + W3 outputs + new R6 / WP3 evidence",
+ "archiveRecord": {
+  "path": "research/G2_LP2B2_1_evidence/w3/final/W3_ARCHIVE_RECORD.json",
+  "sha256": "b5b6abd4a663ddb3250d902b0894f8d142d6c87e323efd1eed201382bb7b685b"
+ },
+ "pass": true
+}
