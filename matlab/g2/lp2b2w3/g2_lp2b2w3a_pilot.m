@@ -173,7 +173,7 @@ ok=isstruct(G)&&~isempty(G)&&g(G,'schema')&&strcmp(G.schema,'NewMetacomp.G2.LP2B
  strcmp(G.armKind,armKind)&&strcmp(G.case,caseId)&&strcmp(G.head,hd)&&isequal(G.cleanClone,true)&&strcmpi(G.readinessSHA256,rsha)&&strcmpi(G.releaseSHA256,relsha)&& ...
  strcmpi(G.contractSHA256,wr.contract.sha256)&&ischar(gsha)&&numel(gsha)==64;
 assert(ok,'G2LP2B2W3:HOLD_GATE','No valid launch gate for %s %s.',armKind,caseId);
-pre=cellstr(G.preceding);if isempty(G.preceding),pre={};end
+pre={};if ~isempty(G.preceding),pre=cellstr(G.preceding);end   % prep3 run 1: cellstr([]) raised MATLAB:invalidConversion for the first case
 assert(isequal(pre(:)',ord(1:i-1)),'G2LP2B2W3:HOLD_GATE','Gate preceding cases differ from the order prefix.');
 F=G.precedingFiles;if isempty(F),F=struct('path',{},'sha256',{});end
 assert(i==1&&~strcmp(armKind,'MESH')||numel(F)>0,'G2LP2B2W3:HOLD_GATE','Gate lists no preceding record.');

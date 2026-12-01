@@ -8,7 +8,7 @@ function K=g2_lp2b2w3a_launch(armKind,caseId,ex,HEAD,RSHA,RELPATH,RELSHA,GATEPAT
 %  3 only then the attempt starts: <root>/<kind>/<case>_driver is created with ATTEMPT_STARTED.json (gate, release, readiness SHA-256, head);
 %    from here on the attempt counts (conservatively) even if it fails, and every failed attempt is preserved
 %  4 the full run under the profiler; ARM_CALLS.json in the driver folder (accounting as in the W3 template)
-restoredefaultpath;g2d=fullfile(ex,'matlab','g2');
+restoredefaultpath;g2d=fullfile(ex,'matlab','g2');addpath(g2d);   % prep3 run 1: without the g2 root g2_sha256_file was undefined before the context
 for d={'lp2b1s11/campaign','lp2b2','lp2b2v2','lp2b2v2b','lp2b2v2c','lp2b2v2d','lp2b2w3'},addpath(fullfile(g2d,strrep(d{1},'/',filesep)));end
 [~,c]=system(['git -C "',ex,'" rev-parse HEAD']);c=strtrim(c);[~,st]=system(['git -C "',ex,'" status --porcelain --untracked-files=all']);
 assert(strcmp(c,HEAD)&&isempty(strtrim(st)),'G2LP2B2W3:HOLD_HEAD','Execution clone not at the released head or not clean.');
