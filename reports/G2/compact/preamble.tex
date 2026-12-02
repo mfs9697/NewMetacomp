@@ -15,6 +15,7 @@
   ItalicFont=STIXTwoText-Italic.otf,
   BoldItalicFont=STIXTwoText-BoldItalic.otf]
 \usepackage{amsmath}
+\numberwithin{equation}{section}
 \usepackage{unicode-math}
 \setmathfont{STIXTwoMath-Regular.otf}[Scale=1.0]
 \AtBeginDocument{\let\mathsf\symsf}
@@ -28,7 +29,9 @@
 \usepackage{booktabs,array,tabularx}
 \usepackage{caption}
 \captionsetup{font=small,labelfont=bf,labelsep=period}
-\renewcommand{\figurename}{Рисунок}
+\counterwithin{figure}{section}
+\DeclareCaptionLabelSeparator{endash}{\space\textendash\space}
+\captionsetup[figure]{name=Рисунок,labelsep=endash}
 % Standard article section styling, as in the Ukrainian CrackFromHole article.
 \usepackage[section]{placeins}
 \usepackage{enumitem}
