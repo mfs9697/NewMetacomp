@@ -1,0 +1,88 @@
+{
+  "schema": "NewMetacomp.G2.FA02B.MatlabData.v1",
+  "boundaryValueProblemsSolved": 0,
+  "meshesGenerated": 0,
+  "fig5": [
+    {
+      "m": 0,
+      "file": "<exec>\\outputs\\g2_lp1_matrix_paths_v1\\run_20261122_lp1_v1\\H\\S4\\MESH.mat",
+      "fileSHA256": "ee05c4875b9eac455f78cf96dbae04c01c4d641dbebafadaba17d88fb044e5c7",
+      "T3": 29063,
+      "h1_mm": 0.041666666666657193,
+      "keptT3": 562,
+      "edges": 893,
+      "tipNode": 1114
+    },
+    {
+      "m": 3,
+      "file": "<exec>\\outputs\\g2_a1_geometry_v1\\H\\B3\\MESH.mat",
+      "fileSHA256": "46de9c792553393b884fed9c5999a126c7d9c61f544ed55327bd5013fe556ed1",
+      "T3": 29837,
+      "h1_mm": 0.025773614030007864,
+      "keptT3": 1234,
+      "edges": 1914,
+      "tipNode": 1507
+    },
+    {
+      "m": 6,
+      "file": "<exec>\\outputs\\g2_a1_geometry_v1\\H\\B6\\MESH.mat",
+      "fileSHA256": "ccb6e825aa11d7392a1c51a5633c6d43b88c033af44a6a8655d6cc3d9f7c390e",
+      "T3": 30611,
+      "h1_mm": 0.015942700324032225,
+      "keptT3": 2008,
+      "edges": 3081,
+      "tipNode": 1900
+    },
+    {
+      "m": 9,
+      "file": "<exec>\\outputs\\g2_a1_geometry_v1\\H\\B9\\MESH.mat",
+      "fileSHA256": "8ece9aea394a73fb169f6a1703f7ad8014ed3b8c4808b6e61a5a93817238fd09",
+      "T3": 31385,
+      "h1_mm": 0.0098616241139469728,
+      "keptT3": 2782,
+      "edges": 4248,
+      "tipNode": 2293
+    }
+  ],
+  "fig9": {
+    "glyphs": 1568,
+    "compressionDominated": 1042,
+    "tensionDominated": 526,
+    "halfLength_mm": 3,
+    "trajectories": 6,
+    "cen": [
+      [
+        152.4,
+        69.85
+      ],
+      [
+        152.4,
+        120.65
+      ],
+      [
+        152.4,
+        171.45
+      ]
+    ],
+    "line": {
+      "p0": [
+        25.4,
+        0
+      ],
+      "p1": [
+        254,
+        203.2
+      ],
+      "len": 305.85650230132427,
+      "e": [
+        0.74740931868365978,
+        0.66436383882991978
+      ],
+      "n": [
+        -0.66436383882991978,
+        0.74740931868365978
+      ],
+      "angle_deg": 41.6335393365702
+    }
+  }
+}

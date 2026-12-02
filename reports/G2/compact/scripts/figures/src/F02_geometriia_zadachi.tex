@@ -1,0 +1,56 @@
+% Figure 1: geometry of the model problem, true scale (constants of g2_prelim_fig_common.m / g2_prelim_figures_a.m,
+% PR #72): plate 508 x 203.2 mm, thickness 12.7 mm; hole/ring centres (152.4; 69.85 / 120.65 / 171.45),
+% R_o = 6.35 mm, R_k = 19.05 mm; initial cut from (101.6; 0) to (101.6; 25.4); pin (25.4; 0), roller (482.6; 0),
+% load P at (254; 203.2). Dimension lines and labels as in the original; lettering in STIX Two.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\tikzset{dim/.style={black!70,line width=.45pt},dimtxt/.style={font=\small,text=black!85,inner sep=1.2pt}}
+\newcommand{\dimh}[4]{% x1, x2, y, text
+  \draw[dim] (#1,#3)--(#2,#3) (#1,#3-3)--(#1,#3+3) (#2,#3-3)--(#2,#3+3);
+  \node[dimtxt,anchor=south] at ({(#1+#2)/2},#3+0.5) {#4};}
+\newcommand{\dimv}[4]{% y1, y2, x, text
+  \draw[dim] (#3,#1)--(#3,#2) (#3-3,#1)--(#3+3,#1) (#3-3,#2)--(#3+3,#2);
+  \node[dimtxt,anchor=west] at (#3+1.5,{(#1+#2)/2}) {#4};}
+\begin{document}
+\makebox[157.70mm][c]{%
+\begin{tikzpicture}[x=0.2580mm,y=0.2580mm,line join=round]
+\filldraw[fill=black!1.5,draw=black,line width=.8pt] (0,0) rectangle (508,203.2);
+\foreach \yy/\k in {69.85/1,120.65/2,171.45/3}{
+  \filldraw[fill=black!14,draw=black!65,line width=.5pt] (152.4,\yy) circle[radius=19.05];
+  \filldraw[fill=white,draw=black,line width=.6pt] (152.4,\yy) circle[radius=6.35];
+  \node[font=\small,anchor=west] at (175.4,\yy) {кільце \k};}
+% initial crack
+\draw[colStiffThirteen!85!black,line width=1.6pt] (101.6,0)--(101.6,25.4);
+\node[font=\small,align=center,anchor=south,text=colStiffThirteen!85!black] at (66,30) {початкова\\тріщина};
+% load
+\draw[-{Stealth[length=3mm]},line width=1.1pt] (254,240)--(254,204.5);
+\node[font=\normalsize,anchor=west] at (259,228) {$P$};
+% supports
+\filldraw[fill=black!40,draw=black,line width=.5pt] (25.4,0)--(16.4,-15)--(34.4,-15)--cycle;
+\draw[line width=1pt] (12.4,-15)--(38.4,-15);
+\filldraw[fill=black!40,draw=black,line width=.5pt] (482.6,0)--(473.6,-15)--(491.6,-15)--cycle;
+\foreach \xx in {-6,0,6}{\draw[line width=.5pt] (482.6+\xx,-17.6) circle[radius=2.2];}
+\draw[line width=1pt] (469.6,-20.2)--(495.6,-20.2);
+\node[font=\small,anchor=west] at (42,-9) {шарнір: $u_x=u_y=0$};
+\node[font=\small,anchor=east] at (465,-10) {каток: $u_y=0$};
+% dimensions
+\dimh{0}{508}{-58}{508}
+\dimh{0}{101.6}{-38}{101,6}
+\dimh{101.6}{152.4}{-38}{50,8}
+\dimh{0}{254}{250}{254}
+\dimh{0}{25.4}{217}{25,4}
+\dimh{482.6}{508}{217}{25,4}
+\dimv{0}{203.2}{524}{203,2}
+\dimv{0}{25.4}{116}{25,4}
+\dimv{0}{69.85}{246}{69,85}
+\dimv{69.85}{120.65}{246}{50,8}
+\dimv{120.65}{171.45}{246}{50,8}
+\node[font=\small,align=left,anchor=north west] at (296,160)
+  {отвори: $R_{\mathrm o}=6{,}35$~мм\\ кільця: $R_{\mathrm к}=19{,}05$~мм\\ товщина 12,7~мм};
+% coordinate axes
+\draw[-{Stealth[length=2.2mm]},line width=.8pt,matSoftLine] (0,0)--(38,0);
+\draw[-{Stealth[length=2.2mm]},line width=.8pt,matSoftLine] (0,0)--(0,38);
+\node[font=\normalsize,text=matSoftLine,anchor=south] at (40,1) {$x$};
+\node[font=\normalsize,text=matSoftLine,anchor=west] at (2,40) {$y$};
+\end{tikzpicture}}
+\end{document}

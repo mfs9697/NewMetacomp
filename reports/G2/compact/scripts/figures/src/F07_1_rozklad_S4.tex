@@ -1,0 +1,43 @@
+% Figure 11: material-geometric decomposition at S4 (crossed calculations, M5X6_ANALYSIS.json at PR #72).
+% (a) dimensionless energy contrast, per cent; (b) absolute differences of the local growth angle, degrees.
+% Bar labels: 2 decimals, the rounding rule of the original program (g2_prelim_figures_b.m, dcm).
+% Data: data/x6_decomposition.csv and data/x6_labels_*.tex (fa02b_json_data.py; checked against Table 3).
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\definecolor{cmpM}{gray}{0.30}\definecolor{cmpP}{gray}{0.68}\definecolor{cmpI}{gray}{0.93}\definecolor{cmpT}{gray}{0}
+\newcommand{\comp}[3]{% #1 shift, #2 value column, #3 fill colour
+  \addplot[ybar,bar width=3.3mm,bar shift=#1,fill=#3,draw=black!85,line width=.45pt] table[x=x,y=#2] {../data/x6_decomposition.csv};}
+\begin{document}
+\makebox[156.04mm][c]{%
+\begin{tikzpicture}
+\begin{groupplot}[fa,
+  group style={group size=2 by 1,horizontal sep=20mm},
+  scale only axis,width=59mm,height=62mm,
+  xmin=0.45,xmax=3.55,xtick={1,2,3},xticklabels={stiff13,soft2,soft1},
+  xticklabel style={font=\normalsize},xmajorgrids=false,
+  table/col sep=semicolon]
+\nextgroupplot[ylabel={Внески в $F_G$, \%},
+  ymin=-12.5,ymax=11.5,ytick={-10,-8,...,10},
+  legend columns=4,legend to name=x6legend,
+  legend image code/.code={\draw[#1,draw=black!85,line width=.45pt] (0cm,-0.11cm) rectangle (0.32cm,0.13cm);}]
+\draw[black,line width=.55pt] (axis cs:0.45,0)--(axis cs:3.55,0);
+\comp{-5.1mm}{Gm}{cmpM}\addlegendentry{матеріальний внесок}
+\comp{-1.7mm}{Gp}{cmpP}\addlegendentry{геометричний внесок}
+\comp{1.7mm}{Gi}{cmpI}\addlegendentry{взаємодія}
+\comp{5.1mm}{Gtot}{cmpT}\addlegendentry{повний ефект}
+\input{../data/x6_labels_G.tex}
+\panel{(а) енергетичний контраст}
+\nextgroupplot[ylabel={Внески в $F_\theta$, град},
+  ymin=-2.3,ymax=2.2,ytick={-2,-1.5,...,2},
+  yticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed}]
+\draw[black,line width=.55pt] (axis cs:0.45,0)--(axis cs:3.55,0);
+\comp{-5.1mm}{Tm}{cmpM}
+\comp{-1.7mm}{Tp}{cmpP}
+\comp{1.7mm}{Ti}{cmpI}
+\comp{5.1mm}{Ttot}{cmpT}
+\input{../data/x6_labels_theta.tex}
+\panel{(б) різниця кутів приросту}
+\end{groupplot}
+\node[anchor=north,font=\small] at ($(group c1r1.south west)!0.5!(group c2r1.south east)+(0,-9mm)$) {\pgfplotslegendfromname{x6legend}};
+\end{tikzpicture}}
+\end{document}

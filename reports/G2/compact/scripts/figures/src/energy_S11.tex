@@ -1,0 +1,21 @@
+% Figure 13 (a): absolute energy release rate at P = 1 N, S0-S11 (data/path_<case>.csv).
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\begin{document}
+\makebox[144.42mm][c]{%
+\begin{tikzpicture}
+\begin{axis}[fa,scale only axis,width=116mm,height=40mm,
+  xmin=23.4,xmax=71.4,xtick={25.4,29.4,33.4,37.4,41.4,45.4,49.4,53.4,57.4,61.4,65.4,69.4},
+  xticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed,/pgf/number format/fixed zerofill},
+  xlabel={Довжина тріщини $s$, мм},
+  ylabel={$G$, $10^{-8}$ Н/мм},ymin=0.6,ymax=4.4,ytick={1,2,3,4},
+  legend columns=4,legend style={at={(0.5,1.03)},anchor=south},
+  table/col sep=comma]
+\addplot[archH] table[x=s,y=G8] {../data/path_H.csv};\addlegendentry{H}
+\addplot[archStiffThirteen] table[x=s,y=G8] {../data/path_stiff13.csv};\addlegendentry{stiff13}
+\addplot[archSoftTwo] table[x=s,y=G8] {../data/path_soft2.csv};\addlegendentry{soft2}
+\addplot[archSoftOne] table[x=s,y=G8] {../data/path_soft1.csv};\addlegendentry{soft1}
+\panel{(а)}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

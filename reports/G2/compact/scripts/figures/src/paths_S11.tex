@@ -1,0 +1,51 @@
+% Figure 12: complete crack paths from the mouth of the initial cut (101.6, 0) through the 12 accepted tips S0-S11.
+% Both geometric panels use exactly equal x and y scales (scale only axis; height = width * yrange / xrange).
+% Data: data/path_poly_<case>.csv (fa02b_path_data.py). Geometry: plate 508 x 203.2 mm, hole and ring centres
+% (152.4; 69.85 / 120.65 / 171.45), R_hole = 6.35 mm, R_ring = 19.05 mm, supports (25.4; 0) and (482.6; 0),
+% load (254; 203.2).
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\newcommand{\ringat}[1]{%
+  \filldraw[fill=matPassive,draw=geomGrey,line width=.5pt] (axis cs:152.4,#1) circle[radius=19.05];
+  \filldraw[fill=white,draw=black!70,line width=.5pt] (axis cs:152.4,#1) circle[radius=6.35];}
+\newcommand{\rings}{\ringat{69.85}\ringat{120.65}\ringat{171.45}}
+\begin{document}
+\makebox[157.70mm][c]{%
+\begin{tikzpicture}
+% ---------------- (a) the whole plate, 516 x 246 mm window, 145 mm wide
+\begin{axis}[fa,name=top,scale only axis,width=145mm,height=69.128mm,
+  xmin=-4,xmax=512,ymin=-14,ymax=232,grid=none,
+  xtick={0,100,200,300,400,500},ytick={0,50,100,150,200},
+  xlabel={$x$, мм},ylabel={$y$, мм},table/col sep=comma]
+\fill[black!2] (axis cs:0,0) rectangle (axis cs:508,203.2);
+\draw[geomGrey,line width=.7pt] (axis cs:0,0) rectangle (axis cs:508,203.2);
+\rings
+\node[font=\small] at (axis cs:182,69.85) {1};\node[font=\small] at (axis cs:182,120.65) {2};\node[font=\small] at (axis cs:182,171.45) {3};
+\filldraw[fill=black!45,draw=black,line width=.5pt] (axis cs:25.4,0)--(axis cs:19.9,-11)--(axis cs:30.9,-11)--cycle;
+\filldraw[fill=black!45,draw=black,line width=.5pt] (axis cs:482.6,0)--(axis cs:477.1,-11)--(axis cs:488.1,-11)--cycle;
+\draw[-{Stealth[length=2.6mm]},line width=.9pt] (axis cs:254,229)--(axis cs:254,204.5);
+\node[anchor=west,font=\normalsize] at (axis cs:258,222) {$P$};
+\addplot[archHnm] table[x=x,y=y] {../data/path_poly_H.csv};
+\addplot[archStiffThirteennm] table[x=x,y=y] {../data/path_poly_stiff13.csv};
+\addplot[archSoftTwonm] table[x=x,y=y] {../data/path_poly_soft2.csv};
+\addplot[archSoftOnenm] table[x=x,y=y] {../data/path_poly_soft1.csv};
+\draw[black,line width=.5pt] (axis cs:92,18) rectangle (axis cs:172,90);
+\panel{(а)}
+\end{axis}
+% ---------------- (b) enlarged view near ring 1, 80 x 72 mm window, 86 mm wide
+\begin{axis}[fa,at={(top.below south west)},anchor=north west,yshift=-6mm,xshift=0mm,
+  scale only axis,width=86mm,height=77.4mm,
+  xmin=92,xmax=172,ymin=18,ymax=90,
+  xtick={100,120,140,160},ytick={20,40,60,80},
+  xlabel={$x$, мм},ylabel={$y$, мм},table/col sep=comma,
+  legend style={at={(1.06,0.5)},anchor=west,font=\normalsize},legend cell align=left]
+\ringat{69.85}
+\node[font=\small] at (axis cs:152.4,69.85) {1};
+\addplot[archH,mark indices={2,...,13}] table[x=x,y=y] {../data/path_poly_H.csv};\addlegendentry{H}
+\addplot[archStiffThirteen,mark indices={2,...,13}] table[x=x,y=y] {../data/path_poly_stiff13.csv};\addlegendentry{stiff13}
+\addplot[archSoftTwo,mark indices={2,...,13}] table[x=x,y=y] {../data/path_poly_soft2.csv};\addlegendentry{soft2}
+\addplot[archSoftOne,mark indices={2,...,13}] table[x=x,y=y] {../data/path_poly_soft1.csv};\addlegendentry{soft1}
+\panel{(б)}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

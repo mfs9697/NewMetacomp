@@ -1,0 +1,47 @@
+% Figure 9: directions of the smaller principal stress sigma_2 and sigma_2 field lines in the homogeneous plate,
+% state S2. Data (fa02b_matlab_data.m -> data/): the field is the one RECONSTRUCTED by g1_field_analysis.m of
+% PR #72 from the SAVED displacements of the homogeneous S2 solution (no solve); the reproduced
+% G1_FIELD_EVIDENCE.json is byte-identical to the committed one (SHA-256 24dd4663...). Glyph selection and
+% half-length 3 mm exactly as in g1_figures.m (G1-1): compression-dominated where sigma_2 < 0 and
+% |sigma_2| > |sigma_1| (1042 glyphs, black), otherwise (526 glyphs, grey);
+% data/g1_glyph_compression.csv, data/g1_glyph_tension.csv; field lines data/g1_trajectories.csv (6 branches,
+% seeds on the support-load line at 70, 150 and 230 mm from the support); crack S2 data/g1_crack.csv.
+% Line from the support (25.4; 0) to the load point (254; 203.2). Plate window and scale as in figure 12 (a).
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\definecolor{trajBlue}{rgb}{0.05,0.30,0.70}
+\newcommand{\ringat}[3]{% centre y, label, label x (placed clear of the field lines)
+  \draw[black!80,line width=.5pt] (axis cs:152.4,#1) circle[radius=19.05];
+  \filldraw[fill=white,draw=black,line width=.55pt] (axis cs:152.4,#1) circle[radius=6.35];
+  \node[font=\small,fill=white,inner sep=.6pt] at (axis cs:#3,#1+13.5) {#2};}
+\begin{document}
+\makebox[156.04mm][c]{%
+\begin{tikzpicture}
+\begin{axis}[fa,name=ax,scale only axis,width=142mm,height=67.698mm,
+  xmin=-4,xmax=512,ymin=-14,ymax=232,grid=none,
+  xtick={0,50,...,500},ytick={0,50,100,150,200},
+  xlabel={$x$, мм},ylabel={$y$, мм},table/col sep=comma,unbounded coords=jump]
+\draw[black,line width=.7pt] (axis cs:0,0) rectangle (axis cs:508,203.2);
+\addplot[black!42,line width=.45pt,no marks] table[x=x,y=y] {../data/g1_glyph_tension.csv};
+\addplot[black,line width=.7pt,no marks] table[x=x,y=y] {../data/g1_glyph_compression.csv};
+\ringat{69.85}{1}{178.5}\ringat{120.65}{2}{126.3}\ringat{171.45}{3}{126.3}
+\draw[black,dashed,line width=.9pt] (axis cs:25.4,0)--(axis cs:254,203.2);
+\addplot[trajBlue,line width=1.2pt,no marks] table[x=x,y=y] {../data/g1_trajectories.csv};
+\addplot[black,line width=1.7pt,no marks] table[x=x,y=y] {../data/g1_crack.csv};
+\filldraw[fill=black,draw=black,line width=.5pt] (axis cs:25.4,0)--(axis cs:19.9,-11)--(axis cs:30.9,-11)--cycle;
+\filldraw[fill=white,draw=black,line width=.6pt] (axis cs:482.6,0)--(axis cs:477.1,-11)--(axis cs:488.1,-11)--cycle;
+\draw[-{Stealth[length=2.6mm]},line width=.9pt] (axis cs:254,229)--(axis cs:254,204.5);
+\node[anchor=west,font=\normalsize] at (axis cs:258,222) {$P$};
+\end{axis}
+\node[anchor=north,font=\small,inner sep=0pt] at ($(ax.south)+(0,-11.5mm)$) {%
+ \renewcommand{\arraystretch}{1.25}%
+ \begin{tabular}{@{}l@{\hspace{8mm}}l@{}}
+  \tikz\draw[black,line width=.7pt] (0,.6ex)--(6mm,.6ex);\ напрямок $\sigma_2$, переважає стиск &
+  \tikz\draw[trajBlue,line width=1.2pt] (0,.6ex)--(6mm,.6ex);\ лінії поля $\sigma_2$ від прямої опора--сила\\
+  \tikz\draw[black!42,line width=.45pt] (0,.6ex)--(6mm,.6ex);\ напрямок $\sigma_2$, переважає розтяг &
+  \phantom{\tikz\draw (0,0)--(6mm,0);}\ (70, 150 і 230~мм від опори)\\
+  \tikz\draw[black,dashed,line width=.9pt] (0,.6ex)--(6mm,.6ex);\ пряма опора--сила &
+  $\sigma_2$ --- менше головне напруження
+ \end{tabular}};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,67 @@
+% XeLaTeX, UTF-8.
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{ukrainian}
+\setotherlanguage{english}
+% Typography of the Ukrainian CrackFromHole article, exact font files.
+\setmainfont{STIXTwoText-Regular.otf}[
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\newfontfamily\cyrillicfont{STIXTwoText-Regular.otf}[
+  Script=Cyrillic,
+  Ligatures=TeX,
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\usepackage{amsmath}
+\numberwithin{equation}{section}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}[Scale=1.0]
+\AtBeginDocument{\let\mathsf\symsf}
+\usepackage[a4paper,margin=22mm]{geometry}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{setspace}
+\setstretch{1.232}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{tikz}
+\usepackage{booktabs,array,tabularx}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\counterwithin{figure}{section}
+\counterwithin*{table}{section}
+% Section assigned to G2 in the consolidated report.
+\newcommand{\ConsolidatedReportSection}{1}
+\renewcommand{\theequation}{\ConsolidatedReportSection.\thesection.\arabic{equation}}
+\renewcommand{\thefigure}{\ConsolidatedReportSection.\thesection.\arabic{figure}}
+\renewcommand{\thetable}{\ConsolidatedReportSection.\thesection.\arabic{table}}
+\DeclareCaptionLabelSeparator{emdash}{\space\textemdash\space}
+\captionsetup[figure]{name=Рисунок,labelsep=emdash}
+\captionsetup[table]{name=Таблиця,labelsep=emdash}
+% Standard article section styling, as in the Ukrainian CrackFromHole article.
+\usepackage[section]{placeins}
+\usepackage{enumitem}
+\setlist{itemsep=0.25\baselineskip,topsep=0.4\baselineskip}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\textfloatsep}{14pt}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\bottomfraction}{.82}
+\renewcommand{\textfraction}{.12}
+\renewcommand{\floatpagefraction}{.72}
+\setcounter{tocdepth}{1}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\l@section}{\addvspace{1.0em \@plus\p@}}{\addvspace{.45em \@plus\p@}}{}{}
+\makeatother
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\raggedbottom
+\usepackage[backend=biber,style=numeric,sorting=none,autolang=hyphen,giveninits=true,maxbibnames=12,isbn=false]{biblatex}
+\addbibresource{references.bib}
+\AtBeginBibliography{\raggedright}
+\usepackage[unicode,hidelinks]{hyperref}
+\newfontfamily\cyrillicfonttt{Libertinus Mono}[Script=Cyrillic]

@@ -1,0 +1,42 @@
+% Figure 6: energy contrasts on the four fixed S4 geometries at the local refinement levels m = 0, 3, 6, 9 and the
+% change of the dimensionless contrast relative to m = 0 (A1_ANALYSIS.json at PR #72; g2_a1_report_figures.m, F5).
+% Data: data/a1_fg_bars.csv (per cent), data/a1_fg_change.csv (10^-6, dimensionless), fa02b_json_data.py.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\definecolor{lvA}{gray}{0.15}\definecolor{lvB}{gray}{0.40}\definecolor{lvC}{gray}{0.65}\definecolor{lvD}{gray}{0.90}
+\newcommand{\lev}[3]{\addplot[ybar,bar width=3.0mm,bar shift=#1,fill=#3,draw=black,line width=.45pt] table[x=x,y=#2] {../data/a1_fg_bars.csv};}
+\begin{document}
+\makebox[156.04mm][c]{%
+\begin{tikzpicture}
+\begin{axis}[fa,name=pa,scale only axis,width=56mm,height=58mm,
+  xmin=0.45,xmax=3.55,xtick={1,2,3},xticklabels={stiff13,soft2,soft1},xticklabel style={font=\normalsize},
+  xmajorgrids=false,ylabel={$F_G$, \%},ymin=-9,ymax=9,ytick={-8,-6,...,8},
+  legend style={at={(0.03,0.97)},anchor=north west,fill=white},legend columns=2,
+  legend image code/.code={\draw[#1,line width=.45pt] (0cm,-0.11cm) rectangle (0.32cm,0.13cm);},
+  table/col sep=comma]
+\draw[black,line width=.55pt] (axis cs:0.45,0)--(axis cs:3.55,0);
+\lev{-4.65mm}{FG_m0}{lvA}\addlegendentry{$m=0$}
+\lev{-1.55mm}{FG_m3}{lvB}\addlegendentry{$m=3$}
+\lev{1.55mm}{FG_m6}{lvC}\addlegendentry{$m=6$}
+\lev{4.65mm}{FG_m9}{lvD}\addlegendentry{$m=9$}
+\panel{(а)}
+\end{axis}
+\begin{axis}[fa,name=pb,at={(pa.south east)},anchor=south west,xshift=24mm,
+  scale only axis,width=60mm,height=58mm,
+  xmode=log,x dir=reverse,xmin=0.0080,xmax=0.052,
+  xtick={0.01,0.015,0.02,0.03,0.04},xticklabels={0{,}01,0{,}015,0{,}02,0{,}03,0{,}04},
+  log ticks with fixed point,minor xtick={},
+  xlabel={Перший радіальний крок $h_1$, мм},
+  ylabel={$\bigl[F_G(m)-F_G(0)\bigr]\cdot10^{6}$},ymin=-6.5,ymax=7,ytick={-6,-4,...,6},
+  legend style={at={(0.03,0.97)},anchor=north west,fill=white},
+  table/col sep=comma]
+\draw[black!60,line width=.5pt] (axis cs:0.0080,0)--(axis cs:0.052,0);
+\addplot[archStiffThirteen] table[x=h1,y=stiff13] {../data/a1_fg_change.csv};\addlegendentry{stiff13}
+\addplot[archSoftTwo] table[x=h1,y=soft2] {../data/a1_fg_change.csv};\addlegendentry{soft2}
+\addplot[archSoftOne] table[x=h1,y=soft1] {../data/a1_fg_change.csv};\addlegendentry{soft1}
+\node[font=\small] at (axis cs:0.041667,-5.7) {$m=0$};\node[font=\small] at (axis cs:0.025774,-5.7) {$m=3$};
+\node[font=\small] at (axis cs:0.015943,-5.7) {$m=6$};\node[font=\small] at (axis cs:0.009862,-5.7) {$m=9$};
+\panel{(б)}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

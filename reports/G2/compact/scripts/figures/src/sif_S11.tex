@@ -1,0 +1,34 @@
+% Figure 14: signed K_I and K_II along the four trajectories, S0-S11 (data/path_<case>.csv from fa02b_path_data.py).
+% Separate vertical scales are kept so that the mode-II differences remain visible.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\begin{document}
+\makebox[157.70mm][c]{%
+\begin{tikzpicture}
+\begin{groupplot}[fa,
+  group style={group size=1 by 2,vertical sep=10mm,xlabels at=edge bottom,xticklabels at=edge bottom},
+  scale only axis,width=128mm,height=40mm,
+  xmin=23.4,xmax=71.4,xtick={25.4,29.4,33.4,37.4,41.4,45.4,49.4,53.4,57.4,61.4,65.4,69.4},
+  xticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed,/pgf/number format/fixed zerofill},
+  xlabel={Довжина тріщини $s$, мм},
+  table/col sep=comma]
+\nextgroupplot[ylabel={$K_{\mathrm{I}}$, $10^{-3}$ МПа$\sqrt{\text{мм}}$},
+  ymin=4.6,ymax=12.2,ytick={5,6,...,12},
+  legend columns=4,legend style={at={(0.5,1.03)},anchor=south}]
+\addplot[archH] table[x=s,y=KI3] {../data/path_H.csv};\addlegendentry{H}
+\addplot[archStiffThirteen] table[x=s,y=KI3] {../data/path_stiff13.csv};\addlegendentry{stiff13}
+\addplot[archSoftTwo] table[x=s,y=KI3] {../data/path_soft2.csv};\addlegendentry{soft2}
+\addplot[archSoftOne] table[x=s,y=KI3] {../data/path_soft1.csv};\addlegendentry{soft1}
+\panel{(а)}
+\nextgroupplot[ylabel={$K_{\mathrm{II}}$, $10^{-3}$ МПа$\sqrt{\text{мм}}$},
+  ymin=-0.05,ymax=0.7,ytick={0,0.2,0.4,0.6},
+  yticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed}]
+\draw[black!60,line width=.5pt] (axis cs:23.4,0)--(axis cs:71.4,0);
+\addplot[archH] table[x=s,y=KII3] {../data/path_H.csv};
+\addplot[archStiffThirteen] table[x=s,y=KII3] {../data/path_stiff13.csv};
+\addplot[archSoftTwo] table[x=s,y=KII3] {../data/path_soft2.csv};
+\addplot[archSoftOne] table[x=s,y=KII3] {../data/path_soft1.csv};
+\panel{(б)}
+\end{groupplot}
+\end{tikzpicture}}
+\end{document}

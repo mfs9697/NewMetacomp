@@ -1,0 +1,45 @@
+% Figure 4: regular crack-tip core, collar and exterior mesh; entry of the two crack banks into the collar.
+% The mesh was never saved (generated inside lp2a2_figures.m), so it is NOT regenerated: the original vector line
+% art is used unchanged (data/LP2A2_4_komir_lineart.pdf = the original PDF without its text objects, every vector
+% path identical; fa02b_komir_lineart.py). Only the lettering is new: STIX Two, decimal commas, no internal
+% identifiers. Tick labels sit at the original tick positions, calibrated from the original tick-label centres:
+%   (a) x_pt = 32.035 + 16.4 (x - 108),   y_pt = 194.515 - 16.4 (y - 54)     [16.4 pt per mm in x and y]
+%   (b) x_pt = 274.36 + 164 (x - 111.4),  y_pt = 201.215 - 164 (y - 55.8)    [164 pt per mm in x and y]
+% in the 468 x 227 pt page of the original (y downwards). The panels keep their magnification and equal scaling;
+% panel (b) is only moved sideways to give its tick labels room.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\newcommand{\kscale}{0.8354}      % 196.8 pt original frame -> 58 mm
+\newcommand{\img}{\includegraphics[scale=\kscale]{../data/LP2A2_4_komir_lineart.pdf}}
+% original page point {x}{y} (pt, y downwards, page height 227 pt) -> picture point
+\newcommand{\Pt}[2]{({\kscale*(#1)*1pt},{\kscale*(227-(#2))*1pt})}
+\begin{document}
+\makebox[156.04mm][c]{%
+\begin{tikzpicture}
+% ---------------- panel (a)
+\begin{scope}
+ \clip \Pt{19.1}{205.3} rectangle \Pt{216.9}{7.5};
+ \node[anchor=south west,inner sep=0pt] at (0,0) {\img};
+\end{scope}
+\foreach \v in {108,110,...,118}{\node[anchor=north,font=\small,inner sep=0pt,yshift=-1.4mm] at \Pt{32.035+16.4*(\v-108)}{204.78} {$\v$};}
+\foreach \v in {54,56,...,64}{\node[anchor=east,font=\small,inner sep=0pt,xshift=-1.3mm] at \Pt{19.61}{194.515-16.4*(\v-54)} {$\v$};}
+\node[anchor=north,font=\normalsize,yshift=-5.6mm] at \Pt{118.01}{204.78} {$x$, мм};
+\node[anchor=south,font=\normalsize,rotate=90] at \Pt{19.61-6.4*2.845276/\kscale}{106.38} {$y$, мм};
+\node[anchor=south west,align=left,font=\normalsize,inner sep=0pt,yshift=1.6mm] at \Pt{19.61}{7.98}
+ {(а) ядро $r\le3{,}0$~мм (сіре),\\ комір до $r=3{,}3$~мм (блакитний),\\ зовнішня сітка};
+% ---------------- panel (b), moved right so that the frames are 20 mm apart
+\pgfmathsetlengthmacro{\dxb}{\kscale*(216.41-250.61)*1pt+20mm}%
+\begin{scope}[xshift=\dxb]
+ \begin{scope}
+  \clip \Pt{250.1}{205.3} rectangle \Pt{447.9}{7.5};
+  \node[anchor=south west,inner sep=0pt] at (0,0) {\img};
+ \end{scope}
+ \foreach \v/\lab in {111.4/{111{,}4},111.8/{111{,}8},112.2/{112{,}2}}{\node[anchor=north,font=\small,inner sep=0pt,yshift=-1.4mm] at \Pt{274.36+164*(\v-111.4)}{204.78} {$\lab$};}
+ \foreach \v/\lab in {55.8/{55{,}8},56.0/{56{,}0},56.2/{56{,}2},56.4/{56{,}4},56.6/{56{,}6},56.8/{56{,}8}}{\node[anchor=east,font=\small,inner sep=0pt,xshift=-1.3mm] at \Pt{250.61}{201.215-164*(\v-55.8)} {$\lab$};}
+ \node[anchor=north,font=\normalsize,yshift=-5.6mm] at \Pt{349.01}{204.78} {$x$, мм};
+ \node[anchor=south,font=\normalsize,rotate=90] at \Pt{250.61-8.6*2.845276/\kscale}{106.38} {$y$, мм};
+ \node[anchor=south west,align=left,font=\normalsize,inner sep=0pt,yshift=1.6mm] at \Pt{250.61}{7.98}
+  {(б) вхід берегів у комір: обидва\\ береги закінчуються на ободі\\ коміра ($r=3{,}3$~мм)};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

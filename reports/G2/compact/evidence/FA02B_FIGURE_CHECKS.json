@@ -1,0 +1,315 @@
+{
+ "schema": "NewMetacomp.G2.FA02B.FigureChecks.v1",
+ "matlabTables": {
+  "fig5": [
+   {
+    "m": 0,
+    "edgesInfo": 893,
+    "edgesTable": 893,
+    "T3": 29063,
+    "h1_mm": 0.04166666666665719,
+    "h1_label": "0,04167"
+   },
+   {
+    "m": 3,
+    "edgesInfo": 1914,
+    "edgesTable": 1914,
+    "T3": 29837,
+    "h1_mm": 0.025773614030007864,
+    "h1_label": "0,02577"
+   },
+   {
+    "m": 6,
+    "edgesInfo": 3081,
+    "edgesTable": 3081,
+    "T3": 30611,
+    "h1_mm": 0.015942700324032225,
+    "h1_label": "0,01594"
+   },
+   {
+    "m": 9,
+    "edgesInfo": 4248,
+    "edgesTable": 4248,
+    "T3": 31385,
+    "h1_mm": 0.009861624113946973,
+    "h1_label": "0,00986"
+   }
+  ],
+  "fig9": {
+   "compressionSegments": 1042,
+   "tensionSegments": 526,
+   "trajectoryBranches": 6,
+   "info": {
+    "glyphs": 1568,
+    "compressionDominated": 1042,
+    "tensionDominated": 526,
+    "trajectories": 6,
+    "halfLength_mm": 3
+   },
+   "reproducedEvidenceSHA256": "24dd4663b625ea72b8a635ca1a4bbf85074e6830f693c44e33a210db1f62249e",
+   "committedEvidence": "923ef406:docs/research/G2_G1_evidence/G1_FIELD_EVIDENCE.json",
+   "reproducedEvidenceByteIdentical": true,
+   "note": "g1_field_analysis.m of PR #72 re-run by fa02b_matlab_data.m on the saved displacements; its G1_FIELD_EVIDENCE.json is byte-identical to the committed file (7216 numbers, 0 differences)"
+  }
+ },
+ "typography": {
+  "F02_geometriia_zadachi.pdf": {
+   "fonts": [
+    "AABSSV+STIXTwoText-Regular-Identity-H",
+    "GGMKJY+STIXTwoMath-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 7.97,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 7.97,
+   "minMathFontSize_pt": 7.97,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 157.7,
+   "height_mm": 83.89,
+   "spansBelow10p9pt": [
+    "o",
+    "к",
+    "𝑥",
+    "𝑦"
+   ]
+  },
+  "F03_zony_bilia_vershyny.pdf": {
+   "fonts": [
+    "MLJHUR+STIXTwoText-Regular-Identity-H",
+    "SSEYKK+STIXTwoMath-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 8.37,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 8.37,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 144.42,
+   "height_mm": 93.29,
+   "spansBelow10p9pt": [
+    "𝑛",
+    "𝑡"
+   ]
+  },
+  "LP2A2_4_komir_UA.pdf": {
+   "fonts": [
+    "CINDPS+STIXTwoMath-Regular-Identity-H",
+    "TYJTHN+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 10.91,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 11.96,
+   "minMathFontSize_pt": 10.91,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 156.04,
+   "height_mm": 84.71,
+   "spansBelow10p9pt": []
+  },
+  "A1_tip_mesh_levels_compact_UA.pdf": {
+   "fonts": [
+    "AQBNNS+STIXTwoMath-Regular-Identity-H",
+    "STQIQI+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 8.37,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 11.96,
+   "minMathFontSize_pt": 8.37,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 156.04,
+   "height_mm": 164.35,
+   "spansBelow10p9pt": [
+    "1",
+    "𝑛",
+    "𝑡"
+   ]
+  },
+  "A1_F5_FG_robustness_UA.pdf": {
+   "fonts": [
+    "CXREKO+STIXTwoMath-Regular-Identity-H",
+    "YVAVYC+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 8.37,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 8.37,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 156.04,
+   "height_mm": 75.79,
+   "spansBelow10p9pt": [
+    "1",
+    "6",
+    "𝐺"
+   ]
+  },
+  "F06_1_vnesky_kilets.pdf": {
+   "fonts": [
+    "DOEFIS+STIXTwoText-Regular-Identity-H",
+    "VBKBFS+STIXTwoMath-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 8.37,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 8.37,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 156.04,
+   "height_mm": 86.66,
+   "spansBelow10p9pt": [
+    "𝐺",
+    "𝜃"
+   ]
+  },
+  "G1_1_napriamy_stysku_UA.pdf": {
+   "fonts": [
+    "AUPKYG+STIXTwoMath-Regular-Identity-H",
+    "SZBBPW+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 7.97,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 7.97,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 156.04,
+   "height_mm": 97.29,
+   "spansBelow10p9pt": [
+    "2"
+   ]
+  },
+  "G1_5_energii_kilets_UA.pdf": {
+   "fonts": [
+    "DSEREU+STIXTwoText-Italic-Identity-H",
+    "KJSEFT+STIXTwoText-Regular-Identity-H",
+    "RLUCQO+STIXTwoMath-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 7.97,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 7.97,
+   "minMathFontSize_pt": 7.97,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 156.04,
+   "height_mm": 112.99,
+   "spansBelow10p9pt": [
+    "(1)",
+    "1",
+    "2",
+    "3",
+    "H",
+    "𝐺",
+    "𝑘",
+    "𝑠"
+   ]
+  },
+  "F07_1_rozklad_S4.pdf": {
+   "fonts": [
+    "FJAKOT+STIXTwoMath-Regular-Identity-H",
+    "QZIJKF+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 8.37,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 8.37,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 156.04,
+   "height_mm": 84.62,
+   "spansBelow10p9pt": [
+    "𝐺",
+    "𝜃"
+   ]
+  },
+  "paths_S11.pdf": {
+   "fonts": [
+    "QBSQYK+STIXTwoMath-Regular-Identity-H",
+    "TJMQLK+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 10.91,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 10.91,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 157.7,
+   "height_mm": 179.4,
+   "spansBelow10p9pt": []
+  },
+  "energy_S11.pdf": {
+   "fonts": [
+    "DOZERO+STIXTwoText-Regular-Identity-H",
+    "VQKRLM+STIXTwoMath-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 8.37,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 8.37,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 144.42,
+   "height_mm": 59.28,
+   "spansBelow10p9pt": [
+    "−8"
+   ]
+  },
+  "LP2B1S11_F_G_ua.pdf": {
+   "fonts": [
+    "FYCKCF+STIXTwoText-Regular-Identity-H",
+    "KRBSTE+STIXTwoMath-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 7.97,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 7.97,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 144.42,
+   "height_mm": 107.65,
+   "spansBelow10p9pt": [
+    "1",
+    "2",
+    "3",
+    "𝐺"
+   ]
+  },
+  "sif_S11.pdf": {
+   "fonts": [
+    "CETNYT+STIXTwoMath-Regular-Identity-H",
+    "QUJSOL+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 8.37,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 8.37,
+   "minMathFontSize_pt": 8.37,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 157.7,
+   "height_mm": 109.28,
+   "spansBelow10p9pt": [
+    "I",
+    "II",
+    "−3"
+   ]
+  },
+  "offset_mts_S11.pdf": {
+   "fonts": [
+    "BTBAFX+STIXTwoMath-Regular-Identity-H",
+    "ERFKBV+STIXTwoText-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 10.91,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 10.91,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 157.7,
+   "height_mm": 109.28,
+   "spansBelow10p9pt": []
+  },
+  "distances_S11.pdf": {
+   "fonts": [
+    "FEZKXU+STIXTwoText-Regular-Identity-H",
+    "SGHXUE+STIXTwoMath-Regular-Identity-H"
+   ],
+   "minTextSize_pt": 10.91,
+   "maxTextSize_pt": 11.96,
+   "minTextFontSize_pt": 10.91,
+   "minMathFontSize_pt": 10.91,
+   "note": "sizes below 10.95 pt are math sub- and superscripts (script size of 12 pt and 10.95 pt text)",
+   "width_mm": 157.7,
+   "height_mm": 109.27,
+   "spansBelow10p9pt": []
+  }
+ },
+ "jsonDataCheck": "scripts/figures/data/JSON_DATA_CHECK.json",
+ "pathDataCheck": "scripts/figures/data/PATH_DATA_CHECK.json",
+ "komirLineArtCheck": "scripts/figures/data/KOMIR_LINEART_CHECK.json"
+}

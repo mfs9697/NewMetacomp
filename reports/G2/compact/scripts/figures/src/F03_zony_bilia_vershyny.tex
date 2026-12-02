@@ -1,0 +1,63 @@
+% Figure 3: near-tip zones in the local tip basis, true scale (constants of the near-tip protocol, as in
+% g2_prelim_figures_b.m F03, PR #72): auxiliary guide region r = 15 mm, protected core r <= 3.0 mm, collar
+% 3.0-3.3 mm, main q-integration annulus 0.4-2.6 mm, COD window 0.1-1.5 mm behind the tip, inner regular disc
+% r = 0.833 mm, first element ring 0.0417 mm. Lettering in STIX Two.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\definecolor{zBlue}{rgb}{0.05,0.30,0.70}\definecolor{zDark}{gray}{0.25}\definecolor{zOrange}{rgb}{0.80,0.50,0.05}
+\definecolor{zQ}{rgb}{1,0.84,0.50}\definecolor{zGuide}{rgb}{0.965,0.975,1}\definecolor{zCore}{gray}{0.93}\definecolor{zCollar}{gray}{0.62}
+\begin{document}
+\makebox[144.42mm][c]{%
+\begin{tikzpicture}
+% ---------------- (a) +-18 mm
+\begin{axis}[fa,name=pa,scale only axis,width=50mm,height=50mm,grid=none,
+  xmin=-18,xmax=18,ymin=-18,ymax=18,xtick={-15,-10,...,15},ytick={-15,-10,...,15},
+  xlabel={$x_t$, мм},ylabel={$x_n$, мм}]
+\filldraw[fill=zGuide,draw=matSoftLine,dashed,line width=.8pt] (axis cs:0,0) circle[radius=15];
+\filldraw[fill=zCollar,draw=zDark,line width=.5pt] (axis cs:0,0) circle[radius=3.3];
+\filldraw[fill=zCore,draw=zDark,line width=.5pt] (axis cs:0,0) circle[radius=3.0];
+\draw[black,line width=1.4pt] (axis cs:-18,0)--(axis cs:0,0);
+\fill (axis cs:0,0) circle[radius=0.35];
+\draw[zBlue,dashed,line width=.7pt] (axis cs:-3.6,-3.6) rectangle (axis cs:3.6,3.6);
+\node[font=\small,text=zBlue,anchor=west] at (axis cs:3.8,3.6) {(б)};
+\node[font=\small,anchor=south,align=center] at (axis cs:-10.2,0.5) {тріщина\\ S0};
+\draw[zDark,line width=.45pt] (axis cs:2.33,-2.33)--(axis cs:4.6,-8.2);
+\node[font=\small,align=left,anchor=north west,inner sep=1pt] at (axis cs:3.6,-8.0) {комір,\\ $r=3{,}3$~мм};
+\node[font=\small,anchor=south,fill=zGuide,inner sep=1pt] at (axis cs:0,10.6) {напрямна область};
+\panel{(а) окіл вершини $\pm18$~мм}
+\end{axis}
+% ---------------- (b) +-3.6 mm
+\begin{axis}[fa,name=pb,at={(pa.south east)},anchor=south west,xshift=19mm,
+  scale only axis,width=50mm,height=50mm,grid=none,
+  xmin=-3.6,xmax=3.6,ymin=-3.6,ymax=3.6,xtick={-3,...,3},ytick={-3,...,3},
+  xlabel={$x_t$, мм},ylabel={$x_n$, мм}]
+\fill[zCore] (axis cs:0,0) circle[radius=3.0];
+\filldraw[fill=zCollar,draw=zDark,line width=.5pt,even odd rule] (axis cs:0,0) circle[radius=3.3] (axis cs:0,0) circle[radius=3.0];
+\filldraw[fill=zQ,draw=zOrange,line width=.6pt,even odd rule] (axis cs:0,0) circle[radius=2.6] (axis cs:0,0) circle[radius=0.4];
+\draw[black,densely dotted,line width=.9pt] (axis cs:0,0) circle[radius=0.833];
+\draw[black,line width=1.4pt] (axis cs:-3.6,0)--(axis cs:0,0);
+\draw[zBlue,line width=3.6pt] (axis cs:-1.5,0)--(axis cs:-0.1,0);
+\draw[zBlue,line width=.7pt] (axis cs:-1.5,-0.18)--(axis cs:-1.5,0.18) (axis cs:-0.1,-0.18)--(axis cs:-0.1,0.18);
+\fill (axis cs:0,0) circle[radius=0.07];
+\draw[-{Stealth[length=2.2mm]},line width=.9pt] (axis cs:0,0)--(axis cs:1.25,0);
+\draw[-{Stealth[length=2.2mm]},line width=.9pt] (axis cs:0,0)--(axis cs:0,1.25);
+\node[font=\normalsize,anchor=west] at (axis cs:1.3,0) {$\symbfit{t}$};
+\node[font=\normalsize,anchor=south] at (axis cs:0,1.3) {$\symbfit{n}$};
+\draw[zDark,line width=.45pt] (axis cs:0,-0.1)--(axis cs:0,-1.0);
+\node[font=\small,anchor=north,fill=zQ,inner sep=1pt] at (axis cs:0,-1.0) {вершина};
+\panel{(б) збільшено: $\pm3{,}6$~мм}
+\end{axis}
+% ---------------- key
+\node[anchor=north,font=\small,inner sep=0pt] at ($(pa.south west)!0.5!(pb.south east)+(0,-15mm)$) {%
+ \renewcommand{\arraystretch}{1.2}%
+ \begin{tabular}{@{}l@{\hspace{6mm}}l@{}}
+  \tikz\filldraw[fill=zCore,draw=zDark,line width=.5pt] (0,0) rectangle (4mm,2.4mm);\ ядро: $r\le3{,}0$~мм &
+  \tikz\draw[zBlue,line width=3.6pt] (0,1.2mm)--(4mm,1.2mm);\ вікно COD: 0,1--1,5~мм за вершиною\\
+  \tikz\filldraw[fill=zCollar,draw=zDark,line width=.5pt] (0,0) rectangle (4mm,2.4mm);\ комір: $3{,}0<r\le3{,}3$~мм &
+  \tikz\draw[black,densely dotted,line width=.9pt] (0,1.2mm)--(4mm,1.2mm);\ регулярний диск: $r=0{,}833$~мм\\
+  \tikz\filldraw[fill=zQ,draw=zOrange,line width=.6pt] (0,0) rectangle (4mm,2.4mm);\ область $q$: $0{,}4\le r\le2{,}6$~мм &
+  \tikz\filldraw[fill=zGuide,draw=matSoftLine,dashed,line width=.8pt] (0,0) rectangle (4mm,2.4mm);\ напрямна область: $r=15$~мм\\
+  \multicolumn{2}{@{}l}{Схема в масштабі; перше кільце елементів біля вершини --- 0,0417~мм.}
+ \end{tabular}};
+\end{tikzpicture}}
+\end{document}

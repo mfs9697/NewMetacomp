@@ -1,0 +1,35 @@
+% Figure 13 (b, c): relative energy contrast F_G = (G - G_H)/G_H, % (S0-S11), and its change per 4-mm increment
+% in percentage points, plotted at the midpoint of each increment (11 transitions per architecture).
+% Replaces the MATLAB export of the S11 campaign (s11_figures.m); the accepted soft1 S11 state is an ordinary
+% point of the soft1 series. Data: data/path_<case>.csv and data/path_increments_<case>.csv.
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\begin{document}
+\makebox[144.42mm][c]{%
+\begin{tikzpicture}
+\begin{groupplot}[fa,
+  group style={group size=1 by 2,vertical sep=10mm,xlabels at=edge bottom,xticklabels at=edge bottom},
+  scale only axis,width=116mm,
+  xmin=23.4,xmax=71.4,xtick={25.4,29.4,33.4,37.4,41.4,45.4,49.4,53.4,57.4,61.4,65.4,69.4},
+  xticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed,/pgf/number format/fixed zerofill},
+  xlabel={Довжина тріщини $s$, мм},ylabel style={align=center},
+  table/col sep=comma]
+\nextgroupplot[height=46mm,ylabel={$F_G$, \%},ymin=-23,ymax=18,ytick={-15,-10,-5,0,5,10,15},
+  legend columns=1,legend style={at={(0.015,0.03)},anchor=south west,fill=white,fill opacity=.9,text opacity=1}]
+\draw[black!60,line width=.5pt] (axis cs:23.4,0)--(axis cs:71.4,0);
+\addplot[archStiffThirteen] table[x=s,y=FG] {../data/path_stiff13.csv};\addlegendentry{stiff13 ($\lambda_1=\lambda_3=2$)}
+\addplot[archSoftTwo] table[x=s,y=FG] {../data/path_soft2.csv};\addlegendentry{soft2 ($\lambda_2=0{,}5$)}
+\addplot[archSoftOne] table[x=s,y=FG] {../data/path_soft1.csv};\addlegendentry{soft1 ($\lambda_1=0{,}5$)}
+\node[anchor=south east,font=\small,colSoftOne] at (axis cs:70.2,13.3) {$+12{,}543\,\%$};
+\node[anchor=north east,font=\small,colStiffThirteen] at (axis cs:70.2,-13.0) {$-12{,}236\,\%$};
+\panel{(б)}
+\nextgroupplot[height=34mm,ylabel={$\Delta F_G$ за крок,\\в.\,п.},ymin=-1.25,ymax=1.35,ytick={-1,-0.5,0,0.5,1},
+  yticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed}]
+\draw[black!60,line width=.5pt] (axis cs:23.4,0)--(axis cs:71.4,0);
+\addplot[archStiffThirteen] table[x=s_mid,y=dFG_pp] {../data/path_increments_stiff13.csv};
+\addplot[archSoftTwo] table[x=s_mid,y=dFG_pp] {../data/path_increments_soft2.csv};
+\addplot[archSoftOne] table[x=s_mid,y=dFG_pp] {../data/path_increments_soft1.csv};
+\panel{(в)}
+\end{groupplot}
+\end{tikzpicture}}
+\end{document}

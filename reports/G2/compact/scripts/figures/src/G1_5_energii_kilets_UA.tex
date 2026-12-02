@@ -1,0 +1,72 @@
+% Figure 10: first-order energy sensitivity (G1_FIELD_EVIDENCE.json at PR #72, the source of g1_figures.m, G1-5).
+% (a) relative change of the ring energies W_k^H and of the total energy W_H on the homogeneous own path S0-S4;
+% (b) first-order estimate F_G^(1) against the computed contrast F_G for all 21 related comparisons:
+%     12 single-ring cases on the fixed geometry S2 (main exterior mesh M4.B and the alternative exterior mesh R1)
+%     and 9 selected-architecture states on their own trajectories (S0: common geometry; S2, S4: with geometry).
+% Data: data/g1_*.csv (fa02b_json_data.py).
+\documentclass[12pt,border=0pt]{standalone}
+\input{../fa02b_style}
+\tikzset{mkS/.style={mark=triangle*,mark size=2.9pt,mark options={line width=.7pt}},
+  mkT/.style={mark=triangle*,mark size=2.9pt,mark options={rotate=180,line width=.7pt}},
+  mkO/.style={mark=diamond*,mark size=3.1pt,mark options={line width=.7pt}}}
+\begin{document}
+\makebox[156.04mm][c]{%
+\begin{tikzpicture}
+% ---------------- (a)
+\begin{axis}[fa,name=pa,scale only axis,width=60mm,height=60mm,
+  xmin=24.4,xmax=42.4,xtick={25.4,29.4,33.4,37.4,41.4},
+  xticklabel style={/pgf/number format/precision=1,/pgf/number format/fixed,/pgf/number format/fixed zerofill},
+  xlabel={Довжина тріщини $s$, мм},ylabel={Зміна енергії відносно S0, \%},
+  ymin=-24,ymax=37,ytick={-20,-10,...,30},
+  legend style={at={(0.02,0.98)},anchor=north west,fill=white,fill opacity=.9,text opacity=1},
+  table/col sep=comma]
+\draw[black!60,line width=.5pt] (axis cs:24.4,0)--(axis cs:42.4,0);
+\addplot[black,solid,line width=.9pt,mark=square*,mark size=1.8pt,mark options={fill=white}] table[x=s,y=W1] {../data/g1_ring_energy.csv};
+\addlegendentry{кільце 1, $\mathcal W_1^{\mathrm H}$}
+\addplot[black,dashed,line width=.9pt,mark=*,mark size=1.9pt,mark options={solid,fill=white}] table[x=s,y=W2] {../data/g1_ring_energy.csv};
+\addlegendentry{кільце 2, $\mathcal W_2^{\mathrm H}$}
+\addplot[black,densely dotted,line width=1.1pt,mark=diamond*,mark size=2.4pt,mark options={solid,fill=white}] table[x=s,y=W3] {../data/g1_ring_energy.csv};
+\addlegendentry{кільце 3, $\mathcal W_3^{\mathrm H}$}
+\addplot[black!50,solid,line width=1.8pt] table[x=s,y=Wtot] {../data/g1_ring_energy.csv};
+\addlegendentry{уся пластина, $\mathcal W_{\mathrm H}$}
+\panel{(а) однорідна пластина\\на власній траєкторії}
+\end{axis}
+% ---------------- (b)
+\begin{axis}[fa,name=pb,at={(pa.south east)},anchor=south west,xshift=19mm,
+  scale only axis,width=60mm,height=60mm,
+  xmin=-9,xmax=9,ymin=-9,ymax=9,xtick={-8,-4,0,4,8},ytick={-8,-4,0,4,8},
+  xlabel={Оцінка першого порядку $F_G^{(1)}$, \%},ylabel={Розрахований контраст $F_G$, \%},
+  table/col sep=comma]
+\draw[black!60,line width=.5pt] (axis cs:-9,0)--(axis cs:9,0) (axis cs:0,-9)--(axis cs:0,9);
+\draw[black,densely dotted,line width=.8pt] (axis cs:-9,-9)--(axis cs:9,9);
+\node[anchor=north west,font=\small,align=left] at (axis cs:-8.6,8.7)
+  {$F_G^{(1)}=\displaystyle\sum_k\eta_k\,
+   \frac{\partial_s\mathcal W_k^{\mathrm H}}{\partial_s\mathcal W_{\mathrm H}}$};
+\addplot[only marks,black,mark=*,mark size=2.6pt,mark options={fill=white,line width=.8pt}] table[x=x,y=y] {../data/g1_single_M4B_soft.csv};
+\addplot[only marks,black,mark=square*,mark size=2.2pt] table[x=x,y=y] {../data/g1_single_M4B_stiff.csv};
+\addplot[only marks,black,mark=+,mark size=4.2pt,mark options={line width=.8pt}] table[x=x,y=y] {../data/g1_single_R1_soft.csv};
+\addplot[only marks,black,mark=x,mark size=4.2pt,mark options={line width=.8pt}] table[x=x,y=y] {../data/g1_single_R1_stiff.csv};
+\addplot[only marks,colStiffThirteen,mkS] table[x=x,y=y] {../data/g1_arch_stiff13_S0.csv};
+\addplot[only marks,colSoftTwo,mkT] table[x=x,y=y] {../data/g1_arch_soft2_S0.csv};
+\addplot[only marks,colSoftOne,mkO] table[x=x,y=y] {../data/g1_arch_soft1_S0.csv};
+\addplot[only marks,colStiffThirteen,mkS,mark options={fill=white}] table[x=x,y=y] {../data/g1_arch_stiff13_S2S4.csv};
+\addplot[only marks,colSoftTwo,mkT,mark options={fill=white}] table[x=x,y=y] {../data/g1_arch_soft2_S2S4.csv};
+\addplot[only marks,colSoftOne,mkO,mark options={fill=white}] table[x=x,y=y] {../data/g1_arch_soft1_S2S4.csv};
+\node[anchor=south east,font=\small,align=right] at (axis cs:8.7,-8.7) {пунктир:\\$F_G=F_G^{(1)}$};
+\panel{(б) оцінка першого порядку\\і розрахунок}
+\end{axis}
+\node[anchor=north,font=\small,inner sep=0pt] at ($(pa.south west)!0.5!(pb.south east)+(0,-15mm)$) {%
+ \renewcommand{\arraystretch}{1.15}%
+ \begin{tabular}{@{}l@{\hspace{7mm}}l@{}}
+  \textit{окремі кільця, фіксована геометрія S2:} & \textit{архітектури на власних траєкторіях:}\\
+  \lmark{black,mark=*,mark size=2.6pt,mark options={fill=white,line width=.8pt}}\ $\lambda=0{,}5$, основна зовнішня сітка &
+  \lmark{colStiffThirteen,mkS}\,\lmark{colStiffThirteen,mkS,mark options={fill=white}}\ stiff13\\
+  \lmark{black,mark=+,mark size=3.2pt,mark options={line width=.8pt}}\ $\lambda=0{,}5$, альтернативна зовнішня сітка &
+  \lmark{colSoftTwo,mkT}\,\lmark{colSoftTwo,mkT,mark options={fill=white}}\ soft2\\
+  \lmark{black,mark=square*,mark size=2.2pt}\ $\lambda=2$, основна зовнішня сітка &
+  \lmark{colSoftOne,mkO}\,\lmark{colSoftOne,mkO,mark options={fill=white}}\ soft1\\
+  \lmark{black,mark=x,mark size=3.2pt,mark options={line width=.8pt}}\ $\lambda=2$, альтернативна зовнішня сітка &
+  заповнені --- S0, порожні --- S2 і S4\\
+ \end{tabular}};
+\end{tikzpicture}}
+\end{document}
